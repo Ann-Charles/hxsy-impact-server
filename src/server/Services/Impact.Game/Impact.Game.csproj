@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Description>Game character lifecycle and authoritative asset application; scene adapters remain explicitly local until Map migration.</Description>
+    <RootNamespace>Impact.Server</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../Shared/Impact.Gameplay.Core/Impact.Gameplay.Core.csproj" />
+    <ProjectReference Include="../Impact.Game.Runtime/Impact.Game.Runtime.csproj" />
+    <ProjectReference Include="../../Shared/Impact.Service.Contracts/Impact.Service.Contracts.csproj" />
+    <ProjectReference Include="../../Shared/Impact.World.Operations/Impact.World.Operations.csproj" />
+    <ProjectReference Include="../../Shared/Impact.Persistence.Contracts/Impact.Persistence.Contracts.csproj" />
+    <ProjectReference Include="../../Shared/Impact.Service.Transport/Impact.Service.Transport.csproj" />
+    <ProjectReference Include="../../Shared/Impact.Service.Hosting/Impact.Service.Hosting.csproj" />
+    <ProjectReference Include="../../Shared/Impact.Client.Protocol/Impact.Client.Protocol.csproj" />
+    <ProjectReference Include="../Impact.Login/Impact.Login.csproj" />
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+</Project>

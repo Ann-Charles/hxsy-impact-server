@@ -1,0 +1,2548 @@
+{
+  "SchemaVersion": 1,
+  "Records": [
+    {
+      "ClassMask": 8192,
+      "Branch": 0,
+      "SkillId": 52706,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-shuriken-repair001-left-base",
+      "VerifiedAt": "2026-10-21",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体1次正结果/合计205823；完整效果另验",
+      "Issue": "",
+      "RegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 8192,
+        "Branch": 0,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 60,
+        "SkillId": 52706,
+        "RangeId": "8192:0:60-89",
+        "FromLevel": 60,
+        "ToLevel": 89,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "8192:0:60-89",
+          "OwnerClassMask": 8192,
+          "Profession": "手里剑",
+          "Branch": 0,
+          "FromLevel": 60,
+          "ToLevel": 89,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 27,
+              "EffectIds": [
+                50987,
+                50991,
+                52730,
+                50994
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "1c245eddb89bb6eec090e8ff73ca7b720437915454b38902c679491bae8dd56a",
+          "GrantedSkills": [
+            52709
+          ],
+          "Swaps": [],
+          "EffectiveRegistrationCandidates": [
+            52701,
+            52702,
+            52703,
+            52704,
+            52705,
+            52706,
+            52707,
+            52708,
+            52709,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/input-2976-52706-5.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/frames.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/sources-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/admission-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/release-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/wrapper-batch.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/shuriken-repair001-left-52706-review-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/input-2976-52706-5.json",
+          "Sha256": "402345bed7e063208c447ee72e925d178ffa80d98516462326affe5ddf63d485"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/frames.json",
+          "Sha256": "f85ceabe107098f089a1dfdca8e0cb20a804bec742711f547a36e6275c008ba9"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/sources-2976.json",
+          "Sha256": "20914d9deafd8f34382ca0a9c12ed54a7b1ff8c634554c922ce028ba37a22b77"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/admission-2976.json",
+          "Sha256": "ee14dbb9a7821420da7f62e40694a2bba51b5851e7f78935061545d5be7ccd14"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/release-2976.json",
+          "Sha256": "24ab6b45157acd58cb5571f9389030dd63dd42d115f399cf46fe7a2607419fb9"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/wrapper-batch.json",
+          "Sha256": "d4e0c6f677994f81bc8cf9719444498efd7e891aa1fb6717ff8548d7e114dea0"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/wrapper-map-whole-append.log",
+          "Sha256": "49601a195a7fa1c45ccbd37991e92bda3380e3b9695f4d5057aa3346df0cc8c4"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/shuriken-repair001-left-52706-review-20261021.json",
+          "Sha256": "e66819df839360e9cce6779dd34a4485c3a427bbe97cb0bde56dea98a2c98c49"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/shuriken-repair001-left-52706-review-20261021.json",
+        "Sha256": "e66819df839360e9cce6779dd34a4485c3a427bbe97cb0bde56dea98a2c98c49"
+      }
+    },
+    {
+      "ClassMask": 8192,
+      "Branch": 0,
+      "SkillId": 52707,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-shuriken-repair001-left-base",
+      "VerifiedAt": "2026-10-21",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体1次正结果/合计121646；完整效果另验",
+      "Issue": "",
+      "RegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 8192,
+        "Branch": 0,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 60,
+        "SkillId": 52707,
+        "RangeId": "8192:0:60-89",
+        "FromLevel": 60,
+        "ToLevel": 89,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "8192:0:60-89",
+          "OwnerClassMask": 8192,
+          "Profession": "手里剑",
+          "Branch": 0,
+          "FromLevel": 60,
+          "ToLevel": 89,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 27,
+              "EffectIds": [
+                50987,
+                50991,
+                52730,
+                50994
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "1c245eddb89bb6eec090e8ff73ca7b720437915454b38902c679491bae8dd56a",
+          "GrantedSkills": [
+            52709
+          ],
+          "Swaps": [],
+          "EffectiveRegistrationCandidates": [
+            52701,
+            52702,
+            52703,
+            52704,
+            52705,
+            52706,
+            52707,
+            52708,
+            52709,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/input-2976-52707-6.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/frames.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/sources-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/admission-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/release-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/wrapper-batch.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/shuriken-repair001-left-52707-review-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/input-2976-52707-6.json",
+          "Sha256": "db271eeb754d9a0bee9d144ec41791d75288bbba3672bda1f852cfa82deb658e"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/frames.json",
+          "Sha256": "f85ceabe107098f089a1dfdca8e0cb20a804bec742711f547a36e6275c008ba9"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/sources-2976.json",
+          "Sha256": "20914d9deafd8f34382ca0a9c12ed54a7b1ff8c634554c922ce028ba37a22b77"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/admission-2976.json",
+          "Sha256": "ee14dbb9a7821420da7f62e40694a2bba51b5851e7f78935061545d5be7ccd14"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/release-2976.json",
+          "Sha256": "24ab6b45157acd58cb5571f9389030dd63dd42d115f399cf46fe7a2607419fb9"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/wrapper-batch.json",
+          "Sha256": "d4e0c6f677994f81bc8cf9719444498efd7e891aa1fb6717ff8548d7e114dea0"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/wrapper-map-whole-append.log",
+          "Sha256": "49601a195a7fa1c45ccbd37991e92bda3380e3b9695f4d5057aa3346df0cc8c4"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/shuriken-repair001-left-52707-review-20261021.json",
+          "Sha256": "5466c2c1f47bbef7fa46f30e82360493a8ba48454e4241c10838c50085e8d1c9"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/shuriken-repair001-left-52707-review-20261021.json",
+        "Sha256": "5466c2c1f47bbef7fa46f30e82360493a8ba48454e4241c10838c50085e8d1c9"
+      }
+    },
+    {
+      "ClassMask": 8192,
+      "Branch": 0,
+      "SkillId": 52708,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-shuriken-repair001-left-base",
+      "VerifiedAt": "2026-10-21",
+      "InputKind": "ordinary",
+      "EffectStatus": "已确认释放及本次动作/合法状态；完整效果另验",
+      "Issue": "",
+      "RegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 8192,
+        "Branch": 0,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 60,
+        "SkillId": 52708,
+        "RangeId": "8192:0:60-89",
+        "FromLevel": 60,
+        "ToLevel": 89,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "8192:0:60-89",
+          "OwnerClassMask": 8192,
+          "Profession": "手里剑",
+          "Branch": 0,
+          "FromLevel": 60,
+          "ToLevel": 89,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 27,
+              "EffectIds": [
+                50987,
+                50991,
+                52730,
+                50994
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "1c245eddb89bb6eec090e8ff73ca7b720437915454b38902c679491bae8dd56a",
+          "GrantedSkills": [
+            52709
+          ],
+          "Swaps": [],
+          "EffectiveRegistrationCandidates": [
+            52701,
+            52702,
+            52703,
+            52704,
+            52705,
+            52706,
+            52707,
+            52708,
+            52709,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/input-2976-52708-7.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/frames.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/sources-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/admission-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/release-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/wrapper-batch.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/shuriken-repair001-left-52708-review-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/input-2976-52708-7.json",
+          "Sha256": "1b4030ac6937dccfb4fdf734e78afc81c521ba87ed10fee9b36ba5ce4ddd1b1b"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/frames.json",
+          "Sha256": "f85ceabe107098f089a1dfdca8e0cb20a804bec742711f547a36e6275c008ba9"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/sources-2976.json",
+          "Sha256": "20914d9deafd8f34382ca0a9c12ed54a7b1ff8c634554c922ce028ba37a22b77"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/admission-2976.json",
+          "Sha256": "ee14dbb9a7821420da7f62e40694a2bba51b5851e7f78935061545d5be7ccd14"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/release-2976.json",
+          "Sha256": "24ab6b45157acd58cb5571f9389030dd63dd42d115f399cf46fe7a2607419fb9"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/wrapper-batch.json",
+          "Sha256": "d4e0c6f677994f81bc8cf9719444498efd7e891aa1fb6717ff8548d7e114dea0"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/wrapper-map-whole-append.log",
+          "Sha256": "49601a195a7fa1c45ccbd37991e92bda3380e3b9695f4d5057aa3346df0cc8c4"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/shuriken-repair001-left-52708-review-20261021.json",
+          "Sha256": "b56bf5fc3173e645f89e0e08370c49b4f7ac68fc7baef55de05a1529574ff832"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/shuriken-repair001-left-52708-review-20261021.json",
+        "Sha256": "b56bf5fc3173e645f89e0e08370c49b4f7ac68fc7baef55de05a1529574ff832"
+      }
+    },
+    {
+      "ClassMask": 8192,
+      "Branch": 0,
+      "SkillId": 52709,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-shuriken-repair001-left-base",
+      "VerifiedAt": "2026-10-21",
+      "InputKind": "ordinary",
+      "EffectStatus": "已确认释放及本次动作/合法状态；完整效果另验",
+      "Issue": "",
+      "RegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 8192,
+        "Branch": 0,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 60,
+        "SkillId": 52709,
+        "RangeId": "8192:0:60-89",
+        "FromLevel": 60,
+        "ToLevel": 89,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "8192:0:60-89",
+          "OwnerClassMask": 8192,
+          "Profession": "手里剑",
+          "Branch": 0,
+          "FromLevel": 60,
+          "ToLevel": 89,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 27,
+              "EffectIds": [
+                50987,
+                50991,
+                52730,
+                50994
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "1c245eddb89bb6eec090e8ff73ca7b720437915454b38902c679491bae8dd56a",
+          "GrantedSkills": [
+            52709
+          ],
+          "Swaps": [],
+          "EffectiveRegistrationCandidates": [
+            52701,
+            52702,
+            52703,
+            52704,
+            52705,
+            52706,
+            52707,
+            52708,
+            52709,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/input-2976-52709-8.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/frames.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/sources-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/admission-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/release-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/wrapper-batch.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/shuriken-repair001-left-52709-review-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/input-2976-52709-8.json",
+          "Sha256": "c7325e0a2d1d8bdad3333f5866a00811d877a23843930fc65eb3fa4171ace41d"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/frames.json",
+          "Sha256": "f85ceabe107098f089a1dfdca8e0cb20a804bec742711f547a36e6275c008ba9"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/sources-2976.json",
+          "Sha256": "20914d9deafd8f34382ca0a9c12ed54a7b1ff8c634554c922ce028ba37a22b77"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/admission-2976.json",
+          "Sha256": "ee14dbb9a7821420da7f62e40694a2bba51b5851e7f78935061545d5be7ccd14"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/release-2976.json",
+          "Sha256": "24ab6b45157acd58cb5571f9389030dd63dd42d115f399cf46fe7a2607419fb9"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/wrapper-batch.json",
+          "Sha256": "d4e0c6f677994f81bc8cf9719444498efd7e891aa1fb6717ff8548d7e114dea0"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/wrapper-map-whole-append.log",
+          "Sha256": "49601a195a7fa1c45ccbd37991e92bda3380e3b9695f4d5057aa3346df0cc8c4"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/shuriken-repair001-left-52709-review-20261021.json",
+          "Sha256": "7175c8fc1c6abe7a5bdbc2cd9b757602a935d65c4babd4d8a02912a6fae4749a"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/shuriken-repair001-left-52709-review-20261021.json",
+        "Sha256": "7175c8fc1c6abe7a5bdbc2cd9b757602a935d65c4babd4d8a02912a6fae4749a"
+      }
+    },
+    {
+      "ClassMask": 8192,
+      "Branch": 0,
+      "SkillId": 52750,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-shuriken-repair001-left-base",
+      "VerifiedAt": "2026-10-21",
+      "InputKind": "source-triggered-skill",
+      "EffectStatus": "真实父52707触发地面场，1场完整周期/自然到期，子技9次正结果/合计120756及HP闭合；完整Buff效果另验",
+      "Issue": "按实际档位和真实父来源独审；没有子直接输入或伪造子正登记，未由父通过推定子通过。",
+      "TriggerSource": {
+        "ParentSkillId": 52707,
+        "ChildSkillId": 52750,
+        "ParentRootEffectIds": [
+          52707
+        ],
+        "ChildRootEffectIds": [
+          52750
+        ],
+        "SourceKind": "current-explicit-linked-ground-field",
+        "RawLink": "52750$1$0",
+        "SeedSkillId": 52707,
+        "SkillPath": [
+          52707,
+          52750
+        ]
+      },
+      "Facts": {
+        "LegalSource": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "ParentPositiveNativeRegistration": true,
+        "CurrentTriggerGraphQualified": true,
+        "SourceActiveAtInvocation": true,
+        "ExactTriggeredSkillResult": true,
+        "NoDirectChildRequest": true,
+        "CompleteGroundFieldLifetime": true,
+        "NaturalExpiredRetirement": true,
+        "ExactGroundFieldNativeVisual": true,
+        "WholeChildStreamBijection": true,
+        "PositiveNativeRegistration": false
+      },
+      "Evidence": [
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/admission-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/cast-cost-after-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/cast-cost-before-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/complete.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/frames.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/input-2976-52701-0.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/input-2976-52702-1.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/input-2976-52703-2.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/input-2976-52704-3.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/input-2976-52705-4.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/input-2976-52706-5.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/input-2976-52707-6.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/input-2976-52708-7.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/input-2976-52709-8.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/input-matrix-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/matrix.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/receipts.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/release-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/release-acceptance.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/setup.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/sources-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/targets-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/wrapper-batch.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-base/wrapper-map-whole-append.stderr.log",
+        "work/tmp/shuriken-repair001-left-52707-review-20261021.json",
+        "work/tmp/shuriken-repair001-left-field-catalog-002-20261021.json",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/linked-ground-field-catalog-core/ebf08ce3bfcd5a6359de8f0a13cada9d9131918259c19b5916f48734ea055516/Impact.Gameplay.Core.dll",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+        "work/tmp/skill-acceptance-inventory-20261020.json",
+        "work/tmp/skill-acceptance-linked-catalog-002-20261020.json",
+        "work/tmp/holy-remaining15-harness001-harness-build-proof-20261021.json",
+        "work/tmp/holy-remaining15-harness001-harness-source-files-20261021.json",
+        "work/tmp/linked-ground-field-review-tools/0d845b64d31ea18642ca9ac758b00e7f4a4744f15ba306cdd612e628736184c7/export_linked_ground_field_acceptance_catalog.ps1",
+        "work/tmp/linked-ground-field-review-tools/0d845b64d31ea18642ca9ac758b00e7f4a4744f15ba306cdd612e628736184c7/review_dedicated_skill_release.py",
+        "work/tmp/linked-ground-field-review-tools/0d845b64d31ea18642ca9ac758b00e7f4a4744f15ba306cdd612e628736184c7/review_linked_ground_field_skill_release.py",
+        "work/tmp/linked-ground-field-review-tools/0d845b64d31ea18642ca9ac758b00e7f4a4744f15ba306cdd612e628736184c7/review_linked_self_command_skill_release.py",
+        "work/tmp/linked-ground-field-review-tools/0d845b64d31ea18642ca9ac758b00e7f4a4744f15ba306cdd612e628736184c7/review_native_skill_release.py",
+        "work/tmp/linked-ground-field-review-tools/0d845b64d31ea18642ca9ac758b00e7f4a4744f15ba306cdd612e628736184c7/skill_release_acceptance.py",
+        "work/tmp/linked-ground-field-review-tools/0d845b64d31ea18642ca9ac758b00e7f4a4744f15ba306cdd612e628736184c7/skill_release_tiers.py",
+        "work/tmp/linked-ground-field-review-tools/0d845b64d31ea18642ca9ac758b00e7f4a4744f15ba306cdd612e628736184c7/SharedScenePlayerGroundFieldDiagnostics.cs",
+        "work/tmp/linked-ground-field-review-tools/0d845b64d31ea18642ca9ac758b00e7f4a4744f15ba306cdd612e628736184c7/SharedScenePlayerLinkedSkills.cs",
+        "work/tmp/linked-ground-field-review-tools/0d845b64d31ea18642ca9ac758b00e7f4a4744f15ba306cdd612e628736184c7/SharedScenePlayerOrbitSkills.cs",
+        "work/tmp/linked-ground-field-review-tools/0d845b64d31ea18642ca9ac758b00e7f4a4744f15ba306cdd612e628736184c7/ClientEffectCommandFactory.Extended.cs",
+        "work/tmp/linked-ground-field-review-tools/0d845b64d31ea18642ca9ac758b00e7f4a4744f15ba306cdd612e628736184c7/ClientTargetedSkillCatalog.cs",
+        "work/tmp/linked-ground-field-review-tools/0d845b64d31ea18642ca9ac758b00e7f4a4744f15ba306cdd612e628736184c7/GroundFieldPackets.cs",
+        "work/tmp/linked-ground-field-review-tools/0d845b64d31ea18642ca9ac758b00e7f4a4744f15ba306cdd612e628736184c7/TargetedSkillEventPackets.cs",
+        "work/tmp/linked-ground-field-review-tools/0d845b64d31ea18642ca9ac758b00e7f4a4744f15ba306cdd612e628736184c7/PlayerSkillExecutionAdapter.Linked.cs",
+        "work/tmp/linked-ground-field-review-tools/0d845b64d31ea18642ca9ac758b00e7f4a4744f15ba306cdd612e628736184c7/manifest.json",
+        "work/tmp/shuriken-repair001-left-field-review-003-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/admission-2976.json",
+          "Sha256": "ee14dbb9a7821420da7f62e40694a2bba51b5851e7f78935061545d5be7ccd14"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/cast-cost-after-2976.json",
+          "Sha256": "9705489c95ee30bd71631f82dbc7ef8b0ee70e760a847cd0cd2ac2c6c5052bb1"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/cast-cost-before-2976.json",
+          "Sha256": "984898ca9dc5eabb1309d63e679627c4b592a886e071622346a8f6dd46df2f11"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/complete.json",
+          "Sha256": "24326e20517fcc6729e0d995b2a5368c137a128b0fc7d48cc70c1b3a1f10da6e"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/frames.json",
+          "Sha256": "f85ceabe107098f089a1dfdca8e0cb20a804bec742711f547a36e6275c008ba9"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/input-2976-52701-0.json",
+          "Sha256": "524e25144eb9e1521b0ab4229fd65720902fcb385b4d069a8f0f933535cfd84f"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/input-2976-52702-1.json",
+          "Sha256": "833d3c4429adbe4ca9b782ea4e2cd993c1a13c65c7977a530eea9410286b7199"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/input-2976-52703-2.json",
+          "Sha256": "e2c2726108a1e899c68f91eb6f5694b7c281425076e69fe9aac9af6e41d1edaa"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/input-2976-52704-3.json",
+          "Sha256": "500523eae3a4b11f91cd77cb3456de6c25257802064d43abc53128920f9cf805"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/input-2976-52705-4.json",
+          "Sha256": "65206f14f935ee98d40b4a08b58577c9cbd141d5c0010d92c94fcd3c79d01f00"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/input-2976-52706-5.json",
+          "Sha256": "402345bed7e063208c447ee72e925d178ffa80d98516462326affe5ddf63d485"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/input-2976-52707-6.json",
+          "Sha256": "db271eeb754d9a0bee9d144ec41791d75288bbba3672bda1f852cfa82deb658e"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/input-2976-52708-7.json",
+          "Sha256": "1b4030ac6937dccfb4fdf734e78afc81c521ba87ed10fee9b36ba5ce4ddd1b1b"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/input-2976-52709-8.json",
+          "Sha256": "c7325e0a2d1d8bdad3333f5866a00811d877a23843930fc65eb3fa4171ace41d"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/input-matrix-2976.json",
+          "Sha256": "356b7bbc3b5c881f1630a209b1fe34d2377082906cd17e1050157b439a2cba75"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/matrix.json",
+          "Sha256": "1298fc994606d1b2053afb2fd0a02a4b3cf362246336e5450ff67edd81846d76"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/receipts.json",
+          "Sha256": "9f09727a1098ae06c76553cb6c4abe5e9be899095f9f9853c63689f787698dfa"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/release-2976.json",
+          "Sha256": "24ab6b45157acd58cb5571f9389030dd63dd42d115f399cf46fe7a2607419fb9"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/release-acceptance.json",
+          "Sha256": "5f7071886049cf3acaac0c2e44ebaab41e857688497392446084e1f555d6715a"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/setup.json",
+          "Sha256": "c3295646edef2686e61572e26afdf54a84970ce20d75158fa3782911dc494f01"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/sources-2976.json",
+          "Sha256": "20914d9deafd8f34382ca0a9c12ed54a7b1ff8c634554c922ce028ba37a22b77"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/targets-2976.json",
+          "Sha256": "a3be613e4f3e2628ddc5c6782ba47e5cd0ac307bd9daf79a3d757806258463ab"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/wrapper-batch.json",
+          "Sha256": "d4e0c6f677994f81bc8cf9719444498efd7e891aa1fb6717ff8548d7e114dea0"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/wrapper-map-whole-append.log",
+          "Sha256": "49601a195a7fa1c45ccbd37991e92bda3380e3b9695f4d5057aa3346df0cc8c4"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-base/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/shuriken-repair001-left-52707-review-20261021.json",
+          "Sha256": "5466c2c1f47bbef7fa46f30e82360493a8ba48454e4241c10838c50085e8d1c9"
+        },
+        {
+          "Path": "work/tmp/shuriken-repair001-left-field-catalog-002-20261021.json",
+          "Sha256": "5cdaf95c3a9be11089e9324e34ee69fc3bc2ff5fc2a01bd63606f39872dc6bb0"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-catalog-core/ebf08ce3bfcd5a6359de8f0a13cada9d9131918259c19b5916f48734ea055516/Impact.Gameplay.Core.dll",
+          "Sha256": "ebf08ce3bfcd5a6359de8f0a13cada9d9131918259c19b5916f48734ea055516"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "Sha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-20261020.json",
+          "Sha256": "87f82a921de5715b49bcd9bd50d84890ee564f359c00c7c631ea49be808d9fa9"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-linked-catalog-002-20261020.json",
+          "Sha256": "b8b0ae5c8cbdf842b26aaf38a6434d043f2e1799e74bb2e202286c938b349b22"
+        },
+        {
+          "Path": "work/tmp/holy-remaining15-harness001-harness-build-proof-20261021.json",
+          "Sha256": "060da6783aefdfa879b102dbeeef876533b6ce00d06a46f41e8e7361cd98c42f"
+        },
+        {
+          "Path": "work/tmp/holy-remaining15-harness001-harness-source-files-20261021.json",
+          "Sha256": "599704fa57318102a9046ef6c26fecd4794970e5dfb370b6e3727f8798f546f2"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/0d845b64d31ea18642ca9ac758b00e7f4a4744f15ba306cdd612e628736184c7/export_linked_ground_field_acceptance_catalog.ps1",
+          "Sha256": "07506af4ba806db2302429fab71d2ae09cf672cc28e323e82d3a451155f426d3"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/0d845b64d31ea18642ca9ac758b00e7f4a4744f15ba306cdd612e628736184c7/review_dedicated_skill_release.py",
+          "Sha256": "329658d7aae8103e4652df934ec619104e10cf82ecc51a93a4498935e3686fa0"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/0d845b64d31ea18642ca9ac758b00e7f4a4744f15ba306cdd612e628736184c7/review_linked_ground_field_skill_release.py",
+          "Sha256": "25613ae4ec4238e10965a84b41833e1797cecc21739b9c3c379e7bdebe4fcdc8"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/0d845b64d31ea18642ca9ac758b00e7f4a4744f15ba306cdd612e628736184c7/review_linked_self_command_skill_release.py",
+          "Sha256": "feb7b0651b0ae50015dfb34a014e2bfb5bdfa01aae934c173e04f40f5d76ba86"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/0d845b64d31ea18642ca9ac758b00e7f4a4744f15ba306cdd612e628736184c7/review_native_skill_release.py",
+          "Sha256": "9940c2dea0c45be0f054ffabb3856fc7512387fc701a8b213e734900edff3511"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/0d845b64d31ea18642ca9ac758b00e7f4a4744f15ba306cdd612e628736184c7/skill_release_acceptance.py",
+          "Sha256": "640c8e3ae028be018aeeca2180c6265e75c5991961990265542d392106926338"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/0d845b64d31ea18642ca9ac758b00e7f4a4744f15ba306cdd612e628736184c7/skill_release_tiers.py",
+          "Sha256": "da74091dae3e4046e8f96566253947b6fe987935b3548089b89afd7a1065a280"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/0d845b64d31ea18642ca9ac758b00e7f4a4744f15ba306cdd612e628736184c7/SharedScenePlayerGroundFieldDiagnostics.cs",
+          "Sha256": "cfe721efabf3bf43703b3748a88192722761f41ee160900d6e5d65415ab572e5"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/0d845b64d31ea18642ca9ac758b00e7f4a4744f15ba306cdd612e628736184c7/SharedScenePlayerLinkedSkills.cs",
+          "Sha256": "60ea86d151359ad87eb655668281a1c91b761c0fa1b95870365dc6fd57dc039e"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/0d845b64d31ea18642ca9ac758b00e7f4a4744f15ba306cdd612e628736184c7/SharedScenePlayerOrbitSkills.cs",
+          "Sha256": "256235b0c9394a86812c2389276f1e06f566bbe5412d6ced91cb695ef0e02fbb"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/0d845b64d31ea18642ca9ac758b00e7f4a4744f15ba306cdd612e628736184c7/ClientEffectCommandFactory.Extended.cs",
+          "Sha256": "5689a4a09aff7e33f420da06f6dc68ebd5a6f76abe2ed5871971339f87300ce7"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/0d845b64d31ea18642ca9ac758b00e7f4a4744f15ba306cdd612e628736184c7/ClientTargetedSkillCatalog.cs",
+          "Sha256": "7e511d36a21afab5950735fbef09b7bfe7248c9b3b751212f655aaf161acac8b"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/0d845b64d31ea18642ca9ac758b00e7f4a4744f15ba306cdd612e628736184c7/GroundFieldPackets.cs",
+          "Sha256": "fed620016e154579f6daf7396dbc006afc733a984ee8198f978f55906488320f"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/0d845b64d31ea18642ca9ac758b00e7f4a4744f15ba306cdd612e628736184c7/TargetedSkillEventPackets.cs",
+          "Sha256": "0cccceb0a69e158c609eb2b08e0c806d21220af987ec685c03932c0004c4d2ba"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/0d845b64d31ea18642ca9ac758b00e7f4a4744f15ba306cdd612e628736184c7/PlayerSkillExecutionAdapter.Linked.cs",
+          "Sha256": "8607278eac47ca671b5b8a1a0820779c3ea9498675f2a67e30a0322df0bf6b6b"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/0d845b64d31ea18642ca9ac758b00e7f4a4744f15ba306cdd612e628736184c7/manifest.json",
+          "Sha256": "e998634508037e4312722c2ce8fd0a0b50740b0750f494a5d0b339cb6cb0fe77"
+        },
+        {
+          "Path": "work/tmp/shuriken-repair001-left-field-review-003-20261021.json",
+          "Sha256": "db990a74182bfe81f723536e815dadf6cc9b82527a0ecd33f9ece6366a0ddcc4"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/shuriken-repair001-left-field-review-003-20261021.json",
+        "Sha256": "db990a74182bfe81f723536e815dadf6cc9b82527a0ecd33f9ece6366a0ddcc4"
+      }
+    },
+    {
+      "ClassMask": 8192,
+      "Branch": 0,
+      "SkillId": 62005,
+      "Status": "已通过",
+      "Batch": "skill-release-shuriken-repair001-left-specials",
+      "VerifiedAt": "2026-10-21",
+      "InputKind": "native-ground-jump",
+      "EffectStatus": "真实原生起跳/动作/结果及当前飞行结束窗通过；没有落地ACK或图形表现证明",
+      "Counted": true,
+      "Issue": "专项入口独审；不以普通Spell回执数量判定。",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261021/skill-release-shuriken-repair001-left-specials/dedicated-input-2976-62005.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-specials/frames.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-specials/sources-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-specials/admission-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-specials/release-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-specials/wrapper-batch.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-specials/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-specials/wrapper-map-whole-append.stderr.log",
+        "work/tmp/shuriken-repair001-left-62005-review-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-specials/dedicated-input-2976-62005.json",
+          "Sha256": "227c84d25b95cae74884cd12856d6a179661a76a784cb804e6b9bd466d3de675"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-specials/frames.json",
+          "Sha256": "ef47c77bedf5bcd00b8858875b69f75d5743af908af47086efb5f79cff73d59f"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-specials/sources-2976.json",
+          "Sha256": "038e2d71e6f07d69c20ed1a13274c4084bd21fec22fa565635341e45c1f8412e"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-specials/admission-2976.json",
+          "Sha256": "8c31b1dd9ba96417f7e4e1abac70ddc95d932c3c75f0b3f0919306e5f96affaa"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-specials/release-2976.json",
+          "Sha256": "82392ba550588d071ef4a027e3ed96b7857277b06d2eb97090d7c96c8bc72d88"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-specials/wrapper-batch.json",
+          "Sha256": "4b18c58348cb1ac8c7c9b913e395b750947d3262123fe6107057a41aa7a4eeb3"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-specials/wrapper-map-whole-append.log",
+          "Sha256": "bd37c4c8deb06485db28773ed0854db6c558e091e4d7650b09efe04da0070528"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-specials/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/shuriken-repair001-left-62005-review-20261021.json",
+          "Sha256": "9c076a13befa6900c4cf5c60505b63ddb1c480185ba70fe3ceb46bf4acbbc686"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/shuriken-repair001-left-62005-review-20261021.json",
+        "Sha256": "9c076a13befa6900c4cf5c60505b63ddb1c480185ba70fe3ceb46bf4acbbc686"
+      }
+    },
+    {
+      "ClassMask": 8192,
+      "Branch": 0,
+      "SkillId": 62006,
+      "Status": "已通过",
+      "Batch": "skill-release-shuriken-repair001-left-specials",
+      "VerifiedAt": "2026-10-21",
+      "InputKind": "native-air-jump",
+      "EffectStatus": "真实原生起跳/动作/结果及当前飞行结束窗通过；没有落地ACK或图形表现证明",
+      "Counted": true,
+      "Issue": "专项入口独审；不以普通Spell回执数量判定。",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261021/skill-release-shuriken-repair001-left-specials/dedicated-input-2976-62006.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-specials/frames.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-specials/sources-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-specials/admission-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-specials/release-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-specials/wrapper-batch.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-specials/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-specials/wrapper-map-whole-append.stderr.log",
+        "work/tmp/shuriken-repair001-left-62006-review-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-specials/dedicated-input-2976-62006.json",
+          "Sha256": "deafa414ecc351bf23054327a701d7b3b2c84ee21df80ce57ffd397bd8261abd"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-specials/frames.json",
+          "Sha256": "ef47c77bedf5bcd00b8858875b69f75d5743af908af47086efb5f79cff73d59f"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-specials/sources-2976.json",
+          "Sha256": "038e2d71e6f07d69c20ed1a13274c4084bd21fec22fa565635341e45c1f8412e"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-specials/admission-2976.json",
+          "Sha256": "8c31b1dd9ba96417f7e4e1abac70ddc95d932c3c75f0b3f0919306e5f96affaa"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-specials/release-2976.json",
+          "Sha256": "82392ba550588d071ef4a027e3ed96b7857277b06d2eb97090d7c96c8bc72d88"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-specials/wrapper-batch.json",
+          "Sha256": "4b18c58348cb1ac8c7c9b913e395b750947d3262123fe6107057a41aa7a4eeb3"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-specials/wrapper-map-whole-append.log",
+          "Sha256": "bd37c4c8deb06485db28773ed0854db6c558e091e4d7650b09efe04da0070528"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-specials/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/shuriken-repair001-left-62006-review-20261021.json",
+          "Sha256": "1c79d0e74cc0778a39fd9b02b958e44486d403fbfd6056e9a7c8dcb4c1ba2a54"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/shuriken-repair001-left-62006-review-20261021.json",
+        "Sha256": "1c79d0e74cc0778a39fd9b02b958e44486d403fbfd6056e9a7c8dcb4c1ba2a54"
+      }
+    },
+    {
+      "ClassMask": 8192,
+      "Branch": 0,
+      "SkillId": 62029,
+      "Status": "已通过",
+      "Batch": "skill-release-shuriken-repair001-left-specials",
+      "VerifiedAt": "2026-10-21",
+      "InputKind": "native-eidolon-summon-recall",
+      "EffectStatus": "真实本人源神出场、状态回执、冷却后准确收回通过；源神战斗/成长效果另验",
+      "Counted": true,
+      "Issue": "专项入口独审；不以普通Spell回执数量判定。",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261021/skill-release-shuriken-repair001-left-specials/dedicated-input-2976-62029.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-specials/frames.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-specials/sources-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-specials/admission-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-specials/release-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-specials/wrapper-batch.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-specials/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-shuriken-repair001-left-specials/wrapper-map-whole-append.stderr.log",
+        "work/tmp/shuriken-repair001-left-62029-review-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-specials/dedicated-input-2976-62029.json",
+          "Sha256": "95bdc487430a3ae512179b1fecd83183e7ced8c44044dfa5d44e036b245631cd"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-specials/frames.json",
+          "Sha256": "ef47c77bedf5bcd00b8858875b69f75d5743af908af47086efb5f79cff73d59f"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-specials/sources-2976.json",
+          "Sha256": "038e2d71e6f07d69c20ed1a13274c4084bd21fec22fa565635341e45c1f8412e"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-specials/admission-2976.json",
+          "Sha256": "8c31b1dd9ba96417f7e4e1abac70ddc95d932c3c75f0b3f0919306e5f96affaa"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-specials/release-2976.json",
+          "Sha256": "82392ba550588d071ef4a027e3ed96b7857277b06d2eb97090d7c96c8bc72d88"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-specials/wrapper-batch.json",
+          "Sha256": "4b18c58348cb1ac8c7c9b913e395b750947d3262123fe6107057a41aa7a4eeb3"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-specials/wrapper-map-whole-append.log",
+          "Sha256": "bd37c4c8deb06485db28773ed0854db6c558e091e4d7650b09efe04da0070528"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-left-specials/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/shuriken-repair001-left-62029-review-20261021.json",
+          "Sha256": "3c66564528102c0f2664cb7e011460e7e5fb1d6380b5994eea7d1f70ef3fcee4"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/shuriken-repair001-left-62029-review-20261021.json",
+        "Sha256": "3c66564528102c0f2664cb7e011460e7e5fb1d6380b5994eea7d1f70ef3fcee4"
+      }
+    },
+    {
+      "ClassMask": 8192,
+      "Branch": 1,
+      "SkillId": 62005,
+      "Status": "已通过",
+      "Batch": "skill-release-shuriken-repair001-right-specials",
+      "VerifiedAt": "2026-10-21",
+      "InputKind": "native-ground-jump",
+      "EffectStatus": "真实原生起跳/动作/结果及当前飞行结束窗通过；没有落地ACK或图形表现证明",
+      "Counted": true,
+      "Issue": "专项入口独审；不以普通Spell回执数量判定。",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261021/skill-release-shuriken-repair001-right-specials/dedicated-input-2976-62005.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-specials/frames.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-specials/sources-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-specials/admission-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-specials/release-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-specials/wrapper-batch.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-specials/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-specials/wrapper-map-whole-append.stderr.log",
+        "work/tmp/shuriken-repair001-right-62005-review-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-specials/dedicated-input-2976-62005.json",
+          "Sha256": "581d000efac0964228b3cc571f7b20fa9973a1b678cc873c4f5d628f45d02178"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-specials/frames.json",
+          "Sha256": "daec0a19787538d12e2c18f19820aa57bafcd432fbcc01a952bb850f23ea6318"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-specials/sources-2976.json",
+          "Sha256": "ec47abe333ca1567fed237592d04e4921bf70808915656c0d7ccb3c4ab69db80"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-specials/admission-2976.json",
+          "Sha256": "bc9c923d82a5761148ffcae3166677d70a2750a5d40048f2a918490d682c8b8f"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-specials/release-2976.json",
+          "Sha256": "0c9ff909b8c6a0784d513b81c1571bc36b4480474ce3936fd209be82eb94c794"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-specials/wrapper-batch.json",
+          "Sha256": "13feccd25c3e1a0964c1e351882137b47a832e62468af67ed9ec857f89137a7a"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-specials/wrapper-map-whole-append.log",
+          "Sha256": "2e37b1eadf5833212cbdbc3566065c2ea3813e5ee5994a433838e0298c973be0"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-specials/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/shuriken-repair001-right-62005-review-20261021.json",
+          "Sha256": "2ac671ca372e890f36e9cd1f35e2c7bccf64a24e9a15be557fb77e6762cd2e57"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/shuriken-repair001-right-62005-review-20261021.json",
+        "Sha256": "2ac671ca372e890f36e9cd1f35e2c7bccf64a24e9a15be557fb77e6762cd2e57"
+      }
+    },
+    {
+      "ClassMask": 8192,
+      "Branch": 1,
+      "SkillId": 62006,
+      "Status": "已通过",
+      "Batch": "skill-release-shuriken-repair001-right-specials",
+      "VerifiedAt": "2026-10-21",
+      "InputKind": "native-air-jump",
+      "EffectStatus": "真实原生起跳/动作/结果及当前飞行结束窗通过；没有落地ACK或图形表现证明",
+      "Counted": true,
+      "Issue": "专项入口独审；不以普通Spell回执数量判定。",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261021/skill-release-shuriken-repair001-right-specials/dedicated-input-2976-62006.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-specials/frames.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-specials/sources-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-specials/admission-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-specials/release-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-specials/wrapper-batch.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-specials/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-specials/wrapper-map-whole-append.stderr.log",
+        "work/tmp/shuriken-repair001-right-62006-review-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-specials/dedicated-input-2976-62006.json",
+          "Sha256": "c9e0247741fa70c178cf41419db0af7994c51069a898c8b9a67be7ab8bc2ae95"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-specials/frames.json",
+          "Sha256": "daec0a19787538d12e2c18f19820aa57bafcd432fbcc01a952bb850f23ea6318"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-specials/sources-2976.json",
+          "Sha256": "ec47abe333ca1567fed237592d04e4921bf70808915656c0d7ccb3c4ab69db80"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-specials/admission-2976.json",
+          "Sha256": "bc9c923d82a5761148ffcae3166677d70a2750a5d40048f2a918490d682c8b8f"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-specials/release-2976.json",
+          "Sha256": "0c9ff909b8c6a0784d513b81c1571bc36b4480474ce3936fd209be82eb94c794"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-specials/wrapper-batch.json",
+          "Sha256": "13feccd25c3e1a0964c1e351882137b47a832e62468af67ed9ec857f89137a7a"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-specials/wrapper-map-whole-append.log",
+          "Sha256": "2e37b1eadf5833212cbdbc3566065c2ea3813e5ee5994a433838e0298c973be0"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-specials/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/shuriken-repair001-right-62006-review-20261021.json",
+          "Sha256": "2d37692386b7c292c565ce7b7fdc23ac0738a9af0d5b22d8035a84a6582aba8c"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/shuriken-repair001-right-62006-review-20261021.json",
+        "Sha256": "2d37692386b7c292c565ce7b7fdc23ac0738a9af0d5b22d8035a84a6582aba8c"
+      }
+    },
+    {
+      "ClassMask": 8192,
+      "Branch": 1,
+      "SkillId": 62029,
+      "Status": "已通过",
+      "Batch": "skill-release-shuriken-repair001-right-specials",
+      "VerifiedAt": "2026-10-21",
+      "InputKind": "native-eidolon-summon-recall",
+      "EffectStatus": "真实本人源神出场、状态回执、冷却后准确收回通过；源神战斗/成长效果另验",
+      "Counted": true,
+      "Issue": "专项入口独审；不以普通Spell回执数量判定。",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261021/skill-release-shuriken-repair001-right-specials/dedicated-input-2976-62029.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-specials/frames.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-specials/sources-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-specials/admission-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-specials/release-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-specials/wrapper-batch.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-specials/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-specials/wrapper-map-whole-append.stderr.log",
+        "work/tmp/shuriken-repair001-right-62029-review-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-specials/dedicated-input-2976-62029.json",
+          "Sha256": "72c0e407ca66c8d2e621e6ff7dc3238178ae5aee886b34a7450db10401588c64"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-specials/frames.json",
+          "Sha256": "daec0a19787538d12e2c18f19820aa57bafcd432fbcc01a952bb850f23ea6318"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-specials/sources-2976.json",
+          "Sha256": "ec47abe333ca1567fed237592d04e4921bf70808915656c0d7ccb3c4ab69db80"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-specials/admission-2976.json",
+          "Sha256": "bc9c923d82a5761148ffcae3166677d70a2750a5d40048f2a918490d682c8b8f"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-specials/release-2976.json",
+          "Sha256": "0c9ff909b8c6a0784d513b81c1571bc36b4480474ce3936fd209be82eb94c794"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-specials/wrapper-batch.json",
+          "Sha256": "13feccd25c3e1a0964c1e351882137b47a832e62468af67ed9ec857f89137a7a"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-specials/wrapper-map-whole-append.log",
+          "Sha256": "2e37b1eadf5833212cbdbc3566065c2ea3813e5ee5994a433838e0298c973be0"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-specials/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/shuriken-repair001-right-62029-review-20261021.json",
+          "Sha256": "5899f23db22f7d7d1c1b5a59b0082dd1fe7beaf0eeac9674014578486d7f0ee5"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/shuriken-repair001-right-62029-review-20261021.json",
+        "Sha256": "5899f23db22f7d7d1c1b5a59b0082dd1fe7beaf0eeac9674014578486d7f0ee5"
+      }
+    },
+    {
+      "ClassMask": 8192,
+      "Branch": 1,
+      "SkillId": 52750,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-shuriken-repair001-right-field-natural-tail",
+      "VerifiedAt": "2026-10-21",
+      "InputKind": "source-triggered-skill",
+      "EffectStatus": "真实父52707触发地面场，1场完整周期/自然到期，子技8次正结果/合计143103及HP闭合；完整Buff效果另验",
+      "Issue": "按实际档位和真实父来源独审；没有子直接输入或伪造子正登记，未由父通过推定子通过。",
+      "TriggerSource": {
+        "ParentSkillId": 52707,
+        "ChildSkillId": 52750,
+        "ParentRootEffectIds": [
+          52707
+        ],
+        "ChildRootEffectIds": [
+          52750
+        ],
+        "SourceKind": "current-explicit-linked-ground-field",
+        "RawLink": "52750$1$0",
+        "SeedSkillId": 52707,
+        "SkillPath": [
+          52707,
+          52750
+        ]
+      },
+      "Facts": {
+        "LegalSource": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "ParentPositiveNativeRegistration": true,
+        "CurrentTriggerGraphQualified": true,
+        "SourceActiveAtInvocation": true,
+        "ExactTriggeredSkillResult": true,
+        "NoDirectChildRequest": true,
+        "CompleteGroundFieldLifetime": true,
+        "NaturalExpiredRetirement": true,
+        "ExactGroundFieldNativeVisual": true,
+        "WholeChildStreamBijection": true,
+        "PositiveNativeRegistration": false
+      },
+      "Evidence": [
+        "work/logs/20261021/skill-release-shuriken-repair001-right-field-natural-tail/admission-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-field-natural-tail/complete.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-field-natural-tail/frames.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-field-natural-tail/input-2976-52701-0.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-field-natural-tail/input-2976-52702-1.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-field-natural-tail/input-2976-52703-2.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-field-natural-tail/input-2976-52707-3.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-field-natural-tail/input-matrix-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-field-natural-tail/matrix.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-field-natural-tail/receipts.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-field-natural-tail/release-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-field-natural-tail/release-acceptance.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-field-natural-tail/setup.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-field-natural-tail/sources-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-field-natural-tail/targets-2976.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-field-natural-tail/wrapper-batch.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-field-natural-tail/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-field-natural-tail/wrapper-map-whole-append.stderr.log",
+        "work/tmp/shuriken-repair001-right-52707-natural-tail-parent-review-20261021.json",
+        "work/tmp/shuriken-repair001-right-natural-tail-field-catalog-20261021.json",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/linked-ground-field-catalog-core/ebf08ce3bfcd5a6359de8f0a13cada9d9131918259c19b5916f48734ea055516/Impact.Gameplay.Core.dll",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+        "work/tmp/skill-acceptance-inventory-20261020.json",
+        "work/tmp/skill-acceptance-linked-catalog-002-20261020.json",
+        "work/tmp/holy-remaining15-harness001-harness-build-proof-20261021.json",
+        "work/tmp/holy-remaining15-harness001-harness-source-files-20261021.json",
+        "work/tmp/linked-ground-field-review-tools/028bb87504466eab7fca41cb62c507081787f961692f580cbd80f9e9c06125dc/export_linked_ground_field_acceptance_catalog.ps1",
+        "work/tmp/linked-ground-field-review-tools/028bb87504466eab7fca41cb62c507081787f961692f580cbd80f9e9c06125dc/review_dedicated_skill_release.py",
+        "work/tmp/linked-ground-field-review-tools/028bb87504466eab7fca41cb62c507081787f961692f580cbd80f9e9c06125dc/review_linked_ground_field_skill_release.py",
+        "work/tmp/linked-ground-field-review-tools/028bb87504466eab7fca41cb62c507081787f961692f580cbd80f9e9c06125dc/review_linked_self_command_skill_release.py",
+        "work/tmp/linked-ground-field-review-tools/028bb87504466eab7fca41cb62c507081787f961692f580cbd80f9e9c06125dc/review_native_skill_release.py",
+        "work/tmp/linked-ground-field-review-tools/028bb87504466eab7fca41cb62c507081787f961692f580cbd80f9e9c06125dc/skill_release_acceptance.py",
+        "work/tmp/linked-ground-field-review-tools/028bb87504466eab7fca41cb62c507081787f961692f580cbd80f9e9c06125dc/skill_release_tiers.py",
+        "work/tmp/linked-ground-field-review-tools/028bb87504466eab7fca41cb62c507081787f961692f580cbd80f9e9c06125dc/SharedScenePlayerGroundFieldDiagnostics.cs",
+        "work/tmp/linked-ground-field-review-tools/028bb87504466eab7fca41cb62c507081787f961692f580cbd80f9e9c06125dc/SharedScenePlayerLinkedSkills.cs",
+        "work/tmp/linked-ground-field-review-tools/028bb87504466eab7fca41cb62c507081787f961692f580cbd80f9e9c06125dc/SharedScenePlayerOrbitSkills.cs",
+        "work/tmp/linked-ground-field-review-tools/028bb87504466eab7fca41cb62c507081787f961692f580cbd80f9e9c06125dc/ClientEffectCommandFactory.Extended.cs",
+        "work/tmp/linked-ground-field-review-tools/028bb87504466eab7fca41cb62c507081787f961692f580cbd80f9e9c06125dc/ClientTargetedSkillCatalog.cs",
+        "work/tmp/linked-ground-field-review-tools/028bb87504466eab7fca41cb62c507081787f961692f580cbd80f9e9c06125dc/GroundFieldPackets.cs",
+        "work/tmp/linked-ground-field-review-tools/028bb87504466eab7fca41cb62c507081787f961692f580cbd80f9e9c06125dc/TargetedSkillEventPackets.cs",
+        "work/tmp/linked-ground-field-review-tools/028bb87504466eab7fca41cb62c507081787f961692f580cbd80f9e9c06125dc/PlayerSkillExecutionAdapter.Linked.cs",
+        "work/tmp/linked-ground-field-review-tools/028bb87504466eab7fca41cb62c507081787f961692f580cbd80f9e9c06125dc/manifest.json",
+        "work/tmp/shuriken-repair001-right-natural-tail-field-review-004-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-field-natural-tail/admission-2976.json",
+          "Sha256": "c64cb40cb1b18b17c337932793f8a09c51820f452a816159d807b3db90edb513"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-field-natural-tail/complete.json",
+          "Sha256": "706e685756779677e00a411c5ce21ebd3cb30ff2402b2c317ecbe72d9f530ee1"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-field-natural-tail/frames.json",
+          "Sha256": "32abafce9f5a0522fd4b6cc548ed60d91220e1af944ddfb2d01266145d065bd0"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-field-natural-tail/input-2976-52701-0.json",
+          "Sha256": "ce0b012cf8bc415f5ae0c0b3cc765e8fa0d72d1ab687783c034f387521c99adf"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-field-natural-tail/input-2976-52702-1.json",
+          "Sha256": "847751287932069e767435422787687b45d8bbc80dd2ccda34ae39351bcedadb"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-field-natural-tail/input-2976-52703-2.json",
+          "Sha256": "3bf7d5ebecaacbe4f1964a3938d2d1b6ed6c09d9c0f8007e0000f42b552f5aba"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-field-natural-tail/input-2976-52707-3.json",
+          "Sha256": "dddc40f4392f116e915645ef5e1165cade49fb343aa477cd5110d9b294467039"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-field-natural-tail/input-matrix-2976.json",
+          "Sha256": "8c79c35b15bd3cc9616c4b011cf6e6f5f3b0cc93b4d3ba6657053fc0be503639"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-field-natural-tail/matrix.json",
+          "Sha256": "b191dc774bac16e8a6fe5a40d7a7c9419a6821633addc73691d88d6e5f8424c2"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-field-natural-tail/receipts.json",
+          "Sha256": "c60ef7994628d86d699bb04538885382057c0bfe443951437d1e1c7c50a1ff22"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-field-natural-tail/release-2976.json",
+          "Sha256": "a98d1256e623cf251ce6da07a07ad333195062ae9036f0563f901792d42f4039"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-field-natural-tail/release-acceptance.json",
+          "Sha256": "db6d6448eaf9ffe14ef947a5c5551ce64177655065e84777c067e8dec7075898"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-field-natural-tail/setup.json",
+          "Sha256": "d68e251187f435d1383dad0aae3c51f75b5acf874895771f9138e0c3235e9616"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-field-natural-tail/sources-2976.json",
+          "Sha256": "ec47abe333ca1567fed237592d04e4921bf70808915656c0d7ccb3c4ab69db80"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-field-natural-tail/targets-2976.json",
+          "Sha256": "7df68482a069821a3486b7882505d5d9a7a543e341ae02f70f34066bc335f123"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-field-natural-tail/wrapper-batch.json",
+          "Sha256": "9f77c8b15a5d285c226955045e790d4db3c9dc85f1c09a3c3a548aca5d0ae82c"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-field-natural-tail/wrapper-map-whole-append.log",
+          "Sha256": "33820c85483980dac283e3c93d9164a6c67b4075b95d24e31b211f7e9374f2d5"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-field-natural-tail/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/shuriken-repair001-right-52707-natural-tail-parent-review-20261021.json",
+          "Sha256": "65c0b16038db51520be3814a3608e78edf3fe42e03af108f7fbb5669d7f976f3"
+        },
+        {
+          "Path": "work/tmp/shuriken-repair001-right-natural-tail-field-catalog-20261021.json",
+          "Sha256": "6a8a6cf78ed162e661a8ed1397f0d0efd53bcc8c8de985e8171c66705d28f3a1"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-catalog-core/ebf08ce3bfcd5a6359de8f0a13cada9d9131918259c19b5916f48734ea055516/Impact.Gameplay.Core.dll",
+          "Sha256": "ebf08ce3bfcd5a6359de8f0a13cada9d9131918259c19b5916f48734ea055516"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "Sha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-20261020.json",
+          "Sha256": "87f82a921de5715b49bcd9bd50d84890ee564f359c00c7c631ea49be808d9fa9"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-linked-catalog-002-20261020.json",
+          "Sha256": "b8b0ae5c8cbdf842b26aaf38a6434d043f2e1799e74bb2e202286c938b349b22"
+        },
+        {
+          "Path": "work/tmp/holy-remaining15-harness001-harness-build-proof-20261021.json",
+          "Sha256": "060da6783aefdfa879b102dbeeef876533b6ce00d06a46f41e8e7361cd98c42f"
+        },
+        {
+          "Path": "work/tmp/holy-remaining15-harness001-harness-source-files-20261021.json",
+          "Sha256": "599704fa57318102a9046ef6c26fecd4794970e5dfb370b6e3727f8798f546f2"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/028bb87504466eab7fca41cb62c507081787f961692f580cbd80f9e9c06125dc/export_linked_ground_field_acceptance_catalog.ps1",
+          "Sha256": "07506af4ba806db2302429fab71d2ae09cf672cc28e323e82d3a451155f426d3"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/028bb87504466eab7fca41cb62c507081787f961692f580cbd80f9e9c06125dc/review_dedicated_skill_release.py",
+          "Sha256": "329658d7aae8103e4652df934ec619104e10cf82ecc51a93a4498935e3686fa0"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/028bb87504466eab7fca41cb62c507081787f961692f580cbd80f9e9c06125dc/review_linked_ground_field_skill_release.py",
+          "Sha256": "560d2287b97f46196e65bd9bf1630f71061b7adea2872d31c50513122e73b49f"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/028bb87504466eab7fca41cb62c507081787f961692f580cbd80f9e9c06125dc/review_linked_self_command_skill_release.py",
+          "Sha256": "feb7b0651b0ae50015dfb34a014e2bfb5bdfa01aae934c173e04f40f5d76ba86"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/028bb87504466eab7fca41cb62c507081787f961692f580cbd80f9e9c06125dc/review_native_skill_release.py",
+          "Sha256": "9940c2dea0c45be0f054ffabb3856fc7512387fc701a8b213e734900edff3511"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/028bb87504466eab7fca41cb62c507081787f961692f580cbd80f9e9c06125dc/skill_release_acceptance.py",
+          "Sha256": "640c8e3ae028be018aeeca2180c6265e75c5991961990265542d392106926338"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/028bb87504466eab7fca41cb62c507081787f961692f580cbd80f9e9c06125dc/skill_release_tiers.py",
+          "Sha256": "da74091dae3e4046e8f96566253947b6fe987935b3548089b89afd7a1065a280"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/028bb87504466eab7fca41cb62c507081787f961692f580cbd80f9e9c06125dc/SharedScenePlayerGroundFieldDiagnostics.cs",
+          "Sha256": "cfe721efabf3bf43703b3748a88192722761f41ee160900d6e5d65415ab572e5"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/028bb87504466eab7fca41cb62c507081787f961692f580cbd80f9e9c06125dc/SharedScenePlayerLinkedSkills.cs",
+          "Sha256": "60ea86d151359ad87eb655668281a1c91b761c0fa1b95870365dc6fd57dc039e"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/028bb87504466eab7fca41cb62c507081787f961692f580cbd80f9e9c06125dc/SharedScenePlayerOrbitSkills.cs",
+          "Sha256": "256235b0c9394a86812c2389276f1e06f566bbe5412d6ced91cb695ef0e02fbb"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/028bb87504466eab7fca41cb62c507081787f961692f580cbd80f9e9c06125dc/ClientEffectCommandFactory.Extended.cs",
+          "Sha256": "5689a4a09aff7e33f420da06f6dc68ebd5a6f76abe2ed5871971339f87300ce7"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/028bb87504466eab7fca41cb62c507081787f961692f580cbd80f9e9c06125dc/ClientTargetedSkillCatalog.cs",
+          "Sha256": "7e511d36a21afab5950735fbef09b7bfe7248c9b3b751212f655aaf161acac8b"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/028bb87504466eab7fca41cb62c507081787f961692f580cbd80f9e9c06125dc/GroundFieldPackets.cs",
+          "Sha256": "fed620016e154579f6daf7396dbc006afc733a984ee8198f978f55906488320f"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/028bb87504466eab7fca41cb62c507081787f961692f580cbd80f9e9c06125dc/TargetedSkillEventPackets.cs",
+          "Sha256": "0cccceb0a69e158c609eb2b08e0c806d21220af987ec685c03932c0004c4d2ba"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/028bb87504466eab7fca41cb62c507081787f961692f580cbd80f9e9c06125dc/PlayerSkillExecutionAdapter.Linked.cs",
+          "Sha256": "8607278eac47ca671b5b8a1a0820779c3ea9498675f2a67e30a0322df0bf6b6b"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/028bb87504466eab7fca41cb62c507081787f961692f580cbd80f9e9c06125dc/manifest.json",
+          "Sha256": "bbb981d424ded664ff7511a213115a658c3b2af8fb44e1506ab774c80b7155c3"
+        },
+        {
+          "Path": "work/tmp/shuriken-repair001-right-natural-tail-field-review-004-20261021.json",
+          "Sha256": "73fda961b5e136a6c3b7476c242dd25fd5ee1f6ca644431c16b122a6bf02f9da"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/shuriken-repair001-right-natural-tail-field-review-004-20261021.json",
+        "Sha256": "73fda961b5e136a6c3b7476c242dd25fd5ee1f6ca644431c16b122a6bf02f9da"
+      }
+    },
+    {
+      "ClassMask": 8192,
+      "Branch": 1,
+      "SkillId": 52710,
+      "Status": "待复验",
+      "Counted": true,
+      "Batch": "skill-release-shuriken-repair001-right-low1",
+      "VerifiedAt": "2026-10-21",
+      "InputKind": "ordinary",
+      "EffectStatus": "85级/右专精1级真实正登记与本体完整释放；18次范围子效果52785被拒绝，未通过",
+      "Issue": "公共效果命令1005与1121缺少消费者；保留实际失败。当前原值/说明不足以核准完整参数语义，未加技能特例或忽略命令。需补公共机制后复验。",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "FullObservation": true,
+        "ActualConfirmedRelease": true,
+        "EffectRejected": true,
+        "GameplayPass": false
+      },
+      "Evidence": [
+        "work/logs/20261021/skill-release-shuriken-repair001-right-low1/admission-2983.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-low1/complete.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-low1/frames.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-low1/input-2983-52710-0.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-low1/input-matrix-2983.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-low1/matrix.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-low1/receipts.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-low1/release-2983.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-low1/release-acceptance.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-low1/setup.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-low1/sources-2983.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-low1/targets-2983.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-low1/wrapper-batch.json",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-low1/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-shuriken-repair001-right-low1/wrapper-map-whole-append.stderr.log",
+        "work/tmp/review-shuriken-repair001-low1-problem-20261021.py",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/shuriken-repair001-right-low1-problem-review-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-low1/admission-2983.json",
+          "Sha256": "e2b0d186a0c35ee00c98fc2f01f879a26a032884abd73676845473c9e2ece744"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-low1/complete.json",
+          "Sha256": "f51987a99212275f9577584f7e17d3c7d3805168e61b85035de223bc171f51c0"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-low1/frames.json",
+          "Sha256": "3fc582baf5ac27724bcbf1fd8421b273c0106ee22f368e2892bb64a050fbd96b"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-low1/input-2983-52710-0.json",
+          "Sha256": "3683ef685eade909970c76e769015e2f4406a80e08ef6efa794a302a76681590"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-low1/input-matrix-2983.json",
+          "Sha256": "72485425cc8a49bfeebc3b7ea5890a766502849cb5294f43aabc8924ebc5588b"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-low1/matrix.json",
+          "Sha256": "778e6965481bb435189582e361451f879a16fa7693c0387516c2757e947dcb0a"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-low1/receipts.json",
+          "Sha256": "4ce29e76f82537d6797e7478b8f3a711103847d89678356953caa077bbef5ac3"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-low1/release-2983.json",
+          "Sha256": "310f83c14326d397564186f8094bea3a04ef9d4e0540e42d2f035e381ff1dfe1"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-low1/release-acceptance.json",
+          "Sha256": "acaa3a732cbe3c05f668285f9cf9851564da8ee569b7cbbec85ed0f2930e4386"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-low1/setup.json",
+          "Sha256": "0abe94ff9b12fb29c29e3758dee0bd1560471e2e16bf53042ff5f748afbb4f92"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-low1/sources-2983.json",
+          "Sha256": "cff3a9100258349e503ada4d4e1f97c881f98880bae5efc2dba5af1338eff67d"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-low1/targets-2983.json",
+          "Sha256": "592b32997ad884a05f4f929ee2e0643c4f29a7531136b7ff2f5d0073a7749158"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-low1/wrapper-batch.json",
+          "Sha256": "50880f49a2ead0a8f710accd912de7815080e275c87c36f5bdfdb1866486d6d7"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-low1/wrapper-map-whole-append.log",
+          "Sha256": "132bbe841c3046ac37f4d60d96e075f1bf59cc90e7756efb82c844a4e60c5a2d"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair001-right-low1/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/review-shuriken-repair001-low1-problem-20261021.py",
+          "Sha256": "04aed41d7a87fb8bae3887ff89da7d4a788800afac98b04e3c0a0a093a947d72"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/shuriken-repair001-right-low1-problem-review-20261021.json",
+          "Sha256": "bfa03f4ff935b265edc03a162039bc0cc56e0f60e1191e0194af1680d43ffd5b"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/shuriken-repair001-right-low1-problem-review-20261021.json",
+        "Sha256": "bfa03f4ff935b265edc03a162039bc0cc56e0f60e1191e0194af1680d43ffd5b"
+      }
+    },
+    {
+      "ClassMask": 8192,
+      "Branch": 1,
+      "SkillId": 52710,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-shuriken-repair003-right-low1",
+      "VerifiedAt": "2026-10-21",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体合法来源、完整动作及正常保存释放；影沼52785实际38次原生子效果，木桩HP合计减少416569，同窗HP账相符",
+      "Issue": "1005自然到期伤害、原值7取实际主武器属性及1121一次仇恨均为显式本地候选；本项通过限释放及本次子效果HP。完整父Buff自然寿命、仇恨数值因果、影武者协同与官服公式/图形表现仍另验。",
+      "RegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 8192,
+        "Branch": 1,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 1,
+        "SkillId": 52710,
+        "RangeId": "8192:1:1-29",
+        "FromLevel": 1,
+        "ToLevel": 29,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "8192:1:1-29",
+          "OwnerClassMask": 8192,
+          "Profession": "手里剑",
+          "Branch": 1,
+          "FromLevel": 1,
+          "ToLevel": 29,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 28,
+              "EffectIds": [
+                50988,
+                50995,
+                50998
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "b5203c83b4cf673581bcf5ca4527c6847e91ca392bda9f6fde4aa6c44c8ce450",
+          "GrantedSkills": [
+            52710
+          ],
+          "Swaps": [],
+          "EffectiveRegistrationCandidates": [
+            52701,
+            52702,
+            52703,
+            52704,
+            52705,
+            52706,
+            52707,
+            52708,
+            52710,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "ActualEffectHpObserved": true,
+        "ExactEffectSourceAndTarget": true,
+        "EffectHpReconciled": true,
+        "FullBusinessSnapshotUnchanged": true
+      },
+      "Evidence": [
+        "work/logs/20261021/skill-release-shuriken-repair003-right-low1/input-2983-52710-0.json",
+        "work/logs/20261021/skill-release-shuriken-repair003-right-low1/frames.json",
+        "work/logs/20261021/skill-release-shuriken-repair003-right-low1/sources-2983.json",
+        "work/logs/20261021/skill-release-shuriken-repair003-right-low1/admission-2983.json",
+        "work/logs/20261021/skill-release-shuriken-repair003-right-low1/release-2983.json",
+        "work/logs/20261021/skill-release-shuriken-repair003-right-low1/wrapper-batch.json",
+        "work/logs/20261021/skill-release-shuriken-repair003-right-low1/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-shuriken-repair003-right-low1/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/shuriken-repair003-52710-release-review-20261021.json",
+        "work/logs/20261021/shuriken-repair003-before-supplement-inspect/inspect.json",
+        "work/logs/20261021/shuriken-repair003-after-supplement-inspect/inspect.json",
+        "work/tmp/shuriken-repair003-expiry-focused-report-20261021.json",
+        "work/tmp/shuriken-repair003-product-build-proof-20261021.json",
+        "work/tmp/shuriken-repair003-harness-build-proof-20261021.json",
+        "work/tmp/shuriken-repair003-published-dependency-proof-20261021.json",
+        "work/tmp/shuriken-repair003-before-edit-20261021.json",
+        "work/tmp/review-shuriken-repair003-effect-20261021.py",
+        "work/tmp/shuriken-repair003-52710-effect-review-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair003-right-low1/input-2983-52710-0.json",
+          "Sha256": "85409fd3a54d9e553e0d519a397cb08097c3d1a1d2c2f210cd97147e97cf2772"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair003-right-low1/frames.json",
+          "Sha256": "adac38cdeb9809c5800a5284fccb314198157d34856cd3587819e695cd0dd3eb"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair003-right-low1/sources-2983.json",
+          "Sha256": "648c7109231921a308bc25e2998b9808bdbb58913af86793e056ba61e48ced16"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair003-right-low1/admission-2983.json",
+          "Sha256": "8c24258941ca1be697b8da7ca102fa2c1013ff944b3ef56b1f9d1cc79c3fad9d"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair003-right-low1/release-2983.json",
+          "Sha256": "e9a8837ab128ede6716fc291fe7da0e93e49fab9668d36245e973cceb37873c4"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair003-right-low1/wrapper-batch.json",
+          "Sha256": "89bb677b73ce095da774d7c19c2eb9c7c7dd401e3117e2e7319222ce55a26d83"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair003-right-low1/wrapper-map-whole-append.log",
+          "Sha256": "00f5d718a153658827f552182489523e12af70807e16f4fa14d60ca78e43d3d0"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-shuriken-repair003-right-low1/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/shuriken-repair003-52710-release-review-20261021.json",
+          "Sha256": "4dd7a3a325c60fe000479d08a1f7af49b9cc899734796fa254430c9dc44932fc"
+        },
+        {
+          "Path": "work/logs/20261021/shuriken-repair003-before-supplement-inspect/inspect.json",
+          "Sha256": "3e33f60082bf0a0da82ff8e234f9ceaf7cdcc1bd300471d87f23be1c5aa52bd2"
+        },
+        {
+          "Path": "work/logs/20261021/shuriken-repair003-after-supplement-inspect/inspect.json",
+          "Sha256": "e5edfac0cdfb2208fed69e8306fc93077ef393bcaa3ccac9919aa9a624b3a7ab"
+        },
+        {
+          "Path": "work/tmp/shuriken-repair003-expiry-focused-report-20261021.json",
+          "Sha256": "d8b440b4934c2cadfe0810fb92307b8aab6d9f218aa2253dc976bdf1a426ee41"
+        },
+        {
+          "Path": "work/tmp/shuriken-repair003-product-build-proof-20261021.json",
+          "Sha256": "7d9cf29ac6d0f68784a9a97e9934ac346a71b22c019326b7cd1d400fa62fbacf"
+        },
+        {
+          "Path": "work/tmp/shuriken-repair003-harness-build-proof-20261021.json",
+          "Sha256": "cd24cf2123426984e924d0359253fdd20faae4eadc52550b1b8e2377102a9181"
+        },
+        {
+          "Path": "work/tmp/shuriken-repair003-published-dependency-proof-20261021.json",
+          "Sha256": "1ee0ed5bcaed590b8762bbbe2ff39c146a2a2f7f86975c3feeae6d7023ff4a70"
+        },
+        {
+          "Path": "work/tmp/shuriken-repair003-before-edit-20261021.json",
+          "Sha256": "f0eaa7ae07995eeafb4714d21de327619448596fe4e3d546d1431c2347ffdbc3"
+        },
+        {
+          "Path": "work/tmp/review-shuriken-repair003-effect-20261021.py",
+          "Sha256": "73a1036b1b10b616862764c6564296c97936aae27329a2e8717f938b3e37d311"
+        },
+        {
+          "Path": "work/tmp/shuriken-repair003-52710-effect-review-20261021.json",
+          "Sha256": "e558a2e507a080ce6fce3123d578e8485fa9f0a26c68efe969b540d92825e740"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/shuriken-repair003-52710-effect-review-20261021.json",
+        "Sha256": "e558a2e507a080ce6fce3123d578e8485fa9f0a26c68efe969b540d92825e740"
+      }
+    },
+    {
+      "ClassMask": 16384,
+      "Branch": 0,
+      "SkillId": 52888,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-lance-low-rate001-left",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体4次正结果/合计88787；完整效果另验",
+      "Issue": "",
+      "RegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 16384,
+        "Branch": 0,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 60,
+        "SkillId": 52888,
+        "RangeId": "16384:0:60-89",
+        "FromLevel": 60,
+        "ToLevel": 89,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "16384:0:60-89",
+          "OwnerClassMask": 16384,
+          "Profession": "魔枪",
+          "Branch": 0,
+          "FromLevel": 60,
+          "ToLevel": 89,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 29,
+              "EffectIds": [
+                120101,
+                120105,
+                120122,
+                120503,
+                120108,
+                120126
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "45d9f47fbb0e813c45fa2b10a2e1a13bde05bd38f7c357745e4e722e81626f54",
+          "GrantedSkills": [
+            52888,
+            52962,
+            52967
+          ],
+          "Swaps": [
+            {
+              "From": 52952,
+              "To": 52888
+            },
+            {
+              "From": 52953,
+              "To": 52967
+            }
+          ],
+          "EffectiveRegistrationCandidates": [
+            52888,
+            52951,
+            52954,
+            52955,
+            52956,
+            52961,
+            52962,
+            52965,
+            52967,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-lance-low-rate001-left/input-2966-52888-0.json",
+        "work/logs/20261022/skill-release-lance-low-rate001-left/frames.json",
+        "work/logs/20261022/skill-release-lance-low-rate001-left/sources-2966.json",
+        "work/logs/20261022/skill-release-lance-low-rate001-left/admission-2966.json",
+        "work/logs/20261022/skill-release-lance-low-rate001-left/release-2966.json",
+        "work/logs/20261022/skill-release-lance-low-rate001-left/wrapper-batch.json",
+        "work/logs/20261022/skill-release-lance-low-rate001-left/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-lance-low-rate001-left/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/lance-low-rate001-left-52888-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-lance-low-rate001-left/input-2966-52888-0.json",
+          "Sha256": "5cdb3bf1e19b007c5db06ec41980be5aa2470978ea5cb897143023edf6e6222b"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-low-rate001-left/frames.json",
+          "Sha256": "fc4d26e20c8d230ffc239bf3cf7ba78234a4816e612a4e68a4dcfb92ee574a24"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-low-rate001-left/sources-2966.json",
+          "Sha256": "2ccb4d28e4ba0581daf555e6f33f9505190fece7dff6d177a8995f5b487e3a09"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-low-rate001-left/admission-2966.json",
+          "Sha256": "20d20fbe4083bfdefa58839778a8de5e6602d7ee04ffe5130605bfbba671e999"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-low-rate001-left/release-2966.json",
+          "Sha256": "36b11ed46c0933275ae69266373abdd586ba4db74a006d5b6f2251985116a04e"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-low-rate001-left/wrapper-batch.json",
+          "Sha256": "023b8782ed2abc59abbf20b996c8b5300d1385b4aa93c51ebb44ac3a909678dd"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-low-rate001-left/wrapper-map-whole-append.log",
+          "Sha256": "0886ca311372ac4bbd375c83d41d319a47e4b0932d63f1d6a061bc75267d9e4e"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-low-rate001-left/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/lance-low-rate001-left-52888-review-20261022.json",
+          "Sha256": "fc270ab4d5f48d759e198f5295b05d969c07520acfd017d43b50805646c2a89e"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/lance-low-rate001-left-52888-review-20261022.json",
+        "Sha256": "fc270ab4d5f48d759e198f5295b05d969c07520acfd017d43b50805646c2a89e"
+      }
+    },
+    {
+      "ClassMask": 16384,
+      "Branch": 0,
+      "SkillId": 52951,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-lance-low-rate001-left",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体2次正结果/合计143477；完整效果另验",
+      "Issue": "",
+      "RegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 16384,
+        "Branch": 0,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 60,
+        "SkillId": 52951,
+        "RangeId": "16384:0:60-89",
+        "FromLevel": 60,
+        "ToLevel": 89,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "16384:0:60-89",
+          "OwnerClassMask": 16384,
+          "Profession": "魔枪",
+          "Branch": 0,
+          "FromLevel": 60,
+          "ToLevel": 89,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 29,
+              "EffectIds": [
+                120101,
+                120105,
+                120122,
+                120503,
+                120108,
+                120126
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "45d9f47fbb0e813c45fa2b10a2e1a13bde05bd38f7c357745e4e722e81626f54",
+          "GrantedSkills": [
+            52888,
+            52962,
+            52967
+          ],
+          "Swaps": [
+            {
+              "From": 52952,
+              "To": 52888
+            },
+            {
+              "From": 52953,
+              "To": 52967
+            }
+          ],
+          "EffectiveRegistrationCandidates": [
+            52888,
+            52951,
+            52954,
+            52955,
+            52956,
+            52961,
+            52962,
+            52965,
+            52967,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-lance-low-rate001-left/input-2966-52951-1.json",
+        "work/logs/20261022/skill-release-lance-low-rate001-left/frames.json",
+        "work/logs/20261022/skill-release-lance-low-rate001-left/sources-2966.json",
+        "work/logs/20261022/skill-release-lance-low-rate001-left/admission-2966.json",
+        "work/logs/20261022/skill-release-lance-low-rate001-left/release-2966.json",
+        "work/logs/20261022/skill-release-lance-low-rate001-left/wrapper-batch.json",
+        "work/logs/20261022/skill-release-lance-low-rate001-left/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-lance-low-rate001-left/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/lance-low-rate001-left-52951-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-lance-low-rate001-left/input-2966-52951-1.json",
+          "Sha256": "cc99dd86226049f6b06ff0fefd68be804d48b48e44ffd353a4f10d51bdc575a4"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-low-rate001-left/frames.json",
+          "Sha256": "fc4d26e20c8d230ffc239bf3cf7ba78234a4816e612a4e68a4dcfb92ee574a24"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-low-rate001-left/sources-2966.json",
+          "Sha256": "2ccb4d28e4ba0581daf555e6f33f9505190fece7dff6d177a8995f5b487e3a09"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-low-rate001-left/admission-2966.json",
+          "Sha256": "20d20fbe4083bfdefa58839778a8de5e6602d7ee04ffe5130605bfbba671e999"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-low-rate001-left/release-2966.json",
+          "Sha256": "36b11ed46c0933275ae69266373abdd586ba4db74a006d5b6f2251985116a04e"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-low-rate001-left/wrapper-batch.json",
+          "Sha256": "023b8782ed2abc59abbf20b996c8b5300d1385b4aa93c51ebb44ac3a909678dd"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-low-rate001-left/wrapper-map-whole-append.log",
+          "Sha256": "0886ca311372ac4bbd375c83d41d319a47e4b0932d63f1d6a061bc75267d9e4e"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-low-rate001-left/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/lance-low-rate001-left-52951-review-20261022.json",
+          "Sha256": "3c2ba300ec2ecbfe60bca34b8761791feda5ec2311c513b6767352514317bead"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/lance-low-rate001-left-52951-review-20261022.json",
+        "Sha256": "3c2ba300ec2ecbfe60bca34b8761791feda5ec2311c513b6767352514317bead"
+      }
+    },
+    {
+      "ClassMask": 16384,
+      "Branch": 0,
+      "SkillId": 52954,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-lance-low-rate001-left",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体5次正结果/合计111496；完整效果另验",
+      "Issue": "",
+      "RegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 16384,
+        "Branch": 0,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 60,
+        "SkillId": 52954,
+        "RangeId": "16384:0:60-89",
+        "FromLevel": 60,
+        "ToLevel": 89,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "16384:0:60-89",
+          "OwnerClassMask": 16384,
+          "Profession": "魔枪",
+          "Branch": 0,
+          "FromLevel": 60,
+          "ToLevel": 89,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 29,
+              "EffectIds": [
+                120101,
+                120105,
+                120122,
+                120503,
+                120108,
+                120126
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "45d9f47fbb0e813c45fa2b10a2e1a13bde05bd38f7c357745e4e722e81626f54",
+          "GrantedSkills": [
+            52888,
+            52962,
+            52967
+          ],
+          "Swaps": [
+            {
+              "From": 52952,
+              "To": 52888
+            },
+            {
+              "From": 52953,
+              "To": 52967
+            }
+          ],
+          "EffectiveRegistrationCandidates": [
+            52888,
+            52951,
+            52954,
+            52955,
+            52956,
+            52961,
+            52962,
+            52965,
+            52967,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-lance-low-rate001-left/input-2966-52954-2.json",
+        "work/logs/20261022/skill-release-lance-low-rate001-left/frames.json",
+        "work/logs/20261022/skill-release-lance-low-rate001-left/sources-2966.json",
+        "work/logs/20261022/skill-release-lance-low-rate001-left/admission-2966.json",
+        "work/logs/20261022/skill-release-lance-low-rate001-left/release-2966.json",
+        "work/logs/20261022/skill-release-lance-low-rate001-left/wrapper-batch.json",
+        "work/logs/20261022/skill-release-lance-low-rate001-left/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-lance-low-rate001-left/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/lance-low-rate001-left-52954-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-lance-low-rate001-left/input-2966-52954-2.json",
+          "Sha256": "af5b86251fc1bf44acb9bcd358b1e706b66588e5f486fea331ec2af3d86d1f93"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-low-rate001-left/frames.json",
+          "Sha256": "fc4d26e20c8d230ffc239bf3cf7ba78234a4816e612a4e68a4dcfb92ee574a24"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-low-rate001-left/sources-2966.json",
+          "Sha256": "2ccb4d28e4ba0581daf555e6f33f9505190fece7dff6d177a8995f5b487e3a09"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-low-rate001-left/admission-2966.json",
+          "Sha256": "20d20fbe4083bfdefa58839778a8de5e6602d7ee04ffe5130605bfbba671e999"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-low-rate001-left/release-2966.json",
+          "Sha256": "36b11ed46c0933275ae69266373abdd586ba4db74a006d5b6f2251985116a04e"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-low-rate001-left/wrapper-batch.json",
+          "Sha256": "023b8782ed2abc59abbf20b996c8b5300d1385b4aa93c51ebb44ac3a909678dd"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-low-rate001-left/wrapper-map-whole-append.log",
+          "Sha256": "0886ca311372ac4bbd375c83d41d319a47e4b0932d63f1d6a061bc75267d9e4e"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-low-rate001-left/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/lance-low-rate001-left-52954-review-20261022.json",
+          "Sha256": "28ea2e5074bf6d56c61501e5f8af7c0c61e77b16547df20e806739560f39cae3"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/lance-low-rate001-left-52954-review-20261022.json",
+        "Sha256": "28ea2e5074bf6d56c61501e5f8af7c0c61e77b16547df20e806739560f39cae3"
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net8.0": {
+      "impact.persistence.contracts": {
+        "type": "Project",
+        "dependencies": {
+          "Impact.Service.Contracts": "[1.0.0, )"
+        }
+      },
+      "impact.service.contracts": {
+        "type": "Project"
+      }
+    }
+  }
+}

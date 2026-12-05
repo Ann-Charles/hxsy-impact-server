@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../server/Shared/Impact.Gameplay.Core/Impact.Gameplay.Core.csproj" />
+    <ProjectReference Include="../../server/Services/Impact.Game/Impact.Game.csproj" />
+  </ItemGroup>
+</Project>

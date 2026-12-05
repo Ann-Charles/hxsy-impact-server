@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Description>Login authority for launcher authentication, one-use native and World tickets; all account persistence is typed remote Archive.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../Shared/Impact.Service.Contracts/Impact.Service.Contracts.csproj" />
+    <ProjectReference Include="../../Shared/Impact.Persistence.Contracts/Impact.Persistence.Contracts.csproj" />
+    <ProjectReference Include="../../Shared/Impact.Service.Transport/Impact.Service.Transport.csproj" />
+    <ProjectReference Include="../../Shared/Impact.Service.Hosting/Impact.Service.Hosting.csproj" />
+  </ItemGroup>
+</Project>

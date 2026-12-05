@@ -1,0 +1,28 @@
+{
+  "bindAddress": "127.0.0.1",
+  "port": 6624,
+  "authenticationKeyFile": "../.keys/game-map-service.local.key",
+  "allowedGames": [
+    { "kind": "Game", "deploymentId": "00000000-0000-0000-0000-000000000000", "buildHash": "" }
+  ],
+  "gatewayInboundPort": 6627,
+  "gatewayAuthenticationKeyFile": "../.keys/gateway-map-service.local.key",
+  "allowedGateways": [
+    { "kind": "Gateway", "deploymentId": "00000000-0000-0000-0000-000000000000", "buildHash": "" }
+  ],
+  "gameHost": "127.0.0.1",
+  "gamePort": 6626,
+  "gameDeploymentId": "00000000-0000-0000-0000-000000000000",
+  "gameInstanceId": null,
+  "clientDataDirectory": "../../Data",
+  "clientSha256": "798360b01a81bb1dd5b38d5b05488cbb6282e9ff70926ea626ad2cab46c247b4",
+  "resourceIndexSha256": "c87b38beffde6cd8a0ecf2519d15b59b15d7c1cff9145a25b79e1600a8e141e4",
+  "sceneActivitiesFile": "../../scene-activities.local.json",
+  "defaultMapClientId": 2,
+  "maximumActors": 512,
+  "publicationOutput": {
+    "maximumQueueAgeMilliseconds": 10000,
+    "writeTimeoutMilliseconds": 15000,
+    "drainTimeoutMilliseconds": 15000
+  }
+}

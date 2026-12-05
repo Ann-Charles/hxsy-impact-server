@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Description>Gateway external HTTP/TCP, native crypto, bounded plaintext routing and reliable publication.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <ProjectReference Include="../../Shared/Impact.Client.Protocol/Impact.Client.Protocol.csproj" />
+    <ProjectReference Include="../../Shared/Impact.Service.Contracts/Impact.Service.Contracts.csproj" />
+    <ProjectReference Include="../../Shared/Impact.Persistence.Contracts/Impact.Persistence.Contracts.csproj" />
+    <ProjectReference Include="../../Shared/Impact.Service.Transport/Impact.Service.Transport.csproj" />
+    <ProjectReference Include="../../Shared/Impact.Service.Hosting/Impact.Service.Hosting.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,39 @@
+# Login到Archive的真实账号事务通路
+
+2026-10-14。对应[五服务方案](../../snapshots/20261016/project/multi-service-deployment-plan-20261014.md)的首批业务迁入，复用[Archive生命周期](five-service-archive-host-lifecycle-20261014.md)和既有账号Store/PG事务。本文记录源码接线与静态边界，未构建、测试、访问PG、运行或部署；必要生产编译由总负责人合并本批工程后统一进行。
+
+## 职责和认证
+
+现代Archive通过`ServiceHostConfiguration.ApplicationConfigurationFile`选择独立ignored配置，`ArchiveAccountRpcConfiguration`加载其端点和ACL，`ArchiveServiceApplication`启动共享`ServiceRpcServer`。模板为`config/services/archive-accounts.example.json`，示例端口6625；实际端口、Login部署、构建哈希和密钥只放`work/runtime/services/`本机文件，模板零UUID/占位build不能直接用于运行。
+
+来源必须是RPC双向HMAC握手确认的Login Kind、DeploymentId、实际InstanceId和SourceBuildHash，目标必须是同一公共Archive实例。ACL明确Login部署和build，可进一步固定某个instance。应用handler复核这些传输事实，开放`ArchiveAccountOperation`和同ACL的`BusinessHealth`缓存观察；后者只读取已安装dispatcher的PersistenceReady/AdmitsNewWork，不探测DB。不能把caller JSON的身份当认证依据。服务key必须与管理operator和原Game-v2 key文件、材料都分开，也不能复用配置/状态/lease文件。端点与Archive管理、native control/data端口分开。
+
+独立`ArchiveServiceAccountCall`只支持AccountRegister和AccountAuthenticate，携带OriginalProducer、SourceBuildHash、ScopeHash、OperationId、CanonicalPayloadHash、明确schema/Mode和固定credentials。Execute核对完整固定hash；Resolve/Confirm只传原root元数据和空arguments，不持久明文password。账号scope沿现有大小写敏感语义，使用公共`AccountCredentialPolicy`和domain分隔SHA-256；不另建账号规范化或密码算法。
+
+原Game v2 `ArchiveBusinessCall`、`ArchiveBusinessPolicy.Hash`及网络身份未改成Login，也未加改变原bytes/hash的字段。Archive内部继续使用既有执行载体，但只有新handler能传入真实ServiceAccountExecution及认证context；该载体的旧Game字段不是Login获得Game权限的证明。
+
+## 执行、原子性和恢复
+
+`ArchiveAccountRpcHandler → ArchivePersistenceDispatcher.TryDispatchServiceAccount → 同一CharacterPersistenceWorkPool → ArchiveBusinessExecutor.ExecuteServiceAccountAsync → ExecuteCore → 原ArchiveManagementOperations/LocalAccountStore`。
+
+执行端复用已有Business目标/共池/UOW和LocalAccountStore的PG SQL、PBKDF2及唯一约束。没有新增平行PG连接池、密码Store、在线角色权威或跨IPC事务/callback/任意SQL。调度在有界接纳之后按账号ScopeHash FIFO，Execute使用普通数据预算，Resolve/Confirm保留控制预算；PG执行不在socket reader中等待。
+
+业务root先持原operation advisory锁并查询durable receipt。同ID/hash已提交时直接返回原结果，先于账号scope资格和再次业务执行；确认只更新原receipt确认时间。未存在的Resolve/Confirm在原operation锁后返回`Read`且Value为null，表示已观察到该root没有已提交回执，不能据此签发成功登录票据。Execute对同账号取得scope advisory锁，再复用原Store算法。同账号注册/鉴权及其回执按同一根事务完成；新Login鉴权也保存明确durable result，返回Committed，旧Game v2只读鉴权保持原Read行为。
+
+`archive_business_operations.request_json`只存redacted元数据和完整固定hash，不存credentials。既有`producer_game_instance_id`列承载真实OriginalProducer.InstanceId，列名属于旧结构兼容，本次未DDL改名；真实Login role/deployment/build/scope另存receipt元数据并在重放/Resolve/Confirm核对。Game-v2/service-account两类回执拒绝跨合同解析，不以旧列名授予Game权限。PG result与receipt原子提交，接纳/排队或RPC送达均不等同Committed。
+
+新Login实例可凭同一已授权Deployment恢复旧OriginalProducer根，保留旧SourceBuildHash/hash，不把旧root改成当前实例的新请求。当前caller构建仍须通过新握手ACL；同实例的新请求要求payload来源build等于认证build。空args控制请求还核对durable原producer/build/scope，不能以另一个scope或部署去取得已有结果。
+
+PG结果不明沿既有dispatcher观察进入unresolved；只阻止同账号scope的新不同根，无关B仍可准入。原Resolve/Confirm走同scope FIFO和同operation PG锁，可读取真实完成。任何unknown仍阻止整个Archive正常Drained/Stop；超时或断链不能重签新业务ID、故障回Game本地PG或声称正常停服。
+
+## 共同生命周期
+
+CloseAdmission同时关闭native dispatcher和现代RPC新业务，保留Resolve/Confirm。Drain等待已接纳handler、共同PG队列和实际RPC/native输出前缀，既有unknown不被丢弃。最终native共同dispatcher Seal后，先通过追加输出前缀hook等待现代RPC真实完成/flush，再退出native reader/worker；若前缀失败，恢复原recovery准入并保留进程、控制和归属，不能强杀。native实际停妥后再停止现代RPC监听及连接、释放pool/lease/key。旧`--config`、`--upgrade-schema`和`--health`仍为显式native兼容路径，普通Start不自动DDL；未选择application配置时没有现代账号RPC，仅保留原native能力。
+
+## 源码范围和待集中测试
+
+Archive端新增`Hosts/Impact.PersistenceHost/ArchiveAccountRpcConfiguration.cs`、`ArchiveAccountRpcHandler.cs`，调整ArchiveComposition、ArchivePersistenceDispatcher、ArchiveBusinessExecutor、ArchiveServiceApplication及ArchiveFoundationHost共同边界。纯service账号DTO/hash和Login元数据journal归Login迁入记录，共享RPC握手/公平Outbox/控制保留预算归传输记录。目录与工程路径见[实际整理](five-service-source-layout-20261014.md)。
+
+静态复核闭集权限、必填字段、服务/原Game hash分离、redacted receipt、同operation事务及same-scope未知隔离；没有运行功能或并发证明。本批必要编译/静态检查实际结果由总集成记录补充，不把源码存在写成运行切换。
+
+待集中测试：正常/重复注册、大小写敏感账号、成功/失败鉴权及原PBKDF2结果；同ID/hash重放和改hash拒绝；wrong role/deployment/instance/build、v2与现代service根交叉拒绝；Login断链/重启后的原root Resolve/Confirm与NotStarted匹配重输；PG提交前后闪断及A未知时B继续；账号root与资产保存共享池的公平预算；Drain期间控制恢复、延迟写输出、flush失败后保留控制及最终正常停服。实机launcher/native Login票据闭环及角色/场景迁入属于对应后续模块，本文不宣称五服务全部替代旧组合端。

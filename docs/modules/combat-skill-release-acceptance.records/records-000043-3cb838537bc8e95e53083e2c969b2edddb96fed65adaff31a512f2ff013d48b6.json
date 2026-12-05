@@ -1,0 +1,2822 @@
+{
+  "SchemaVersion": 1,
+  "Records": [
+    {
+      "ClassMask": 1024,
+      "Branch": 0,
+      "SkillId": 52877,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-katana-low-rate024-tier1-left-ordinary-001",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体3次正结果/合计41443；完整效果另验",
+      "Issue": "",
+      "RegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 1024,
+        "Branch": 0,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 1,
+        "SkillId": 52877,
+        "RangeId": "1024:0:1-29",
+        "FromLevel": 1,
+        "ToLevel": 29,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "1024:0:1-29",
+          "OwnerClassMask": 1024,
+          "Profession": "太刀",
+          "Branch": 0,
+          "FromLevel": 1,
+          "ToLevel": 29,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 21,
+              "EffectIds": [
+                50880,
+                120803,
+                50881,
+                50884
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "aebd62bd83553338206d47a7299e1d71b9440794b1f940a613b9c8d9ce5e4b05",
+          "GrantedSkills": [
+            52410,
+            52877
+          ],
+          "Swaps": [
+            {
+              "From": 52402,
+              "To": 52877
+            }
+          ],
+          "EffectiveRegistrationCandidates": [
+            52401,
+            52403,
+            52404,
+            52405,
+            52406,
+            52407,
+            52408,
+            52409,
+            52410,
+            52877,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-ordinary-001/input-2989-52877-0.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-ordinary-001/frames.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-ordinary-001/sources-2989.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-ordinary-001/admission-2989.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-ordinary-001/release-2989.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-ordinary-001/wrapper-batch.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-ordinary-001/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-ordinary-001/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/katana-low-rate024-tier1-left-ordinary-001-52877-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-ordinary-001/input-2989-52877-0.json",
+          "Sha256": "bf1b83c88806c0ec6e91cade19e240dd76f7e5015a1a30cc1a1ce2babd756415"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-ordinary-001/frames.json",
+          "Sha256": "e53ccff6b3e0bb98141a0c8aea4311eeb12de74ac345c95518bc7f7348d97eb2"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-ordinary-001/sources-2989.json",
+          "Sha256": "0a7f3613c2a265b00db8227145954e9a839ce6e352abfc8d7fcb4ed8a7407a2d"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-ordinary-001/admission-2989.json",
+          "Sha256": "b7620482b41e5685767615ff7dc5676fbbee83bbf6f6f4b7bb2eda5cdf5fed38"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-ordinary-001/release-2989.json",
+          "Sha256": "3607c2818084e6bba6897b99282b46488fbb13f4fef2138e1d1fa0ad4f956ab5"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-ordinary-001/wrapper-batch.json",
+          "Sha256": "33f570a625752c2062dbc627180f401bf656c421bd6e3a217093d1bc7307dbb0"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-ordinary-001/wrapper-map-whole-append.log",
+          "Sha256": "dce313448bb71266a744d209c3eb61b06b666372f00ffa2719d9fb6ca3620d3b"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-ordinary-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/katana-low-rate024-tier1-left-ordinary-001-52877-review-20261022.json",
+          "Sha256": "fa24b904f35431f47f5f308271c6e872335c67f7c19b41a68508019fa726169b"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/katana-low-rate024-tier1-left-ordinary-001-52877-review-20261022.json",
+        "Sha256": "fa24b904f35431f47f5f308271c6e872335c67f7c19b41a68508019fa726169b"
+      }
+    },
+    {
+      "ClassMask": 1024,
+      "Branch": 1,
+      "SkillId": 52412,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-katana-low-rate024-tier1-right-ordinary-001",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体1次正结果/合计39377；完整效果另验",
+      "Issue": "",
+      "RegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 1024,
+        "Branch": 1,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 1,
+        "SkillId": 52412,
+        "RangeId": "1024:1:1-29",
+        "FromLevel": 1,
+        "ToLevel": 29,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "1024:1:1-29",
+          "OwnerClassMask": 1024,
+          "Profession": "太刀",
+          "Branch": 1,
+          "FromLevel": 1,
+          "ToLevel": 29,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 22,
+              "EffectIds": [
+                50887,
+                120804,
+                50888,
+                50891,
+                120590
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "1ffdcabff7f7eec008efc1d6e9b8a4f19285d4ee4eef58449e5054bd3890c866",
+          "GrantedSkills": [
+            52411,
+            52412,
+            52413,
+            52422
+          ],
+          "Swaps": [
+            {
+              "From": 52404,
+              "To": 52422
+            },
+            {
+              "From": 52406,
+              "To": 52412
+            },
+            {
+              "From": 52407,
+              "To": 52413
+            }
+          ],
+          "EffectiveRegistrationCandidates": [
+            52401,
+            52402,
+            52403,
+            52405,
+            52408,
+            52409,
+            52411,
+            52412,
+            52413,
+            52422,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/input-2989-52412-0.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/frames.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/sources-2989.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/admission-2989.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/release-2989.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/wrapper-batch.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/katana-low-rate024-tier1-right-ordinary-001-52412-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/input-2989-52412-0.json",
+          "Sha256": "d1e4ae89fd2698b7a6dd45ad323b0374b8482a1116f4f5f70ae69400c4dd96ca"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/frames.json",
+          "Sha256": "ddfc67f3232899884a8a213916d7e7b93bc5178462c5a0b87128a1eaaac038e2"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/sources-2989.json",
+          "Sha256": "458d99991fe04a8239bf479e93f4f3d0ed8b8284bfb1489bf2107aee40e76b68"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/admission-2989.json",
+          "Sha256": "358bcedeba6f3efbf1c0fca2b4c31523297b79c0a6d5eda382aa1363bc88a331"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/release-2989.json",
+          "Sha256": "e9a8837ab128ede6716fc291fe7da0e93e49fab9668d36245e973cceb37873c4"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/wrapper-batch.json",
+          "Sha256": "f962a57195fd853f69e3c4f639cdf6714e965eeb28a4a5ce1b7a33ce5c2d0da3"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/wrapper-map-whole-append.log",
+          "Sha256": "62dfe63b1d0f624b7c7978991f6dd786c26de876b9b168aa74e14f7b71af33e4"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/katana-low-rate024-tier1-right-ordinary-001-52412-review-20261022.json",
+          "Sha256": "4ab1edcfd3a86aa9ac5c56c7ef5c4a920ebe052280f19682496b025a874fd066"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/katana-low-rate024-tier1-right-ordinary-001-52412-review-20261022.json",
+        "Sha256": "4ab1edcfd3a86aa9ac5c56c7ef5c4a920ebe052280f19682496b025a874fd066"
+      }
+    },
+    {
+      "ClassMask": 1024,
+      "Branch": 1,
+      "SkillId": 52413,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-katana-low-rate024-tier1-right-ordinary-001",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体6次正结果/合计46726；完整效果另验",
+      "Issue": "",
+      "RegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 1024,
+        "Branch": 1,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 1,
+        "SkillId": 52413,
+        "RangeId": "1024:1:1-29",
+        "FromLevel": 1,
+        "ToLevel": 29,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "1024:1:1-29",
+          "OwnerClassMask": 1024,
+          "Profession": "太刀",
+          "Branch": 1,
+          "FromLevel": 1,
+          "ToLevel": 29,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 22,
+              "EffectIds": [
+                50887,
+                120804,
+                50888,
+                50891,
+                120590
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "1ffdcabff7f7eec008efc1d6e9b8a4f19285d4ee4eef58449e5054bd3890c866",
+          "GrantedSkills": [
+            52411,
+            52412,
+            52413,
+            52422
+          ],
+          "Swaps": [
+            {
+              "From": 52404,
+              "To": 52422
+            },
+            {
+              "From": 52406,
+              "To": 52412
+            },
+            {
+              "From": 52407,
+              "To": 52413
+            }
+          ],
+          "EffectiveRegistrationCandidates": [
+            52401,
+            52402,
+            52403,
+            52405,
+            52408,
+            52409,
+            52411,
+            52412,
+            52413,
+            52422,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/input-2989-52413-1.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/frames.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/sources-2989.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/admission-2989.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/release-2989.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/wrapper-batch.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/katana-low-rate024-tier1-right-ordinary-001-52413-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/input-2989-52413-1.json",
+          "Sha256": "8d904120f83e7170c3b13f8eb268824fdcc7be3a5b4a7af7f2e0929e476943b3"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/frames.json",
+          "Sha256": "ddfc67f3232899884a8a213916d7e7b93bc5178462c5a0b87128a1eaaac038e2"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/sources-2989.json",
+          "Sha256": "458d99991fe04a8239bf479e93f4f3d0ed8b8284bfb1489bf2107aee40e76b68"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/admission-2989.json",
+          "Sha256": "358bcedeba6f3efbf1c0fca2b4c31523297b79c0a6d5eda382aa1363bc88a331"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/release-2989.json",
+          "Sha256": "e9a8837ab128ede6716fc291fe7da0e93e49fab9668d36245e973cceb37873c4"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/wrapper-batch.json",
+          "Sha256": "f962a57195fd853f69e3c4f639cdf6714e965eeb28a4a5ce1b7a33ce5c2d0da3"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/wrapper-map-whole-append.log",
+          "Sha256": "62dfe63b1d0f624b7c7978991f6dd786c26de876b9b168aa74e14f7b71af33e4"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/katana-low-rate024-tier1-right-ordinary-001-52413-review-20261022.json",
+          "Sha256": "428dc8acb0ed57fce5b3f3d5e90a3e4601b3b8e2432921e279a284582d6cf267"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/katana-low-rate024-tier1-right-ordinary-001-52413-review-20261022.json",
+        "Sha256": "428dc8acb0ed57fce5b3f3d5e90a3e4601b3b8e2432921e279a284582d6cf267"
+      }
+    },
+    {
+      "ClassMask": 1024,
+      "Branch": 1,
+      "SkillId": 52422,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-katana-low-rate024-tier1-right-ordinary-001",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体1次正结果/合计56956；完整效果另验",
+      "Issue": "",
+      "RegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 1024,
+        "Branch": 1,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 1,
+        "SkillId": 52422,
+        "RangeId": "1024:1:1-29",
+        "FromLevel": 1,
+        "ToLevel": 29,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "1024:1:1-29",
+          "OwnerClassMask": 1024,
+          "Profession": "太刀",
+          "Branch": 1,
+          "FromLevel": 1,
+          "ToLevel": 29,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 22,
+              "EffectIds": [
+                50887,
+                120804,
+                50888,
+                50891,
+                120590
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "1ffdcabff7f7eec008efc1d6e9b8a4f19285d4ee4eef58449e5054bd3890c866",
+          "GrantedSkills": [
+            52411,
+            52412,
+            52413,
+            52422
+          ],
+          "Swaps": [
+            {
+              "From": 52404,
+              "To": 52422
+            },
+            {
+              "From": 52406,
+              "To": 52412
+            },
+            {
+              "From": 52407,
+              "To": 52413
+            }
+          ],
+          "EffectiveRegistrationCandidates": [
+            52401,
+            52402,
+            52403,
+            52405,
+            52408,
+            52409,
+            52411,
+            52412,
+            52413,
+            52422,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/input-2989-52422-2.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/frames.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/sources-2989.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/admission-2989.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/release-2989.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/wrapper-batch.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/wrapper-map-whole-append.stderr.log",
+        "work/tmp/katana-low-rate024-concurrent-movement-current003-catalog-20261022.json",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/katana-low-rate024-tier1-right-ordinary-001-52422-review-catalog-recheck-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/input-2989-52422-2.json",
+          "Sha256": "51fde03fa6bf23c2caa0c2c9ff18ad9781fa7e675433b2ebdd4fe9ca13e8d90f"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/frames.json",
+          "Sha256": "ddfc67f3232899884a8a213916d7e7b93bc5178462c5a0b87128a1eaaac038e2"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/sources-2989.json",
+          "Sha256": "458d99991fe04a8239bf479e93f4f3d0ed8b8284bfb1489bf2107aee40e76b68"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/admission-2989.json",
+          "Sha256": "358bcedeba6f3efbf1c0fca2b4c31523297b79c0a6d5eda382aa1363bc88a331"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/release-2989.json",
+          "Sha256": "e9a8837ab128ede6716fc291fe7da0e93e49fab9668d36245e973cceb37873c4"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/wrapper-batch.json",
+          "Sha256": "f962a57195fd853f69e3c4f639cdf6714e965eeb28a4a5ce1b7a33ce5c2d0da3"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/wrapper-map-whole-append.log",
+          "Sha256": "62dfe63b1d0f624b7c7978991f6dd786c26de876b9b168aa74e14f7b71af33e4"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-right-ordinary-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/katana-low-rate024-concurrent-movement-current003-catalog-20261022.json",
+          "Sha256": "e9a0acfa4862ad1ab878df1b151eee8f9600b1f939a3f732b6109456144f05b9"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/katana-low-rate024-tier1-right-ordinary-001-52422-review-catalog-recheck-20261022.json",
+          "Sha256": "f786f17639952135d94ef64816daa51859a3d0799855161316c4d49328af47bf"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/katana-low-rate024-tier1-right-ordinary-001-52422-review-catalog-recheck-20261022.json",
+        "Sha256": "f786f17639952135d94ef64816daa51859a3d0799855161316c4d49328af47bf"
+      }
+    },
+    {
+      "ClassMask": 1024,
+      "Branch": 0,
+      "SkillId": 52405,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-katana-low-rate024-tier1-left-held-52405-001",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "held-full-key-up",
+      "EffectStatus": "本体1次正结果/合计69111；完整效果另验",
+      "Issue": "",
+      "RegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 1024,
+        "Branch": 0,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 1,
+        "SkillId": 52405,
+        "RangeId": "1024:0:1-29",
+        "FromLevel": 1,
+        "ToLevel": 29,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "1024:0:1-29",
+          "OwnerClassMask": 1024,
+          "Profession": "太刀",
+          "Branch": 0,
+          "FromLevel": 1,
+          "ToLevel": 29,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 21,
+              "EffectIds": [
+                50880,
+                120803,
+                50881,
+                50884
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "aebd62bd83553338206d47a7299e1d71b9440794b1f940a613b9c8d9ce5e4b05",
+          "GrantedSkills": [
+            52410,
+            52877
+          ],
+          "Swaps": [
+            {
+              "From": 52402,
+              "To": 52877
+            }
+          ],
+          "EffectiveRegistrationCandidates": [
+            52401,
+            52403,
+            52404,
+            52405,
+            52406,
+            52407,
+            52408,
+            52409,
+            52410,
+            52877,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-held-52405-001/input-2989-52405-0.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-held-52405-001/frames.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-held-52405-001/sources-2989.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-held-52405-001/admission-2989.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-held-52405-001/release-2989.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-held-52405-001/wrapper-batch.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-held-52405-001/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-held-52405-001/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/katana-low-rate024-tier1-left-held-52405-001-52405-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-held-52405-001/input-2989-52405-0.json",
+          "Sha256": "eee57740b9d7f66e7322eea356011664b007611b9329555611e86f48fffaab86"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-held-52405-001/frames.json",
+          "Sha256": "79e2aeed0ac3ecce7a41cabe3a447d0245bc0524c9b5e8f4607606450e326c1a"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-held-52405-001/sources-2989.json",
+          "Sha256": "83ee372da7c3503b247e4070d7f545f193d0c38c7d16bd304bbf486c408f3d6b"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-held-52405-001/admission-2989.json",
+          "Sha256": "38cc967e5c79cbe987132be3c7c3bfc2cef0304c67bdba930986273bb45da523"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-held-52405-001/release-2989.json",
+          "Sha256": "338c3b4b5689021ac4227449149915200295a07c381f6521eadf06efe601ef0a"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-held-52405-001/wrapper-batch.json",
+          "Sha256": "4d05f0302884708ada6ff80488597ad42af1a6d021e1b67394ffd3e7d77aee7f"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-held-52405-001/wrapper-map-whole-append.log",
+          "Sha256": "4606bf2489393d45f1d14be2eb28cae74555c6eeda0ed4f705dd72bed6a73459"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-held-52405-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/katana-low-rate024-tier1-left-held-52405-001-52405-review-20261022.json",
+          "Sha256": "de6d7b9d6ba22b6ec5f5ca4674f23884f884c17710fe2d4954e2278c7d9eb248"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/katana-low-rate024-tier1-left-held-52405-001-52405-review-20261022.json",
+        "Sha256": "de6d7b9d6ba22b6ec5f5ca4674f23884f884c17710fe2d4954e2278c7d9eb248"
+      }
+    },
+    {
+      "ClassMask": 1024,
+      "Branch": 0,
+      "SkillId": 52410,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-katana-low-rate024-tier1-left-held-52410-001",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "held-full-key-up",
+      "EffectStatus": "本体4次正结果/合计40866；完整效果另验",
+      "Issue": "",
+      "RegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 1024,
+        "Branch": 0,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 1,
+        "SkillId": 52410,
+        "RangeId": "1024:0:1-29",
+        "FromLevel": 1,
+        "ToLevel": 29,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "1024:0:1-29",
+          "OwnerClassMask": 1024,
+          "Profession": "太刀",
+          "Branch": 0,
+          "FromLevel": 1,
+          "ToLevel": 29,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 21,
+              "EffectIds": [
+                50880,
+                120803,
+                50881,
+                50884
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "aebd62bd83553338206d47a7299e1d71b9440794b1f940a613b9c8d9ce5e4b05",
+          "GrantedSkills": [
+            52410,
+            52877
+          ],
+          "Swaps": [
+            {
+              "From": 52402,
+              "To": 52877
+            }
+          ],
+          "EffectiveRegistrationCandidates": [
+            52401,
+            52403,
+            52404,
+            52405,
+            52406,
+            52407,
+            52408,
+            52409,
+            52410,
+            52877,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-held-52410-001/input-2989-52410-0.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-held-52410-001/frames.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-held-52410-001/sources-2989.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-held-52410-001/admission-2989.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-held-52410-001/release-2989.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-held-52410-001/wrapper-batch.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-held-52410-001/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-held-52410-001/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/katana-low-rate024-tier1-left-held-52410-001-52410-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-held-52410-001/input-2989-52410-0.json",
+          "Sha256": "cd2087adbd113829b2a57f4c087cc1ae44124ff7722dc8b034ee09ab25a68c5e"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-held-52410-001/frames.json",
+          "Sha256": "ea3c480731608b047b92e194af363a77d16c7a62319e54361f5bbbb2fa095947"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-held-52410-001/sources-2989.json",
+          "Sha256": "4f0b7682d921dd2c67eb44b1795deb5e73db9ecfc95d581af3ab752c1e3c6c50"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-held-52410-001/admission-2989.json",
+          "Sha256": "4b50011abcbeec8fe352fc6e377e0149e3a3d306da995ee20b8341807751815c"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-held-52410-001/release-2989.json",
+          "Sha256": "8527392c8dc496565172581f26b8aaea033992758bdd4905be09ff5026a4fcbc"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-held-52410-001/wrapper-batch.json",
+          "Sha256": "8721e3d2f9f4e8fa8b7249ffca036c27efa76f181976b6b015912013beaff24d"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-held-52410-001/wrapper-map-whole-append.log",
+          "Sha256": "b427ad556efa90f6c31b272ead82c62fe3f509f32fe18c8f698f9b62cbcc06ec"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier1-left-held-52410-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/katana-low-rate024-tier1-left-held-52410-001-52410-review-20261022.json",
+          "Sha256": "cf1b439402ee4cb32da1c039be4ab3a4f3942520e30a4f15a716816e01390176"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/katana-low-rate024-tier1-left-held-52410-001-52410-review-20261022.json",
+        "Sha256": "cf1b439402ee4cb32da1c039be4ab3a4f3942520e30a4f15a716816e01390176"
+      }
+    },
+    {
+      "ClassMask": 1024,
+      "Branch": 0,
+      "SkillId": 52878,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-katana-low-rate024-tier30-left-ordinary-001",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体3次正结果/合计44151；完整效果另验",
+      "Issue": "",
+      "RegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 1024,
+        "Branch": 0,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 30,
+        "SkillId": 52878,
+        "RangeId": "1024:0:30-59",
+        "FromLevel": 30,
+        "ToLevel": 59,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "1024:0:30-59",
+          "OwnerClassMask": 1024,
+          "Profession": "太刀",
+          "Branch": 0,
+          "FromLevel": 30,
+          "ToLevel": 59,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 21,
+              "EffectIds": [
+                50880,
+                120803,
+                50882,
+                50885
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "2fc1be2b463a3ff2be239a025e90010eb1306e7dbd45523928818ad9a3568488",
+          "GrantedSkills": [
+            52410,
+            52843,
+            52878
+          ],
+          "Swaps": [
+            {
+              "From": 52402,
+              "To": 52878
+            },
+            {
+              "From": 52405,
+              "To": 52843
+            }
+          ],
+          "EffectiveRegistrationCandidates": [
+            52401,
+            52403,
+            52404,
+            52406,
+            52407,
+            52408,
+            52409,
+            52410,
+            52843,
+            52878,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-left-ordinary-001/input-2989-52878-0.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-left-ordinary-001/frames.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-left-ordinary-001/sources-2989.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-left-ordinary-001/admission-2989.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-left-ordinary-001/release-2989.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-left-ordinary-001/wrapper-batch.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-left-ordinary-001/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-left-ordinary-001/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/katana-low-rate024-tier30-left-ordinary-001-52878-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-left-ordinary-001/input-2989-52878-0.json",
+          "Sha256": "6c857c0aa58c4a66a8df8f5e64cef7a1aa04104adf76747eb0612c2ecc4a5f0b"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-left-ordinary-001/frames.json",
+          "Sha256": "88cc153ff4a880587d18a404fb46ecba1897f26f56cde6b8a7bcc3e6253fa967"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-left-ordinary-001/sources-2989.json",
+          "Sha256": "b3f8be9cb0f47bb80f664664dacef0cc2211116b0489d9e2b4084ce001d84432"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-left-ordinary-001/admission-2989.json",
+          "Sha256": "c4e33547b108f232aff0534a4bd4297b31e54cde4ef6fabfee9367eedd71ede9"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-left-ordinary-001/release-2989.json",
+          "Sha256": "b7aa0f062cb03a0d18af62196838b038a804a678a089a8b59b884e46a723e01e"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-left-ordinary-001/wrapper-batch.json",
+          "Sha256": "99e2b292bcb7c9058ca39eba72ced2bce4ea5b7d5ff4f97c084021f1213e08ed"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-left-ordinary-001/wrapper-map-whole-append.log",
+          "Sha256": "7c09055086213dee20c43a4ba144dc8d4c2755dc5a5c9e8e25449169a34b25bb"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-left-ordinary-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/katana-low-rate024-tier30-left-ordinary-001-52878-review-20261022.json",
+          "Sha256": "996f567465ceeb4c815c9906a49e630acd2b186e9804140d07b9cb795ab0acae"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/katana-low-rate024-tier30-left-ordinary-001-52878-review-20261022.json",
+        "Sha256": "996f567465ceeb4c815c9906a49e630acd2b186e9804140d07b9cb795ab0acae"
+      }
+    },
+    {
+      "ClassMask": 1024,
+      "Branch": 1,
+      "SkillId": 52414,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-katana-low-rate024-tier30-right-ordinary-001",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体1次正结果/合计40366；完整效果另验",
+      "Issue": "",
+      "RegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 1024,
+        "Branch": 1,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 30,
+        "SkillId": 52414,
+        "RangeId": "1024:1:30-59",
+        "FromLevel": 30,
+        "ToLevel": 59,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "1024:1:30-59",
+          "OwnerClassMask": 1024,
+          "Profession": "太刀",
+          "Branch": 1,
+          "FromLevel": 30,
+          "ToLevel": 59,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 22,
+              "EffectIds": [
+                50887,
+                120804,
+                50889,
+                50892,
+                120591
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "094bd44da3f41e85c665ed18bc696a8ae37eeef3862dfa8a43bd96b419911fe4",
+          "GrantedSkills": [
+            52411,
+            52414,
+            52415,
+            52423
+          ],
+          "Swaps": [
+            {
+              "From": 52404,
+              "To": 52423
+            },
+            {
+              "From": 52406,
+              "To": 52414
+            },
+            {
+              "From": 52407,
+              "To": 52415
+            }
+          ],
+          "EffectiveRegistrationCandidates": [
+            52401,
+            52402,
+            52403,
+            52405,
+            52408,
+            52409,
+            52411,
+            52414,
+            52415,
+            52423,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/input-2989-52414-0.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/frames.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/sources-2989.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/admission-2989.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/release-2989.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/wrapper-batch.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/wrapper-map-whole-append.stderr.log",
+        "work/tmp/katana-low-rate024-concurrent-movement-current003-catalog-20261022.json",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/katana-low-rate024-tier30-right-ordinary-001-52414-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/input-2989-52414-0.json",
+          "Sha256": "a980eda317890b8d73f3382bded7359ac4b25ffa943e59f02c5b04193721b924"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/frames.json",
+          "Sha256": "657c2c6e6d0eafff722be6704d78109a855df43cc4fb1a384e73812d6d55397a"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/sources-2989.json",
+          "Sha256": "4cc7aed7779cef465753827f4b42559e598128d009565be72d6bcefd0cb7f251"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/admission-2989.json",
+          "Sha256": "5160987abcdbc01603e889c1882cb26c04c29635bb810fe2ac9f79bcf13ccca5"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/release-2989.json",
+          "Sha256": "8786b4ca893fe8c086956a1814c21dbc6140bfdc44ab96e9b1371e4d590dff81"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/wrapper-batch.json",
+          "Sha256": "139307146e5f8cdfc2fd1f463f6371062f24c6a085e3c46c2c1b900055e68610"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/wrapper-map-whole-append.log",
+          "Sha256": "fbbf0be935f920a21d81b9d7edccfd2c170086ddb21da5b3abfc800a88ef3da0"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/katana-low-rate024-concurrent-movement-current003-catalog-20261022.json",
+          "Sha256": "e9a0acfa4862ad1ab878df1b151eee8f9600b1f939a3f732b6109456144f05b9"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/katana-low-rate024-tier30-right-ordinary-001-52414-review-20261022.json",
+          "Sha256": "bfe2c96cdc3d3e2341bd0da5046d334044dfeac410472bb549ca7aa5dfa1039b"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/katana-low-rate024-tier30-right-ordinary-001-52414-review-20261022.json",
+        "Sha256": "bfe2c96cdc3d3e2341bd0da5046d334044dfeac410472bb549ca7aa5dfa1039b"
+      }
+    },
+    {
+      "ClassMask": 1024,
+      "Branch": 1,
+      "SkillId": 52415,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-katana-low-rate024-tier30-right-ordinary-001",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体6次正结果/合计49048；完整效果另验",
+      "Issue": "",
+      "RegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 1024,
+        "Branch": 1,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 30,
+        "SkillId": 52415,
+        "RangeId": "1024:1:30-59",
+        "FromLevel": 30,
+        "ToLevel": 59,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "1024:1:30-59",
+          "OwnerClassMask": 1024,
+          "Profession": "太刀",
+          "Branch": 1,
+          "FromLevel": 30,
+          "ToLevel": 59,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 22,
+              "EffectIds": [
+                50887,
+                120804,
+                50889,
+                50892,
+                120591
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "094bd44da3f41e85c665ed18bc696a8ae37eeef3862dfa8a43bd96b419911fe4",
+          "GrantedSkills": [
+            52411,
+            52414,
+            52415,
+            52423
+          ],
+          "Swaps": [
+            {
+              "From": 52404,
+              "To": 52423
+            },
+            {
+              "From": 52406,
+              "To": 52414
+            },
+            {
+              "From": 52407,
+              "To": 52415
+            }
+          ],
+          "EffectiveRegistrationCandidates": [
+            52401,
+            52402,
+            52403,
+            52405,
+            52408,
+            52409,
+            52411,
+            52414,
+            52415,
+            52423,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/input-2989-52415-1.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/frames.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/sources-2989.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/admission-2989.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/release-2989.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/wrapper-batch.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/wrapper-map-whole-append.stderr.log",
+        "work/tmp/katana-low-rate024-concurrent-movement-current003-catalog-20261022.json",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/katana-low-rate024-tier30-right-ordinary-001-52415-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/input-2989-52415-1.json",
+          "Sha256": "f21ad8d742514584d105a5e757375a1a6508a30155843ce108b30bbb770e0a1d"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/frames.json",
+          "Sha256": "657c2c6e6d0eafff722be6704d78109a855df43cc4fb1a384e73812d6d55397a"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/sources-2989.json",
+          "Sha256": "4cc7aed7779cef465753827f4b42559e598128d009565be72d6bcefd0cb7f251"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/admission-2989.json",
+          "Sha256": "5160987abcdbc01603e889c1882cb26c04c29635bb810fe2ac9f79bcf13ccca5"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/release-2989.json",
+          "Sha256": "8786b4ca893fe8c086956a1814c21dbc6140bfdc44ab96e9b1371e4d590dff81"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/wrapper-batch.json",
+          "Sha256": "139307146e5f8cdfc2fd1f463f6371062f24c6a085e3c46c2c1b900055e68610"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/wrapper-map-whole-append.log",
+          "Sha256": "fbbf0be935f920a21d81b9d7edccfd2c170086ddb21da5b3abfc800a88ef3da0"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/katana-low-rate024-concurrent-movement-current003-catalog-20261022.json",
+          "Sha256": "e9a0acfa4862ad1ab878df1b151eee8f9600b1f939a3f732b6109456144f05b9"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/katana-low-rate024-tier30-right-ordinary-001-52415-review-20261022.json",
+          "Sha256": "c61ce053443c6b4b6b0ee0395d1b0a7c2b4ea8dc68143caab7dfa6277a901d7a"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/katana-low-rate024-tier30-right-ordinary-001-52415-review-20261022.json",
+        "Sha256": "c61ce053443c6b4b6b0ee0395d1b0a7c2b4ea8dc68143caab7dfa6277a901d7a"
+      }
+    },
+    {
+      "ClassMask": 1024,
+      "Branch": 1,
+      "SkillId": 52423,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-katana-low-rate024-tier30-right-ordinary-001",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体1次正结果/合计40761；完整效果另验",
+      "Issue": "",
+      "RegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 1024,
+        "Branch": 1,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 30,
+        "SkillId": 52423,
+        "RangeId": "1024:1:30-59",
+        "FromLevel": 30,
+        "ToLevel": 59,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "1024:1:30-59",
+          "OwnerClassMask": 1024,
+          "Profession": "太刀",
+          "Branch": 1,
+          "FromLevel": 30,
+          "ToLevel": 59,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 22,
+              "EffectIds": [
+                50887,
+                120804,
+                50889,
+                50892,
+                120591
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "094bd44da3f41e85c665ed18bc696a8ae37eeef3862dfa8a43bd96b419911fe4",
+          "GrantedSkills": [
+            52411,
+            52414,
+            52415,
+            52423
+          ],
+          "Swaps": [
+            {
+              "From": 52404,
+              "To": 52423
+            },
+            {
+              "From": 52406,
+              "To": 52414
+            },
+            {
+              "From": 52407,
+              "To": 52415
+            }
+          ],
+          "EffectiveRegistrationCandidates": [
+            52401,
+            52402,
+            52403,
+            52405,
+            52408,
+            52409,
+            52411,
+            52414,
+            52415,
+            52423,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/input-2989-52423-2.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/frames.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/sources-2989.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/admission-2989.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/release-2989.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/wrapper-batch.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/wrapper-map-whole-append.stderr.log",
+        "work/tmp/katana-low-rate024-concurrent-movement-current003-catalog-20261022.json",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/katana-low-rate024-tier30-right-ordinary-001-52423-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/input-2989-52423-2.json",
+          "Sha256": "a917e49a36fa2f6148818f668cddaa0b3992af36120c92929ed32b5569796c2c"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/frames.json",
+          "Sha256": "657c2c6e6d0eafff722be6704d78109a855df43cc4fb1a384e73812d6d55397a"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/sources-2989.json",
+          "Sha256": "4cc7aed7779cef465753827f4b42559e598128d009565be72d6bcefd0cb7f251"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/admission-2989.json",
+          "Sha256": "5160987abcdbc01603e889c1882cb26c04c29635bb810fe2ac9f79bcf13ccca5"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/release-2989.json",
+          "Sha256": "8786b4ca893fe8c086956a1814c21dbc6140bfdc44ab96e9b1371e4d590dff81"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/wrapper-batch.json",
+          "Sha256": "139307146e5f8cdfc2fd1f463f6371062f24c6a085e3c46c2c1b900055e68610"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/wrapper-map-whole-append.log",
+          "Sha256": "fbbf0be935f920a21d81b9d7edccfd2c170086ddb21da5b3abfc800a88ef3da0"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-right-ordinary-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/katana-low-rate024-concurrent-movement-current003-catalog-20261022.json",
+          "Sha256": "e9a0acfa4862ad1ab878df1b151eee8f9600b1f939a3f732b6109456144f05b9"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/katana-low-rate024-tier30-right-ordinary-001-52423-review-20261022.json",
+          "Sha256": "c94e6d27dbaaa1ba86a66dfad67e5a49f591f5053f095e79fb4b11e6cf8e3d0b"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/katana-low-rate024-tier30-right-ordinary-001-52423-review-20261022.json",
+        "Sha256": "c94e6d27dbaaa1ba86a66dfad67e5a49f591f5053f095e79fb4b11e6cf8e3d0b"
+      }
+    },
+    {
+      "ClassMask": 1024,
+      "Branch": 0,
+      "SkillId": 52843,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-katana-low-rate024-tier30-left-held-52843-001",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "held-full-key-up",
+      "EffectStatus": "本体1次正结果/合计67183；完整效果另验",
+      "Issue": "",
+      "RegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 1024,
+        "Branch": 0,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 30,
+        "SkillId": 52843,
+        "RangeId": "1024:0:30-59",
+        "FromLevel": 30,
+        "ToLevel": 59,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "1024:0:30-59",
+          "OwnerClassMask": 1024,
+          "Profession": "太刀",
+          "Branch": 0,
+          "FromLevel": 30,
+          "ToLevel": 59,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 21,
+              "EffectIds": [
+                50880,
+                120803,
+                50882,
+                50885
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "2fc1be2b463a3ff2be239a025e90010eb1306e7dbd45523928818ad9a3568488",
+          "GrantedSkills": [
+            52410,
+            52843,
+            52878
+          ],
+          "Swaps": [
+            {
+              "From": 52402,
+              "To": 52878
+            },
+            {
+              "From": 52405,
+              "To": 52843
+            }
+          ],
+          "EffectiveRegistrationCandidates": [
+            52401,
+            52403,
+            52404,
+            52406,
+            52407,
+            52408,
+            52409,
+            52410,
+            52843,
+            52878,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-left-held-52843-001/input-2989-52843-0.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-left-held-52843-001/frames.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-left-held-52843-001/sources-2989.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-left-held-52843-001/admission-2989.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-left-held-52843-001/release-2989.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-left-held-52843-001/wrapper-batch.json",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-left-held-52843-001/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-katana-low-rate024-tier30-left-held-52843-001/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/katana-low-rate024-tier30-left-held-52843-001-52843-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-left-held-52843-001/input-2989-52843-0.json",
+          "Sha256": "efdc4cb224834c0c8008fbb83af8fbee120482296b139f8cf01e163c9d3f18c9"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-left-held-52843-001/frames.json",
+          "Sha256": "9ef83e1aa264953484a22fa6688b5ca2fdcc2e8c09b9fc9c19e9ee13e3944d5c"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-left-held-52843-001/sources-2989.json",
+          "Sha256": "040ee4419fa1f81c5005f21f178b2163189b7c07d6539957067b52d795b4cfa6"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-left-held-52843-001/admission-2989.json",
+          "Sha256": "f9fbaae235f513dc5845e5f17903e4f537fcdf072a0d4887ca5aa926637e8660"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-left-held-52843-001/release-2989.json",
+          "Sha256": "1ff6670a86ab3f5aebf55a0b5a27029dac8b25bc46bebf7fa8c440c1eb7b3ff1"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-left-held-52843-001/wrapper-batch.json",
+          "Sha256": "a244a9eb7d65c46afeaf85b51f5ca1f063b9fbb535f2d57c4a35a46697ee6684"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-left-held-52843-001/wrapper-map-whole-append.log",
+          "Sha256": "03f00a396e69c911bbf9c8d4fc7d43c2fe879b51089dcf9a7c027a7d8da721f9"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-katana-low-rate024-tier30-left-held-52843-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/katana-low-rate024-tier30-left-held-52843-001-52843-review-20261022.json",
+          "Sha256": "7cbf96448aad55b00dc6445b6f422eaa54df0a3904e8f618d0048bd7cdc5a131"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/katana-low-rate024-tier30-left-held-52843-001-52843-review-20261022.json",
+        "Sha256": "7cbf96448aad55b00dc6445b6f422eaa54df0a3904e8f618d0048bd7cdc5a131"
+      }
+    },
+    {
+      "ClassMask": 262144,
+      "Branch": 0,
+      "SkillId": 51552,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-dragonstaff-low-rate025-tier1-left-ordinary-001",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "ordinary",
+      "EffectStatus": "已确认释放及本次动作/合法状态；完整效果另验",
+      "Issue": "",
+      "RegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 262144,
+        "Branch": 0,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 1,
+        "SkillId": 51552,
+        "RangeId": "262144:0:1-29",
+        "FromLevel": 1,
+        "ToLevel": 29,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "262144:0:1-29",
+          "OwnerClassMask": 262144,
+          "Profession": "升龙棍",
+          "Branch": 0,
+          "FromLevel": 1,
+          "ToLevel": 29,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 37,
+              "EffectIds": [
+                122037,
+                122038,
+                122047
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "91f7e725ec4e4e3d39764f047f69043b0a98351494bf93c75d7f12c3b8580f20",
+          "GrantedSkills": [
+            51566,
+            51567
+          ],
+          "Swaps": [
+            {
+              "From": 51553,
+              "To": 51567
+            }
+          ],
+          "EffectiveRegistrationCandidates": [
+            51550,
+            51551,
+            51552,
+            51554,
+            51555,
+            51556,
+            51557,
+            51558,
+            51566,
+            51567,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-left-ordinary-001/input-2990-51552-0.json",
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-left-ordinary-001/frames.json",
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-left-ordinary-001/sources-2990.json",
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-left-ordinary-001/admission-2990.json",
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-left-ordinary-001/release-2990.json",
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-left-ordinary-001/wrapper-batch.json",
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-left-ordinary-001/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-left-ordinary-001/wrapper-map-whole-append.stderr.log",
+        "work/tmp/dragonstaff-low-rate025-current003-catalog-20261022.json",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/dragonstaff-low-rate025-tier1-left-ordinary-001-51552-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-left-ordinary-001/input-2990-51552-0.json",
+          "Sha256": "2ead6398157568df68940f6580155d49f037fb313efd2b89a25d66acb863c842"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-left-ordinary-001/frames.json",
+          "Sha256": "927b41c9f730b4785b4712ee7ad1901c22da0edf6fa8f06f68e27e94aaa0f54a"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-left-ordinary-001/sources-2990.json",
+          "Sha256": "aabdc37d84c546c3fd91f268fdbdd39abd7bf84f96baffe98150e899a028f0d2"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-left-ordinary-001/admission-2990.json",
+          "Sha256": "d146fe6eeb0d591bf42be6021c763a183d04a84465241000350076c63ce39322"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-left-ordinary-001/release-2990.json",
+          "Sha256": "3607c2818084e6bba6897b99282b46488fbb13f4fef2138e1d1fa0ad4f956ab5"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-left-ordinary-001/wrapper-batch.json",
+          "Sha256": "06098237e9c738d9880e1046685f77d9061222451095c4a85329fa47af426703"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-left-ordinary-001/wrapper-map-whole-append.log",
+          "Sha256": "d6bb96731652e605251a9bca7e6de2288980fff1512de3b790fe667a3d784c17"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-left-ordinary-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/dragonstaff-low-rate025-current003-catalog-20261022.json",
+          "Sha256": "52a0eb83b2e218620d809d298c61df6731530ed0852444856af918a0b382f1d8"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/dragonstaff-low-rate025-tier1-left-ordinary-001-51552-review-20261022.json",
+          "Sha256": "24fff2af7990df527dcb536c5d3f896483b57c9f8980bfc6e6c8d327580abe16"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/dragonstaff-low-rate025-tier1-left-ordinary-001-51552-review-20261022.json",
+        "Sha256": "24fff2af7990df527dcb536c5d3f896483b57c9f8980bfc6e6c8d327580abe16"
+      }
+    },
+    {
+      "ClassMask": 262144,
+      "Branch": 0,
+      "SkillId": 51567,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-dragonstaff-low-rate025-tier1-left-ordinary-001",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体3次正结果/合计38986；完整效果另验",
+      "Issue": "",
+      "RegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 262144,
+        "Branch": 0,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 1,
+        "SkillId": 51567,
+        "RangeId": "262144:0:1-29",
+        "FromLevel": 1,
+        "ToLevel": 29,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "262144:0:1-29",
+          "OwnerClassMask": 262144,
+          "Profession": "升龙棍",
+          "Branch": 0,
+          "FromLevel": 1,
+          "ToLevel": 29,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 37,
+              "EffectIds": [
+                122037,
+                122038,
+                122047
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "91f7e725ec4e4e3d39764f047f69043b0a98351494bf93c75d7f12c3b8580f20",
+          "GrantedSkills": [
+            51566,
+            51567
+          ],
+          "Swaps": [
+            {
+              "From": 51553,
+              "To": 51567
+            }
+          ],
+          "EffectiveRegistrationCandidates": [
+            51550,
+            51551,
+            51552,
+            51554,
+            51555,
+            51556,
+            51557,
+            51558,
+            51566,
+            51567,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-left-ordinary-001/input-2990-51567-1.json",
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-left-ordinary-001/frames.json",
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-left-ordinary-001/sources-2990.json",
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-left-ordinary-001/admission-2990.json",
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-left-ordinary-001/release-2990.json",
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-left-ordinary-001/wrapper-batch.json",
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-left-ordinary-001/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-left-ordinary-001/wrapper-map-whole-append.stderr.log",
+        "work/tmp/dragonstaff-low-rate025-current003-catalog-20261022.json",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/dragonstaff-low-rate025-tier1-left-ordinary-001-51567-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-left-ordinary-001/input-2990-51567-1.json",
+          "Sha256": "da6ed5b8f7502e5ccb7a780f311a875b13f1522bde76cd18de09fca87e81d3c0"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-left-ordinary-001/frames.json",
+          "Sha256": "927b41c9f730b4785b4712ee7ad1901c22da0edf6fa8f06f68e27e94aaa0f54a"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-left-ordinary-001/sources-2990.json",
+          "Sha256": "aabdc37d84c546c3fd91f268fdbdd39abd7bf84f96baffe98150e899a028f0d2"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-left-ordinary-001/admission-2990.json",
+          "Sha256": "d146fe6eeb0d591bf42be6021c763a183d04a84465241000350076c63ce39322"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-left-ordinary-001/release-2990.json",
+          "Sha256": "3607c2818084e6bba6897b99282b46488fbb13f4fef2138e1d1fa0ad4f956ab5"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-left-ordinary-001/wrapper-batch.json",
+          "Sha256": "06098237e9c738d9880e1046685f77d9061222451095c4a85329fa47af426703"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-left-ordinary-001/wrapper-map-whole-append.log",
+          "Sha256": "d6bb96731652e605251a9bca7e6de2288980fff1512de3b790fe667a3d784c17"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-left-ordinary-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/dragonstaff-low-rate025-current003-catalog-20261022.json",
+          "Sha256": "52a0eb83b2e218620d809d298c61df6731530ed0852444856af918a0b382f1d8"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/dragonstaff-low-rate025-tier1-left-ordinary-001-51567-review-20261022.json",
+          "Sha256": "31dbb17c1a903e11929872b5bd28e3d1a5f7d2dd6dc4a1f14175061b14096bed"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/dragonstaff-low-rate025-tier1-left-ordinary-001-51567-review-20261022.json",
+        "Sha256": "31dbb17c1a903e11929872b5bd28e3d1a5f7d2dd6dc4a1f14175061b14096bed"
+      }
+    },
+    {
+      "ClassMask": 262144,
+      "Branch": 1,
+      "SkillId": 51571,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-dragonstaff-low-rate025-tier1-right-ordinary-001",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "ordinary",
+      "EffectStatus": "已确认释放及本次动作/合法状态；完整效果另验",
+      "Issue": "",
+      "RegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 262144,
+        "Branch": 1,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 1,
+        "SkillId": 51571,
+        "RangeId": "262144:1:1-29",
+        "FromLevel": 1,
+        "ToLevel": 29,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "262144:1:1-29",
+          "OwnerClassMask": 262144,
+          "Profession": "升龙棍",
+          "Branch": 1,
+          "FromLevel": 1,
+          "ToLevel": 29,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 38,
+              "EffectIds": [
+                122036,
+                122066,
+                122113,
+                122076
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "b5a96cad0a05bb882718ef47ca2fff3f173eb22ccd337ec8af1c141867a5b1fa",
+          "GrantedSkills": [
+            51565,
+            51571,
+            51574
+          ],
+          "Swaps": [
+            {
+              "From": 51552,
+              "To": 51571
+            },
+            {
+              "From": 51554,
+              "To": 51574
+            }
+          ],
+          "EffectiveRegistrationCandidates": [
+            51550,
+            51551,
+            51553,
+            51555,
+            51556,
+            51557,
+            51558,
+            51565,
+            51571,
+            51574,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-right-ordinary-001/input-2990-51571-0.json",
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-right-ordinary-001/frames.json",
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-right-ordinary-001/sources-2990.json",
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-right-ordinary-001/admission-2990.json",
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-right-ordinary-001/release-2990.json",
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-right-ordinary-001/wrapper-batch.json",
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-right-ordinary-001/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-right-ordinary-001/wrapper-map-whole-append.stderr.log",
+        "work/tmp/dragonstaff-low-rate025-current003-catalog-20261022.json",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/dragonstaff-low-rate025-tier1-right-ordinary-001-51571-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-right-ordinary-001/input-2990-51571-0.json",
+          "Sha256": "b3ce0ad463f927a48ac6fceadffa7477bd9254e88b191b1be80ec0927dfd9938"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-right-ordinary-001/frames.json",
+          "Sha256": "c16826eed1e1459df219a1302c7dcf192fbbcb92cdbb329a99e83855959b62b9"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-right-ordinary-001/sources-2990.json",
+          "Sha256": "fbbc04a9d111f83efc60b0139e158a7768dca4365f3ab25abcbab796c1837a7d"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-right-ordinary-001/admission-2990.json",
+          "Sha256": "32eff3a8208ff56eb0a628c9f49540f1d7b1a61048b02f212609d606e00d0762"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-right-ordinary-001/release-2990.json",
+          "Sha256": "e9a8837ab128ede6716fc291fe7da0e93e49fab9668d36245e973cceb37873c4"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-right-ordinary-001/wrapper-batch.json",
+          "Sha256": "d77c5f379ca8cdadd2812cd186dae3e3f8a5cdf4d9713c1f36fb8950791ad481"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-right-ordinary-001/wrapper-map-whole-append.log",
+          "Sha256": "4dc7b35e71c02e1b30bd6faf532b0c8a78469ed06868453163eb3c7c0115dc2d"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-right-ordinary-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/dragonstaff-low-rate025-current003-catalog-20261022.json",
+          "Sha256": "52a0eb83b2e218620d809d298c61df6731530ed0852444856af918a0b382f1d8"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/dragonstaff-low-rate025-tier1-right-ordinary-001-51571-review-20261022.json",
+          "Sha256": "02be9a64a4163149bfa132da4516205762254c66d92453aef7eb2a8441d27609"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/dragonstaff-low-rate025-tier1-right-ordinary-001-51571-review-20261022.json",
+        "Sha256": "02be9a64a4163149bfa132da4516205762254c66d92453aef7eb2a8441d27609"
+      }
+    },
+    {
+      "ClassMask": 262144,
+      "Branch": 1,
+      "SkillId": 51574,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-dragonstaff-low-rate025-tier1-right-ordinary-001",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体5次正结果/合计49735；完整效果另验",
+      "Issue": "",
+      "RegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 262144,
+        "Branch": 1,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 1,
+        "SkillId": 51574,
+        "RangeId": "262144:1:1-29",
+        "FromLevel": 1,
+        "ToLevel": 29,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "262144:1:1-29",
+          "OwnerClassMask": 262144,
+          "Profession": "升龙棍",
+          "Branch": 1,
+          "FromLevel": 1,
+          "ToLevel": 29,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 38,
+              "EffectIds": [
+                122036,
+                122066,
+                122113,
+                122076
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "b5a96cad0a05bb882718ef47ca2fff3f173eb22ccd337ec8af1c141867a5b1fa",
+          "GrantedSkills": [
+            51565,
+            51571,
+            51574
+          ],
+          "Swaps": [
+            {
+              "From": 51552,
+              "To": 51571
+            },
+            {
+              "From": 51554,
+              "To": 51574
+            }
+          ],
+          "EffectiveRegistrationCandidates": [
+            51550,
+            51551,
+            51553,
+            51555,
+            51556,
+            51557,
+            51558,
+            51565,
+            51571,
+            51574,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-right-ordinary-001/input-2990-51574-1.json",
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-right-ordinary-001/frames.json",
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-right-ordinary-001/sources-2990.json",
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-right-ordinary-001/admission-2990.json",
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-right-ordinary-001/release-2990.json",
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-right-ordinary-001/wrapper-batch.json",
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-right-ordinary-001/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-right-ordinary-001/wrapper-map-whole-append.stderr.log",
+        "work/tmp/dragonstaff-low-rate025-current003-catalog-20261022.json",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/dragonstaff-low-rate025-tier1-right-ordinary-001-51574-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-right-ordinary-001/input-2990-51574-1.json",
+          "Sha256": "c65a48ec4dcbb06bc771c12ba4e0cb1a0aba5c475e311d8b352245076dce7664"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-right-ordinary-001/frames.json",
+          "Sha256": "c16826eed1e1459df219a1302c7dcf192fbbcb92cdbb329a99e83855959b62b9"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-right-ordinary-001/sources-2990.json",
+          "Sha256": "fbbc04a9d111f83efc60b0139e158a7768dca4365f3ab25abcbab796c1837a7d"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-right-ordinary-001/admission-2990.json",
+          "Sha256": "32eff3a8208ff56eb0a628c9f49540f1d7b1a61048b02f212609d606e00d0762"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-right-ordinary-001/release-2990.json",
+          "Sha256": "e9a8837ab128ede6716fc291fe7da0e93e49fab9668d36245e973cceb37873c4"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-right-ordinary-001/wrapper-batch.json",
+          "Sha256": "d77c5f379ca8cdadd2812cd186dae3e3f8a5cdf4d9713c1f36fb8950791ad481"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-right-ordinary-001/wrapper-map-whole-append.log",
+          "Sha256": "4dc7b35e71c02e1b30bd6faf532b0c8a78469ed06868453163eb3c7c0115dc2d"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier1-right-ordinary-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/dragonstaff-low-rate025-current003-catalog-20261022.json",
+          "Sha256": "52a0eb83b2e218620d809d298c61df6731530ed0852444856af918a0b382f1d8"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/dragonstaff-low-rate025-tier1-right-ordinary-001-51574-review-20261022.json",
+          "Sha256": "70d6ed7b57f7fef6a727acbf7a64304c0a118a65d1a8e731429c45664ca3dac7"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/dragonstaff-low-rate025-tier1-right-ordinary-001-51574-review-20261022.json",
+        "Sha256": "70d6ed7b57f7fef6a727acbf7a64304c0a118a65d1a8e731429c45664ca3dac7"
+      }
+    },
+    {
+      "ClassMask": 262144,
+      "Branch": 0,
+      "SkillId": 51568,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-dragonstaff-low-rate025-tier30-left-ordinary-001",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体3次正结果/合计37311；完整效果另验",
+      "Issue": "",
+      "RegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 262144,
+        "Branch": 0,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 30,
+        "SkillId": 51568,
+        "RangeId": "262144:0:30-59",
+        "FromLevel": 30,
+        "ToLevel": 59,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "262144:0:30-59",
+          "OwnerClassMask": 262144,
+          "Profession": "升龙棍",
+          "Branch": 0,
+          "FromLevel": 30,
+          "ToLevel": 59,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 37,
+              "EffectIds": [
+                122037,
+                122039,
+                122048,
+                122108
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "a438c287b1a0e44ea84feeb3f036c6e10b25d734a2df77e82d0fbd063786be3d",
+          "GrantedSkills": [
+            51566,
+            51568
+          ],
+          "Swaps": [
+            {
+              "From": 51553,
+              "To": 51568
+            }
+          ],
+          "EffectiveRegistrationCandidates": [
+            51550,
+            51551,
+            51552,
+            51554,
+            51555,
+            51556,
+            51557,
+            51558,
+            51566,
+            51568,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier30-left-ordinary-001/input-2990-51568-0.json",
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier30-left-ordinary-001/frames.json",
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier30-left-ordinary-001/sources-2990.json",
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier30-left-ordinary-001/admission-2990.json",
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier30-left-ordinary-001/release-2990.json",
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier30-left-ordinary-001/wrapper-batch.json",
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier30-left-ordinary-001/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier30-left-ordinary-001/wrapper-map-whole-append.stderr.log",
+        "work/tmp/dragonstaff-low-rate025-current003-catalog-20261022.json",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/dragonstaff-low-rate025-tier30-left-ordinary-001-51568-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier30-left-ordinary-001/input-2990-51568-0.json",
+          "Sha256": "74e17d96bcbda40ef58626aa658449687cac162dc40679834f2e0ed6d3a68878"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier30-left-ordinary-001/frames.json",
+          "Sha256": "49ca26f212e7b05bb416bc71bedd334dddf3f0b9400b6e99378a8a763de35bea"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier30-left-ordinary-001/sources-2990.json",
+          "Sha256": "fef31bb4ea0f2b1e8c9b369191d13175aede133f935c8f01940306b34cdc013e"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier30-left-ordinary-001/admission-2990.json",
+          "Sha256": "7b3591234b23e51bd59dc631bc8a60e8c036428c997858b1ff9dabe7249c2538"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier30-left-ordinary-001/release-2990.json",
+          "Sha256": "1423a2faf165aa9e2e70a2a358cc03bceeed9f9f067225991e8fe8674fe070ee"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier30-left-ordinary-001/wrapper-batch.json",
+          "Sha256": "f96b6b8d8acc57c57319472a21429343be546e7bb2572c58c62298b6bec6120b"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier30-left-ordinary-001/wrapper-map-whole-append.log",
+          "Sha256": "db7c8903800e069e89c6086541e9b5837e39a29309af13953a574b10c8f03e85"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-dragonstaff-low-rate025-tier30-left-ordinary-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/dragonstaff-low-rate025-current003-catalog-20261022.json",
+          "Sha256": "52a0eb83b2e218620d809d298c61df6731530ed0852444856af918a0b382f1d8"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/dragonstaff-low-rate025-tier30-left-ordinary-001-51568-review-20261022.json",
+          "Sha256": "46db1c634bf23d06fc7baf8561186fb54075aa37e6aa7d28767d6dba7fd1b679"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/dragonstaff-low-rate025-tier30-left-ordinary-001-51568-review-20261022.json",
+        "Sha256": "46db1c634bf23d06fc7baf8561186fb54075aa37e6aa7d28767d6dba7fd1b679"
+      }
+    }
+  ]
+}

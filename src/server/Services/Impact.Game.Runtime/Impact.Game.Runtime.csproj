@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Description>Database-free character command values, owner scheduling and acceptance ordering.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../Shared/Impact.Service.Contracts/Impact.Service.Contracts.csproj" />
+  </ItemGroup>
+</Project>

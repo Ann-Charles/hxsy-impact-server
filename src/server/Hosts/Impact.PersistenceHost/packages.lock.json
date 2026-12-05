@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net8.0": {
+      "Microsoft.Extensions.DependencyInjection.Abstractions": {
+        "type": "Transitive",
+        "resolved": "8.0.2",
+        "contentHash": "3iE7UF7MQkCv1cxzCahz+Y/guQbTqieyxyaWKhrRO91itI9cOKO76OHeQDahqG4MmW5umr3CcCvGmK92lWNlbg=="
+      },
+      "Microsoft.Extensions.Logging.Abstractions": {
+        "type": "Transitive",
+        "resolved": "8.0.2",
+        "contentHash": "nroMDjS7hNBPtkZqVBbSiQaQjWRDxITI8Y7XnDs97rqG3EbzVTNLZQf7bIeUJcaHOV8bca47s1Uxq94+2oGdxA==",
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.2"
+        }
+      },
+      "Npgsql": {
+        "type": "Transitive",
+        "resolved": "9.0.5",
+        "contentHash": "NRZkUlTUh06f7f14wriEoO+BrJcyw/agh3xozXLM3ii7C/08SyXqcI89EMfZJuHkOcfDU8W0enGcZ8RGNVOw0w==",
+        "dependencies": {
+          "Microsoft.Extensions.Logging.Abstractions": "8.0.2"
+        }
+      },
+      "impact.client.protocol": {
+        "type": "Project"
+      },
+      "impact.game.runtime": {
+        "type": "Project",
+        "dependencies": {
+          "Impact.Service.Contracts": "[1.0.0, )"
+        }
+      },
+      "impact.gameplay.core": {
+        "type": "Project",
+        "dependencies": {
+          "Impact.Client.Protocol": "[1.0.0, )",
+          "Impact.Game.Runtime": "[1.0.0, )",
+          "Impact.Persistence.Contracts": "[1.0.0, )",
+          "Impact.Service.Contracts": "[1.0.0, )",
+          "Impact.Service.Transport": "[1.0.0, )",
+          "Impact.World.Operations": "[1.0.0, )",
+          "Npgsql": "[9.0.5, )"
+        }
+      },
+      "impact.persistence.contracts": {
+        "type": "Project",
+        "dependencies": {
+          "Impact.Service.Contracts": "[1.0.0, )"
+        }
+      },
+      "impact.service.contracts": {
+        "type": "Project"
+      },
+      "impact.service.hosting": {
+        "type": "Project",
+        "dependencies": {
+          "Impact.Service.Contracts": "[1.0.0, )",
+          "Impact.Service.Transport": "[1.0.0, )"
+        }
+      },
+      "impact.service.transport": {
+        "type": "Project",
+        "dependencies": {
+          "Impact.Persistence.Contracts": "[1.0.0, )"
+        }
+      },
+      "impact.world.operations": {
+        "type": "Project",
+        "dependencies": {
+          "Impact.Service.Contracts": "[1.0.0, )"
+        }
+      }
+    }
+  }
+}

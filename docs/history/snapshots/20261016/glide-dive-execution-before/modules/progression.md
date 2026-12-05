@@ -1,0 +1,33 @@
+# 等级、六轴、冒险之路与专精
+
+
+## 长期角色与永久视图
+
+Game统一管理等级/经验、六轴点数、主副职业、技能习得、冒险之路和武器专精。来源来自当前C_Level/C_WeaponSkill及对应Catalog，不用旧C_Class的15行推定21职业，也不拿单个class4初装作为所有职业基线。
+
+成长、GM经验/等级和任务奖励进入同一完整memoryPlan：经验/点数/长期状态、必要库存/技能变化和永久属性一起规划，Archive保存固定组合前缀。Map安装新视图时保留最新实时HP、Buff与职业资源；旧保存回执不把已死亡玩家恢复成旧HP。
+
+## 点数、被动与技能
+
+六轴分配/重置按原生增量与当前预算全批校验。冒险之路按真实节点/连通/成本与已消费宏重建贡献，未知宏整组诊断；专精按职业mask与分支隔离。原生技能登记键、定义ID、基础等级和显示修饰分开，撤销资格不能只改UI保留可施法状态。
+
+普通被动2215现由AdventureRoad与WeaponExpert共用现有命中宏解码，随公共来源投影技能组/子效果/时长；完整节点仍统一接纳或待定。双刀[中心授予](../history/implementation/combat/dual-blade-center-grants-20261016.md)已确认C_AdventureRoad中心五项，补齐因2215缺口导致整节点未生效的来源链；不另建永久Buff。当前有37个节点引用该宏，能力接入不表示这些节点均已通过；生产增量编译/静态检查通过，新增聚焦用例待集中测试，未更新运行服务。
+
+显式习得的非职业公用技能保存为角色UtilityAbilities模块事实，kind13/mask0定义由当前Catalog读取，入场、成长刷新和学习资格复用同一登记入口。开发管理可发放翔天术/急降并放入空快捷栏；实时滑翔/急降链仍待接通，习得不作为Map动作验收。
+
+Game生成永久属性，Map处理临时/条件贡献；同类被动、装备和Buff汇总后一次计算，不逐来源重复倍率/暴击或复制局部公式。各职业核心provider、超等级成长、主副手与技能资源条件以已接范围为准。
+
+协议见[经验](../protocols/character-experience.18.0.1.58.md)、[属性点](../protocols/player-stat-points.18.0.1.58.md)、[冒险之路](../protocols/adventure-road.18.0.1.58.md)、[专精](../protocols/weapon-expert.18.0.1.58.md)及[技能登记](../protocols/player-skill-registration.18.0.1.58.md)。重置/职业切换、技能撤销与真实客户端页面按具体构建验收，字段确认与纯算法通过不等于完整成长玩法完成。
+
+
+## 依据与验收
+
+源码、定向验证、运行发布与客户端验收分别按[模块状态](../project/status.md)登记。下列原报告保留样本、地址、算法、日志、失败和批次范围；本页不替它们新增验收。
+
+- [character-core-relational-storage-20261012](../history/implementation/character/character-core-relational-storage-20261012.md)
+- [character-level-growth-current-20261010](../history/implementation/character/character-level-growth-current-20261010.md)
+- [adventure-road-central-attributes-20261011](../history/implementation/character/adventure-road-central-attributes-20261011.md)
+- [weapon-expert-integration-20261013](../history/implementation/combat/weapon-expert-integration-20261013.md)
+- [开发角色体型、时装及公用技能调整](../history/implementation/character/character-customization-loli-utility-20261016.md)
+- [unified-attribute-producers-20261011](../history/implementation/combat/unified-attribute-producers-20261011.md)
+- [archive-character-storage-boundary-20261014](../history/implementation/services/archive-character-storage-boundary-20261014.md)

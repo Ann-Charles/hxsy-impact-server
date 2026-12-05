@@ -1,0 +1,51 @@
+using Impact.Server.Domain;
+using Impact.Server.Persistence.ClientData;
+using Impact.Server.Protocol;
+
+namespace Impact.Server.Persistence;
+
+public sealed record TreasureIndexExchangeReceipt(InventorySnapshot Before, InventorySnapshot After,
+    ushort CurrencyKey, ulong BalanceAfter, ulong Spent, uint ItemId, int Quantity);
+
+// Strict event: materials, item instances and balance commit together. The common
+// character transaction fences/flushed online assets; no separate wallet connection.
+public sealed class TreasureIndexExchangeStore(BusinessDatabaseTarget path, InventoryStore inventory,
+    ClientTreasureIndexCatalog catalog)
+{
+    public TreasureIndexExchangeReceipt Exchange(long account, long character, TreasureIndexExchangeRequest request,
+        uint capabilityThreshold, bool goldenEnabled)
+    {
+        var entry = catalog.Get(request.EntryId);
+        if (request.Count == 0 || entry.CapabilityThreshold > capabilityThreshold
+            || entry.CurrencyKey == 18 && !goldenEnabled)
+            throw new InvalidDataException($"treasure-index={request.EntryId}: invalid quantity/capability");
+        // Context enumeration and the exclusive 0x40000000 mode are not mapped.
+        // Reject the category rather than accepting an arbitrary client-selected entry.
+        if (entry.ContextMask != 0)
+            throw new InvalidDataException($"treasure-index={request.EntryId}: context={entry.ContextMask:X8} unmapped");
+        var item = inventory.GetDefinition(entry.ItemId) ?? throw new InvalidDataException("treasure-index-item-missing");
+        var quantity = checked((int)((ulong)entry.OutputQuantity * request.Count));
+        if (quantity > Math.Min(item.MaxStack, ushort.MaxValue) || item.MaxStack <= 1 && request.Count != 1)
+            throw new InvalidDataException("treasure-index-quantity-exceeds-native-stack-limit");
+        var spent = checked((ulong)entry.UnitCost * request.Count);
+        // Validate source-specific creation before entering a mutating transaction.
+        var prototype = catalog.Create(entry.ItemId, character);
+        using var db = BusinessDatabase.OpenForCharacter(path, character);
+        using var tx = db.BeginTransaction();
+        BusinessDatabase.RequireOwner(db, tx, account, character);
+        var balance = CharacterCurrencyStore.Read(db, tx, character, entry.CurrencyKey);
+        _ = CharacterCurrencyStore.PreviewDebit(balance, spent);
+        var before = InventoryStore.ReadSnapshot(db, tx, character);
+        if (entry.MaterialItemId != 0)
+        {
+            var bags = before.Containers.Where(c => c.Kind == InventoryContainerKind.Bag)
+                .Select(c => c.Id).ToHashSet();
+            InventoryConsumptionStore.ConsumeByTemplate(db, tx, character, entry.MaterialItemId,
+                checked((int)((ulong)entry.MaterialQuantity * request.Count)), bags);
+        }
+        var after = inventory.AddItems(db, tx, character, quantity, prototype);
+        var remaining = CharacterCurrencyStore.DebitKnownBalance(db, tx, character, entry.CurrencyKey, balance, spent);
+        tx.Commit();
+        return new(before, after, entry.CurrencyKey, remaining, spent, entry.ItemId, quantity);
+    }
+}

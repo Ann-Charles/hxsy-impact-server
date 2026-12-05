@@ -1,0 +1,18 @@
+{
+  "bindAddress": "127.0.0.1",
+  "port": 6625,
+  "authenticationKeyFile": "../.keys/login-archive-service.local.key",
+  "allowedLoginPeers": [
+    {
+      "kind": "Login",
+      "deploymentId": "00000000-0000-0000-0000-000000000000",
+      "instanceId": null,
+      "buildHash": "replace-with-actual-login-host-sha256"
+    }
+  ],
+  "maximumConnections": 16,
+  "maximumPendingRequests": 256,
+  "maximumRetainedBytes": 16777216,
+  "handshakeTimeoutMilliseconds": 5000,
+  "writeTimeoutMilliseconds": 10000
+}

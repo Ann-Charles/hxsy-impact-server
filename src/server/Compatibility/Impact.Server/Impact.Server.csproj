@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <Description>Compatibility composition host; business implementations are compiled once in Impact.Server.Compatibility.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <ProjectReference Include="../../Services/Impact.Game/Impact.Game.csproj" />
+  </ItemGroup>
+</Project>

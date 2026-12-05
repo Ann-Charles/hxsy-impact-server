@@ -1,0 +1,13 @@
+# Owned周期效果的准确来源发布 2026-10-18
+
+真实`work/logs/20261018/six-book-emitter-cut5-001/`前四次52007均已输入并接纳。独立原帧核对发现有图腾出生、120574来源Buff和目标实际HP损失，但保存原帧没有任何S45144；不能把来源不明的S53742窗口差量直接叫“图腾准确伤害”。第四次的睡眠原/投影碰撞另行修复，不混为本问题的原因。
+
+公共原因是`CommitPeriodicHealth`已把真实召唤物actor/incarnation记入`ScenePlayerEffectDamageEvent.Source`，而`ZoneSceneRuntime`只允许`item.Source == observerLease`发布原生效果结果。玩家观察者不能等于自己的召唤物，因此仅收到后续匿名净HP同步。它不证明服务器没有执行周期HP，也不能通过把caster改成玩家来伪造来源。
+
+本次在准确HP共同提交处捕获可选`SummonOwner` lease，保留真实`Source`；效果journal的拥有者与目标incarnation、原Before/After、序号和单次游标保持原边界。发布端允许准确当前owner lease复用既有S45144出口。即使该次有限召唤在下一观察前退役，已提交记录仍绑定原owner代次；重入者、同号新owner或无归属的NPC不会继承旧记录。普通自身来源路径继续相同条件。
+
+来源资格在提交时通过`TryControlOwner`核对实际实体和incarnation，覆盖公共owned类别，不按技能、源神或图腾ID添加例外。S45144仍携带召唤物actor；发布前修正到记录的实际BeforeHp，发布后推进sentHp至实际AfterHp，最终同步只补剩余差量，不重做HP或重复算伤害。玩家友方目标仍须已知/可见或本人，准确目标退役身份继续由公共门确认。
+
+拥有者分支另要求该source已经在当前视图出现；如果同号source仍存在，公共门必须确认它仍是事件捕获的原incarnation。已经退役的原source仅沿既有已知视图处理。未观察到出生便已退役的短暂source不伪造原生来源结果，继续由最终HP同步覆盖；准确HP执行与来源表现资格分开。
+
+改动为`SharedSceneEffectDamage`、`SharedScenePeriodicHealth`的提交记录与`ZoneSceneRuntime`该发布条件。当前仅源码，随下一完整cut必要编译和更新；真实逐pet来源/数值/最终HP不重复、召唤退役/owner重入边界仍待复测。旧CUT5没有S45144的原件保持不变，不回填通过。

@@ -1,0 +1,19 @@
+{
+  "host": "127.0.0.1",
+  "port": 5432,
+  "database": "hxsy_test",
+  "username": "",
+  "password": "",
+  "sslMode": "Prefer",
+  "maximumPoolSize": 16,
+  "maximumQueuedOperations": 32,
+  "backgroundPoolSize": -1,
+  "leasePoolSize": -1,
+  "connectionTimeoutSeconds": 10,
+  "scheduledOpenTimeoutMilliseconds": 1000,
+  "commandTimeoutSeconds": 15,
+  "admissionTimeoutSeconds": 10,
+  "operationTimeoutSeconds": 30,
+  "lockTimeoutMilliseconds": 5000,
+  "allowTestSchemaCreationAndCleanup": true
+}

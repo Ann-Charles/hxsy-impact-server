@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Description>Shared gameplay algorithms, canonical catalogs and existing store adapters; scene algorithms and PG compatibility primitives remain until their service migration.</Description>
+    <RootNamespace>Impact.Server</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Persistence/Postgres/Schema/*.sql"
+                      LogicalName="Impact.Server.Persistence.Postgres.Schema.%(Filename)%(Extension)" />
+    <ProjectReference Include="../Impact.Service.Contracts/Impact.Service.Contracts.csproj" />
+    <ProjectReference Include="../Impact.World.Operations/Impact.World.Operations.csproj" />
+    <ProjectReference Include="../Impact.Persistence.Contracts/Impact.Persistence.Contracts.csproj" />
+    <ProjectReference Include="../Impact.Service.Transport/Impact.Service.Transport.csproj" />
+    <ProjectReference Include="../Impact.Client.Protocol/Impact.Client.Protocol.csproj" />
+    <ProjectReference Include="../../Services/Impact.Game.Runtime/Impact.Game.Runtime.csproj" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.31" Condition="'$(HxsySqliteCompatibility)' == 'true'" />
+    <PackageReference Include="Npgsql" Version="9.0.5" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(HxsySqliteCompatibility)' != 'true'">
+    <Compile Remove="Persistence/ClientData/ClientDataImporter.cs;Persistence/ClientData/ClientDataSchema.cs;Persistence/ClientData/ClientResourceImporter.cs;Persistence/ClientData/ClientResourceSchema.cs;Persistence/ClientData/ClientCutsceneResourceStore.cs" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,57 @@
+# 集中回归未通过项（2026-10-13）
+
+本表是每个服务端组最后一次实际执行结果，源记录保留于 `work/exports/concentrated-mmo-regression-20261013/`。共274组：225通过、49失败（含多人压力组）；不把过期夹具自动归为生产缺陷，也不以源码修改代替实际通过。
+
+[主报告及分类](concentrated-mmo-regression-20261013.md)。完整堆栈见 `remaining-failures.json`，战斗抽样分类见 `scene-combat-failure-classification.md`。
+
+| # | 测试组 | 原始错误首行 | 最后记录 |
+| --- | --- | --- | --- |
+| 1 | Current trophies, dual slots, permanent and event graph isolation, stack and cooldown inputs | System.InvalidOperationException: Trophy 16430 did not qualify its complete permanent/event graph. | recheck-regression.json |
+| 2 | Holy Sword ordinary targeted skill families, native actions, repeated damage and one wear | System.InvalidOperationException: Holy Sword 52605 did not start its normal instant action. | recheck-regression.json |
+| 3 | Holy Sword native held input, short release, energy reservation and successful action without interruption | System.InvalidOperationException: Native short release did not transfer to the normal sword action while retaining full energy. | recheck-regression.json |
+| 4 | Effect command factory families, atomic decoding, explicit gaps and shared recursive lifecycle | System.InvalidOperationException: 1999 lost its current skill link or native flag. | recheck-regression.json |
+| 5 | Periodic3001 shared HP transactions and2217 skill group damage lifecycle | System.Exception: HOT retry rerolled, double-applied or dropped the final tick. | recheck-regression.json |
+| 6 | Player chat authenticated World-Zone TCP broadcasts, bidirectional whispers and rejection | System.InvalidOperationException: broadcast reached account's unselected World | recheck-regression.json |
+| 7 | Current class reset vouchers, complete effect preflight, atomic consumption, all classes and native reconnect | System.InvalidOperationException: Expected ItemUseOperationException | recheck-regression.json |
+| 8 | Self event item canonical doctor task, casting, interruption, complete delayed graph and Buff recycling | System.InvalidOperationException: Generator lifecycle gate changed; review whole death/leave-battle graphs before updating this inventory. | recheck-regression.json |
+| 9 | Current1070 special presentation family, native birth ordering, exact observers and common GM encoder | System.InvalidOperationException: Retired summon kept a publishable FX owner. | recheck-regression.json |
+| 10 | Strengthening atomic batches, potential guarantee, config hot reload, native fields and source catalog | System.IO.InvalidDataException: Character 1 core profile migration failed: Character 1 profile validation failed: Invalid character profile field Level. | recheck-regression.json |
+| 11 | Confirmed semantic SQL names, unchanged resource arrays, idempotence and atomic DDL rollback | System.IO.InvalidDataException: Semantic rename source differs: C_WeaponExpert.ini. | recheck-regression.json |
+| 12 | Native weapon box selection and random opening, rejection, common quality state and reconnect | System.IO.InvalidDataException: Durable scene receipt contains invalid HP bounds or disagrees with its profile. | recheck-regression.json |
+| 13 | Generic map registry, canonical other-map births, death replenishment and world isolation | System.InvalidOperationException: Invalid map identity/location was admitted. | recheck-regression.json |
+| 14 | Current full KFM action IDs, KF sequence references, transition bounds and canonical read-only mapping | System.InvalidOperationException: Current archived KFM coverage or complete parse differs. | recheck-regression.json |
+| 15 | V15 ordinary melee hit/critical thresholds, float32 damage and explicit unsupported branches | System.InvalidOperationException: The calculator consumed an unplanned random draw. | recheck-regression.json |
+| 16 | Profession skill conditions, source IDs and observed initial registration isolation | System.InvalidOperationException: Unknown secondary profession was confused with explicitly no secondary weapon. | recheck-regression.json |
+| 17 | Adventure road current grids, point budgets, native packets, atomic learning/reset and passive rebuild | System.InvalidOperationException: Invalid road request accepted. | recheck-regression.json |
+| 18 | Player stat point native encrypted allocation, rejection, progress publication and reconnect | System.InvalidOperationException: Live HP reset omitted its authoritative health clamp delta. | recheck-regression.json |
+| 19 | Adventure road encrypted session opening, rejection, passive sources, reset and reconnect | System.InvalidOperationException: Unsupported passive consumed a point or left client preview selected. | recheck-regression.json |
+| 20 | Native two-stage menu exit, cancellation and encrypted write cleanup | System.InvalidOperationException: The delayed ordinary attack could not be armed before menu exit. | recheck-regression.json |
+| 21 | Attribute Buff item routes, whole graphs, consumption modes, lifetime and shared cooldown fields | System.InvalidOperationException: Attribute item=920001 unavailable: item=920001,source=C_Item.ini,row=0,type=57,families=EffectGraph:normal=unsupported-effect-macro;currency=currency-item-effect-lifetime-input-unmapped;item=920001,source=C_Item.ini,row=0,type=57:target-tool:requires-zero-cast-biology-target;item=920001:self-event:malformed-field:Current biology source is missing. | recheck-regression.json |
+| 22 | Target tools current capabilities, atomic quest credit, NPC removal and respawn, rejection and native TCP | System.InvalidOperationException: Worker 44 did not resume linked placement 54. | recheck-regression.json |
+| 23 | Item use atomic consumption, durable recovery, cooldown isolation and rollback | System.InvalidOperationException: Expected SqliteException. | recheck-regression.json |
+| 24 | Buff session remaining time on reconnect, expiry and same-effect refresh | System.InvalidOperationException: Sequence contains no matching element | recheck-regression.json |
+| 25 | Account registration, password hashes, legacy ownership and atomic duplicate protection | Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 1: 'table character_progress has 11 columns but 2 values were supplied'. | recheck-regression.json |
+| 26 | Local GM experience, absolute levels, dynamic biology and selected monster deaths | System.Exception: Same-level administrative healing was not synchronized. | recheck-regression.json |
+| 27 | Current attribute factory, canonical native inventory, conditional channels, source lifecycle and macro gaps | System.InvalidOperationException: Native slots, panel definitions and consumer channels were conflated. | recheck-regression.json |
+| 28 | Immutable battle attribute exit, precompiled expiry, atomic publication and scene authority | System.IO.InvalidDataException: Durable scene receipt contains invalid HP bounds or disagrees with its profile. | recheck-regression.json |
+| 29 | Basic Buff compiled core, shared melee/skill/panel values and authoritative HP lifecycle | System.Exception: Basic Buffs did not rebuild hit/critical damage/HP or healed on a maximum increase. | recheck-regression.json |
+| 30 | Canonical basic Buff Session skill, ordinary resources, temporary HP and login isolation | System.InvalidOperationException: Skill resources repeated wear, clipped temporary HP or persisted the Buff maximum. | recheck-regression.json |
+| 31 | Equipment score qualifications and native weapon class selection transactions | System.InvalidOperationException: Native class dispatcher omitted its committed common state outputs. | recheck-regression.json |
+| 32 | Ordinary attack cut ownership, deadlines, stale-plan isolation and atomic SQLite player HP | System.Exception: Expected SqliteException. | recheck-regression.json |
+| 33 | 2055 movement stop, exact incarnations, patrol/AI preservation and natural expiry transport | System.InvalidOperationException: Sequence contains no matching element | recheck-regression.json |
+| 34 | Player ordinary attack deadlines, target incarnations, cancel and explicit inventory resources | System.Exception: Qualified player attack did not reserve exactly once. | recheck-regression.json |
+| 35 | Monster skill scene ownership, native actions, cooldown, cut retry and lease cancellation | System.Exception: Monster kind18 did not run its pre-element integer stage before splitting cuts. | recheck-regression.json |
+| 36 | Current own-player registered skill formula selection, WORD wrap, signed floor and source-qualified timing | System.InvalidOperationException: Native WORD wrap or signed minimum differs from current instructions. | recheck-regression.json |
+| 37 | Player target skill capability, native transport and distinct timing gates | System.Exception: Late dispatch caught up both hit keys or committed a cut twice. | recheck-regression.json |
+| 38 | Canonical fire sword repeated native damage, biology slow expiry and conditional child tiers | System.InvalidOperationException: Sequence contains no matching element | recheck-regression.json |
+| 39 | Canonical target skill Session native chain, first-hit wear and reconnect | System.InvalidOperationException: Sequence contains no elements | recheck-regression.json |
+| 40 | Own-player Fury permanent tier transport, current snapshots and cursor recovery | System.Exception: Fury deferred cleanup missed removal or cleared a renewed effect. | recheck-regression.json |
+| 41 | Shared Fury area damage, atomic retries and native first-impact phases | System.IO.InvalidDataException: fury-target-effect-sources-unqualified | recheck-regression.json |
+| 42 | Strengthening full equipment contributions and persistent attributes | System.InvalidOperationException: Armor increments were not summed once, or auxiliary effects were silently dropped. | recheck-regression.json |
+| 43 | Equipment and level unified source production, compiled panel/combat output and live Buff expiry | System.InvalidOperationException: Equipment instances, level or allocated points lost independent source identity. | recheck-regression.json |
+| 44 | Explicit pre-equipment baselines and candidate source boundaries | System.InvalidOperationException: Actor level alone qualified an unresolved high-requirement quality basis. | recheck-regression.json |
+| 45 | Weapon baseline persistence and source-qualified resource receipts | System.InvalidOperationException: Reopening lost active rates or repeated composition accumulated them. | recheck-regression.json |
+| 46 | Strengthened equipment full cache composition, effects and first-impact resource transactions | System.InvalidOperationException: Unmapped armor effects or complete current contributions were silently dropped. | recheck-regression.json |
+| 47 | TCP initial skills from reference catalog and unchanged equipment boundaries | System.IO.EndOfStreamException: Unable to read beyond the end of the stream. | recheck-regression.json |
+| 48 | Shared element, spell group and periodic damage sources with preserved native stages | System.Exception: 2034 mask8 was silently granted the unrelated3001 HurtType16 consumer. | recheck-regression.json |
+| 49 | PG multiplayer encrypted protocol load, mixed operations and cross-character row lock isolation | System.InvalidOperationException: Protocol load found failed or unconfirmed observations; inspect F:\AI\hxsy\work\exports\concentrated-mmo-regression-20261013\protocol-final\protocol-summary.json. | protocol-final-run.json |

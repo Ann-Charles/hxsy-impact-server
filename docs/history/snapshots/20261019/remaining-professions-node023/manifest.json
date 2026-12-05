@@ -1,0 +1,40 @@
+{
+  "Date": "2026-10-19",
+  "Scope": "Current eleven-profession documentation node023 update; no source, test, PG or service execution",
+  "Files": [
+    {
+      "Path": "docs/findings/remaining-professions-three-teams-20261019.md",
+      "PreimagePath": "docs/history/snapshots/20261019/remaining-professions-node023/docs/findings/remaining-professions-three-teams-20261019.md",
+      "BeforeSha256": "375fc2642c78384240a6d31205ba6f79370f2dcd01dd2f74ecd7afc74c06ae3a",
+      "AfterSha256": "f6cd5186fbb5e9f8ebeee087f8fadff465929214c4bf7eb39f80877cdc2e50e4"
+    },
+    {
+      "Path": "docs/project/status.md",
+      "PreimagePath": "docs/history/snapshots/20261019/remaining-professions-node023/docs/project/status.md",
+      "BeforeSha256": "34fc1f5239673699cc2bbdabb17514f215d760cc619a9a211da201cc6e801489",
+      "AfterSha256": "d83b32cbfb8704edb5e0726dcc7fa8e21bcb384b378ae27a179cf465ba6eecc3"
+    },
+    {
+      "Path": "docs/modules/combat.md",
+      "PreimagePath": "docs/history/snapshots/20261019/remaining-professions-node023/docs/modules/combat.md",
+      "BeforeSha256": "5c7d8930f38bac1f8985531b3314b68e6d7928c2f603d879ef41e179d6711594",
+      "AfterSha256": "41225ccb30d6186c0d7dae9154a5c79998db0d8c70d034dca629040131507ce1"
+    }
+  ],
+  "ReferenceMapping": [
+    {
+      "Meaning": "Current runtime; node014 remains original validation context",
+      "From": "docs/history/deployments/remaining-professions-public-node014-20261019.md",
+      "To": "docs/history/deployments/remaining-professions-public-node023-20261019.md"
+    },
+    {
+      "Meaning": "019 finite held-clock, owner recovery and ten-second observation",
+      "To": "docs/history/validation/remaining-cannon-held-clock-019-20261019.md"
+    },
+    {
+      "Meaning": "021/022 finite source-cannon results and remaining 2162/2163/2164 boundaries",
+      "To": "docs/history/validation/remaining-source-cannon-finite-recheck-20261019.md"
+    }
+  ],
+  "Checks": "Encoding/conflict/fences/new relevant links/preimage hashes/scoped whitespace passed; 025/026 kept pending audit"
+}

@@ -1,0 +1,44 @@
+# 任务、NPC与奖励
+
+
+## 角色事实与场景事实
+
+Game拥有接取/目标/交付/奖励、追踪偏好与长期角色事件进度；Map拥有NPC/目标可见性、生命周期、距离和自然死亡/事件事实。NPC服务器菜单和任务窗口保存可信上下文，客户端索引不能绕过原窗口、目标或任务资格。
+
+普通任务复用当前Catalog、条件/能力、公共库存/经验/货币/快捷栏及固定奖励计划。奖励绑定实际领取角色与原自然来源，不在每个任务另写扣物/SQL或用任务ID白名单放行。复杂脚本、源神奖励、跨图及场景图分支按真实能力保留边界。
+
+## 当前公共流程
+
+接取/交付在Game角色turn重新核前置、NPC/窗口、物品/经验预算与奖励容量；涉及Map时准备真实实体/场景结果，共同完成后发布窗口、状态与奖励。Archive异步保存任务状态、消费、所得和后继事件同一前缀；严格来源沿持久根，不因ACK丢失重复奖励。
+
+交付同时处理目标必需扣物和独立回收列表。当前C_Mission原列23按物品／数量对映射为服务端回收候选，结合V15完成生命周期接入；C表不当准确S端定义，原SQL列与字典仍保留unverified。回收取本人主包实际持有量与资料上限的较小值，缺量不阻断交付；先扣目标、再回收、后发奖励，腾位并保护本次同模板奖励。所有结果共用原角色资产提案和保存前缀，重复交付不再结算。未知物品或坏参数保留诊断。
+
+已交付任务遗留道具仅允许显式选定角色／任务补收，要求Completed且不与当前活动任务引用冲突，复用独占资产owner和公共消费；不重放奖励、不在登录时扫描历史任务删物。当前客户端资料919个非空回收列表中914个通过列表校验，不代表914条完整任务验收；5条资料缺口和额外仓库范围仍待处理。最小组包含实际3235和开发PG保存重载，发布与实机边界见[回收记录](../history/implementation/quests/quest-completion-item-cleanup-20261016.md)。
+
+击杀、物品持有、NPC交谈/转交、穿戴及采集等已映射目标使用当前PMS键，不拿脚本slot或数据库自增id充网络目标。主包持有量不混入装备/仓库；未知目标家族返回诊断。完整PMS宽度、窗口与枚举见[任务协议](../protocols/quests.18.0.1.58.md)。
+
+## 初始化、追踪与工具
+
+入场用S18443安装历史、进度、禁用及追踪，再完成MigrationDone并在UI可用时通知S13039；日常只发准确增量，不反复以全量F覆盖十槽。C63028追踪偏好由Game异步保存，显式清空与旧档缺省区分，交付/禁用清理任务。发物先于任务状态通知，快捷道具按钮按真实主包数量呈现。
+
+目标工具与自身道具复用纯准备技能壳；开始不提前扣物、移除目标或记完成，到期复核位置/HP/控制/原实例及准确actor incarnation后共同结算。移动/受伤/死亡/目标失效会取消；S63186清准备。15个合格定义的最小规划通过不能扩为整类Map时钟/真实UI验收。
+
+## 场景图、传送与缺口
+
+角色事件进度由Game固定，Map执行真实图步骤与动态对象变化；credit、FIFO/hash、防重与共同完成统一接线。传送复用旧场景退休、新票据/固定目的地/到达确认，不把延时根排队当所有效果完成。未知条件不得删除后当无条件任务运行。
+
+普通奖励、死亡掉落和经验增长复用公共来源与资产入口；拾取的地面claim属于Map，Game入包和保存确认分别记录。复杂图、异常中断、重登/跨图追踪、连续交付及客户端动作观感按最新记录待验，不能因首任务曾通过宣布全任务可玩。
+
+
+## 依据与验收
+
+源码、定向验证、运行发布与客户端验收分别按[模块状态](../project/status.md)登记。下列原报告保留样本、地址、算法、日志、失败和批次范围；本页不替它们新增验收。
+
+- [five-service-game-quest-chat-gm-business-20261015](../history/implementation/services/five-service-game-quest-chat-gm-business-20261015.md)
+- [five-service-cross-map-event-integration-20261015](../history/implementation/services/five-service-cross-map-event-integration-20261015.md)
+- [quest-reentry-initialization-20261015](../history/implementation/quests/quest-reentry-initialization-20261015.md)
+- [quest-reward-owner-binding-20261015](../history/implementation/quests/quest-reward-owner-binding-20261015.md)
+- [quest-tracker-live-refresh-20261015](../history/implementation/quests/quest-tracker-live-refresh-20261015.md)
+- [quest-tracking-preferences-and-quick-items-20261016](../history/implementation/quests/quest-tracking-preferences-and-quick-items-20261016.md)
+- [quest-target-tool-preparation-20261016](../history/implementation/quests/quest-target-tool-preparation-20261016.md)
+- [quest-completion-item-cleanup-20261016](../history/implementation/quests/quest-completion-item-cleanup-20261016.md)

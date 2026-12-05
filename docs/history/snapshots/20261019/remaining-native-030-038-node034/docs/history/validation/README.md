@@ -1,0 +1,60 @@
+# 原验证与失败
+
+这里保存对应样本和阶段的原文，不能代替[现行规则与模块说明](../../README.md)。原失败、指标和覆盖范围保留，内部引用指向相应历史版本。
+
+| 原文 | 原路径 |
+| --- | --- |
+| [火炮召唤完整有限寿命025/026](remaining-cannon-owned-lifetime-025-026-20261019.md) | base清旧修复、炮塔AI与敌方HP闭合、full恢复/空闲及有限父源退场；背景故障与未验范围保留 |
+| [余下十一职业道路630位置学习保存](remaining-professions-road-native-union-018-20261019.md) | 34合法配置、真实金币/准确owner/Confirmed与独审；逐战斗效果未补验 |
+| [火炮实际准备时钟与水晶019](remaining-cannon-held-clock-019-20261019.md) | 实际准备后1.45秒、原生水晶出生及本人HP+1711；旧016误标签保留 |
+| [源核炮021/022有限复核](remaining-source-cannon-finite-recheck-20261019.md) | 真实前置、准确自体派生与来源HP闭合；2162/2163及2164数值仍分列 |
+| [余下十一职业node011原生窗口与资源](remaining-professions-native-node011-20261019.md) | 连续接纳/到期CD、蓄力伤害、升龙棍资源和道路早期失败/修正 |
+| [余下十一职业首批原生校准](remaining-professions-native-calibration-20261019.md) | 来源分母、拳刃左右/火炮左实际伤害及保留的公共失败 |
+| [真实角色 Buff、换装升级与 VIP 三类经验验证](buff-vip-real-character-validation-20261018.md) | 本批原生会话、原失败、候选计算及发布边界 |
+| [源神与十职业联合集中验收](ten-profession-eidolon-boss-20261018.md) | `docs/findings/ten-profession-eidolon-boss-20261018.md`；实现、发布、两队实际战斗和保留数据分列 |
+| [六职业逐项实际效果与边界](six-profession-acceptance-boundaries-20261018.md) | `docs/findings/six-profession-acceptance-boundaries-20261018.md`；原失败、候选、实际通过与未覆盖条件 |
+| [源神真实持久角色出战首轮](eidolon-real-combat-20261018.md) | 准确54001伤害/HP、收起/替换/死亡/退选重入、单owner受控边界 |
+| [六职业真实持久角色分批诊断](six-profession-native-batch-20261018.md) | 逐项伤害/恢复/资源与拒绝、原失败、修复复测、准确Confirmed及验收边界 |
+| [杖／书／琴第三发布补测独立核对](staff-book-harp-native003-audit-20261018.md) | 三批33原件SHA、元素转换、伤害与周期分项、图腾出生和保持循环边界 |
+| [法书左60真实有界生成独立审计](book-left60-generation36-independent-audit-20261018.md) | 108真实输入、32自然生成/队尾消费、六家族与极意来源、12真实拒绝及未测容量边界 |
+| [御神鞭47941真实协议测试：释放、伤害与Buff](whip-native-47941-20261017.md) | 基础及两条专精实际回包、乱舞→横扫群伤/Buff、失败与未覆盖边界，含授权异常恢复记录 |
+| [双手斧真实协议47941打桩：基础/专精结果及场景故障](axe-live-dummy-protocol-20261017.md) | 本次原生协议验证，含失败、探针统计更正与未测边界 |
+| [星天球47941实机协议探测与修复（2026-10-17）](starball-native-skill-probe-20261017.md) | 25条主动定义矩阵、伤害/Buff/命运点、解放注册与附加根阻断、构建部署及剩余缺口 |
+| [当前 Impact 职业关联扩展定义清单（2026-10-10）](all-profession-skill-extended-inventory-20261010.md) | `docs/findings/all-profession-skill-extended-inventory-20261010.md` |
+| [当前 Impact 全职业技能逐项清单（2026-10-10）](all-profession-skill-full-inventory-20261010.md) | `docs/findings/all-profession-skill-full-inventory-20261010.md` |
+| [当前 Impact 全职业技能盘点与通用执行器复用（2026-10-10）](all-profession-skill-inventory-20261010.md) | `docs/findings/all-profession-skill-inventory-20261010.md` |
+| [普通异步保存：百人压力后的容量、排队与请求入口优化](async-persistence-pressure-optimization-20261013.md) | `docs/findings/async-persistence-pressure-optimization-20261013.md` |
+| [自动普通攻击资格独立复核：B18](automatic-combat-qualification-review-b18-20261009.md) | `docs/findings/automatic-combat-qualification-review-b18-20261009.md` |
+| [角色面板造型更换入口与日志核对](character-face-change-log-review-20261013.md) | `docs/findings/character-face-change-log-review-20261013.md` |
+| [选人列表的已穿时装外观](character-selection-costume-preview-20261009.md) | `docs/findings/character-selection-costume-preview-20261009.md` |
+| [战斗计算与技能覆盖审查（2026-10-13）](combat-calculation-skill-coverage-review-20261013.md) | `docs/findings/combat-calculation-skill-coverage-review-20261013.md` |
+| [13:55–13:56实机战斗卡顿日志核对](combat-latency-log-review-20261012.md) | `docs/findings/combat-latency-log-review-20261012.md` |
+| [服务端集中回归与多人协议压力](concentrated-mmo-regression-20261013.md) | `docs/findings/concentrated-mmo-regression-20261013.md` |
+| [集中回归未通过项（2026-10-13）](concentrated-mmo-regression-failures-20261013.md) | `docs/findings/concentrated-mmo-regression-failures-20261013.md` |
+| [不同职责共用锁及持锁I/O审查（2026-10-12）](cross-responsibility-lock-audit-20261012.md) | `docs/findings/cross-responsibility-lock-audit-20261012.md` |
+| [当前武器组合词条清单（2026-10-10）](current-weapon-affix-census-20261010.md) | `docs/findings/current-weapon-affix-census-20261010.md` |
+| [当前效果宏处理入口统计（2026-10-11）](effect-macro-implementation-inventory-20261011.md) | `docs/findings/effect-macro-implementation-inventory-20261011.md` |
+| [源神 RMI 台账、当前实现与 V15 差异](eidolon-rmi-v15-audit-20261009.md) | `docs/findings/eidolon-rmi-v15-audit-20261009.md` |
+| [Game / Map 基线增量百人集中复验](five-service-baseline-delta-concentrated-retest-20261015.md) | `docs/findings/five-service-baseline-delta-concentrated-retest-20261015.md` |
+| [五服务事件容量、恢复及角色隔离集中测试](five-service-concentrated-tests-20261015.md) | `docs/findings/five-service-concentrated-tests-20261015.md` |
+| [五服务百人战斗、移动与少量资产混合集中测试](five-service-mixed-combat-concentrated-test-20261015.md) | `docs/findings/five-service-mixed-combat-concentrated-test-20261015.md` |
+| [公共调度与 Map 调用链百人复验](five-service-scheduling-concentrated-retest-20261015.md) | `docs/findings/five-service-scheduling-concentrated-retest-20261015.md` |
+| [多人 MMO 全仓代码审查与框架取舍](mmo-code-review-20261013.md) | `docs/findings/mmo-code-review-20261013.md` |
+| [MMO 入口、场景提交与连接流水测试部署](mmo-pipeline-test-deployment-20261014.md) | `docs/findings/mmo-pipeline-test-deployment-20261014.md` |
+| [当前 Impact NPC 商店支持清单（2026-10-09）](npc-shop-support-inventory-20261009.md) | `docs/findings/npc-shop-support-inventory-20261009.md` |
+| [玩家普攻动作与武器显示复核（2026-10-10）](ordinary-player-action-review-20261010.md) | `docs/findings/ordinary-player-action-review-20261010.md` |
+| [任务卡开窗后被NPC关闭回包重置（2026-10-13）](quest-card-native-close-regression-20261013.md) | `docs/findings/quest-card-native-close-regression-20261013.md` |
+| [任务链与异步角色资产的兼容核对（2026-10-12）](quest-deferred-assets-compatibility-audit-20261012.md) | `docs/findings/quest-deferred-assets-compatibility-audit-20261012.md` |
+| [任务链 PostgreSQL 高频访问审计（2026-10-12）](quest-postgres-access-audit-20261012.md) | `docs/findings/quest-postgres-access-audit-20261012.md` |
+| [任务锤与同类任务工具覆盖调查（2026-10-10）](quest-tool-family-audit-20261010.md) | `docs/findings/quest-tool-family-audit-20261010.md` |
+| [S002 布置、巡逻与官服坐标离线审计](scene-placement-spatial-audit.md) | `docs/findings/scene-placement-spatial-audit.md` |
+| [服务端公共入口、出口与硬编码审查](server-reuse-entry-exit-review-20261010.md) | `docs/findings/server-reuse-entry-exit-review-20261010.md` |
+| [当前kind1、职业mask0技能定义待归属清单（2026-10-10）](skill-unassigned-kind1-inventory-20261010.md) | `docs/findings/skill-unassigned-kind1-inventory-20261010.md` |
+| [技能flags bit40消费者续查](spell-bit40-consumer-review-20261014.md) | `docs/findings/spell-bit40-consumer-review-20261014.md` |
+| [除实时血量外的 SQLite 高频访问审计](sqlite-high-frequency-write-audit-20261011.md) | `docs/findings/sqlite-high-frequency-write-audit-20261011.md` |
+| [强化 RMI 台账、实现与 V15 差异核对](strengthening-rmi-v15-audit-20261009.md) | `docs/findings/strengthening-rmi-v15-audit-20261009.md` |
+| [太刀出招通知回退：完整动作、特效与蓄力释放](tachi-animation-regression-20261013.md) | `docs/findings/tachi-animation-regression-20261013.md` |
+| [装备、被动与 Buff 增减伤统一链路检查](unified-damage-source-audit-20261011.md) | `docs/findings/unified-damage-source-audit-20261011.md` |
+| [四职业组队47941协议集中验证（2026-10-17）](four-profession-party-protocol-20261017.md) | 御神鞭/双刀/镰刀/双手斧的修复、机制结果、当前原生基线与运行验收边界 |
+| [双刀选择器与协议矩阵（2026-10-17）](dual-blade-selector-matrix-20261017.md) | 当前2217/2202、来源/位移/产气定向验证及原生授予/撤销矩阵 |
+| [双手斧与镰刀原生探针严格模式（2026-10-17）](axe-scythe-strict-probes-20261017.md) | 真实授予、准确伤害/HP、周期根、召唤出生与定时命中断言 |

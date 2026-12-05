@@ -1,0 +1,2330 @@
+{
+  "SchemaVersion": 1,
+  "Records": [
+    {
+      "ClassMask": 2,
+      "Branch": 1,
+      "SkillId": 51409,
+      "Status": "待复验",
+      "Batch": "skill-release-map3-five-right-round-001-shield-b1",
+      "VerifiedAt": "2026-10-21",
+      "Counted": true,
+      "InputKind": "ordinary",
+      "EffectStatus": "已有本体施放观察；正式审核门未过，完整效果另验",
+      "Issue": "同批异常阻塞：53100/53125图出现command-3113-consumer-unavailable；已有本体观察，不判该技能新增失败。",
+      "Evidence": [
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/input-2962-51409-5.json",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/sources-2962.json",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/frames.json",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/setup.json",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/wrapper-batch.json",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/admission-2962.json",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/release-2962.json",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/wrapper-map-whole-append.stderr.log",
+        "work/tmp/zero-profession-formal-shield-right-51409-001-20261021-reject.txt",
+        "work/tmp/zero-profession-formal-shield-existing-review-index-001-20261021.json",
+        "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/input-2962-51409-5.json",
+          "Sha256": "4f31eac431dba1e60765f07b864a736642ea4613abd7c2a4e2fede6ffa5672c2"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/sources-2962.json",
+          "Sha256": "579ae3b29af7e821666ce407a77535fdad82d786f616bced2036a20c4e427c0b"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/frames.json",
+          "Sha256": "d9104d794424f838588d80bd5142a83824c267c4d7985fddccacb4ec32fcda46"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/setup.json",
+          "Sha256": "3cd16f1eb6f0f0d95226c6930b43b1e0e02eb5ee1d72f3d64fb2c4ad8e52ad52"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/wrapper-batch.json",
+          "Sha256": "808cb1a1aecf08832f370e7cc2bdcef63ae96d3b5d9496d985f5752f0dd5fc51"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/admission-2962.json",
+          "Sha256": "b652e6ede4a2d4015135d945a9e2b521ea96ff9954251732d6446f71411f3e58"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/release-2962.json",
+          "Sha256": "3f97de5657e96571effe720649fea1a863a1945bb36f29f2ccae9becf1f7a924"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/wrapper-map-whole-append.log",
+          "Sha256": "e3b054828ccf62fa19ea3a27c305bf8ee74c5cbe40b526b86f4b5428cf86df9e"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-shield-right-51409-001-20261021-reject.txt",
+          "Sha256": "9b888d90753dc80f72de96ba156c1e9ee97f8e242c225886ccfcbf605e6ac626"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-shield-existing-review-index-001-20261021.json",
+          "Sha256": "d6637866631e609d6f65e8cb108e4bdc899e14cd12634935ac877b8d80e77d9d"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+          "Sha256": "031a196bad69ccf0badde36c48210f33d7d9e116dc48d021e9c611f2284a108d"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+          "Sha256": "562bd519607218bcf96bb7508e2669b9bfdbcec5e079ca5c30ba4242b6532d8b"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json",
+          "Sha256": "e79c8e8bef51e1c91ee2e58b144583e4d85b7a7384b49a27f994d4a000d6b6c6"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/zero-professions-formal-intake285-001-20261021.json",
+        "Sha256": "b32c490a3560372af73c34fe6383e0001a55af235e402438d1331c2ea1e3b73b"
+      }
+    },
+    {
+      "ClassMask": 2,
+      "Branch": 1,
+      "SkillId": 51413,
+      "Status": "待复验",
+      "Batch": "skill-release-map3-five-right-round-001-shield-b1",
+      "VerifiedAt": "2026-10-21",
+      "Counted": true,
+      "InputKind": "held-full-key-up",
+      "EffectStatus": "已有本体施放观察；正式审核门未过，完整效果另验",
+      "Issue": "同批异常阻塞：53100/53125图出现command-3113-consumer-unavailable；已有本体观察，不判该技能新增失败。",
+      "Evidence": [
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/input-2962-51413-6.json",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/sources-2962.json",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/frames.json",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/setup.json",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/wrapper-batch.json",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/admission-2962.json",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/release-2962.json",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/wrapper-map-whole-append.stderr.log",
+        "work/tmp/zero-profession-formal-shield-right-51413-001-20261021-reject.txt",
+        "work/tmp/zero-profession-formal-shield-existing-review-index-001-20261021.json",
+        "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/input-2962-51413-6.json",
+          "Sha256": "e88318f9f71f360b2290c228fe641016a9a7743f40fd2957d2d413d82aaa803b"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/sources-2962.json",
+          "Sha256": "579ae3b29af7e821666ce407a77535fdad82d786f616bced2036a20c4e427c0b"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/frames.json",
+          "Sha256": "d9104d794424f838588d80bd5142a83824c267c4d7985fddccacb4ec32fcda46"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/setup.json",
+          "Sha256": "3cd16f1eb6f0f0d95226c6930b43b1e0e02eb5ee1d72f3d64fb2c4ad8e52ad52"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/wrapper-batch.json",
+          "Sha256": "808cb1a1aecf08832f370e7cc2bdcef63ae96d3b5d9496d985f5752f0dd5fc51"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/admission-2962.json",
+          "Sha256": "b652e6ede4a2d4015135d945a9e2b521ea96ff9954251732d6446f71411f3e58"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/release-2962.json",
+          "Sha256": "3f97de5657e96571effe720649fea1a863a1945bb36f29f2ccae9becf1f7a924"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/wrapper-map-whole-append.log",
+          "Sha256": "e3b054828ccf62fa19ea3a27c305bf8ee74c5cbe40b526b86f4b5428cf86df9e"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-shield-right-51413-001-20261021-reject.txt",
+          "Sha256": "9b888d90753dc80f72de96ba156c1e9ee97f8e242c225886ccfcbf605e6ac626"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-shield-existing-review-index-001-20261021.json",
+          "Sha256": "d6637866631e609d6f65e8cb108e4bdc899e14cd12634935ac877b8d80e77d9d"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+          "Sha256": "031a196bad69ccf0badde36c48210f33d7d9e116dc48d021e9c611f2284a108d"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+          "Sha256": "562bd519607218bcf96bb7508e2669b9bfdbcec5e079ca5c30ba4242b6532d8b"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json",
+          "Sha256": "e79c8e8bef51e1c91ee2e58b144583e4d85b7a7384b49a27f994d4a000d6b6c6"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/zero-professions-formal-intake285-001-20261021.json",
+        "Sha256": "b32c490a3560372af73c34fe6383e0001a55af235e402438d1331c2ea1e3b73b"
+      }
+    },
+    {
+      "ClassMask": 2,
+      "Branch": 0,
+      "SkillId": 52357,
+      "Status": "待复验",
+      "Batch": "skill-release-map3-five-shield-left-001",
+      "VerifiedAt": "2026-10-21",
+      "Counted": true,
+      "InputKind": "ordinary",
+      "EffectStatus": "已有本体施放观察；正式审核门未过，完整效果另验",
+      "Issue": "来源形态门未过：definition.ClassMask=0、Kind=18，未满足本职业直接Kind2/18门；已有本体观察，资格不升级。",
+      "Evidence": [
+        "work/logs/20261021/skill-release-map3-five-shield-left-001/input-2962-52357-10.json",
+        "work/logs/20261021/skill-release-map3-five-shield-left-001/sources-2962.json",
+        "work/logs/20261021/skill-release-map3-five-shield-left-001/frames.json",
+        "work/logs/20261021/skill-release-map3-five-shield-left-001/setup.json",
+        "work/logs/20261021/skill-release-map3-five-shield-left-001/wrapper-batch.json",
+        "work/logs/20261021/skill-release-map3-five-shield-left-001/admission-2962.json",
+        "work/logs/20261021/skill-release-map3-five-shield-left-001/release-2962.json",
+        "work/logs/20261021/skill-release-map3-five-shield-left-001/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-map3-five-shield-left-001/wrapper-map-whole-append.stderr.log",
+        "work/tmp/zero-profession-formal-shield-left-52357-001-20261021-reject.txt",
+        "work/tmp/zero-profession-formal-shield-existing-review-index-001-20261021.json",
+        "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-shield-left-001/input-2962-52357-10.json",
+          "Sha256": "71a055ea54dc2b3a38b408a7f5d666f13880eab35667847f23cf4b83630deb17"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-shield-left-001/sources-2962.json",
+          "Sha256": "f14e55f979666197126bd041b81e1e895249241695598131189881af75fb9520"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-shield-left-001/frames.json",
+          "Sha256": "c3eb1e6d833d6fba6191b83aa431c501644f0dc3c4bac78f861045a0a3f9f11d"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-shield-left-001/setup.json",
+          "Sha256": "f687a4a0a5726b3be805bdd072b7c178f41592b2cf5294ab2bafd5ba6893935c"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-shield-left-001/wrapper-batch.json",
+          "Sha256": "bf91025cfb2f63bd7b40f26099c1bf59e747aedc5ec97df51839587be5acc10e"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-shield-left-001/admission-2962.json",
+          "Sha256": "a297840e531eca2f5414d417829a668a85a9a4b6314ad1ab847f86fffef38cc4"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-shield-left-001/release-2962.json",
+          "Sha256": "016e15e5ae78adbfcea9ebb0dff76cec51550bbe82eff0d04ed4e9b9f67969c8"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-shield-left-001/wrapper-map-whole-append.log",
+          "Sha256": "049e192c0045d51b162099619ec44feb75ec2ee281b3346e8fee66ba478d9b60"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-shield-left-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-shield-left-52357-001-20261021-reject.txt",
+          "Sha256": "a7f5375afde88084831e96a5b369e2c664a25f4d5a61db1d655262056d3a7088"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-shield-existing-review-index-001-20261021.json",
+          "Sha256": "d6637866631e609d6f65e8cb108e4bdc899e14cd12634935ac877b8d80e77d9d"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+          "Sha256": "031a196bad69ccf0badde36c48210f33d7d9e116dc48d021e9c611f2284a108d"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+          "Sha256": "562bd519607218bcf96bb7508e2669b9bfdbcec5e079ca5c30ba4242b6532d8b"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json",
+          "Sha256": "e79c8e8bef51e1c91ee2e58b144583e4d85b7a7384b49a27f994d4a000d6b6c6"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/zero-professions-formal-intake285-001-20261021.json",
+        "Sha256": "b32c490a3560372af73c34fe6383e0001a55af235e402438d1331c2ea1e3b73b"
+      }
+    },
+    {
+      "ClassMask": 2,
+      "Branch": 0,
+      "SkillId": 52358,
+      "Status": "待复验",
+      "Batch": "skill-release-map3-five-shield-left-001",
+      "VerifiedAt": "2026-10-21",
+      "Counted": true,
+      "InputKind": "ordinary",
+      "EffectStatus": "已有本体施放观察；正式审核门未过，完整效果另验",
+      "Issue": "来源形态门未过：definition.ClassMask=0、Kind=18，未满足本职业直接Kind2/18门；已有本体观察，资格不升级。",
+      "Evidence": [
+        "work/logs/20261021/skill-release-map3-five-shield-left-001/input-2962-52358-11.json",
+        "work/logs/20261021/skill-release-map3-five-shield-left-001/sources-2962.json",
+        "work/logs/20261021/skill-release-map3-five-shield-left-001/frames.json",
+        "work/logs/20261021/skill-release-map3-five-shield-left-001/setup.json",
+        "work/logs/20261021/skill-release-map3-five-shield-left-001/wrapper-batch.json",
+        "work/logs/20261021/skill-release-map3-five-shield-left-001/admission-2962.json",
+        "work/logs/20261021/skill-release-map3-five-shield-left-001/release-2962.json",
+        "work/logs/20261021/skill-release-map3-five-shield-left-001/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-map3-five-shield-left-001/wrapper-map-whole-append.stderr.log",
+        "work/tmp/zero-profession-formal-shield-left-52358-001-20261021-reject.txt",
+        "work/tmp/zero-profession-formal-shield-existing-review-index-001-20261021.json",
+        "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-shield-left-001/input-2962-52358-11.json",
+          "Sha256": "5f7b91a3ed3b43a8947511e262b1491e84219120ca3d874a94b1825e118fe563"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-shield-left-001/sources-2962.json",
+          "Sha256": "f14e55f979666197126bd041b81e1e895249241695598131189881af75fb9520"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-shield-left-001/frames.json",
+          "Sha256": "c3eb1e6d833d6fba6191b83aa431c501644f0dc3c4bac78f861045a0a3f9f11d"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-shield-left-001/setup.json",
+          "Sha256": "f687a4a0a5726b3be805bdd072b7c178f41592b2cf5294ab2bafd5ba6893935c"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-shield-left-001/wrapper-batch.json",
+          "Sha256": "bf91025cfb2f63bd7b40f26099c1bf59e747aedc5ec97df51839587be5acc10e"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-shield-left-001/admission-2962.json",
+          "Sha256": "a297840e531eca2f5414d417829a668a85a9a4b6314ad1ab847f86fffef38cc4"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-shield-left-001/release-2962.json",
+          "Sha256": "016e15e5ae78adbfcea9ebb0dff76cec51550bbe82eff0d04ed4e9b9f67969c8"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-shield-left-001/wrapper-map-whole-append.log",
+          "Sha256": "049e192c0045d51b162099619ec44feb75ec2ee281b3346e8fee66ba478d9b60"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-shield-left-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-shield-left-52358-001-20261021-reject.txt",
+          "Sha256": "a7f5375afde88084831e96a5b369e2c664a25f4d5a61db1d655262056d3a7088"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-shield-existing-review-index-001-20261021.json",
+          "Sha256": "d6637866631e609d6f65e8cb108e4bdc899e14cd12634935ac877b8d80e77d9d"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+          "Sha256": "031a196bad69ccf0badde36c48210f33d7d9e116dc48d021e9c611f2284a108d"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+          "Sha256": "562bd519607218bcf96bb7508e2669b9bfdbcec5e079ca5c30ba4242b6532d8b"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json",
+          "Sha256": "e79c8e8bef51e1c91ee2e58b144583e4d85b7a7384b49a27f994d4a000d6b6c6"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/zero-professions-formal-intake285-001-20261021.json",
+        "Sha256": "b32c490a3560372af73c34fe6383e0001a55af235e402438d1331c2ea1e3b73b"
+      }
+    },
+    {
+      "ClassMask": 2,
+      "Branch": 0,
+      "SkillId": 52359,
+      "Status": "待复验",
+      "Batch": "skill-release-map3-five-shield-left-001",
+      "VerifiedAt": "2026-10-21",
+      "Counted": true,
+      "InputKind": "ordinary",
+      "EffectStatus": "已有本体施放观察；正式审核门未过，完整效果另验",
+      "Issue": "来源形态门未过：definition.ClassMask=0、Kind=18，未满足本职业直接Kind2/18门；已有本体观察，资格不升级。",
+      "Evidence": [
+        "work/logs/20261021/skill-release-map3-five-shield-left-001/input-2962-52359-12.json",
+        "work/logs/20261021/skill-release-map3-five-shield-left-001/sources-2962.json",
+        "work/logs/20261021/skill-release-map3-five-shield-left-001/frames.json",
+        "work/logs/20261021/skill-release-map3-five-shield-left-001/setup.json",
+        "work/logs/20261021/skill-release-map3-five-shield-left-001/wrapper-batch.json",
+        "work/logs/20261021/skill-release-map3-five-shield-left-001/admission-2962.json",
+        "work/logs/20261021/skill-release-map3-five-shield-left-001/release-2962.json",
+        "work/logs/20261021/skill-release-map3-five-shield-left-001/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-map3-five-shield-left-001/wrapper-map-whole-append.stderr.log",
+        "work/tmp/zero-profession-formal-shield-left-52359-001-20261021-reject.txt",
+        "work/tmp/zero-profession-formal-shield-existing-review-index-001-20261021.json",
+        "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-shield-left-001/input-2962-52359-12.json",
+          "Sha256": "c4d4b89f2a10a1a5181c5e5b34ef4be21d433ad072d8c643f7ab66fc603b7a73"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-shield-left-001/sources-2962.json",
+          "Sha256": "f14e55f979666197126bd041b81e1e895249241695598131189881af75fb9520"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-shield-left-001/frames.json",
+          "Sha256": "c3eb1e6d833d6fba6191b83aa431c501644f0dc3c4bac78f861045a0a3f9f11d"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-shield-left-001/setup.json",
+          "Sha256": "f687a4a0a5726b3be805bdd072b7c178f41592b2cf5294ab2bafd5ba6893935c"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-shield-left-001/wrapper-batch.json",
+          "Sha256": "bf91025cfb2f63bd7b40f26099c1bf59e747aedc5ec97df51839587be5acc10e"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-shield-left-001/admission-2962.json",
+          "Sha256": "a297840e531eca2f5414d417829a668a85a9a4b6314ad1ab847f86fffef38cc4"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-shield-left-001/release-2962.json",
+          "Sha256": "016e15e5ae78adbfcea9ebb0dff76cec51550bbe82eff0d04ed4e9b9f67969c8"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-shield-left-001/wrapper-map-whole-append.log",
+          "Sha256": "049e192c0045d51b162099619ec44feb75ec2ee281b3346e8fee66ba478d9b60"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-shield-left-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-shield-left-52359-001-20261021-reject.txt",
+          "Sha256": "a7f5375afde88084831e96a5b369e2c664a25f4d5a61db1d655262056d3a7088"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-shield-existing-review-index-001-20261021.json",
+          "Sha256": "d6637866631e609d6f65e8cb108e4bdc899e14cd12634935ac877b8d80e77d9d"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+          "Sha256": "031a196bad69ccf0badde36c48210f33d7d9e116dc48d021e9c611f2284a108d"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+          "Sha256": "562bd519607218bcf96bb7508e2669b9bfdbcec5e079ca5c30ba4242b6532d8b"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json",
+          "Sha256": "e79c8e8bef51e1c91ee2e58b144583e4d85b7a7384b49a27f994d4a000d6b6c6"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/zero-professions-formal-intake285-001-20261021.json",
+        "Sha256": "b32c490a3560372af73c34fe6383e0001a55af235e402438d1331c2ea1e3b73b"
+      }
+    },
+    {
+      "ClassMask": 2,
+      "Branch": 1,
+      "SkillId": 52872,
+      "Status": "待复验",
+      "Batch": "skill-release-map3-five-right-round-001-shield-b1",
+      "VerifiedAt": "2026-10-21",
+      "Counted": true,
+      "InputKind": "ordinary",
+      "EffectStatus": "已有本体施放观察；正式审核门未过，完整效果另验",
+      "Issue": "同批异常阻塞：53100/53125图出现command-3113-consumer-unavailable；已有本体观察，不判该技能新增失败。",
+      "Evidence": [
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/input-2962-52872-7.json",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/sources-2962.json",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/frames.json",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/setup.json",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/wrapper-batch.json",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/admission-2962.json",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/release-2962.json",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/wrapper-map-whole-append.stderr.log",
+        "work/tmp/zero-profession-formal-shield-right-52872-001-20261021-reject.txt",
+        "work/tmp/zero-profession-formal-shield-existing-review-index-001-20261021.json",
+        "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/input-2962-52872-7.json",
+          "Sha256": "d7791c3c085d977302b65de1fea4229c5e729c16bf65ce0adbfad50b9ebac332"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/sources-2962.json",
+          "Sha256": "579ae3b29af7e821666ce407a77535fdad82d786f616bced2036a20c4e427c0b"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/frames.json",
+          "Sha256": "d9104d794424f838588d80bd5142a83824c267c4d7985fddccacb4ec32fcda46"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/setup.json",
+          "Sha256": "3cd16f1eb6f0f0d95226c6930b43b1e0e02eb5ee1d72f3d64fb2c4ad8e52ad52"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/wrapper-batch.json",
+          "Sha256": "808cb1a1aecf08832f370e7cc2bdcef63ae96d3b5d9496d985f5752f0dd5fc51"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/admission-2962.json",
+          "Sha256": "b652e6ede4a2d4015135d945a9e2b521ea96ff9954251732d6446f71411f3e58"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/release-2962.json",
+          "Sha256": "3f97de5657e96571effe720649fea1a863a1945bb36f29f2ccae9becf1f7a924"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/wrapper-map-whole-append.log",
+          "Sha256": "e3b054828ccf62fa19ea3a27c305bf8ee74c5cbe40b526b86f4b5428cf86df9e"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-shield-right-52872-001-20261021-reject.txt",
+          "Sha256": "9b888d90753dc80f72de96ba156c1e9ee97f8e242c225886ccfcbf605e6ac626"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-shield-existing-review-index-001-20261021.json",
+          "Sha256": "d6637866631e609d6f65e8cb108e4bdc899e14cd12634935ac877b8d80e77d9d"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+          "Sha256": "031a196bad69ccf0badde36c48210f33d7d9e116dc48d021e9c611f2284a108d"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+          "Sha256": "562bd519607218bcf96bb7508e2669b9bfdbcec5e079ca5c30ba4242b6532d8b"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json",
+          "Sha256": "e79c8e8bef51e1c91ee2e58b144583e4d85b7a7384b49a27f994d4a000d6b6c6"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/zero-professions-formal-intake285-001-20261021.json",
+        "Sha256": "b32c490a3560372af73c34fe6383e0001a55af235e402438d1331c2ea1e3b73b"
+      }
+    },
+    {
+      "ClassMask": 2,
+      "Branch": 1,
+      "SkillId": 53094,
+      "Status": "待复验",
+      "Batch": "skill-release-map3-five-right-round-001-shield-b1",
+      "VerifiedAt": "2026-10-21",
+      "Counted": true,
+      "InputKind": "ordinary",
+      "EffectStatus": "已有本体施放观察；正式审核门未过，完整效果另验",
+      "Issue": "同批异常阻塞：53100/53125图出现command-3113-consumer-unavailable；已有本体观察，不判该技能新增失败。",
+      "Evidence": [
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/input-2962-53094-8.json",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/sources-2962.json",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/frames.json",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/setup.json",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/wrapper-batch.json",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/admission-2962.json",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/release-2962.json",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/wrapper-map-whole-append.stderr.log",
+        "work/tmp/zero-profession-formal-shield-right-53094-001-20261021-reject.txt",
+        "work/tmp/zero-profession-formal-shield-existing-review-index-001-20261021.json",
+        "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/input-2962-53094-8.json",
+          "Sha256": "e9b8892fd4ab25c73b1d66f3f0636e4c4138faded0f27dc7eecce7ff2f213aaa"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/sources-2962.json",
+          "Sha256": "579ae3b29af7e821666ce407a77535fdad82d786f616bced2036a20c4e427c0b"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/frames.json",
+          "Sha256": "d9104d794424f838588d80bd5142a83824c267c4d7985fddccacb4ec32fcda46"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/setup.json",
+          "Sha256": "3cd16f1eb6f0f0d95226c6930b43b1e0e02eb5ee1d72f3d64fb2c4ad8e52ad52"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/wrapper-batch.json",
+          "Sha256": "808cb1a1aecf08832f370e7cc2bdcef63ae96d3b5d9496d985f5752f0dd5fc51"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/admission-2962.json",
+          "Sha256": "b652e6ede4a2d4015135d945a9e2b521ea96ff9954251732d6446f71411f3e58"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/release-2962.json",
+          "Sha256": "3f97de5657e96571effe720649fea1a863a1945bb36f29f2ccae9becf1f7a924"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/wrapper-map-whole-append.log",
+          "Sha256": "e3b054828ccf62fa19ea3a27c305bf8ee74c5cbe40b526b86f4b5428cf86df9e"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-shield-right-53094-001-20261021-reject.txt",
+          "Sha256": "9b888d90753dc80f72de96ba156c1e9ee97f8e242c225886ccfcbf605e6ac626"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-shield-existing-review-index-001-20261021.json",
+          "Sha256": "d6637866631e609d6f65e8cb108e4bdc899e14cd12634935ac877b8d80e77d9d"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+          "Sha256": "031a196bad69ccf0badde36c48210f33d7d9e116dc48d021e9c611f2284a108d"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+          "Sha256": "562bd519607218bcf96bb7508e2669b9bfdbcec5e079ca5c30ba4242b6532d8b"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json",
+          "Sha256": "e79c8e8bef51e1c91ee2e58b144583e4d85b7a7384b49a27f994d4a000d6b6c6"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/zero-professions-formal-intake285-001-20261021.json",
+        "Sha256": "b32c490a3560372af73c34fe6383e0001a55af235e402438d1331c2ea1e3b73b"
+      }
+    },
+    {
+      "ClassMask": 2,
+      "Branch": 1,
+      "SkillId": 53099,
+      "Status": "待复验",
+      "Batch": "skill-release-map3-five-right-round-001-shield-b1",
+      "VerifiedAt": "2026-10-21",
+      "Counted": true,
+      "InputKind": "ordinary",
+      "EffectStatus": "已有本体施放观察；正式审核门未过，完整效果另验",
+      "Issue": "同批异常阻塞：53100/53125图出现command-3113-consumer-unavailable；已有本体观察，不判该技能新增失败。",
+      "Evidence": [
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/input-2962-53099-9.json",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/sources-2962.json",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/frames.json",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/setup.json",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/wrapper-batch.json",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/admission-2962.json",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/release-2962.json",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/wrapper-map-whole-append.stderr.log",
+        "work/tmp/zero-profession-formal-shield-right-53099-001-20261021-reject.txt",
+        "work/tmp/zero-profession-formal-shield-existing-review-index-001-20261021.json",
+        "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/input-2962-53099-9.json",
+          "Sha256": "658a053e9f6867afbf8373a9dc6bb2c5aada3d1f42907dc21949550c641cf2fd"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/sources-2962.json",
+          "Sha256": "579ae3b29af7e821666ce407a77535fdad82d786f616bced2036a20c4e427c0b"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/frames.json",
+          "Sha256": "d9104d794424f838588d80bd5142a83824c267c4d7985fddccacb4ec32fcda46"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/setup.json",
+          "Sha256": "3cd16f1eb6f0f0d95226c6930b43b1e0e02eb5ee1d72f3d64fb2c4ad8e52ad52"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/wrapper-batch.json",
+          "Sha256": "808cb1a1aecf08832f370e7cc2bdcef63ae96d3b5d9496d985f5752f0dd5fc51"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/admission-2962.json",
+          "Sha256": "b652e6ede4a2d4015135d945a9e2b521ea96ff9954251732d6446f71411f3e58"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/release-2962.json",
+          "Sha256": "3f97de5657e96571effe720649fea1a863a1945bb36f29f2ccae9becf1f7a924"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/wrapper-map-whole-append.log",
+          "Sha256": "e3b054828ccf62fa19ea3a27c305bf8ee74c5cbe40b526b86f4b5428cf86df9e"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-round-001-shield-b1/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-shield-right-53099-001-20261021-reject.txt",
+          "Sha256": "9b888d90753dc80f72de96ba156c1e9ee97f8e242c225886ccfcbf605e6ac626"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-shield-existing-review-index-001-20261021.json",
+          "Sha256": "d6637866631e609d6f65e8cb108e4bdc899e14cd12634935ac877b8d80e77d9d"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+          "Sha256": "031a196bad69ccf0badde36c48210f33d7d9e116dc48d021e9c611f2284a108d"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+          "Sha256": "562bd519607218bcf96bb7508e2669b9bfdbcec5e079ca5c30ba4242b6532d8b"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json",
+          "Sha256": "e79c8e8bef51e1c91ee2e58b144583e4d85b7a7384b49a27f994d4a000d6b6c6"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/zero-professions-formal-intake285-001-20261021.json",
+        "Sha256": "b32c490a3560372af73c34fe6383e0001a55af235e402438d1331c2ea1e3b73b"
+      }
+    },
+    {
+      "ClassMask": 64,
+      "Branch": 0,
+      "SkillId": 52001,
+      "Status": "待复验",
+      "Batch": "skill-release-map3-five-book-left-001",
+      "VerifiedAt": "2026-10-21",
+      "Counted": true,
+      "InputKind": "ordinary",
+      "EffectStatus": "已有本体施放观察；正式审核门未过，完整效果另验",
+      "Issue": "批次终态门未过：原wrapper.ExitCode=1；已有本体观察，正式审核受整批异常阻塞，不判该技能新增失败。",
+      "Evidence": [
+        "work/logs/20261021/skill-release-map3-five-book-left-001/input-2965-52001-0.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/sources-2965.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/frames.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/setup.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-batch.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/admission-2965.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/release-2965.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-map-whole-append.stderr.log",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/failure-2965.json",
+        "work/tmp/zero-profession-formal-book-left-52001-001-20261021-reject.txt",
+        "work/tmp/zero-profession-formal-book-existing-review-index-001-20261021.json",
+        "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/input-2965-52001-0.json",
+          "Sha256": "44fe431a8a4773a0b1ac8094ddeca7ecccfff357118590ae892e05dec2ae386b"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/sources-2965.json",
+          "Sha256": "cc6531a7dac040c0f748edae842b3c250e0c2db56cf3b3c2ad8ffb148c15a42b"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/frames.json",
+          "Sha256": "a9a68c4394c009103374078ea7f8aceaf142776ee4ffa1525f75b97fd36f1f8d"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/setup.json",
+          "Sha256": "75338bfd4b24171c590ffe4624f32a3688b11c055c17c0abaaa03465a6faa1e8"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-batch.json",
+          "Sha256": "e0be271960f54e73c6555952738f058f4b91bb3aeef84e1bab5d2f77132e7ef5"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/admission-2965.json",
+          "Sha256": "34053b0289aa18221b90ebadbfaa16eed77b80db97222ec5aa566669d0a6006d"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/release-2965.json",
+          "Sha256": "f06e5e9f1a4995f17cc1bdc7f54873259e5bf72715f49949de5a9764a0fe7f32"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-map-whole-append.log",
+          "Sha256": "66e3c1f7e5b12e333f21ac3117eb372b61ad71ca01587fb86562662ec67d1757"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/failure-2965.json",
+          "Sha256": "c4939b050f06a2cc578cd7c4d191900766b4566207e6266c5699bf221d01eae2"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-book-left-52001-001-20261021-reject.txt",
+          "Sha256": "23db6fdcaeca40a9e34ff1dbeba31361eb30e6fc4855271b8bdb8bdce6f3ee80"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-book-existing-review-index-001-20261021.json",
+          "Sha256": "9d12321efc321e7e350b2ffbdc21815f485dd971f751f1d7cbcdbffb8eab31e2"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+          "Sha256": "031a196bad69ccf0badde36c48210f33d7d9e116dc48d021e9c611f2284a108d"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+          "Sha256": "562bd519607218bcf96bb7508e2669b9bfdbcec5e079ca5c30ba4242b6532d8b"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json",
+          "Sha256": "e79c8e8bef51e1c91ee2e58b144583e4d85b7a7384b49a27f994d4a000d6b6c6"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/zero-professions-formal-intake285-001-20261021.json",
+        "Sha256": "b32c490a3560372af73c34fe6383e0001a55af235e402438d1331c2ea1e3b73b"
+      }
+    },
+    {
+      "ClassMask": 64,
+      "Branch": 1,
+      "SkillId": 52001,
+      "Status": "待复验",
+      "Batch": "skill-release-map3-five-right-book-001-book-b1",
+      "VerifiedAt": "2026-10-21",
+      "Counted": true,
+      "InputKind": "ordinary",
+      "EffectStatus": "已有本体施放观察；正式审核门未过，完整效果另验",
+      "Issue": "批次终态门未过：原wrapper.ExitCode=1；已有本体观察，正式审核受整批异常阻塞，不判该技能新增失败。",
+      "Evidence": [
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/input-2965-52001-0.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/sources-2965.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/frames.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/setup.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-batch.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/admission-2965.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/release-2965.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-map-whole-append.stderr.log",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/failure-2965.json",
+        "work/tmp/zero-profession-formal-book-right-52001-001-20261021-reject.txt",
+        "work/tmp/zero-profession-formal-book-existing-review-index-001-20261021.json",
+        "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/input-2965-52001-0.json",
+          "Sha256": "ffb815770b8ce60d5017bc5d012fb11d862cb242c5e34865f09e198470ce6ccc"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/sources-2965.json",
+          "Sha256": "6312226132facbf3b00973452d5507b0286769ff934803fcfa6cfdda0ec83257"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/frames.json",
+          "Sha256": "22dcd6dce5ee7c8dfa6f96e4b7d44318dbcc9713ad5fef0c324b105d7457642c"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/setup.json",
+          "Sha256": "fd3fad8385b659515185ef1421fafc32b85c805ad02bc2fc774ca14a39abd3f4"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-batch.json",
+          "Sha256": "f9b5231a93bc0a8e9c7254291a5a598871b87ae9869108fb36d9293570d1e0b4"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/admission-2965.json",
+          "Sha256": "3bb44766dd260985f38479ed9ecfc530c066f7ea04e634450c724df03b781ba5"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/release-2965.json",
+          "Sha256": "b1c2a934dec019735246e9a16c524dbc8f2e614d3d1ce877a82cdf3885655d75"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-map-whole-append.log",
+          "Sha256": "c286491c227a1cce74821eb88692bf4e4a055200ad0e168e2da1f081ca9efd00"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/failure-2965.json",
+          "Sha256": "c4939b050f06a2cc578cd7c4d191900766b4566207e6266c5699bf221d01eae2"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-book-right-52001-001-20261021-reject.txt",
+          "Sha256": "23db6fdcaeca40a9e34ff1dbeba31361eb30e6fc4855271b8bdb8bdce6f3ee80"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-book-existing-review-index-001-20261021.json",
+          "Sha256": "9d12321efc321e7e350b2ffbdc21815f485dd971f751f1d7cbcdbffb8eab31e2"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+          "Sha256": "031a196bad69ccf0badde36c48210f33d7d9e116dc48d021e9c611f2284a108d"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+          "Sha256": "562bd519607218bcf96bb7508e2669b9bfdbcec5e079ca5c30ba4242b6532d8b"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json",
+          "Sha256": "e79c8e8bef51e1c91ee2e58b144583e4d85b7a7384b49a27f994d4a000d6b6c6"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/zero-professions-formal-intake285-001-20261021.json",
+        "Sha256": "b32c490a3560372af73c34fe6383e0001a55af235e402438d1331c2ea1e3b73b"
+      }
+    },
+    {
+      "ClassMask": 64,
+      "Branch": 0,
+      "SkillId": 52002,
+      "Status": "待复验",
+      "Batch": "skill-release-map3-five-book-left-001",
+      "VerifiedAt": "2026-10-21",
+      "Counted": true,
+      "InputKind": "ordinary",
+      "EffectStatus": "已有本体施放观察；正式审核门未过，完整效果另验",
+      "Issue": "批次终态门未过：原wrapper.ExitCode=1；已有本体观察，正式审核受整批异常阻塞，不判该技能新增失败。",
+      "Evidence": [
+        "work/logs/20261021/skill-release-map3-five-book-left-001/input-2965-52002-1.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/sources-2965.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/frames.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/setup.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-batch.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/admission-2965.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/release-2965.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-map-whole-append.stderr.log",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/failure-2965.json",
+        "work/tmp/zero-profession-formal-book-left-52002-001-20261021-reject.txt",
+        "work/tmp/zero-profession-formal-book-existing-review-index-001-20261021.json",
+        "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/input-2965-52002-1.json",
+          "Sha256": "436faa9f7fe3992fc78282541ff0968cd77ca6baa0c64f4dfa1b1caffe0d74bf"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/sources-2965.json",
+          "Sha256": "cc6531a7dac040c0f748edae842b3c250e0c2db56cf3b3c2ad8ffb148c15a42b"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/frames.json",
+          "Sha256": "a9a68c4394c009103374078ea7f8aceaf142776ee4ffa1525f75b97fd36f1f8d"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/setup.json",
+          "Sha256": "75338bfd4b24171c590ffe4624f32a3688b11c055c17c0abaaa03465a6faa1e8"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-batch.json",
+          "Sha256": "e0be271960f54e73c6555952738f058f4b91bb3aeef84e1bab5d2f77132e7ef5"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/admission-2965.json",
+          "Sha256": "34053b0289aa18221b90ebadbfaa16eed77b80db97222ec5aa566669d0a6006d"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/release-2965.json",
+          "Sha256": "f06e5e9f1a4995f17cc1bdc7f54873259e5bf72715f49949de5a9764a0fe7f32"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-map-whole-append.log",
+          "Sha256": "66e3c1f7e5b12e333f21ac3117eb372b61ad71ca01587fb86562662ec67d1757"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/failure-2965.json",
+          "Sha256": "c4939b050f06a2cc578cd7c4d191900766b4566207e6266c5699bf221d01eae2"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-book-left-52002-001-20261021-reject.txt",
+          "Sha256": "23db6fdcaeca40a9e34ff1dbeba31361eb30e6fc4855271b8bdb8bdce6f3ee80"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-book-existing-review-index-001-20261021.json",
+          "Sha256": "9d12321efc321e7e350b2ffbdc21815f485dd971f751f1d7cbcdbffb8eab31e2"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+          "Sha256": "031a196bad69ccf0badde36c48210f33d7d9e116dc48d021e9c611f2284a108d"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+          "Sha256": "562bd519607218bcf96bb7508e2669b9bfdbcec5e079ca5c30ba4242b6532d8b"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json",
+          "Sha256": "e79c8e8bef51e1c91ee2e58b144583e4d85b7a7384b49a27f994d4a000d6b6c6"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/zero-professions-formal-intake285-001-20261021.json",
+        "Sha256": "b32c490a3560372af73c34fe6383e0001a55af235e402438d1331c2ea1e3b73b"
+      }
+    },
+    {
+      "ClassMask": 64,
+      "Branch": 1,
+      "SkillId": 52002,
+      "Status": "待复验",
+      "Batch": "skill-release-map3-five-right-book-001-book-b1",
+      "VerifiedAt": "2026-10-21",
+      "Counted": true,
+      "InputKind": "ordinary",
+      "EffectStatus": "已有本体施放观察；正式审核门未过，完整效果另验",
+      "Issue": "批次终态门未过：原wrapper.ExitCode=1；已有本体观察，正式审核受整批异常阻塞，不判该技能新增失败。",
+      "Evidence": [
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/input-2965-52002-1.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/sources-2965.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/frames.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/setup.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-batch.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/admission-2965.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/release-2965.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-map-whole-append.stderr.log",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/failure-2965.json",
+        "work/tmp/zero-profession-formal-book-right-52002-001-20261021-reject.txt",
+        "work/tmp/zero-profession-formal-book-existing-review-index-001-20261021.json",
+        "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/input-2965-52002-1.json",
+          "Sha256": "c4aae2d6f757a85934fa5059e3f69d6598a307d157c89d914ad8829556ac2379"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/sources-2965.json",
+          "Sha256": "6312226132facbf3b00973452d5507b0286769ff934803fcfa6cfdda0ec83257"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/frames.json",
+          "Sha256": "22dcd6dce5ee7c8dfa6f96e4b7d44318dbcc9713ad5fef0c324b105d7457642c"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/setup.json",
+          "Sha256": "fd3fad8385b659515185ef1421fafc32b85c805ad02bc2fc774ca14a39abd3f4"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-batch.json",
+          "Sha256": "f9b5231a93bc0a8e9c7254291a5a598871b87ae9869108fb36d9293570d1e0b4"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/admission-2965.json",
+          "Sha256": "3bb44766dd260985f38479ed9ecfc530c066f7ea04e634450c724df03b781ba5"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/release-2965.json",
+          "Sha256": "b1c2a934dec019735246e9a16c524dbc8f2e614d3d1ce877a82cdf3885655d75"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-map-whole-append.log",
+          "Sha256": "c286491c227a1cce74821eb88692bf4e4a055200ad0e168e2da1f081ca9efd00"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/failure-2965.json",
+          "Sha256": "c4939b050f06a2cc578cd7c4d191900766b4566207e6266c5699bf221d01eae2"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-book-right-52002-001-20261021-reject.txt",
+          "Sha256": "23db6fdcaeca40a9e34ff1dbeba31361eb30e6fc4855271b8bdb8bdce6f3ee80"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-book-existing-review-index-001-20261021.json",
+          "Sha256": "9d12321efc321e7e350b2ffbdc21815f485dd971f751f1d7cbcdbffb8eab31e2"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+          "Sha256": "031a196bad69ccf0badde36c48210f33d7d9e116dc48d021e9c611f2284a108d"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+          "Sha256": "562bd519607218bcf96bb7508e2669b9bfdbcec5e079ca5c30ba4242b6532d8b"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json",
+          "Sha256": "e79c8e8bef51e1c91ee2e58b144583e4d85b7a7384b49a27f994d4a000d6b6c6"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/zero-professions-formal-intake285-001-20261021.json",
+        "Sha256": "b32c490a3560372af73c34fe6383e0001a55af235e402438d1331c2ea1e3b73b"
+      }
+    },
+    {
+      "ClassMask": 64,
+      "Branch": 0,
+      "SkillId": 52003,
+      "Status": "待复验",
+      "Batch": "skill-release-map3-five-book-left-001",
+      "VerifiedAt": "2026-10-21",
+      "Counted": true,
+      "InputKind": "ordinary",
+      "EffectStatus": "已有本体施放观察；正式审核门未过，完整效果另验",
+      "Issue": "批次终态门未过：原wrapper.ExitCode=1；已有本体观察，正式审核受整批异常阻塞，不判该技能新增失败。",
+      "Evidence": [
+        "work/logs/20261021/skill-release-map3-five-book-left-001/input-2965-52003-3.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/sources-2965.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/frames.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/setup.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-batch.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/admission-2965.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/release-2965.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-map-whole-append.stderr.log",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/failure-2965.json",
+        "work/tmp/zero-profession-formal-book-left-52003-001-20261021-reject.txt",
+        "work/tmp/zero-profession-formal-book-existing-review-index-001-20261021.json",
+        "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/input-2965-52003-3.json",
+          "Sha256": "57046fa6267f8f641838b9fee8c772a74330a195f1a80a50ca29564ae6e09cf1"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/sources-2965.json",
+          "Sha256": "cc6531a7dac040c0f748edae842b3c250e0c2db56cf3b3c2ad8ffb148c15a42b"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/frames.json",
+          "Sha256": "a9a68c4394c009103374078ea7f8aceaf142776ee4ffa1525f75b97fd36f1f8d"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/setup.json",
+          "Sha256": "75338bfd4b24171c590ffe4624f32a3688b11c055c17c0abaaa03465a6faa1e8"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-batch.json",
+          "Sha256": "e0be271960f54e73c6555952738f058f4b91bb3aeef84e1bab5d2f77132e7ef5"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/admission-2965.json",
+          "Sha256": "34053b0289aa18221b90ebadbfaa16eed77b80db97222ec5aa566669d0a6006d"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/release-2965.json",
+          "Sha256": "f06e5e9f1a4995f17cc1bdc7f54873259e5bf72715f49949de5a9764a0fe7f32"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-map-whole-append.log",
+          "Sha256": "66e3c1f7e5b12e333f21ac3117eb372b61ad71ca01587fb86562662ec67d1757"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/failure-2965.json",
+          "Sha256": "c4939b050f06a2cc578cd7c4d191900766b4566207e6266c5699bf221d01eae2"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-book-left-52003-001-20261021-reject.txt",
+          "Sha256": "23db6fdcaeca40a9e34ff1dbeba31361eb30e6fc4855271b8bdb8bdce6f3ee80"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-book-existing-review-index-001-20261021.json",
+          "Sha256": "9d12321efc321e7e350b2ffbdc21815f485dd971f751f1d7cbcdbffb8eab31e2"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+          "Sha256": "031a196bad69ccf0badde36c48210f33d7d9e116dc48d021e9c611f2284a108d"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+          "Sha256": "562bd519607218bcf96bb7508e2669b9bfdbcec5e079ca5c30ba4242b6532d8b"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json",
+          "Sha256": "e79c8e8bef51e1c91ee2e58b144583e4d85b7a7384b49a27f994d4a000d6b6c6"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/zero-professions-formal-intake285-001-20261021.json",
+        "Sha256": "b32c490a3560372af73c34fe6383e0001a55af235e402438d1331c2ea1e3b73b"
+      }
+    },
+    {
+      "ClassMask": 64,
+      "Branch": 1,
+      "SkillId": 52003,
+      "Status": "待复验",
+      "Batch": "skill-release-map3-five-right-book-001-book-b1",
+      "VerifiedAt": "2026-10-21",
+      "Counted": true,
+      "InputKind": "ordinary",
+      "EffectStatus": "已有本体施放观察；正式审核门未过，完整效果另验",
+      "Issue": "批次终态门未过：原wrapper.ExitCode=1；已有本体观察，正式审核受整批异常阻塞，不判该技能新增失败。",
+      "Evidence": [
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/input-2965-52003-3.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/sources-2965.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/frames.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/setup.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-batch.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/admission-2965.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/release-2965.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-map-whole-append.stderr.log",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/failure-2965.json",
+        "work/tmp/zero-profession-formal-book-right-52003-001-20261021-reject.txt",
+        "work/tmp/zero-profession-formal-book-existing-review-index-001-20261021.json",
+        "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/input-2965-52003-3.json",
+          "Sha256": "0b35a5c0324eb8132355e720318440ed31799ef3e8e3a7abc7c0a6c87de94168"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/sources-2965.json",
+          "Sha256": "6312226132facbf3b00973452d5507b0286769ff934803fcfa6cfdda0ec83257"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/frames.json",
+          "Sha256": "22dcd6dce5ee7c8dfa6f96e4b7d44318dbcc9713ad5fef0c324b105d7457642c"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/setup.json",
+          "Sha256": "fd3fad8385b659515185ef1421fafc32b85c805ad02bc2fc774ca14a39abd3f4"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-batch.json",
+          "Sha256": "f9b5231a93bc0a8e9c7254291a5a598871b87ae9869108fb36d9293570d1e0b4"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/admission-2965.json",
+          "Sha256": "3bb44766dd260985f38479ed9ecfc530c066f7ea04e634450c724df03b781ba5"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/release-2965.json",
+          "Sha256": "b1c2a934dec019735246e9a16c524dbc8f2e614d3d1ce877a82cdf3885655d75"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-map-whole-append.log",
+          "Sha256": "c286491c227a1cce74821eb88692bf4e4a055200ad0e168e2da1f081ca9efd00"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/failure-2965.json",
+          "Sha256": "c4939b050f06a2cc578cd7c4d191900766b4566207e6266c5699bf221d01eae2"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-book-right-52003-001-20261021-reject.txt",
+          "Sha256": "23db6fdcaeca40a9e34ff1dbeba31361eb30e6fc4855271b8bdb8bdce6f3ee80"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-book-existing-review-index-001-20261021.json",
+          "Sha256": "9d12321efc321e7e350b2ffbdc21815f485dd971f751f1d7cbcdbffb8eab31e2"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+          "Sha256": "031a196bad69ccf0badde36c48210f33d7d9e116dc48d021e9c611f2284a108d"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+          "Sha256": "562bd519607218bcf96bb7508e2669b9bfdbcec5e079ca5c30ba4242b6532d8b"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json",
+          "Sha256": "e79c8e8bef51e1c91ee2e58b144583e4d85b7a7384b49a27f994d4a000d6b6c6"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/zero-professions-formal-intake285-001-20261021.json",
+        "Sha256": "b32c490a3560372af73c34fe6383e0001a55af235e402438d1331c2ea1e3b73b"
+      }
+    },
+    {
+      "ClassMask": 64,
+      "Branch": 0,
+      "SkillId": 52004,
+      "Status": "待复验",
+      "Batch": "skill-release-map3-five-book-left-001",
+      "VerifiedAt": "2026-10-21",
+      "Counted": true,
+      "InputKind": "ordinary",
+      "EffectStatus": "已有本体施放观察；正式审核门未过，完整效果另验",
+      "Issue": "批次终态门未过：原wrapper.ExitCode=1；已有本体观察，正式审核受整批异常阻塞，不判该技能新增失败。",
+      "Evidence": [
+        "work/logs/20261021/skill-release-map3-five-book-left-001/input-2965-52004-4.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/sources-2965.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/frames.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/setup.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-batch.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/admission-2965.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/release-2965.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-map-whole-append.stderr.log",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/failure-2965.json",
+        "work/tmp/zero-profession-formal-book-left-52004-001-20261021-reject.txt",
+        "work/tmp/zero-profession-formal-book-existing-review-index-001-20261021.json",
+        "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/input-2965-52004-4.json",
+          "Sha256": "6aa8e9e8d4cd21b706ddd3b4a749164441147f3b1ed7c4f5ee27e063525f6f6b"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/sources-2965.json",
+          "Sha256": "cc6531a7dac040c0f748edae842b3c250e0c2db56cf3b3c2ad8ffb148c15a42b"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/frames.json",
+          "Sha256": "a9a68c4394c009103374078ea7f8aceaf142776ee4ffa1525f75b97fd36f1f8d"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/setup.json",
+          "Sha256": "75338bfd4b24171c590ffe4624f32a3688b11c055c17c0abaaa03465a6faa1e8"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-batch.json",
+          "Sha256": "e0be271960f54e73c6555952738f058f4b91bb3aeef84e1bab5d2f77132e7ef5"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/admission-2965.json",
+          "Sha256": "34053b0289aa18221b90ebadbfaa16eed77b80db97222ec5aa566669d0a6006d"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/release-2965.json",
+          "Sha256": "f06e5e9f1a4995f17cc1bdc7f54873259e5bf72715f49949de5a9764a0fe7f32"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-map-whole-append.log",
+          "Sha256": "66e3c1f7e5b12e333f21ac3117eb372b61ad71ca01587fb86562662ec67d1757"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/failure-2965.json",
+          "Sha256": "c4939b050f06a2cc578cd7c4d191900766b4566207e6266c5699bf221d01eae2"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-book-left-52004-001-20261021-reject.txt",
+          "Sha256": "23db6fdcaeca40a9e34ff1dbeba31361eb30e6fc4855271b8bdb8bdce6f3ee80"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-book-existing-review-index-001-20261021.json",
+          "Sha256": "9d12321efc321e7e350b2ffbdc21815f485dd971f751f1d7cbcdbffb8eab31e2"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+          "Sha256": "031a196bad69ccf0badde36c48210f33d7d9e116dc48d021e9c611f2284a108d"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+          "Sha256": "562bd519607218bcf96bb7508e2669b9bfdbcec5e079ca5c30ba4242b6532d8b"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json",
+          "Sha256": "e79c8e8bef51e1c91ee2e58b144583e4d85b7a7384b49a27f994d4a000d6b6c6"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/zero-professions-formal-intake285-001-20261021.json",
+        "Sha256": "b32c490a3560372af73c34fe6383e0001a55af235e402438d1331c2ea1e3b73b"
+      }
+    },
+    {
+      "ClassMask": 64,
+      "Branch": 1,
+      "SkillId": 52004,
+      "Status": "待复验",
+      "Batch": "skill-release-map3-five-right-book-001-book-b1",
+      "VerifiedAt": "2026-10-21",
+      "Counted": true,
+      "InputKind": "ordinary",
+      "EffectStatus": "已有本体施放观察；正式审核门未过，完整效果另验",
+      "Issue": "批次终态门未过：原wrapper.ExitCode=1；已有本体观察，正式审核受整批异常阻塞，不判该技能新增失败。",
+      "Evidence": [
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/input-2965-52004-4.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/sources-2965.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/frames.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/setup.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-batch.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/admission-2965.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/release-2965.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-map-whole-append.stderr.log",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/failure-2965.json",
+        "work/tmp/zero-profession-formal-book-right-52004-001-20261021-reject.txt",
+        "work/tmp/zero-profession-formal-book-existing-review-index-001-20261021.json",
+        "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/input-2965-52004-4.json",
+          "Sha256": "cdfb1ac5d1853d1435fa7520d0b0c3d958ea174c8bcee9b1bd8d3d20d16da497"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/sources-2965.json",
+          "Sha256": "6312226132facbf3b00973452d5507b0286769ff934803fcfa6cfdda0ec83257"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/frames.json",
+          "Sha256": "22dcd6dce5ee7c8dfa6f96e4b7d44318dbcc9713ad5fef0c324b105d7457642c"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/setup.json",
+          "Sha256": "fd3fad8385b659515185ef1421fafc32b85c805ad02bc2fc774ca14a39abd3f4"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-batch.json",
+          "Sha256": "f9b5231a93bc0a8e9c7254291a5a598871b87ae9869108fb36d9293570d1e0b4"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/admission-2965.json",
+          "Sha256": "3bb44766dd260985f38479ed9ecfc530c066f7ea04e634450c724df03b781ba5"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/release-2965.json",
+          "Sha256": "b1c2a934dec019735246e9a16c524dbc8f2e614d3d1ce877a82cdf3885655d75"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-map-whole-append.log",
+          "Sha256": "c286491c227a1cce74821eb88692bf4e4a055200ad0e168e2da1f081ca9efd00"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/failure-2965.json",
+          "Sha256": "c4939b050f06a2cc578cd7c4d191900766b4566207e6266c5699bf221d01eae2"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-book-right-52004-001-20261021-reject.txt",
+          "Sha256": "23db6fdcaeca40a9e34ff1dbeba31361eb30e6fc4855271b8bdb8bdce6f3ee80"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-book-existing-review-index-001-20261021.json",
+          "Sha256": "9d12321efc321e7e350b2ffbdc21815f485dd971f751f1d7cbcdbffb8eab31e2"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+          "Sha256": "031a196bad69ccf0badde36c48210f33d7d9e116dc48d021e9c611f2284a108d"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+          "Sha256": "562bd519607218bcf96bb7508e2669b9bfdbcec5e079ca5c30ba4242b6532d8b"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json",
+          "Sha256": "e79c8e8bef51e1c91ee2e58b144583e4d85b7a7384b49a27f994d4a000d6b6c6"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/zero-professions-formal-intake285-001-20261021.json",
+        "Sha256": "b32c490a3560372af73c34fe6383e0001a55af235e402438d1331c2ea1e3b73b"
+      }
+    },
+    {
+      "ClassMask": 64,
+      "Branch": 0,
+      "SkillId": 52005,
+      "Status": "待复验",
+      "Batch": "skill-release-map3-five-book-left-001",
+      "VerifiedAt": "2026-10-21",
+      "Counted": true,
+      "InputKind": "ordinary",
+      "EffectStatus": "已有本体施放观察；正式审核门未过，完整效果另验",
+      "Issue": "批次终态门未过：原wrapper.ExitCode=1；已有本体观察，正式审核受整批异常阻塞，不判该技能新增失败。",
+      "Evidence": [
+        "work/logs/20261021/skill-release-map3-five-book-left-001/input-2965-52005-5.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/sources-2965.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/frames.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/setup.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-batch.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/admission-2965.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/release-2965.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-map-whole-append.stderr.log",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/failure-2965.json",
+        "work/tmp/zero-profession-formal-book-left-52005-001-20261021-reject.txt",
+        "work/tmp/zero-profession-formal-book-existing-review-index-001-20261021.json",
+        "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/input-2965-52005-5.json",
+          "Sha256": "f466ad8f97716905e13482146290fc9a7b3d52261b17477bea63688357f3e0a5"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/sources-2965.json",
+          "Sha256": "cc6531a7dac040c0f748edae842b3c250e0c2db56cf3b3c2ad8ffb148c15a42b"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/frames.json",
+          "Sha256": "a9a68c4394c009103374078ea7f8aceaf142776ee4ffa1525f75b97fd36f1f8d"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/setup.json",
+          "Sha256": "75338bfd4b24171c590ffe4624f32a3688b11c055c17c0abaaa03465a6faa1e8"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-batch.json",
+          "Sha256": "e0be271960f54e73c6555952738f058f4b91bb3aeef84e1bab5d2f77132e7ef5"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/admission-2965.json",
+          "Sha256": "34053b0289aa18221b90ebadbfaa16eed77b80db97222ec5aa566669d0a6006d"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/release-2965.json",
+          "Sha256": "f06e5e9f1a4995f17cc1bdc7f54873259e5bf72715f49949de5a9764a0fe7f32"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-map-whole-append.log",
+          "Sha256": "66e3c1f7e5b12e333f21ac3117eb372b61ad71ca01587fb86562662ec67d1757"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/failure-2965.json",
+          "Sha256": "c4939b050f06a2cc578cd7c4d191900766b4566207e6266c5699bf221d01eae2"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-book-left-52005-001-20261021-reject.txt",
+          "Sha256": "23db6fdcaeca40a9e34ff1dbeba31361eb30e6fc4855271b8bdb8bdce6f3ee80"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-book-existing-review-index-001-20261021.json",
+          "Sha256": "9d12321efc321e7e350b2ffbdc21815f485dd971f751f1d7cbcdbffb8eab31e2"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+          "Sha256": "031a196bad69ccf0badde36c48210f33d7d9e116dc48d021e9c611f2284a108d"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+          "Sha256": "562bd519607218bcf96bb7508e2669b9bfdbcec5e079ca5c30ba4242b6532d8b"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json",
+          "Sha256": "e79c8e8bef51e1c91ee2e58b144583e4d85b7a7384b49a27f994d4a000d6b6c6"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/zero-professions-formal-intake285-001-20261021.json",
+        "Sha256": "b32c490a3560372af73c34fe6383e0001a55af235e402438d1331c2ea1e3b73b"
+      }
+    },
+    {
+      "ClassMask": 64,
+      "Branch": 0,
+      "SkillId": 52006,
+      "Status": "待复验",
+      "Batch": "skill-release-map3-five-book-left-001",
+      "VerifiedAt": "2026-10-21",
+      "Counted": true,
+      "InputKind": "ordinary",
+      "EffectStatus": "已有本体施放观察；正式审核门未过，完整效果另验",
+      "Issue": "批次终态门未过：原wrapper.ExitCode=1；已有本体观察，正式审核受整批异常阻塞，不判该技能新增失败。",
+      "Evidence": [
+        "work/logs/20261021/skill-release-map3-five-book-left-001/input-2965-52006-6.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/sources-2965.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/frames.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/setup.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-batch.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/admission-2965.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/release-2965.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-map-whole-append.stderr.log",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/failure-2965.json",
+        "work/tmp/zero-profession-formal-book-left-52006-001-20261021-reject.txt",
+        "work/tmp/zero-profession-formal-book-existing-review-index-001-20261021.json",
+        "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/input-2965-52006-6.json",
+          "Sha256": "8ee014a6d3dc3bf6d0fcbdee08b9e6c258e716477c7795bd9c5ff56639d8497f"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/sources-2965.json",
+          "Sha256": "cc6531a7dac040c0f748edae842b3c250e0c2db56cf3b3c2ad8ffb148c15a42b"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/frames.json",
+          "Sha256": "a9a68c4394c009103374078ea7f8aceaf142776ee4ffa1525f75b97fd36f1f8d"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/setup.json",
+          "Sha256": "75338bfd4b24171c590ffe4624f32a3688b11c055c17c0abaaa03465a6faa1e8"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-batch.json",
+          "Sha256": "e0be271960f54e73c6555952738f058f4b91bb3aeef84e1bab5d2f77132e7ef5"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/admission-2965.json",
+          "Sha256": "34053b0289aa18221b90ebadbfaa16eed77b80db97222ec5aa566669d0a6006d"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/release-2965.json",
+          "Sha256": "f06e5e9f1a4995f17cc1bdc7f54873259e5bf72715f49949de5a9764a0fe7f32"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-map-whole-append.log",
+          "Sha256": "66e3c1f7e5b12e333f21ac3117eb372b61ad71ca01587fb86562662ec67d1757"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/failure-2965.json",
+          "Sha256": "c4939b050f06a2cc578cd7c4d191900766b4566207e6266c5699bf221d01eae2"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-book-left-52006-001-20261021-reject.txt",
+          "Sha256": "23db6fdcaeca40a9e34ff1dbeba31361eb30e6fc4855271b8bdb8bdce6f3ee80"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-book-existing-review-index-001-20261021.json",
+          "Sha256": "9d12321efc321e7e350b2ffbdc21815f485dd971f751f1d7cbcdbffb8eab31e2"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+          "Sha256": "031a196bad69ccf0badde36c48210f33d7d9e116dc48d021e9c611f2284a108d"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+          "Sha256": "562bd519607218bcf96bb7508e2669b9bfdbcec5e079ca5c30ba4242b6532d8b"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json",
+          "Sha256": "e79c8e8bef51e1c91ee2e58b144583e4d85b7a7384b49a27f994d4a000d6b6c6"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/zero-professions-formal-intake285-001-20261021.json",
+        "Sha256": "b32c490a3560372af73c34fe6383e0001a55af235e402438d1331c2ea1e3b73b"
+      }
+    },
+    {
+      "ClassMask": 64,
+      "Branch": 1,
+      "SkillId": 52006,
+      "Status": "待复验",
+      "Batch": "skill-release-map3-five-right-book-001-book-b1",
+      "VerifiedAt": "2026-10-21",
+      "Counted": true,
+      "InputKind": "ordinary",
+      "EffectStatus": "已有本体施放观察；正式审核门未过，完整效果另验",
+      "Issue": "批次终态门未过：原wrapper.ExitCode=1；已有本体观察，正式审核受整批异常阻塞，不判该技能新增失败。",
+      "Evidence": [
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/input-2965-52006-5.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/sources-2965.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/frames.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/setup.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-batch.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/admission-2965.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/release-2965.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-map-whole-append.stderr.log",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/failure-2965.json",
+        "work/tmp/zero-profession-formal-book-right-52006-001-20261021-reject.txt",
+        "work/tmp/zero-profession-formal-book-existing-review-index-001-20261021.json",
+        "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/input-2965-52006-5.json",
+          "Sha256": "6f8623ff4a5b4a49bd2a8ce98b07bc5e3adc9e7a6fd59df6ca5fed0ca1b854a1"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/sources-2965.json",
+          "Sha256": "6312226132facbf3b00973452d5507b0286769ff934803fcfa6cfdda0ec83257"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/frames.json",
+          "Sha256": "22dcd6dce5ee7c8dfa6f96e4b7d44318dbcc9713ad5fef0c324b105d7457642c"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/setup.json",
+          "Sha256": "fd3fad8385b659515185ef1421fafc32b85c805ad02bc2fc774ca14a39abd3f4"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-batch.json",
+          "Sha256": "f9b5231a93bc0a8e9c7254291a5a598871b87ae9869108fb36d9293570d1e0b4"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/admission-2965.json",
+          "Sha256": "3bb44766dd260985f38479ed9ecfc530c066f7ea04e634450c724df03b781ba5"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/release-2965.json",
+          "Sha256": "b1c2a934dec019735246e9a16c524dbc8f2e614d3d1ce877a82cdf3885655d75"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-map-whole-append.log",
+          "Sha256": "c286491c227a1cce74821eb88692bf4e4a055200ad0e168e2da1f081ca9efd00"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/failure-2965.json",
+          "Sha256": "c4939b050f06a2cc578cd7c4d191900766b4566207e6266c5699bf221d01eae2"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-book-right-52006-001-20261021-reject.txt",
+          "Sha256": "23db6fdcaeca40a9e34ff1dbeba31361eb30e6fc4855271b8bdb8bdce6f3ee80"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-book-existing-review-index-001-20261021.json",
+          "Sha256": "9d12321efc321e7e350b2ffbdc21815f485dd971f751f1d7cbcdbffb8eab31e2"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+          "Sha256": "031a196bad69ccf0badde36c48210f33d7d9e116dc48d021e9c611f2284a108d"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+          "Sha256": "562bd519607218bcf96bb7508e2669b9bfdbcec5e079ca5c30ba4242b6532d8b"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json",
+          "Sha256": "e79c8e8bef51e1c91ee2e58b144583e4d85b7a7384b49a27f994d4a000d6b6c6"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/zero-professions-formal-intake285-001-20261021.json",
+        "Sha256": "b32c490a3560372af73c34fe6383e0001a55af235e402438d1331c2ea1e3b73b"
+      }
+    },
+    {
+      "ClassMask": 64,
+      "Branch": 0,
+      "SkillId": 52007,
+      "Status": "待复验",
+      "Batch": "skill-release-map3-five-book-left-001",
+      "VerifiedAt": "2026-10-21",
+      "Counted": true,
+      "InputKind": "ordinary",
+      "EffectStatus": "已有本体施放观察；正式审核门未过，完整效果另验",
+      "Issue": "批次终态门未过：原wrapper.ExitCode=1；已有本体观察，正式审核受整批异常阻塞，不判该技能新增失败。",
+      "Evidence": [
+        "work/logs/20261021/skill-release-map3-five-book-left-001/input-2965-52007-7.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/sources-2965.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/frames.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/setup.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-batch.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/admission-2965.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/release-2965.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-map-whole-append.stderr.log",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/failure-2965.json",
+        "work/tmp/zero-profession-formal-book-left-52007-001-20261021-reject.txt",
+        "work/tmp/zero-profession-formal-book-existing-review-index-001-20261021.json",
+        "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/input-2965-52007-7.json",
+          "Sha256": "c35e79042fadcf594a8f247bb318a346414728f003c57fdf123b2b090e643de1"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/sources-2965.json",
+          "Sha256": "cc6531a7dac040c0f748edae842b3c250e0c2db56cf3b3c2ad8ffb148c15a42b"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/frames.json",
+          "Sha256": "a9a68c4394c009103374078ea7f8aceaf142776ee4ffa1525f75b97fd36f1f8d"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/setup.json",
+          "Sha256": "75338bfd4b24171c590ffe4624f32a3688b11c055c17c0abaaa03465a6faa1e8"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-batch.json",
+          "Sha256": "e0be271960f54e73c6555952738f058f4b91bb3aeef84e1bab5d2f77132e7ef5"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/admission-2965.json",
+          "Sha256": "34053b0289aa18221b90ebadbfaa16eed77b80db97222ec5aa566669d0a6006d"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/release-2965.json",
+          "Sha256": "f06e5e9f1a4995f17cc1bdc7f54873259e5bf72715f49949de5a9764a0fe7f32"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-map-whole-append.log",
+          "Sha256": "66e3c1f7e5b12e333f21ac3117eb372b61ad71ca01587fb86562662ec67d1757"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/failure-2965.json",
+          "Sha256": "c4939b050f06a2cc578cd7c4d191900766b4566207e6266c5699bf221d01eae2"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-book-left-52007-001-20261021-reject.txt",
+          "Sha256": "23db6fdcaeca40a9e34ff1dbeba31361eb30e6fc4855271b8bdb8bdce6f3ee80"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-book-existing-review-index-001-20261021.json",
+          "Sha256": "9d12321efc321e7e350b2ffbdc21815f485dd971f751f1d7cbcdbffb8eab31e2"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+          "Sha256": "031a196bad69ccf0badde36c48210f33d7d9e116dc48d021e9c611f2284a108d"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+          "Sha256": "562bd519607218bcf96bb7508e2669b9bfdbcec5e079ca5c30ba4242b6532d8b"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json",
+          "Sha256": "e79c8e8bef51e1c91ee2e58b144583e4d85b7a7384b49a27f994d4a000d6b6c6"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/zero-professions-formal-intake285-001-20261021.json",
+        "Sha256": "b32c490a3560372af73c34fe6383e0001a55af235e402438d1331c2ea1e3b73b"
+      }
+    },
+    {
+      "ClassMask": 64,
+      "Branch": 1,
+      "SkillId": 52007,
+      "Status": "待复验",
+      "Batch": "skill-release-map3-five-right-book-001-book-b1",
+      "VerifiedAt": "2026-10-21",
+      "Counted": true,
+      "InputKind": "ordinary",
+      "EffectStatus": "已有本体施放观察；正式审核门未过，完整效果另验",
+      "Issue": "批次终态门未过：原wrapper.ExitCode=1；已有本体观察，正式审核受整批异常阻塞，不判该技能新增失败。",
+      "Evidence": [
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/input-2965-52007-6.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/sources-2965.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/frames.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/setup.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-batch.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/admission-2965.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/release-2965.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-map-whole-append.stderr.log",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/failure-2965.json",
+        "work/tmp/zero-profession-formal-book-right-52007-001-20261021-reject.txt",
+        "work/tmp/zero-profession-formal-book-existing-review-index-001-20261021.json",
+        "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/input-2965-52007-6.json",
+          "Sha256": "4278a146ea3abba3cd34262e98a9a69b8ab9c386b62b5754189b8184bd184c0b"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/sources-2965.json",
+          "Sha256": "6312226132facbf3b00973452d5507b0286769ff934803fcfa6cfdda0ec83257"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/frames.json",
+          "Sha256": "22dcd6dce5ee7c8dfa6f96e4b7d44318dbcc9713ad5fef0c324b105d7457642c"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/setup.json",
+          "Sha256": "fd3fad8385b659515185ef1421fafc32b85c805ad02bc2fc774ca14a39abd3f4"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-batch.json",
+          "Sha256": "f9b5231a93bc0a8e9c7254291a5a598871b87ae9869108fb36d9293570d1e0b4"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/admission-2965.json",
+          "Sha256": "3bb44766dd260985f38479ed9ecfc530c066f7ea04e634450c724df03b781ba5"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/release-2965.json",
+          "Sha256": "b1c2a934dec019735246e9a16c524dbc8f2e614d3d1ce877a82cdf3885655d75"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-map-whole-append.log",
+          "Sha256": "c286491c227a1cce74821eb88692bf4e4a055200ad0e168e2da1f081ca9efd00"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/failure-2965.json",
+          "Sha256": "c4939b050f06a2cc578cd7c4d191900766b4566207e6266c5699bf221d01eae2"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-book-right-52007-001-20261021-reject.txt",
+          "Sha256": "23db6fdcaeca40a9e34ff1dbeba31361eb30e6fc4855271b8bdb8bdce6f3ee80"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-book-existing-review-index-001-20261021.json",
+          "Sha256": "9d12321efc321e7e350b2ffbdc21815f485dd971f751f1d7cbcdbffb8eab31e2"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+          "Sha256": "031a196bad69ccf0badde36c48210f33d7d9e116dc48d021e9c611f2284a108d"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+          "Sha256": "562bd519607218bcf96bb7508e2669b9bfdbcec5e079ca5c30ba4242b6532d8b"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json",
+          "Sha256": "e79c8e8bef51e1c91ee2e58b144583e4d85b7a7384b49a27f994d4a000d6b6c6"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/zero-professions-formal-intake285-001-20261021.json",
+        "Sha256": "b32c490a3560372af73c34fe6383e0001a55af235e402438d1331c2ea1e3b73b"
+      }
+    },
+    {
+      "ClassMask": 64,
+      "Branch": 0,
+      "SkillId": 52008,
+      "Status": "待复验",
+      "Batch": "skill-release-map3-five-book-left-001",
+      "VerifiedAt": "2026-10-21",
+      "Counted": true,
+      "InputKind": "ordinary",
+      "EffectStatus": "已有本体施放观察；正式审核门未过，完整效果另验",
+      "Issue": "批次终态门未过：原wrapper.ExitCode=1；已有本体观察，正式审核受整批异常阻塞，不判该技能新增失败。",
+      "Evidence": [
+        "work/logs/20261021/skill-release-map3-five-book-left-001/input-2965-52008-9.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/sources-2965.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/frames.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/setup.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-batch.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/admission-2965.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/release-2965.json",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-map-whole-append.stderr.log",
+        "work/logs/20261021/skill-release-map3-five-book-left-001/failure-2965.json",
+        "work/tmp/zero-profession-formal-book-left-52008-001-20261021-reject.txt",
+        "work/tmp/zero-profession-formal-book-existing-review-index-001-20261021.json",
+        "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/input-2965-52008-9.json",
+          "Sha256": "452b26e28ae6fafcf35089c4323ddf2fd0bea7f9d10ef8f441b05764453685ee"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/sources-2965.json",
+          "Sha256": "cc6531a7dac040c0f748edae842b3c250e0c2db56cf3b3c2ad8ffb148c15a42b"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/frames.json",
+          "Sha256": "a9a68c4394c009103374078ea7f8aceaf142776ee4ffa1525f75b97fd36f1f8d"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/setup.json",
+          "Sha256": "75338bfd4b24171c590ffe4624f32a3688b11c055c17c0abaaa03465a6faa1e8"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-batch.json",
+          "Sha256": "e0be271960f54e73c6555952738f058f4b91bb3aeef84e1bab5d2f77132e7ef5"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/admission-2965.json",
+          "Sha256": "34053b0289aa18221b90ebadbfaa16eed77b80db97222ec5aa566669d0a6006d"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/release-2965.json",
+          "Sha256": "f06e5e9f1a4995f17cc1bdc7f54873259e5bf72715f49949de5a9764a0fe7f32"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-map-whole-append.log",
+          "Sha256": "66e3c1f7e5b12e333f21ac3117eb372b61ad71ca01587fb86562662ec67d1757"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-book-left-001/failure-2965.json",
+          "Sha256": "c4939b050f06a2cc578cd7c4d191900766b4566207e6266c5699bf221d01eae2"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-book-left-52008-001-20261021-reject.txt",
+          "Sha256": "23db6fdcaeca40a9e34ff1dbeba31361eb30e6fc4855271b8bdb8bdce6f3ee80"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-book-existing-review-index-001-20261021.json",
+          "Sha256": "9d12321efc321e7e350b2ffbdc21815f485dd971f751f1d7cbcdbffb8eab31e2"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+          "Sha256": "031a196bad69ccf0badde36c48210f33d7d9e116dc48d021e9c611f2284a108d"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+          "Sha256": "562bd519607218bcf96bb7508e2669b9bfdbcec5e079ca5c30ba4242b6532d8b"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json",
+          "Sha256": "e79c8e8bef51e1c91ee2e58b144583e4d85b7a7384b49a27f994d4a000d6b6c6"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/zero-professions-formal-intake285-001-20261021.json",
+        "Sha256": "b32c490a3560372af73c34fe6383e0001a55af235e402438d1331c2ea1e3b73b"
+      }
+    },
+    {
+      "ClassMask": 64,
+      "Branch": 1,
+      "SkillId": 52008,
+      "Status": "待复验",
+      "Batch": "skill-release-map3-five-right-book-001-book-b1",
+      "VerifiedAt": "2026-10-21",
+      "Counted": true,
+      "InputKind": "ordinary",
+      "EffectStatus": "已有本体施放观察；正式审核门未过，完整效果另验",
+      "Issue": "批次终态门未过：原wrapper.ExitCode=1；已有本体观察，正式审核受整批异常阻塞，不判该技能新增失败。",
+      "Evidence": [
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/input-2965-52008-8.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/sources-2965.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/frames.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/setup.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-batch.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/admission-2965.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/release-2965.json",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-map-whole-append.stderr.log",
+        "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/failure-2965.json",
+        "work/tmp/zero-profession-formal-book-right-52008-001-20261021-reject.txt",
+        "work/tmp/zero-profession-formal-book-existing-review-index-001-20261021.json",
+        "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/input-2965-52008-8.json",
+          "Sha256": "af9fd30623030210173e3f50fe9d4ae2d60a7eab92ca08460ab4b6b4e78bd366"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/sources-2965.json",
+          "Sha256": "6312226132facbf3b00973452d5507b0286769ff934803fcfa6cfdda0ec83257"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/frames.json",
+          "Sha256": "22dcd6dce5ee7c8dfa6f96e4b7d44318dbcc9713ad5fef0c324b105d7457642c"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/setup.json",
+          "Sha256": "fd3fad8385b659515185ef1421fafc32b85c805ad02bc2fc774ca14a39abd3f4"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-batch.json",
+          "Sha256": "f9b5231a93bc0a8e9c7254291a5a598871b87ae9869108fb36d9293570d1e0b4"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/admission-2965.json",
+          "Sha256": "3bb44766dd260985f38479ed9ecfc530c066f7ea04e634450c724df03b781ba5"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/release-2965.json",
+          "Sha256": "b1c2a934dec019735246e9a16c524dbc8f2e614d3d1ce877a82cdf3885655d75"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-map-whole-append.log",
+          "Sha256": "c286491c227a1cce74821eb88692bf4e4a055200ad0e168e2da1f081ca9efd00"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-book-001-book-b1/failure-2965.json",
+          "Sha256": "c4939b050f06a2cc578cd7c4d191900766b4566207e6266c5699bf221d01eae2"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-book-right-52008-001-20261021-reject.txt",
+          "Sha256": "23db6fdcaeca40a9e34ff1dbeba31361eb30e6fc4855271b8bdb8bdce6f3ee80"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-book-existing-review-index-001-20261021.json",
+          "Sha256": "9d12321efc321e7e350b2ffbdc21815f485dd971f751f1d7cbcdbffb8eab31e2"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+          "Sha256": "031a196bad69ccf0badde36c48210f33d7d9e116dc48d021e9c611f2284a108d"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+          "Sha256": "562bd519607218bcf96bb7508e2669b9bfdbcec5e079ca5c30ba4242b6532d8b"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json",
+          "Sha256": "e79c8e8bef51e1c91ee2e58b144583e4d85b7a7384b49a27f994d4a000d6b6c6"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/zero-professions-formal-intake285-001-20261021.json",
+        "Sha256": "b32c490a3560372af73c34fe6383e0001a55af235e402438d1331c2ea1e3b73b"
+      }
+    },
+    {
+      "ClassMask": 128,
+      "Branch": 1,
+      "SkillId": 51703,
+      "Status": "待复验",
+      "Batch": "skill-release-map3-five-right-harp-001-harp-b1",
+      "VerifiedAt": "2026-10-21",
+      "Counted": true,
+      "InputKind": "ordinary-preparation",
+      "EffectStatus": "已有本体施放观察；正式审核门未过，完整效果另验",
+      "Issue": "审核入口缺口：ordinary-preparation原件触发“Prepared/keeping inputs have separate release causes”；已有本体观察，须专门准备释放审核。",
+      "Evidence": [
+        "work/logs/20261021/skill-release-map3-five-right-harp-001-harp-b1/input-2963-51703-2.json",
+        "work/logs/20261021/skill-release-map3-five-right-harp-001-harp-b1/sources-2963.json",
+        "work/logs/20261021/skill-release-map3-five-right-harp-001-harp-b1/frames.json",
+        "work/logs/20261021/skill-release-map3-five-right-harp-001-harp-b1/setup.json",
+        "work/logs/20261021/skill-release-map3-five-right-harp-001-harp-b1/wrapper-batch.json",
+        "work/logs/20261021/skill-release-map3-five-right-harp-001-harp-b1/admission-2963.json",
+        "work/logs/20261021/skill-release-map3-five-right-harp-001-harp-b1/release-2963.json",
+        "work/logs/20261021/skill-release-map3-five-right-harp-001-harp-b1/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-map3-five-right-harp-001-harp-b1/wrapper-map-whole-append.stderr.log",
+        "work/tmp/zero-profession-formal-harp-right-51703-001-20261021-reject.txt",
+        "work/tmp/zero-profession-formal-harp-existing-review-index-001-20261021.json",
+        "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-harp-001-harp-b1/input-2963-51703-2.json",
+          "Sha256": "0a6645f60a4340eeea3d930be06d16e4d20a2dc6da47dd814df1c864944c1b65"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-harp-001-harp-b1/sources-2963.json",
+          "Sha256": "26d13dcbe5e820be8125c711f3e79ae13219056aba69b95f3ec73de75e87ca6e"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-harp-001-harp-b1/frames.json",
+          "Sha256": "2e586c72acb2763e0f1afe1e5d23e9bec88e37dc1f9ae7cd3fbe14ff0090b53d"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-harp-001-harp-b1/setup.json",
+          "Sha256": "12dbac940c5606845cb81f859dc6991fb02589563734a23e67e27f3a33204edd"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-harp-001-harp-b1/wrapper-batch.json",
+          "Sha256": "ca16d797943647f2bcb0ec86b4cc7585a90c3920794612880f5d6dc932400a6c"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-harp-001-harp-b1/admission-2963.json",
+          "Sha256": "88298e84e071c3ba637754e80d3c2647399830244b45009f5e13e1918e91ec84"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-harp-001-harp-b1/release-2963.json",
+          "Sha256": "fe35a7f98de6e2f6ed910d29e2cce317b3ad7dbb27795d0c97d2a73c71d42acd"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-harp-001-harp-b1/wrapper-map-whole-append.log",
+          "Sha256": "b073d67044d3fceee78b0a232b3e074572692e96e08011f03187216284ea278e"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-harp-001-harp-b1/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-harp-right-51703-001-20261021-reject.txt",
+          "Sha256": "ef0b5e01fe0b3035b415d811ef0945850da06b4481e5b6a8d6cc23f601428c01"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-harp-existing-review-index-001-20261021.json",
+          "Sha256": "bcb4a99fcbb33027a44c8cb8e037c0d633dec7133c17632ec516e71017f68216"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+          "Sha256": "031a196bad69ccf0badde36c48210f33d7d9e116dc48d021e9c611f2284a108d"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+          "Sha256": "562bd519607218bcf96bb7508e2669b9bfdbcec5e079ca5c30ba4242b6532d8b"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json",
+          "Sha256": "e79c8e8bef51e1c91ee2e58b144583e4d85b7a7384b49a27f994d4a000d6b6c6"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/zero-professions-formal-intake285-001-20261021.json",
+        "Sha256": "b32c490a3560372af73c34fe6383e0001a55af235e402438d1331c2ea1e3b73b"
+      }
+    },
+    {
+      "ClassMask": 128,
+      "Branch": 1,
+      "SkillId": 51706,
+      "Status": "待复验",
+      "Batch": "skill-release-map3-five-right-harp-001-harp-b1",
+      "VerifiedAt": "2026-10-21",
+      "Counted": true,
+      "InputKind": "ordinary-preparation",
+      "EffectStatus": "已有本体施放观察；正式审核门未过，完整效果另验",
+      "Issue": "审核入口缺口：ordinary-preparation原件触发“Prepared/keeping inputs have separate release causes”；已有本体观察，须专门准备释放审核。",
+      "Evidence": [
+        "work/logs/20261021/skill-release-map3-five-right-harp-001-harp-b1/input-2963-51706-4.json",
+        "work/logs/20261021/skill-release-map3-five-right-harp-001-harp-b1/sources-2963.json",
+        "work/logs/20261021/skill-release-map3-five-right-harp-001-harp-b1/frames.json",
+        "work/logs/20261021/skill-release-map3-five-right-harp-001-harp-b1/setup.json",
+        "work/logs/20261021/skill-release-map3-five-right-harp-001-harp-b1/wrapper-batch.json",
+        "work/logs/20261021/skill-release-map3-five-right-harp-001-harp-b1/admission-2963.json",
+        "work/logs/20261021/skill-release-map3-five-right-harp-001-harp-b1/release-2963.json",
+        "work/logs/20261021/skill-release-map3-five-right-harp-001-harp-b1/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-map3-five-right-harp-001-harp-b1/wrapper-map-whole-append.stderr.log",
+        "work/tmp/zero-profession-formal-harp-right-51706-001-20261021-reject.txt",
+        "work/tmp/zero-profession-formal-harp-existing-review-index-001-20261021.json",
+        "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+        "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-harp-001-harp-b1/input-2963-51706-4.json",
+          "Sha256": "ee2fdb37c5403da129fc2672187515b86e9df0aef67580cb0812c0ab5a595563"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-harp-001-harp-b1/sources-2963.json",
+          "Sha256": "26d13dcbe5e820be8125c711f3e79ae13219056aba69b95f3ec73de75e87ca6e"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-harp-001-harp-b1/frames.json",
+          "Sha256": "2e586c72acb2763e0f1afe1e5d23e9bec88e37dc1f9ae7cd3fbe14ff0090b53d"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-harp-001-harp-b1/setup.json",
+          "Sha256": "12dbac940c5606845cb81f859dc6991fb02589563734a23e67e27f3a33204edd"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-harp-001-harp-b1/wrapper-batch.json",
+          "Sha256": "ca16d797943647f2bcb0ec86b4cc7585a90c3920794612880f5d6dc932400a6c"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-harp-001-harp-b1/admission-2963.json",
+          "Sha256": "88298e84e071c3ba637754e80d3c2647399830244b45009f5e13e1918e91ec84"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-harp-001-harp-b1/release-2963.json",
+          "Sha256": "fe35a7f98de6e2f6ed910d29e2cce317b3ad7dbb27795d0c97d2a73c71d42acd"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-harp-001-harp-b1/wrapper-map-whole-append.log",
+          "Sha256": "b073d67044d3fceee78b0a232b3e074572692e96e08011f03187216284ea278e"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-map3-five-right-harp-001-harp-b1/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-harp-right-51706-001-20261021-reject.txt",
+          "Sha256": "ef0b5e01fe0b3035b415d811ef0945850da06b4481e5b6a8d6cc23f601428c01"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-harp-existing-review-index-001-20261021.json",
+          "Sha256": "bcb4a99fcbb33027a44c8cb8e037c0d633dec7133c17632ec516e71017f68216"
+        },
+        {
+          "Path": "work/tmp/zero-profession-formal-all13-existing230-independent-index-001-20261021.json",
+          "Sha256": "031a196bad69ccf0badde36c48210f33d7d9e116dc48d021e9c611f2284a108d"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-current-view-001-20261021.json",
+          "Sha256": "562bd519607218bcf96bb7508e2669b9bfdbcec5e079ca5c30ba4242b6532d8b"
+        },
+        {
+          "Path": "work/tmp/legacy-blocked-issues138-record-candidates-001-20261021.json",
+          "Sha256": "e79c8e8bef51e1c91ee2e58b144583e4d85b7a7384b49a27f994d4a000d6b6c6"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/zero-professions-formal-intake285-001-20261021.json",
+        "Sha256": "b32c490a3560372af73c34fe6383e0001a55af235e402438d1331c2ea1e3b73b"
+      }
+    }
+  ]
+}

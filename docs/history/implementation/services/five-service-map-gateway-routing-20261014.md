@@ -1,0 +1,70 @@
+# Map迁入：Gateway路由与输出入口
+
+本记录针对[五服务方案](../../snapshots/20261016/project/multi-service-deployment-plan-20261014.md)的S5源码接线。Gateway保持唯一外部socket、RC4和物理输出writer；Game签发角色owner，Map签发真实scene/actor。本文记录路由、宿主组合和Map RPC接线，场景算法与共同协议各有模块记录；源码不表示已部署或通过实机验证。
+
+## 已接源码
+
+- `Shared/Impact.Service.Contracts/MapRoutingContracts.cs`定义准确Zone连接、Game owner epoch/token、Map进程实例、scene epoch、actor lease/incarnation、route generation及entry operation身份。原`ConnectionGenerationIdentity`的长整型代次不能替代Gateway socket的GUID；路由直接携带完整`GatewayConnectionIdentity`。
+- Zone第一帧通过`GameZoneEntry`消费现有票据。Game完成真实角色/actor共同入场后返回`MapRouteAdmission`；Gateway校验真实Game、已连接原Map、entry共同完成证明和准确prefix 1，然后调用该Map的`MapRouteOpen`。没有Admission或完成不明时不把后续Zone输入发往场景，也不启用旧Game Zone旁路。
+- 入场后`MapRouteInput`携带同一Binding和准确ReceiveSequence。Input须只在有界FIFO接纳后返回；业务处理不能等反向输出完成才回接纳，否则Gateway对输入因果前缀的等待会形成环。
+- 首包授权和Input观察超时保留原请求/root；已知BeforeExecution拒绝不推进接纳前缀。首包以`GameZoneEntryResolve`、Map输入以`MapRouteResolveInput`观察原已拥有操作，不拿缺失/忘记回执证明未执行。
+- Zone输出只通过Map的`MapRouteOutput/Flush/Abort`。Game旧`GatewayOutput/Flush/Abort`只接受World路由；Game资产结果先经Map共同结果安装/发布入口，不能与Map各自从1开始竞争Zone发送序号。
+- Map输出携带Binding、SendSequence、RequiredInputPrefix、固定帧和可选业务共同完成证明。Gateway先等真实输入接纳前缀，再在原单writer送出；同SendSequence去重hash包括身份、因果前缀、证明和固定帧，不能只比较包体。自然事件可用prefix 0。`Written`仍表示真实外部可靠队列完成，不把RPCReceived当成功。
+- Zone关闭停止接收后先解析原未定首包/Input，使用真实AcceptedReceiveSequence关闭原Map。只有同Binding、同前缀、Finalized、零未定以及非entry的准确角色/actor退休证明才清理route；出错不能以socket关闭代替Game/Map退休成功。
+- 实际服务link失去时原socket停止，准确owner/actor/route和原请求仍保留。客户端观察超时不Abort共享RPC；恢复仅观察原runtime/同身份，不将迟到输入搬给新Map incarnation。单角色未定由自身route保留，不在Gateway加整服资产或场景锁。
+
+ServiceRpcOperation新增固定闭集50–55、60–62，共同协议按公共模块加入70–79，Game自然事件/实际资产成本为80/81，Map预约、退休捕获、确认和最终释放为82–85，失败入场实际旧owner释放为86。Resolve、决策和退休使用控制保留容量。70/80/81允许原已准入角色在停服期间完成已有成本或自然来源，但继续占数据预算；它们不能抢占恢复保留容量，外层新角色/输入仍关闭。Map输出同样使用数据预算。
+
+## Map RPC与原生连接
+
+`MapCommonRpcHandler`按实际Game/Gateway来源区分闭集操作。Map角色预约返回实际Runtime签发的actor，并记录固定entry root；共同Prepare/Decision/Finalize/Confirm/Release由真实`MapCommonParticipantAdapter`安装/释放场景结果，不把DTO本身当成执行证据。参与方改为每operation gate，公共接纳锁只保护元数据；SQLite资料编译、实际scene预约和结果安装不在一个所有角色共用的协议锁内。
+
+负准入只在实际未journal-Prepared时返回，保留原提案、owner sequence和诊断。适配器元数据按公共容量的operation数、每owner数量和字节计费；正常资料准备与负Abort分别保留有界预算，数据预算不足在Compile前返回可定位拒绝，不能导致连唯一Abort都无法记录。自然奖励准备的真实资格/冲突拒绝携带是否创建了本地cap的证据；唯一Abort实际撤销已有预约，只有已确认本次没有预约时可完成负回执。成本原始action必须仍在Map，不依据dictionary缺失伪造Abort成功。已Prepared、IPC未定及未完成结果继续保留原root。
+
+未发布入场的最终拒绝复用真实both-Abort与Archive旧writer Released证明。Map只清理已Aborted、从未Applied/Released的原owner证据；Game确认其真实旧资产writer释放后，Gateway根据准确原connection和entry root的负完成值清理socket route，不将失败回执或缺失记录本身当作未执行。该清理也保留有界准确成功回执，丢ACK不会让旧owner阻塞下一次真实Acquire。
+
+`MapGatewayConnection`复用原`ConnectionInputQueue`和`ConnectionOutputQueue`。输入在自身有界FIFO接纳后先回准确prefix，native处理不阻塞RPC reader；相同input seq须保持原plaintext hash。Map只有一个output序号和writer，原可靠队列新增本地上下文writer参数，只把固定proof/prefix值序列化，不传delegate。Native作用域冻结当前实际input prefix；AI/AOI自然发布为prefix 0。共同固定Inventory/Quest/派生属性组由`IMapPublicationContext.EnqueueCommonResult`同步接纳到这个队列，然后真实cap才释放，不能让AOI先发共同安装的新结果。观察超时重等原output root，不改发新序号或取消共享link。
+
+Map自然死亡固定来源按owner+scene独立FIFO投递Game，保持原SourceId、owner sequence、killer incarnation及一次固定掉落；无关角色不等A的结果。队列和去重均有界，满时来源仍由原scene账本保留；未知结果不取新的随机值或宣布成功。正常退休先排空本route真实输入，再停该actor观察者、冻结旧world actor产生新来源，等该owner既有自然prefix完成，最后捕获HP/位置/有效Buff并detach。Game协调共同退休、实际Archive最终保存和双方fence后，Map才清理旧actor。Game发起正常drain可使用-1请求Map捕获自身真实prefix，Gateway必须提交正的准确prefix；未知/未Open必须先让Game验证准确binding，不能由Gateway自行取消actor。
+
+地面权威收口按准确`SceneInstanceIdentity`分区：Values/Claims/Roots/Prepared/Installed各自在本scene短gate下维护，Prepare/Visible/Expire不再过滤或扫描全Map字典。待新增数量与actor ID预约索引在分区内累计，仍按原每scene 2048预算拒绝，拾取归属、incarnation、防重、3.6距离和未共同释放前的可见性保持原算法。Release/Abort只经实际在途operation→scene索引定位，最后一个claim/projection退出才释放索引slot；索引独立有界且不等待容量，不转移给其他scene或按缺失推定结果。Visible捕获本分区一致快照后在gate外过滤距离/排序；`Expire(scene, now)`只处理该scene，最近未声明物品的到期时间使同场景每actor维护无需重复扫描未到期集合。claimed物品不会被定时器取消，真正Abort释放claim后会恢复到期调度。本点仅改地面权威源码，native调用由场景模块对齐；静态检查通过，未额外编译或运行验证。
+
+Game后台实际Archive Committed前缀观察接入应用维护timer，每owner独立工作；Map确认覆盖已完成common prefix后同时trim参与方、实际action及其cost缓存。旧Release、已成功SavedPrefix、退休最终确认保存准确固定值成功回执的有界缓存；运输ACK丢失后的同业务观察不因真实actor已经清理而重执行或永久卡Unknown。缺失回执仍是Unknown，不能据此返回成功。后台维护异常保留原前缀及诊断，不升级为阻塞所有角色的保存屏障。
+
+菜单回选人迁入Map本地资格链：25499只接角色菜单模式，复用活跃lease的alive/combat状态及场景单调时钟；合格发原S41293，取消或资格失效发原S23117，80确认须实际经过10秒。确认后停止新输入、处理完已接纳FIFO，再异步启动准确旧root退休，不在native Session中等待自己的Session或持Actor.Commands等Game。当前已确认协议没有独立Zone确认ACK；原S23181和角色列表仍由Game在最终退休后从原World writer发送。切频道等其他模式仍明确未迁。
+
+当前native入口已迁场景准备/初始化/ready、移动与采集推进、普攻、目标及中心技能、持续技能停止/释放准备、选目标、地面拾取以及菜单回选人。Game-owned的商店、换装、强化、普通道具、开箱、任务主动交互、chat/GM等Zone请求尚无typed forward，返回未迁诊断并保持无业务成功，不能回调旧Game Zone实例或让Map持Store。这是功能缺口，SceneRuntime能力不能解释为全玩法已恢复。未知请求按每route+message首次记录，并在有界计数中累计；日志含角色及route generation，不逐帧占共享Console writer。
+
+## 配置与职责
+
+`config/services/gateway-application.example.json`新增Map peer。Gateway启动检查Login/Game/Map真实健康，三组服务授权key与管理key的实际材料必须不同；配置仅作为模板，未生成或更新`work/runtime/`配置。Map app自身仍须校验已由Game prepared/finalized的actor，不能因Gateway给出语法正确proof就授权未知角色。
+
+Game和Map应用接线同时收口：Game的现代组合不再构造`LocalSceneRegistry`、`SharedSceneInstance`或`DeathRewardDispatcher`，也不运行场景Tick；旧薄宿主仅在显式`ExternalListenersEnabled=true`分支使用原本地场景。现代Game旧明文连接入口只允许World，Zone必须走共同entry和Map路线。
+
+Game/Map都先实际监听，再连接真实peer并安装一次性应用handler，不能双方等对方业务Ready。Map在规范Catalog和实际Game身份未捕获时明确不准入；后续仅构造自身世界registry及真实MapRuntime。Game的Map入站6626和Gateway入站6623分key；Map的Game入站6624和Gateway入站6627分key，同pair双向共用其专属授权材料且身份认证独立。Gateway模板统一Login6622、Game6623、Map6627。全是配置模板约定，未改变现行运行端口。
+
+Game配置显式要求ArchiveDeploymentId，供退休/准确保存证明匹配已授权Archive，不能使用零UUID或凭空生成另一个部署身份。Map只读现有规范SQLite和显式活动配置，PG凭据不进入Map；初始化未接纳角色前的监听/目录加载失败由公共生命周期收口。正常Map停服先排空已接纳RPC、解析/退休原actor及Game共同结果，再停Tick、关闭双监听和peer并销毁密钥；IPC不可达不自动判Game已退出，也不是actor/fence证明。
+
+本模块修改Gateway路由、MapRouting纯值契约、共享原生队列上下文、RPC接线与参与方适配，以及Game/Login/Map宿主组合；没有直接PG读写、客户端字段重命名或新增协议包。真实场景算法由Map Runtime复用规范Catalog和Core公共算法，真实参与方确认和保存前缀门控继续由共同账本及Game/Map应用负责。Map启动预热原SceneCatalog共享定义与配置的实际默认world，不能把默认world首次读取留给第一个角色独占。
+
+本轮也修正了已有模板中的Game/Login认证不匹配：原Login只有Gateway key的6622 listener，Game模板却配置另一把game-login key。Login现在为Game独立6628 listener，仅授权Game，和6622 Gateway listener共用原认证/一次性票据/Archive恢复业务，独立RPC预算与正常排空；Game模板相应连接6628。Login的Gateway、Game、Archive及管理key实际材料均须不同，不以把错误key文件复制到同值方式绕开。
+
+服务管理`up all`源码收口为Archive实际准入→Login实际准入→Game与Map同时启动并观察双方实际准入→Gateway。只管理端口活着不能等同业务Ready；Game/Map监听先于互连，管理器不能顺序等Game业务Ready再启动Map。保留原进程归属、Hidden启动和Unknown生命周期保护；本轮没有执行管理入口。
+
+## 验证边界与待集中测试
+
+本模块未运行测试、压力、DB探针、IDA、服务启动或部署。必要生产编译及修改文件静态检查由本批总记录统一登记，不在模块记录重复宣称通过。
+
+集中测试应覆盖：
+
+1. 原生World/Zone票据、第一帧及初始化包序；Map prepared/confirmed前没有Zone发布或输入准入。
+2. entry/Input ACK丢失、RPC观察超时、已知未接纳、原账本待执行、迟到ACK与Close准确前缀。
+3. owner epoch、scene epoch、actor incarnation、route generation、Gateway GUID和实际Map runtime任一改变时拒绝；切图时旧路由不能发到新actor。
+4. 同SendSequence修改因果prefix/证明/帧；Map输出物理Flush失败；Game误向Zone旧输出的拒绝。
+5. Game/Map/客户端断链、首包Unknown、MapOpenUnknown与正常退出；未定角色保留恢复根、无关角色仍处理。
+6. 10/50/100人AOI/战斗输出、各路由有界预算、控制保留容量和共享link公平性；编译不能证明容量或实际客户端行为。
+7. 普攻/技能真实成本的共同安装、固定资产组先于AOI、同死亡来源单次RNG、掉落与拾取共用归属及防重。
+8. 持续超过每owner账本预算的成本/自然奖励，真实Archive提交后后台trim；旧Release/SavedPrefix/退休确认丢ACK的准确成功观察，重复及改动proof拒绝。
+9. 10秒菜单等待、战斗/死亡取消、重复确认、确认期间已有后续输入、自然来源freeze及同World回选人；该角色退休不等无关B。
+10. Game/Map冷启动双方并行、真实peer身份、资料预热、配置6622/6628与6623/6626和6624/6627配对；未迁Game-owned Zone入口属于后续功能验证前必须补齐的缺口。
+11. 多scene同时准备/安装/释放掉落和拾取，准确epoch/instance防串场；全满2048预算、重复root、未共同释放的新增隐藏/移除保留、claimed到期保护及Abort后到期回收；空分区Visible和重复维护不扫其他scene。

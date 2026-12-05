@@ -1,0 +1,45 @@
+minimum_pre_commit_version: '4.6.2'
+repos:
+  - repo: local
+    hooks:
+      - id: workspace-artifacts
+        name: Keep local research artifacts out of Git
+        entry: uv run --frozen python scripts/dev/guard.py
+        language: system
+        types: [file]
+      - id: ruff-check
+        name: Ruff lint
+        entry: uv run --frozen ruff check
+        language: system
+        types_or: [python, pyi]
+      - id: ruff-format
+        name: Ruff format
+        entry: uv run --frozen ruff format --check
+        language: system
+        types_or: [python, pyi]
+      - id: dotnet-format
+        name: C# formatting
+        entry: uv run --frozen python scripts/dev/check_dotnet_format.py
+        language: system
+        files: '\.(cs|csproj|props|sln)$'
+        pass_filenames: true
+      - id: server-reuse-boundaries
+        name: Reusable server transaction boundaries
+        entry: uv run --frozen python scripts/dev/check_server_reuse.py --files
+        language: system
+        files: '^src/server/Impact\.Server/.*\.cs$'
+        pass_filenames: true
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: check-yaml
+      - id: check-toml
+      - id: check-json
+      - id: check-merge-conflict
+      - id: check-added-large-files
+        args: [--maxkb=512, --enforce-all]
+        # Reviewed complete protocol ledgers and immutable evidence; exact paths only.
+        exclude: '^(docs/history/research/impact/impact-skill-root-macro-details-20261011\.md|docs/protocols/rmi-(semantics|workbench)\.18\.0\.1\.58\.json|docs/history/snapshots/20261019/remaining-professions/docs/protocols/rmi-semantics\.18\.0\.1\.58\.json)$'
+      - id: detect-private-key
+      - id: trailing-whitespace
+      - id: end-of-file-fixer

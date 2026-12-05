@@ -1,0 +1,29 @@
+{
+  "Date": "2026-10-19",
+  "Scope": "025/026 finite validation report integration only",
+  "Files": [
+    {
+      "Path": "docs/findings/remaining-professions-three-teams-20261019.md",
+      "BeforeSha256": "f6cd5186fbb5e9f8ebeee087f8fadff465929214c4bf7eb39f80877cdc2e50e4",
+      "AfterSha256": "1024a73c48926903fc593694edacb5dd788d76305797f3f40e1eec21d782c5c2"
+    },
+    {
+      "Path": "docs/project/status.md",
+      "BeforeSha256": "d83b32cbfb8704edb5e0726dcc7fa8e21bcb384b378ae27a179cf465ba6eecc3",
+      "AfterSha256": "d60f1142389637fc665a93c5684723a06aba696ef05c8c44fc6d21f2fe9c7ae8"
+    },
+    {
+      "Path": "docs/modules/combat.md",
+      "BeforeSha256": "41225ccb30d6186c0d7dae9154a5c79998db0d8c70d034dca629040131507ce1",
+      "AfterSha256": "66265a43937448520e89d3bf3b09a0afb7d52a05795381f3961d01257ff9e8f9"
+    },
+    {
+      "Path": "docs/history/deployments/remaining-professions-public-node023-20261019.md",
+      "BeforeSha256": "04f174b1e1ba09f20387ca569af010f0645f1336c88b2b7ceeb27c232d4aba6b",
+      "AfterSha256": "1bbe91824ec6f2ee577000e307495855446196f835924cddc38bb78aa509fae9"
+    }
+  ],
+  "Reference": "docs/history/validation/remaining-cannon-owned-lifetime-025-026-20261019.md",
+  "Boundary": "No server/test/build/native/PG/service operation; prior016/019 unchanged; exact30s/replacement/death/live-offline/backgroundfaulted not accepted",
+  "DocumentChecksPassed": true
+}

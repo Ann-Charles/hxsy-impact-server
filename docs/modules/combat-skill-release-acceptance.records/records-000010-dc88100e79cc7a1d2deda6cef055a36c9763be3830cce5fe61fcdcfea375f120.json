@@ -1,0 +1,649 @@
+{
+  "SchemaVersion": 1,
+  "Records": [
+    {
+      "ClassMask": 4096,
+      "Branch": 1,
+      "SkillId": 51169,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-holy-right-full-113",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "selector8-resource-variant",
+      "ReviewKind": "typed-selector8-resource-release",
+      "ParentRegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 4096,
+        "Branch": 1,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 60,
+        "SkillId": 52606,
+        "RangeId": "4096:1:60-89",
+        "FromLevel": 60,
+        "ToLevel": 89,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "4096:1:60-89",
+          "OwnerClassMask": 4096,
+          "Profession": "圣剑",
+          "Branch": 1,
+          "FromLevel": 60,
+          "ToLevel": 89,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 26,
+              "EffectIds": [
+                50954,
+                50963,
+                52646,
+                50966
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "dd86c70848acafdf09fee3c9ea32559a070098a79db4169de6847bfd5020b888",
+          "GrantedSkills": [
+            52610,
+            52894,
+            52909
+          ],
+          "Swaps": [
+            {
+              "From": 52604,
+              "To": 52909
+            },
+            {
+              "From": 52607,
+              "To": 52894
+            }
+          ],
+          "EffectiveRegistrationCandidates": [
+            52601,
+            52602,
+            52603,
+            52605,
+            52606,
+            52608,
+            52610,
+            52894,
+            52909,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "SelectorEntitlement": {
+        "SourceKind": "current-selector8-resource-variant",
+        "ParentSkillId": 52606,
+        "VariantSkillId": 51169,
+        "ActualParentNativeRank": 88,
+        "FormulaKey": 88
+      },
+      "Facts": {
+        "LegalSource": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "ParentPositiveNativeRegistration": true,
+        "CurrentSelector8Family": true,
+        "ActualFullResourceBefore": true,
+        "ExactPreparationAndReleaseCause": true,
+        "ExactExpectedExecution": true,
+        "WholeLocalFrameBijection": true,
+        "PositiveNativeRegistration": false
+      },
+      "ResourceEvidenceKind": "native-zero-observed-v1",
+      "EffectStatus": "实际满资源准备后自动变体及reset0，松键晚于动作；0次正结果/0；Miss0；完整效果另验",
+      "Issue": "通过独立资源变体来源；须先显式整类来源资格迁移，不伪装变体正登记或重复主技能通过。",
+      "Evidence": [
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/logs/20261020/skill-release-holy-right-full-113/input-2967-52606-0.json",
+        "work/logs/20261020/skill-release-holy-right-full-113/sources-2967.json",
+        "work/logs/20261020/skill-release-holy-right-full-113/frames.json",
+        "work/logs/20261020/skill-release-holy-right-full-113/wrapper-batch.json",
+        "work/logs/20261020/skill-release-holy-right-full-113/setup.json",
+        "work/logs/20261020/skill-release-holy-right-full-113/admission-2967.json",
+        "work/logs/20261020/skill-release-holy-right-full-113/release-2967.json",
+        "work/tmp/skill-release-holy113-before-fleet-inspect-20261020.json",
+        "work/tmp/skill-release-selector-preparation-fix031-harness-build-proof-20261020.json",
+        "work/tmp/skill-release-offline-map-move-fix029-product-build-proof-20261020.json",
+        "work/tmp/skill-release-offline-map-move-fix029-product-source-files-20261020.json",
+        "work/tmp/skill-release-offline-map-move-fix029-product-artifacts-20261020.json",
+        "work/tmp/selector-preparation-catalog-binaries/615a51a7e3693fe21c9ce69c77e4a8c382e33d46392025e0b1bbddf09296838b/Impact.Gameplay.Core.dll",
+        "work/tmp/selector-preparation-catalog-binaries/9a0a6b2861dd132fe7cac38cebb18d0ae7327e28d1c13d3170987d608ab4eeb2/Impact.Map.dll",
+        "work/logs/20261020/skill-release-holy-right-full-113/wrapper-map-whole-append.log",
+        "work/logs/20261020/skill-release-holy-right-full-113/wrapper-map-whole-append.stderr.log",
+        "work/tmp/selector-preparation-review-tools/4e6e11fe6a090e3fa5b6348905138a906604b8cd025e0f6f83d7ade35dc5ffba/skill_release_selector_preparation.py",
+        "work/tmp/selector-preparation-review-tools/4e6e11fe6a090e3fa5b6348905138a906604b8cd025e0f6f83d7ade35dc5ffba/skill_release_tiers.py",
+        "work/tmp/selector-preparation-review-tools/4e6e11fe6a090e3fa5b6348905138a906604b8cd025e0f6f83d7ade35dc5ffba/review_dedicated_skill_release.py",
+        "work/tmp/selector-preparation-review-tools/4e6e11fe6a090e3fa5b6348905138a906604b8cd025e0f6f83d7ade35dc5ffba/export_selector_preparation_acceptance_catalog.ps1",
+        "work/tmp/selector-preparation-full113-catalog-001-20261020.json",
+        "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/46b7901987643ebb56130a025b3689c3cbebdd1ac9545b67f724fe1f73b1c067/MapRuntime.Gameplay.cs",
+        "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/9205661584cfab906ef705b05fd4f78824bc4c264b5fdd0964f42da86b466ff5/MapRuntime.TargetSkills.cs",
+        "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/779bba4ae682a80aafcfef45fb6d546c7691122c012e9ba8fea67d5dba0c41d8/BuffPackets.cs",
+        "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/a6a70c67b7edff7b76d0f99fcef2527c7fe30450760d4ba1893f750179d5d436/BuffDisplayLifecycle.cs",
+        "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/5e5fd56dae8ea716cda439b9dffdd6cffcab8b468a4d4a2caf0c1d0939aa6a5d/CandidateCombatEffectRuntime.Activity.cs",
+        "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/5ad63fb942ac4600d8bf6c3816d68ac9936d080bc189d2b9271de82fc895b635/PlayerExtendedCombatMacros.cs",
+        "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/bb9756aed08bd8a6fc6fa66f154701b37969b0b2fdbd107409ebe559ea0c67fd/SharedSceneCombatBuffs.cs",
+        "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/45d70df01da7bf3bc57280ec891fdc9bc256955029d6112b87ea5392392882ad/SharedSceneNonAttackEffects.cs",
+        "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/c467545828db7229da0aa848e1713f23a64b4051c5d9ecfb6ea185a7da244567/SharedSceneNonAttackTrace.cs",
+        "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/cb2d179cf0647161e73e6cb4c8d9ef20a1b6dd0f325805e119a1b29a5bc0a24c/SharedScenePlayerHolySword.cs",
+        "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/723bba35a7c310217fc6fd9cf31800c307c4c488672c6437d4b385053f4702e1/SharedScenePlayerTargetSkill.cs",
+        "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/33eeb1faf4ab7324cadf6f37f27f5fca490898c19a26bc9af924ca9f67f35da1/SharedSceneWorldEffects.cs",
+        "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/fc44550c0e96de6892d18a4bf0dd0076d4a10b1a98fa4b70a1749fbf479eaf9a/ClientEffectProfessionHandlers.cs",
+        "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/fc3e07e61f11034b85375e4a4e8b69c9cbd2f377a06249701e7d7f99781edd4e/ClientSpellVariableCatalog.cs",
+        "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/69aaf67e0e56d1e12a2e1e1976b3e2549236742ae767e3c886bd9698213bda78/PlayerDeathPackets.cs",
+        "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/6be70313f511ca4db1a32e7e006e890368dc50555be8e527c31c2743a275f03b/ZoneSceneRuntime.cs",
+        "work/tmp/selector-preparation-full113-review-001-20261020.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-holy-right-full-113/input-2967-52606-0.json",
+          "Sha256": "531fa9601fb5b7861341f5e0790e436a4bb8a8e5d1c0fe32dfdd8eaf6898867a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-holy-right-full-113/sources-2967.json",
+          "Sha256": "65b97aae0c9c92660055f744e9cd7540aea55091344865e39dd7a3a165b3617e"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-holy-right-full-113/frames.json",
+          "Sha256": "37e619078fadf93de056e09e4c675e9b559b766086e18527987149efe22b93a8"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-holy-right-full-113/wrapper-batch.json",
+          "Sha256": "082ca65fb1ced2a194d25266c3047e055e7b2a67c3a845defd28c4503cae66e8"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-holy-right-full-113/setup.json",
+          "Sha256": "efc72a8e75ec7ba8ac65eb96aa321fdba6a15617ebe6299dea286d0db345b4e4"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-holy-right-full-113/admission-2967.json",
+          "Sha256": "ddac253505059dfc782a43c91e4ff1f92656f2c72988268f871e585f63f29000"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-holy-right-full-113/release-2967.json",
+          "Sha256": "5e86b5eb5fbeda74409259bff7e9f6a9fcdcbd0187be8600b4363e4a306eeee0"
+        },
+        {
+          "Path": "work/tmp/skill-release-holy113-before-fleet-inspect-20261020.json",
+          "Sha256": "18cbd51e2392ec71016f0a3df2f3ece1e23298548aff7fb1ff1f3641a4fae1ef"
+        },
+        {
+          "Path": "work/tmp/skill-release-selector-preparation-fix031-harness-build-proof-20261020.json",
+          "Sha256": "c9da0fda2f37dd9cb58251a94c3ec47120166beb75999f2bf965b32eccb2bbe2"
+        },
+        {
+          "Path": "work/tmp/skill-release-offline-map-move-fix029-product-build-proof-20261020.json",
+          "Sha256": "64fbe77846e0b9f3ecd57eec5f656080c7d100e82a1a0bb34b17768b32ecfa51"
+        },
+        {
+          "Path": "work/tmp/skill-release-offline-map-move-fix029-product-source-files-20261020.json",
+          "Sha256": "03236d865d9294a43d4bf78e6fa9cc56472d804b467a60cdd2c42b44a05714a3"
+        },
+        {
+          "Path": "work/tmp/skill-release-offline-map-move-fix029-product-artifacts-20261020.json",
+          "Sha256": "5d6bcd454073b219e6992388ed9f2962eb548d8a6a54f0ecf5acfe9e6726a803"
+        },
+        {
+          "Path": "work/tmp/selector-preparation-catalog-binaries/615a51a7e3693fe21c9ce69c77e4a8c382e33d46392025e0b1bbddf09296838b/Impact.Gameplay.Core.dll",
+          "Sha256": "615a51a7e3693fe21c9ce69c77e4a8c382e33d46392025e0b1bbddf09296838b"
+        },
+        {
+          "Path": "work/tmp/selector-preparation-catalog-binaries/9a0a6b2861dd132fe7cac38cebb18d0ae7327e28d1c13d3170987d608ab4eeb2/Impact.Map.dll",
+          "Sha256": "9a0a6b2861dd132fe7cac38cebb18d0ae7327e28d1c13d3170987d608ab4eeb2"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-holy-right-full-113/wrapper-map-whole-append.log",
+          "Sha256": "83edfd07d730c3a5126e68def870b40cadaf6afba34c3ff27307da867dc66579"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-holy-right-full-113/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/selector-preparation-review-tools/4e6e11fe6a090e3fa5b6348905138a906604b8cd025e0f6f83d7ade35dc5ffba/skill_release_selector_preparation.py",
+          "Sha256": "4895c04d4c6559ab326e0878aecb40b7c18f6cafd43fb573d93ea26363771074"
+        },
+        {
+          "Path": "work/tmp/selector-preparation-review-tools/4e6e11fe6a090e3fa5b6348905138a906604b8cd025e0f6f83d7ade35dc5ffba/skill_release_tiers.py",
+          "Sha256": "da74091dae3e4046e8f96566253947b6fe987935b3548089b89afd7a1065a280"
+        },
+        {
+          "Path": "work/tmp/selector-preparation-review-tools/4e6e11fe6a090e3fa5b6348905138a906604b8cd025e0f6f83d7ade35dc5ffba/review_dedicated_skill_release.py",
+          "Sha256": "15c36bf717b5ccd52aac89638901936d33449ce3adacbeb337d0c68857b8237b"
+        },
+        {
+          "Path": "work/tmp/selector-preparation-review-tools/4e6e11fe6a090e3fa5b6348905138a906604b8cd025e0f6f83d7ade35dc5ffba/export_selector_preparation_acceptance_catalog.ps1",
+          "Sha256": "2da93874bcd5c67cc385658ac52353755daaed1263671f0fa2a82a8bd290e944"
+        },
+        {
+          "Path": "work/tmp/selector-preparation-full113-catalog-001-20261020.json",
+          "Sha256": "9d6c2ee18ac08a59a26667770f426c1c4a380f27bc510b62cf71fbc6d7f10a05"
+        },
+        {
+          "Path": "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/46b7901987643ebb56130a025b3689c3cbebdd1ac9545b67f724fe1f73b1c067/MapRuntime.Gameplay.cs",
+          "Sha256": "46b7901987643ebb56130a025b3689c3cbebdd1ac9545b67f724fe1f73b1c067"
+        },
+        {
+          "Path": "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/9205661584cfab906ef705b05fd4f78824bc4c264b5fdd0964f42da86b466ff5/MapRuntime.TargetSkills.cs",
+          "Sha256": "9205661584cfab906ef705b05fd4f78824bc4c264b5fdd0964f42da86b466ff5"
+        },
+        {
+          "Path": "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/779bba4ae682a80aafcfef45fb6d546c7691122c012e9ba8fea67d5dba0c41d8/BuffPackets.cs",
+          "Sha256": "779bba4ae682a80aafcfef45fb6d546c7691122c012e9ba8fea67d5dba0c41d8"
+        },
+        {
+          "Path": "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/a6a70c67b7edff7b76d0f99fcef2527c7fe30450760d4ba1893f750179d5d436/BuffDisplayLifecycle.cs",
+          "Sha256": "a6a70c67b7edff7b76d0f99fcef2527c7fe30450760d4ba1893f750179d5d436"
+        },
+        {
+          "Path": "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/5e5fd56dae8ea716cda439b9dffdd6cffcab8b468a4d4a2caf0c1d0939aa6a5d/CandidateCombatEffectRuntime.Activity.cs",
+          "Sha256": "5e5fd56dae8ea716cda439b9dffdd6cffcab8b468a4d4a2caf0c1d0939aa6a5d"
+        },
+        {
+          "Path": "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/5ad63fb942ac4600d8bf6c3816d68ac9936d080bc189d2b9271de82fc895b635/PlayerExtendedCombatMacros.cs",
+          "Sha256": "5ad63fb942ac4600d8bf6c3816d68ac9936d080bc189d2b9271de82fc895b635"
+        },
+        {
+          "Path": "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/bb9756aed08bd8a6fc6fa66f154701b37969b0b2fdbd107409ebe559ea0c67fd/SharedSceneCombatBuffs.cs",
+          "Sha256": "bb9756aed08bd8a6fc6fa66f154701b37969b0b2fdbd107409ebe559ea0c67fd"
+        },
+        {
+          "Path": "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/45d70df01da7bf3bc57280ec891fdc9bc256955029d6112b87ea5392392882ad/SharedSceneNonAttackEffects.cs",
+          "Sha256": "45d70df01da7bf3bc57280ec891fdc9bc256955029d6112b87ea5392392882ad"
+        },
+        {
+          "Path": "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/c467545828db7229da0aa848e1713f23a64b4051c5d9ecfb6ea185a7da244567/SharedSceneNonAttackTrace.cs",
+          "Sha256": "c467545828db7229da0aa848e1713f23a64b4051c5d9ecfb6ea185a7da244567"
+        },
+        {
+          "Path": "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/cb2d179cf0647161e73e6cb4c8d9ef20a1b6dd0f325805e119a1b29a5bc0a24c/SharedScenePlayerHolySword.cs",
+          "Sha256": "cb2d179cf0647161e73e6cb4c8d9ef20a1b6dd0f325805e119a1b29a5bc0a24c"
+        },
+        {
+          "Path": "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/723bba35a7c310217fc6fd9cf31800c307c4c488672c6437d4b385053f4702e1/SharedScenePlayerTargetSkill.cs",
+          "Sha256": "723bba35a7c310217fc6fd9cf31800c307c4c488672c6437d4b385053f4702e1"
+        },
+        {
+          "Path": "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/33eeb1faf4ab7324cadf6f37f27f5fca490898c19a26bc9af924ca9f67f35da1/SharedSceneWorldEffects.cs",
+          "Sha256": "33eeb1faf4ab7324cadf6f37f27f5fca490898c19a26bc9af924ca9f67f35da1"
+        },
+        {
+          "Path": "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/fc44550c0e96de6892d18a4bf0dd0076d4a10b1a98fa4b70a1749fbf479eaf9a/ClientEffectProfessionHandlers.cs",
+          "Sha256": "fc44550c0e96de6892d18a4bf0dd0076d4a10b1a98fa4b70a1749fbf479eaf9a"
+        },
+        {
+          "Path": "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/fc3e07e61f11034b85375e4a4e8b69c9cbd2f377a06249701e7d7f99781edd4e/ClientSpellVariableCatalog.cs",
+          "Sha256": "fc3e07e61f11034b85375e4a4e8b69c9cbd2f377a06249701e7d7f99781edd4e"
+        },
+        {
+          "Path": "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/69aaf67e0e56d1e12a2e1e1976b3e2549236742ae767e3c886bd9698213bda78/PlayerDeathPackets.cs",
+          "Sha256": "69aaf67e0e56d1e12a2e1e1976b3e2549236742ae767e3c886bd9698213bda78"
+        },
+        {
+          "Path": "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/6be70313f511ca4db1a32e7e006e890368dc50555be8e527c31c2743a275f03b/ZoneSceneRuntime.cs",
+          "Sha256": "6be70313f511ca4db1a32e7e006e890368dc50555be8e527c31c2743a275f03b"
+        },
+        {
+          "Path": "work/tmp/selector-preparation-full113-review-001-20261020.json",
+          "Sha256": "c2a73becdb5923c70bd076a0a423743e529c019b460228c662a18c14c39901d8"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/selector-preparation-full113-review-001-20261020.json",
+        "Sha256": "c2a73becdb5923c70bd076a0a423743e529c019b460228c662a18c14c39901d8"
+      }
+    },
+    {
+      "ClassMask": 4096,
+      "Branch": 1,
+      "SkillId": 51181,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-holy-right-full-114",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "selector8-resource-variant",
+      "ReviewKind": "typed-selector8-resource-release",
+      "ParentRegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 4096,
+        "Branch": 1,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 60,
+        "SkillId": 52610,
+        "RangeId": "4096:1:60-89",
+        "FromLevel": 60,
+        "ToLevel": 89,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "4096:1:60-89",
+          "OwnerClassMask": 4096,
+          "Profession": "圣剑",
+          "Branch": 1,
+          "FromLevel": 60,
+          "ToLevel": 89,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 26,
+              "EffectIds": [
+                50954,
+                50963,
+                52646,
+                50966
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "dd86c70848acafdf09fee3c9ea32559a070098a79db4169de6847bfd5020b888",
+          "GrantedSkills": [
+            52610,
+            52894,
+            52909
+          ],
+          "Swaps": [
+            {
+              "From": 52604,
+              "To": 52909
+            },
+            {
+              "From": 52607,
+              "To": 52894
+            }
+          ],
+          "EffectiveRegistrationCandidates": [
+            52601,
+            52602,
+            52603,
+            52605,
+            52606,
+            52608,
+            52610,
+            52894,
+            52909,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "SelectorEntitlement": {
+        "SourceKind": "current-selector8-resource-variant",
+        "ParentSkillId": 52610,
+        "VariantSkillId": 51181,
+        "ActualParentNativeRank": 88,
+        "FormulaKey": 88
+      },
+      "Facts": {
+        "LegalSource": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "ParentPositiveNativeRegistration": true,
+        "CurrentSelector8Family": true,
+        "ActualFullResourceBefore": true,
+        "ExactPreparationAndReleaseCause": true,
+        "ExactExpectedExecution": true,
+        "WholeLocalFrameBijection": true,
+        "PositiveNativeRegistration": false
+      },
+      "ResourceEvidenceKind": "source-bound-net-drop-positive-increments-v1",
+      "EffectStatus": "实际满资源准备变体；源绑定消费后正增量闭合，首次原生资源23，中间0未观察；2次正结果/193952；Miss0；完整效果另验",
+      "Issue": "通过独立资源变体来源；须先显式整类来源资格迁移，不伪装变体正登记或重复主技能通过。",
+      "Evidence": [
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/logs/20261020/skill-release-holy-right-full-114/input-2967-52610-0.json",
+        "work/logs/20261020/skill-release-holy-right-full-114/sources-2967.json",
+        "work/logs/20261020/skill-release-holy-right-full-114/frames.json",
+        "work/logs/20261020/skill-release-holy-right-full-114/wrapper-batch.json",
+        "work/logs/20261020/skill-release-holy-right-full-114/setup.json",
+        "work/logs/20261020/skill-release-holy-right-full-114/admission-2967.json",
+        "work/logs/20261020/skill-release-holy-right-full-114/release-2967.json",
+        "work/tmp/skill-release-holy114-before-fleet-inspect-20261020.json",
+        "work/tmp/skill-release-selector-preparation-fix031-harness-build-proof-20261020.json",
+        "work/tmp/skill-release-offline-map-move-fix029-product-build-proof-20261020.json",
+        "work/tmp/skill-release-offline-map-move-fix029-product-source-files-20261020.json",
+        "work/tmp/skill-release-offline-map-move-fix029-product-artifacts-20261020.json",
+        "work/tmp/selector-preparation-catalog-binaries/615a51a7e3693fe21c9ce69c77e4a8c382e33d46392025e0b1bbddf09296838b/Impact.Gameplay.Core.dll",
+        "work/tmp/selector-preparation-catalog-binaries/9a0a6b2861dd132fe7cac38cebb18d0ae7327e28d1c13d3170987d608ab4eeb2/Impact.Map.dll",
+        "work/logs/20261020/skill-release-holy-right-full-114/wrapper-map-whole-append.log",
+        "work/logs/20261020/skill-release-holy-right-full-114/wrapper-map-whole-append.stderr.log",
+        "work/tmp/selector-preparation-review-tools/4e6e11fe6a090e3fa5b6348905138a906604b8cd025e0f6f83d7ade35dc5ffba/skill_release_selector_preparation.py",
+        "work/tmp/selector-preparation-review-tools/4e6e11fe6a090e3fa5b6348905138a906604b8cd025e0f6f83d7ade35dc5ffba/skill_release_tiers.py",
+        "work/tmp/selector-preparation-review-tools/4e6e11fe6a090e3fa5b6348905138a906604b8cd025e0f6f83d7ade35dc5ffba/review_dedicated_skill_release.py",
+        "work/tmp/selector-preparation-review-tools/4e6e11fe6a090e3fa5b6348905138a906604b8cd025e0f6f83d7ade35dc5ffba/export_selector_preparation_acceptance_catalog.ps1",
+        "work/tmp/selector-preparation-full114-catalog-001-20261020.json",
+        "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/46b7901987643ebb56130a025b3689c3cbebdd1ac9545b67f724fe1f73b1c067/MapRuntime.Gameplay.cs",
+        "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/9205661584cfab906ef705b05fd4f78824bc4c264b5fdd0964f42da86b466ff5/MapRuntime.TargetSkills.cs",
+        "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/779bba4ae682a80aafcfef45fb6d546c7691122c012e9ba8fea67d5dba0c41d8/BuffPackets.cs",
+        "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/a6a70c67b7edff7b76d0f99fcef2527c7fe30450760d4ba1893f750179d5d436/BuffDisplayLifecycle.cs",
+        "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/5e5fd56dae8ea716cda439b9dffdd6cffcab8b468a4d4a2caf0c1d0939aa6a5d/CandidateCombatEffectRuntime.Activity.cs",
+        "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/5ad63fb942ac4600d8bf6c3816d68ac9936d080bc189d2b9271de82fc895b635/PlayerExtendedCombatMacros.cs",
+        "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/bb9756aed08bd8a6fc6fa66f154701b37969b0b2fdbd107409ebe559ea0c67fd/SharedSceneCombatBuffs.cs",
+        "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/45d70df01da7bf3bc57280ec891fdc9bc256955029d6112b87ea5392392882ad/SharedSceneNonAttackEffects.cs",
+        "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/c467545828db7229da0aa848e1713f23a64b4051c5d9ecfb6ea185a7da244567/SharedSceneNonAttackTrace.cs",
+        "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/cb2d179cf0647161e73e6cb4c8d9ef20a1b6dd0f325805e119a1b29a5bc0a24c/SharedScenePlayerHolySword.cs",
+        "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/723bba35a7c310217fc6fd9cf31800c307c4c488672c6437d4b385053f4702e1/SharedScenePlayerTargetSkill.cs",
+        "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/33eeb1faf4ab7324cadf6f37f27f5fca490898c19a26bc9af924ca9f67f35da1/SharedSceneWorldEffects.cs",
+        "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/fc44550c0e96de6892d18a4bf0dd0076d4a10b1a98fa4b70a1749fbf479eaf9a/ClientEffectProfessionHandlers.cs",
+        "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/fc3e07e61f11034b85375e4a4e8b69c9cbd2f377a06249701e7d7f99781edd4e/ClientSpellVariableCatalog.cs",
+        "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/69aaf67e0e56d1e12a2e1e1976b3e2549236742ae767e3c886bd9698213bda78/PlayerDeathPackets.cs",
+        "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/6be70313f511ca4db1a32e7e006e890368dc50555be8e527c31c2743a275f03b/ZoneSceneRuntime.cs",
+        "work/tmp/selector-preparation-full114-review-001-20261020.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-holy-right-full-114/input-2967-52610-0.json",
+          "Sha256": "1a44165615ebeaa345779c315e1df29cd8f194b82bf92a09d8182449ebc7d5b7"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-holy-right-full-114/sources-2967.json",
+          "Sha256": "65b97aae0c9c92660055f744e9cd7540aea55091344865e39dd7a3a165b3617e"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-holy-right-full-114/frames.json",
+          "Sha256": "c1d7d0403f71a51c5a6a6965ffabfa95e4038fe845d7fbbe02056ac18e0fce29"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-holy-right-full-114/wrapper-batch.json",
+          "Sha256": "6a6b2035b58d927d0381d09489b3d0b031e3bcff59fb5bb2341497f79da3e4fb"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-holy-right-full-114/setup.json",
+          "Sha256": "ca8cdf1e14d541569d06fb0b38c9a66b0f0c10484b812a510dd244c7c6906a95"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-holy-right-full-114/admission-2967.json",
+          "Sha256": "4c3152f54032a132bd2433f86f74192b947639dd18c8516e7d8bdfb970b5fc52"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-holy-right-full-114/release-2967.json",
+          "Sha256": "23d9914e54330ccff5bfed410dc6464b7fc33427d21ba9cd0b6e85891087303d"
+        },
+        {
+          "Path": "work/tmp/skill-release-holy114-before-fleet-inspect-20261020.json",
+          "Sha256": "18cbd51e2392ec71016f0a3df2f3ece1e23298548aff7fb1ff1f3641a4fae1ef"
+        },
+        {
+          "Path": "work/tmp/skill-release-selector-preparation-fix031-harness-build-proof-20261020.json",
+          "Sha256": "c9da0fda2f37dd9cb58251a94c3ec47120166beb75999f2bf965b32eccb2bbe2"
+        },
+        {
+          "Path": "work/tmp/skill-release-offline-map-move-fix029-product-build-proof-20261020.json",
+          "Sha256": "64fbe77846e0b9f3ecd57eec5f656080c7d100e82a1a0bb34b17768b32ecfa51"
+        },
+        {
+          "Path": "work/tmp/skill-release-offline-map-move-fix029-product-source-files-20261020.json",
+          "Sha256": "03236d865d9294a43d4bf78e6fa9cc56472d804b467a60cdd2c42b44a05714a3"
+        },
+        {
+          "Path": "work/tmp/skill-release-offline-map-move-fix029-product-artifacts-20261020.json",
+          "Sha256": "5d6bcd454073b219e6992388ed9f2962eb548d8a6a54f0ecf5acfe9e6726a803"
+        },
+        {
+          "Path": "work/tmp/selector-preparation-catalog-binaries/615a51a7e3693fe21c9ce69c77e4a8c382e33d46392025e0b1bbddf09296838b/Impact.Gameplay.Core.dll",
+          "Sha256": "615a51a7e3693fe21c9ce69c77e4a8c382e33d46392025e0b1bbddf09296838b"
+        },
+        {
+          "Path": "work/tmp/selector-preparation-catalog-binaries/9a0a6b2861dd132fe7cac38cebb18d0ae7327e28d1c13d3170987d608ab4eeb2/Impact.Map.dll",
+          "Sha256": "9a0a6b2861dd132fe7cac38cebb18d0ae7327e28d1c13d3170987d608ab4eeb2"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-holy-right-full-114/wrapper-map-whole-append.log",
+          "Sha256": "83f54053a75307479c31e6a035c5bc10cc1ce27acb60c7e3accce65c0abf3b8b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-holy-right-full-114/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/selector-preparation-review-tools/4e6e11fe6a090e3fa5b6348905138a906604b8cd025e0f6f83d7ade35dc5ffba/skill_release_selector_preparation.py",
+          "Sha256": "4895c04d4c6559ab326e0878aecb40b7c18f6cafd43fb573d93ea26363771074"
+        },
+        {
+          "Path": "work/tmp/selector-preparation-review-tools/4e6e11fe6a090e3fa5b6348905138a906604b8cd025e0f6f83d7ade35dc5ffba/skill_release_tiers.py",
+          "Sha256": "da74091dae3e4046e8f96566253947b6fe987935b3548089b89afd7a1065a280"
+        },
+        {
+          "Path": "work/tmp/selector-preparation-review-tools/4e6e11fe6a090e3fa5b6348905138a906604b8cd025e0f6f83d7ade35dc5ffba/review_dedicated_skill_release.py",
+          "Sha256": "15c36bf717b5ccd52aac89638901936d33449ce3adacbeb337d0c68857b8237b"
+        },
+        {
+          "Path": "work/tmp/selector-preparation-review-tools/4e6e11fe6a090e3fa5b6348905138a906604b8cd025e0f6f83d7ade35dc5ffba/export_selector_preparation_acceptance_catalog.ps1",
+          "Sha256": "2da93874bcd5c67cc385658ac52353755daaed1263671f0fa2a82a8bd290e944"
+        },
+        {
+          "Path": "work/tmp/selector-preparation-full114-catalog-001-20261020.json",
+          "Sha256": "6c392c0a92c8bc74e71b8a5e81dcb694a61ef6dd6e5a4660e068881600bce413"
+        },
+        {
+          "Path": "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/46b7901987643ebb56130a025b3689c3cbebdd1ac9545b67f724fe1f73b1c067/MapRuntime.Gameplay.cs",
+          "Sha256": "46b7901987643ebb56130a025b3689c3cbebdd1ac9545b67f724fe1f73b1c067"
+        },
+        {
+          "Path": "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/9205661584cfab906ef705b05fd4f78824bc4c264b5fdd0964f42da86b466ff5/MapRuntime.TargetSkills.cs",
+          "Sha256": "9205661584cfab906ef705b05fd4f78824bc4c264b5fdd0964f42da86b466ff5"
+        },
+        {
+          "Path": "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/779bba4ae682a80aafcfef45fb6d546c7691122c012e9ba8fea67d5dba0c41d8/BuffPackets.cs",
+          "Sha256": "779bba4ae682a80aafcfef45fb6d546c7691122c012e9ba8fea67d5dba0c41d8"
+        },
+        {
+          "Path": "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/a6a70c67b7edff7b76d0f99fcef2527c7fe30450760d4ba1893f750179d5d436/BuffDisplayLifecycle.cs",
+          "Sha256": "a6a70c67b7edff7b76d0f99fcef2527c7fe30450760d4ba1893f750179d5d436"
+        },
+        {
+          "Path": "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/5e5fd56dae8ea716cda439b9dffdd6cffcab8b468a4d4a2caf0c1d0939aa6a5d/CandidateCombatEffectRuntime.Activity.cs",
+          "Sha256": "5e5fd56dae8ea716cda439b9dffdd6cffcab8b468a4d4a2caf0c1d0939aa6a5d"
+        },
+        {
+          "Path": "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/5ad63fb942ac4600d8bf6c3816d68ac9936d080bc189d2b9271de82fc895b635/PlayerExtendedCombatMacros.cs",
+          "Sha256": "5ad63fb942ac4600d8bf6c3816d68ac9936d080bc189d2b9271de82fc895b635"
+        },
+        {
+          "Path": "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/bb9756aed08bd8a6fc6fa66f154701b37969b0b2fdbd107409ebe559ea0c67fd/SharedSceneCombatBuffs.cs",
+          "Sha256": "bb9756aed08bd8a6fc6fa66f154701b37969b0b2fdbd107409ebe559ea0c67fd"
+        },
+        {
+          "Path": "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/45d70df01da7bf3bc57280ec891fdc9bc256955029d6112b87ea5392392882ad/SharedSceneNonAttackEffects.cs",
+          "Sha256": "45d70df01da7bf3bc57280ec891fdc9bc256955029d6112b87ea5392392882ad"
+        },
+        {
+          "Path": "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/c467545828db7229da0aa848e1713f23a64b4051c5d9ecfb6ea185a7da244567/SharedSceneNonAttackTrace.cs",
+          "Sha256": "c467545828db7229da0aa848e1713f23a64b4051c5d9ecfb6ea185a7da244567"
+        },
+        {
+          "Path": "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/cb2d179cf0647161e73e6cb4c8d9ef20a1b6dd0f325805e119a1b29a5bc0a24c/SharedScenePlayerHolySword.cs",
+          "Sha256": "cb2d179cf0647161e73e6cb4c8d9ef20a1b6dd0f325805e119a1b29a5bc0a24c"
+        },
+        {
+          "Path": "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/723bba35a7c310217fc6fd9cf31800c307c4c488672c6437d4b385053f4702e1/SharedScenePlayerTargetSkill.cs",
+          "Sha256": "723bba35a7c310217fc6fd9cf31800c307c4c488672c6437d4b385053f4702e1"
+        },
+        {
+          "Path": "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/33eeb1faf4ab7324cadf6f37f27f5fca490898c19a26bc9af924ca9f67f35da1/SharedSceneWorldEffects.cs",
+          "Sha256": "33eeb1faf4ab7324cadf6f37f27f5fca490898c19a26bc9af924ca9f67f35da1"
+        },
+        {
+          "Path": "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/fc44550c0e96de6892d18a4bf0dd0076d4a10b1a98fa4b70a1749fbf479eaf9a/ClientEffectProfessionHandlers.cs",
+          "Sha256": "fc44550c0e96de6892d18a4bf0dd0076d4a10b1a98fa4b70a1749fbf479eaf9a"
+        },
+        {
+          "Path": "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/fc3e07e61f11034b85375e4a4e8b69c9cbd2f377a06249701e7d7f99781edd4e/ClientSpellVariableCatalog.cs",
+          "Sha256": "fc3e07e61f11034b85375e4a4e8b69c9cbd2f377a06249701e7d7f99781edd4e"
+        },
+        {
+          "Path": "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/69aaf67e0e56d1e12a2e1e1976b3e2549236742ae767e3c886bd9698213bda78/PlayerDeathPackets.cs",
+          "Sha256": "69aaf67e0e56d1e12a2e1e1976b3e2549236742ae767e3c886bd9698213bda78"
+        },
+        {
+          "Path": "work/tmp/selector-resource-evidence-proposal-20261020/source-consumers/6be70313f511ca4db1a32e7e006e890368dc50555be8e527c31c2743a275f03b/ZoneSceneRuntime.cs",
+          "Sha256": "6be70313f511ca4db1a32e7e006e890368dc50555be8e527c31c2743a275f03b"
+        },
+        {
+          "Path": "work/tmp/selector-preparation-full114-review-001-20261020.json",
+          "Sha256": "80eb41d429f52d934f97b60d2d1962817643f5242f9f3f0c1c1b9851b7ec3e5f"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/selector-preparation-full114-review-001-20261020.json",
+        "Sha256": "80eb41d429f52d934f97b60d2d1962817643f5242f9f3f0c1c1b9851b7ec3e5f"
+      }
+    }
+  ]
+}

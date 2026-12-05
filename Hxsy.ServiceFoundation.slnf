@@ -1,0 +1,29 @@
+{
+  "solution": {
+    "path": "Hxsy.sln",
+    "projects": [
+      "src\\server\\Shared\\Impact.Service.Contracts\\Impact.Service.Contracts.csproj",
+      "src\\server\\Shared\\Impact.Persistence.Contracts\\Impact.Persistence.Contracts.csproj",
+      "src\\server\\Shared\\Impact.Service.Transport\\Impact.Service.Transport.csproj",
+      "src\\server\\Shared\\Impact.Service.Hosting\\Impact.Service.Hosting.csproj",
+      "src\\server\\Hosts\\Impact.GatewayHost\\Impact.GatewayHost.csproj",
+      "src\\server\\Hosts\\Impact.LoginHost\\Impact.LoginHost.csproj",
+      "src\\server\\Hosts\\Impact.GameHost\\Impact.GameHost.csproj",
+      "src\\server\\Hosts\\Impact.MapHost\\Impact.MapHost.csproj",
+      "src\\server\\Shared\\Impact.Client.Protocol\\Impact.Client.Protocol.csproj",
+      "src\\server\\Shared\\Impact.Gameplay.Core\\Impact.Gameplay.Core.csproj",
+      "src\\server\\Compatibility\\Impact.Server\\Impact.Server.csproj",
+      "src\\server\\Hosts\\Impact.PersistenceHost\\Impact.PersistenceHost.csproj",
+      "src\\tools\\Impact.ClientData\\Impact.ClientData.csproj",
+      "src\\tools\\Impact.Gm\\Impact.Gm.csproj",
+      "src\\tools\\Impact.PostgresSetup\\Impact.PostgresSetup.csproj",
+      "src\\tools\\Impact.Service.Manager\\Impact.Service.Manager.csproj",
+      "src\\server\\Services\\Impact.Gateway\\Impact.Gateway.csproj",
+      "src\\server\\Services\\Impact.Login\\Impact.Login.csproj",
+      "src\\server\\Services\\Impact.Game\\Impact.Game.csproj",
+      "src\\server\\Services\\Impact.Game.Runtime\\Impact.Game.Runtime.csproj",
+      "src\\server\\Shared\\Impact.World.Operations\\Impact.World.Operations.csproj",
+      "src\\server\\Services\\Impact.Map\\Impact.Map.csproj"
+    ]
+  }
+}

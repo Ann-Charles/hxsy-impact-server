@@ -1,0 +1,15 @@
+{
+  "workspace": "../../../..",
+  "kind": "Login",
+  "deploymentId": "00000000-0000-0000-0000-000000000000",
+  "managementAddress": "127.0.0.1",
+  "managementPort": 6602,
+  "managementPrincipalId": "00000000-0000-0000-0000-000000000000",
+  "managementAuthenticationKeyFile": "../.keys/login-management.local.key",
+  "startupTimeoutMilliseconds": 10000,
+  "drainTimeoutMilliseconds": 120000,
+  "quiesceTimeoutMilliseconds": 10000,
+  "maximumControlConnections": 8,
+  "maximumControlFrameBytes": 65536,
+  "applicationConfigurationFile": "application.local.json"
+}

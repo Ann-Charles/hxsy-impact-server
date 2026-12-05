@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <Description>Isolated process observation checks using only test-owned short-lived children; no service or database startup.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/tools/Impact.Service.Manager/Impact.Service.Manager.csproj" />
+  </ItemGroup>
+</Project>

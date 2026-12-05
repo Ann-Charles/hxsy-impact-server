@@ -1,0 +1,29 @@
+# 本地登录器与SDK桥接
+
+
+## 当前职责
+
+WinForms登录器直接请求已运行的Gateway账号入口，提供注册、密码登录、客户端副本选择及启动反馈。它不启动、停止、部署或健康维护服务；服务管理使用Taskfile公共`services:*`和管理器。旧“等待脚本启动服务”的方案及卡住复现只留历史。
+
+通过认证后启动`work/runtime/client-local-<桥接哈希>/`独立运行副本中的game.bin EasyFun。SDK桥接是Windows x64 C DLL，经当前Native_*导出回调传一次性票据；game.bin及官方安装资源不在此任务中修改。大资源junction只读复用安装目录，不经junction更新游戏。
+
+## 回调与本机数据
+
+客户端UI在Native_Login返回后会清SDK登录标志，因此桥接在同UI线程消息循环延后回调；服务端先发登录ready才触发客户端SDK消息8。副本连接端点、运行目录和账号绑定不满足时拒绝回调，不使用旧固定token。
+
+记住密码默认由用户选择；成功认证后使用DPAPI CurrentUser保存本机密文并绑定区分大小写的账号。切账号、取消保存或无法解密时清理密文；日志不输出密码、票据或保护数据。界面设置及配置仅存忽略文件。
+
+## 界面与故障边界
+
+直接登录界面、界面拆分与DirectInput启动修复按新报告维护；旧ctypes/脚本测试、渲染检查和历史成功启动只说明各自构建。真实注册/登录/SDK回调、冷启动与返回登录后的重新鉴权按当前构建独立验收，不能由截图或进程存在推定完成。
+
+SDK当前/旧样本地址不合并为通用地址，.57历史地址仅在归档保留。协议见[登录角色](../protocols/login-characters.md)。
+
+
+## 依据与验收
+
+源码、定向验证、运行发布与客户端验收分别按[模块状态](../project/status.md)登记。下列原报告保留样本、地址、算法、日志、失败和批次范围；本页不替它们新增验收。
+
+- [launcher-direct-login-ui-20261015](../history/implementation/tools/launcher-direct-login-ui-20261015.md)
+- [launcher-directinput-startup-20261015](../history/implementation/tools/launcher-directinput-startup-20261015.md)
+- [launcher-server-startup-wait-20261009](../history/implementation/tools/launcher-server-startup-wait-20261009.md)

@@ -1,0 +1,2269 @@
+{
+  "SchemaVersion": 1,
+  "Records": [
+    {
+      "ClassMask": 16,
+      "Branch": 0,
+      "SkillId": 52861,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-pistol-wave029-low1-left-field",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "source-triggered-skill",
+      "EffectStatus": "真实父52820触发地面场，1场完整周期/自然到期，子技6次正结果/合计33862及HP闭合；完整Buff效果另验",
+      "Issue": "按实际档位和真实父来源独审；没有子直接输入或伪造子正登记，未由父通过推定子通过。",
+      "TriggerSource": {
+        "ParentSkillId": 52820,
+        "ChildSkillId": 52861,
+        "ParentRootEffectIds": [
+          51907
+        ],
+        "ChildRootEffectIds": [
+          52861
+        ],
+        "SourceKind": "current-explicit-linked-ground-field",
+        "RawLink": "52861$2$0",
+        "SeedSkillId": 52820,
+        "SkillPath": [
+          52820,
+          52861
+        ]
+      },
+      "Facts": {
+        "LegalSource": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "ParentPositiveNativeRegistration": true,
+        "CurrentTriggerGraphQualified": true,
+        "SourceActiveAtInvocation": true,
+        "ExactTriggeredSkillResult": true,
+        "NoDirectChildRequest": true,
+        "CompleteGroundFieldLifetime": true,
+        "NaturalExpiredRetirement": true,
+        "ExactGroundFieldNativeVisual": true,
+        "WholeChildStreamBijection": true,
+        "PositiveNativeRegistration": false
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-pistol-wave029-low1-left-field/admission-2994.json",
+        "work/logs/20261022/skill-release-pistol-wave029-low1-left-field/complete.json",
+        "work/logs/20261022/skill-release-pistol-wave029-low1-left-field/frames.json",
+        "work/logs/20261022/skill-release-pistol-wave029-low1-left-field/input-2994-52820-0.json",
+        "work/logs/20261022/skill-release-pistol-wave029-low1-left-field/input-matrix-2994.json",
+        "work/logs/20261022/skill-release-pistol-wave029-low1-left-field/matrix.json",
+        "work/logs/20261022/skill-release-pistol-wave029-low1-left-field/receipts.json",
+        "work/logs/20261022/skill-release-pistol-wave029-low1-left-field/release-2994.json",
+        "work/logs/20261022/skill-release-pistol-wave029-low1-left-field/release-acceptance.json",
+        "work/logs/20261022/skill-release-pistol-wave029-low1-left-field/setup.json",
+        "work/logs/20261022/skill-release-pistol-wave029-low1-left-field/sources-2994.json",
+        "work/logs/20261022/skill-release-pistol-wave029-low1-left-field/targets-2994.json",
+        "work/logs/20261022/skill-release-pistol-wave029-low1-left-field/wrapper-batch.json",
+        "work/logs/20261022/skill-release-pistol-wave029-low1-left-field/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-pistol-wave029-low1-left-field/wrapper-map-whole-append.stderr.log",
+        "work/tmp/pistol-wave029-low1-left-parent-52820-review-20261022.json",
+        "work/tmp/pistol-wave029-low1-left-child-52861-catalog-20261022.json",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/linked-ground-field-catalog-core/39fa911bdf530e5014c5cbba3008167d168357f95ce77f4dcf8a594785601f3d/Impact.Gameplay.Core.dll",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+        "work/tmp/skill-acceptance-inventory-20261020.json",
+        "work/tmp/skill-acceptance-linked-catalog-002-20261020.json",
+        "work/tmp/retained003-reuse002-20261022-harness-proof.json",
+        "work/tmp/retained003-reuse002-20261022-harness-sources.json",
+        "work/tmp/linked-ground-field-review-tools/4b12fd5c7959ee63f011f9cbdca0a06818cad79d062dd0d7ceeb1af65366440d/export_linked_ground_field_acceptance_catalog.ps1",
+        "work/tmp/linked-ground-field-review-tools/4b12fd5c7959ee63f011f9cbdca0a06818cad79d062dd0d7ceeb1af65366440d/review_dedicated_skill_release.py",
+        "work/tmp/linked-ground-field-review-tools/4b12fd5c7959ee63f011f9cbdca0a06818cad79d062dd0d7ceeb1af65366440d/review_linked_ground_field_skill_release.py",
+        "work/tmp/linked-ground-field-review-tools/4b12fd5c7959ee63f011f9cbdca0a06818cad79d062dd0d7ceeb1af65366440d/review_linked_self_command_skill_release.py",
+        "work/tmp/linked-ground-field-review-tools/4b12fd5c7959ee63f011f9cbdca0a06818cad79d062dd0d7ceeb1af65366440d/review_native_skill_release.py",
+        "work/tmp/linked-ground-field-review-tools/4b12fd5c7959ee63f011f9cbdca0a06818cad79d062dd0d7ceeb1af65366440d/skill_release_acceptance.py",
+        "work/tmp/linked-ground-field-review-tools/4b12fd5c7959ee63f011f9cbdca0a06818cad79d062dd0d7ceeb1af65366440d/skill_release_tiers.py",
+        "work/tmp/linked-ground-field-review-tools/4b12fd5c7959ee63f011f9cbdca0a06818cad79d062dd0d7ceeb1af65366440d/SharedScenePlayerGroundFieldDiagnostics.cs",
+        "work/tmp/linked-ground-field-review-tools/4b12fd5c7959ee63f011f9cbdca0a06818cad79d062dd0d7ceeb1af65366440d/SharedScenePlayerLinkedSkills.cs",
+        "work/tmp/linked-ground-field-review-tools/4b12fd5c7959ee63f011f9cbdca0a06818cad79d062dd0d7ceeb1af65366440d/SharedScenePlayerOrbitSkills.cs",
+        "work/tmp/linked-ground-field-review-tools/4b12fd5c7959ee63f011f9cbdca0a06818cad79d062dd0d7ceeb1af65366440d/ClientEffectCommandFactory.Extended.cs",
+        "work/tmp/linked-ground-field-review-tools/4b12fd5c7959ee63f011f9cbdca0a06818cad79d062dd0d7ceeb1af65366440d/ClientTargetedSkillCatalog.cs",
+        "work/tmp/linked-ground-field-review-tools/4b12fd5c7959ee63f011f9cbdca0a06818cad79d062dd0d7ceeb1af65366440d/GroundFieldPackets.cs",
+        "work/tmp/linked-ground-field-review-tools/4b12fd5c7959ee63f011f9cbdca0a06818cad79d062dd0d7ceeb1af65366440d/TargetedSkillEventPackets.cs",
+        "work/tmp/linked-ground-field-review-tools/4b12fd5c7959ee63f011f9cbdca0a06818cad79d062dd0d7ceeb1af65366440d/PlayerSkillExecutionAdapter.Linked.cs",
+        "work/tmp/linked-ground-field-review-tools/4b12fd5c7959ee63f011f9cbdca0a06818cad79d062dd0d7ceeb1af65366440d/manifest.json",
+        "work/tmp/pistol-wave029-low1-left-child-52861-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-low1-left-field/admission-2994.json",
+          "Sha256": "9de4c0927b586bfba297acffeebdd79e270a4e021297a04b40d28a078c42e9ff"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-low1-left-field/complete.json",
+          "Sha256": "bca83d5999428bc47eb7a9ba22f41de2516811c4983513064030f7aa12897cd4"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-low1-left-field/frames.json",
+          "Sha256": "ee4a321e3b48f1c48a55c0f3af1e15c17bce4da563d2f30c9b595d70a6bd1ade"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-low1-left-field/input-2994-52820-0.json",
+          "Sha256": "7a5559388063ba07947fe5234fa0f9135326841dab12177900bfde45c07c9582"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-low1-left-field/input-matrix-2994.json",
+          "Sha256": "ca83addb243df23fb3cf4094f10adeb1e4b98d920ab7fe6d460e349f69e951f6"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-low1-left-field/matrix.json",
+          "Sha256": "b0332057c7cf7b752be1d9c6c08e144af4cf258d4b367b4d957de3022b1f14fc"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-low1-left-field/receipts.json",
+          "Sha256": "9593621a15566d8c1c0e283228909898fb4d0fbf214e1ba9e65294f8e87c1382"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-low1-left-field/release-2994.json",
+          "Sha256": "27aa24c206cbef4047fe353b8ecb6747ad40d573df97e2eea4275597312025c8"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-low1-left-field/release-acceptance.json",
+          "Sha256": "fd2e3aabc5f58e65fab459fd238fc7f2a1da4d9f94f3051c2cbd5b7a29eb5bdd"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-low1-left-field/setup.json",
+          "Sha256": "ec0a48197341085a35aeb29790fc002ad8b011df159f849d7c93415707ccee1f"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-low1-left-field/sources-2994.json",
+          "Sha256": "b97046cde9881170cf4b1e78d8f28d38a6604e22f767793dfb319e0085cc93ed"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-low1-left-field/targets-2994.json",
+          "Sha256": "4ad81337ba8d447da24233f1eb5329c90ccc97e3e900ee8e03e86c37364e23b3"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-low1-left-field/wrapper-batch.json",
+          "Sha256": "8448fcffbe57b2c64fe9b76e38e3b7fbba89ae92c22363583cf31fa4093ee7d1"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-low1-left-field/wrapper-map-whole-append.log",
+          "Sha256": "ce0a1e32fbe5ff256603332f6594f350e7b09337e37a9498c09490a383c5d439"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-low1-left-field/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/pistol-wave029-low1-left-parent-52820-review-20261022.json",
+          "Sha256": "4bd177f0f2b75a8d37a7cd05ca1435ec71f805da98a2df0a5568b20c77336155"
+        },
+        {
+          "Path": "work/tmp/pistol-wave029-low1-left-child-52861-catalog-20261022.json",
+          "Sha256": "14838d44d2f816debcec0acf7722be9c716f3ed3dabadb65d1ff7da7534c9df2"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-catalog-core/39fa911bdf530e5014c5cbba3008167d168357f95ce77f4dcf8a594785601f3d/Impact.Gameplay.Core.dll",
+          "Sha256": "39fa911bdf530e5014c5cbba3008167d168357f95ce77f4dcf8a594785601f3d"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "Sha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-20261020.json",
+          "Sha256": "87f82a921de5715b49bcd9bd50d84890ee564f359c00c7c631ea49be808d9fa9"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-linked-catalog-002-20261020.json",
+          "Sha256": "b8b0ae5c8cbdf842b26aaf38a6434d043f2e1799e74bb2e202286c938b349b22"
+        },
+        {
+          "Path": "work/tmp/retained003-reuse002-20261022-harness-proof.json",
+          "Sha256": "7b25a9e8463669eb3ee906b617232bba53007f50e3bb6f8920b27167be7b6828"
+        },
+        {
+          "Path": "work/tmp/retained003-reuse002-20261022-harness-sources.json",
+          "Sha256": "44bb5805c42901f3d95ebcd5e96eb365a3b7b0fea26037e53ddbe7db7e33d240"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/4b12fd5c7959ee63f011f9cbdca0a06818cad79d062dd0d7ceeb1af65366440d/export_linked_ground_field_acceptance_catalog.ps1",
+          "Sha256": "07506af4ba806db2302429fab71d2ae09cf672cc28e323e82d3a451155f426d3"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/4b12fd5c7959ee63f011f9cbdca0a06818cad79d062dd0d7ceeb1af65366440d/review_dedicated_skill_release.py",
+          "Sha256": "329658d7aae8103e4652df934ec619104e10cf82ecc51a93a4498935e3686fa0"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/4b12fd5c7959ee63f011f9cbdca0a06818cad79d062dd0d7ceeb1af65366440d/review_linked_ground_field_skill_release.py",
+          "Sha256": "560d2287b97f46196e65bd9bf1630f71061b7adea2872d31c50513122e73b49f"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/4b12fd5c7959ee63f011f9cbdca0a06818cad79d062dd0d7ceeb1af65366440d/review_linked_self_command_skill_release.py",
+          "Sha256": "feb7b0651b0ae50015dfb34a014e2bfb5bdfa01aae934c173e04f40f5d76ba86"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/4b12fd5c7959ee63f011f9cbdca0a06818cad79d062dd0d7ceeb1af65366440d/review_native_skill_release.py",
+          "Sha256": "9940c2dea0c45be0f054ffabb3856fc7512387fc701a8b213e734900edff3511"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/4b12fd5c7959ee63f011f9cbdca0a06818cad79d062dd0d7ceeb1af65366440d/skill_release_acceptance.py",
+          "Sha256": "308c1a62706ffc18a6e17c5b0841b4a9c989e905959bf1b7ed1a943a5bd14ca6"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/4b12fd5c7959ee63f011f9cbdca0a06818cad79d062dd0d7ceeb1af65366440d/skill_release_tiers.py",
+          "Sha256": "c0aa5f9774205a49c5603a692d78f80d8b5979b2930107051a44b43785489ab5"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/4b12fd5c7959ee63f011f9cbdca0a06818cad79d062dd0d7ceeb1af65366440d/SharedScenePlayerGroundFieldDiagnostics.cs",
+          "Sha256": "cfe721efabf3bf43703b3748a88192722761f41ee160900d6e5d65415ab572e5"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/4b12fd5c7959ee63f011f9cbdca0a06818cad79d062dd0d7ceeb1af65366440d/SharedScenePlayerLinkedSkills.cs",
+          "Sha256": "60ea86d151359ad87eb655668281a1c91b761c0fa1b95870365dc6fd57dc039e"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/4b12fd5c7959ee63f011f9cbdca0a06818cad79d062dd0d7ceeb1af65366440d/SharedScenePlayerOrbitSkills.cs",
+          "Sha256": "256235b0c9394a86812c2389276f1e06f566bbe5412d6ced91cb695ef0e02fbb"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/4b12fd5c7959ee63f011f9cbdca0a06818cad79d062dd0d7ceeb1af65366440d/ClientEffectCommandFactory.Extended.cs",
+          "Sha256": "5689a4a09aff7e33f420da06f6dc68ebd5a6f76abe2ed5871971339f87300ce7"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/4b12fd5c7959ee63f011f9cbdca0a06818cad79d062dd0d7ceeb1af65366440d/ClientTargetedSkillCatalog.cs",
+          "Sha256": "7e511d36a21afab5950735fbef09b7bfe7248c9b3b751212f655aaf161acac8b"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/4b12fd5c7959ee63f011f9cbdca0a06818cad79d062dd0d7ceeb1af65366440d/GroundFieldPackets.cs",
+          "Sha256": "fed620016e154579f6daf7396dbc006afc733a984ee8198f978f55906488320f"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/4b12fd5c7959ee63f011f9cbdca0a06818cad79d062dd0d7ceeb1af65366440d/TargetedSkillEventPackets.cs",
+          "Sha256": "0cccceb0a69e158c609eb2b08e0c806d21220af987ec685c03932c0004c4d2ba"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/4b12fd5c7959ee63f011f9cbdca0a06818cad79d062dd0d7ceeb1af65366440d/PlayerSkillExecutionAdapter.Linked.cs",
+          "Sha256": "8607278eac47ca671b5b8a1a0820779c3ea9498675f2a67e30a0322df0bf6b6b"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/4b12fd5c7959ee63f011f9cbdca0a06818cad79d062dd0d7ceeb1af65366440d/manifest.json",
+          "Sha256": "a14d22d195f0dbd633589b43d6ea9beb7d216c5c56e6e4f7ffd32dd03c494e22"
+        },
+        {
+          "Path": "work/tmp/pistol-wave029-low1-left-child-52861-review-20261022.json",
+          "Sha256": "f1f59e939e865e0ecd432a2c6abe9000b038fcfe44744f083960f936c73afab8"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/pistol-wave029-low1-left-child-52861-review-20261022.json",
+        "Sha256": "f1f59e939e865e0ecd432a2c6abe9000b038fcfe44744f083960f936c73afab8"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 0,
+      "SkillId": 52862,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-pistol-wave029-mid30-left-field",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "source-triggered-skill",
+      "EffectStatus": "真实父52821触发地面场，1场完整周期/自然到期，子技6次正结果/合计46522及HP闭合；完整Buff效果另验",
+      "Issue": "按实际档位和真实父来源独审；没有子直接输入或伪造子正登记，未由父通过推定子通过。",
+      "TriggerSource": {
+        "ParentSkillId": 52821,
+        "ChildSkillId": 52862,
+        "ParentRootEffectIds": [
+          51907
+        ],
+        "ChildRootEffectIds": [
+          52862
+        ],
+        "SourceKind": "current-explicit-linked-ground-field",
+        "RawLink": "52862$3$0",
+        "SeedSkillId": 52821,
+        "SkillPath": [
+          52821,
+          52862
+        ]
+      },
+      "Facts": {
+        "LegalSource": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "ParentPositiveNativeRegistration": true,
+        "CurrentTriggerGraphQualified": true,
+        "SourceActiveAtInvocation": true,
+        "ExactTriggeredSkillResult": true,
+        "NoDirectChildRequest": true,
+        "CompleteGroundFieldLifetime": true,
+        "NaturalExpiredRetirement": true,
+        "ExactGroundFieldNativeVisual": true,
+        "WholeChildStreamBijection": true,
+        "PositiveNativeRegistration": false
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-pistol-wave029-mid30-left-field/admission-2994.json",
+        "work/logs/20261022/skill-release-pistol-wave029-mid30-left-field/complete.json",
+        "work/logs/20261022/skill-release-pistol-wave029-mid30-left-field/frames.json",
+        "work/logs/20261022/skill-release-pistol-wave029-mid30-left-field/input-2994-52821-0.json",
+        "work/logs/20261022/skill-release-pistol-wave029-mid30-left-field/input-matrix-2994.json",
+        "work/logs/20261022/skill-release-pistol-wave029-mid30-left-field/matrix.json",
+        "work/logs/20261022/skill-release-pistol-wave029-mid30-left-field/receipts.json",
+        "work/logs/20261022/skill-release-pistol-wave029-mid30-left-field/release-2994.json",
+        "work/logs/20261022/skill-release-pistol-wave029-mid30-left-field/release-acceptance.json",
+        "work/logs/20261022/skill-release-pistol-wave029-mid30-left-field/setup.json",
+        "work/logs/20261022/skill-release-pistol-wave029-mid30-left-field/sources-2994.json",
+        "work/logs/20261022/skill-release-pistol-wave029-mid30-left-field/targets-2994.json",
+        "work/logs/20261022/skill-release-pistol-wave029-mid30-left-field/wrapper-batch.json",
+        "work/logs/20261022/skill-release-pistol-wave029-mid30-left-field/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-pistol-wave029-mid30-left-field/wrapper-map-whole-append.stderr.log",
+        "work/tmp/pistol-wave029-mid30-left-parent-52821-review-20261022.json",
+        "work/tmp/pistol-wave029-mid30-left-child-52862-catalog-20261022.json",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/linked-ground-field-catalog-core/39fa911bdf530e5014c5cbba3008167d168357f95ce77f4dcf8a594785601f3d/Impact.Gameplay.Core.dll",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+        "work/tmp/skill-acceptance-inventory-20261020.json",
+        "work/tmp/skill-acceptance-linked-catalog-002-20261020.json",
+        "work/tmp/retained003-reuse002-20261022-harness-proof.json",
+        "work/tmp/retained003-reuse002-20261022-harness-sources.json",
+        "work/tmp/linked-ground-field-review-tools/27c737913b0a3c52a3ba13848050b5986184fb80af949566286da1f6b995293e/export_linked_ground_field_acceptance_catalog.ps1",
+        "work/tmp/linked-ground-field-review-tools/27c737913b0a3c52a3ba13848050b5986184fb80af949566286da1f6b995293e/review_dedicated_skill_release.py",
+        "work/tmp/linked-ground-field-review-tools/27c737913b0a3c52a3ba13848050b5986184fb80af949566286da1f6b995293e/review_linked_ground_field_skill_release.py",
+        "work/tmp/linked-ground-field-review-tools/27c737913b0a3c52a3ba13848050b5986184fb80af949566286da1f6b995293e/review_linked_self_command_skill_release.py",
+        "work/tmp/linked-ground-field-review-tools/27c737913b0a3c52a3ba13848050b5986184fb80af949566286da1f6b995293e/review_native_skill_release.py",
+        "work/tmp/linked-ground-field-review-tools/27c737913b0a3c52a3ba13848050b5986184fb80af949566286da1f6b995293e/skill_release_acceptance.py",
+        "work/tmp/linked-ground-field-review-tools/27c737913b0a3c52a3ba13848050b5986184fb80af949566286da1f6b995293e/skill_release_tiers.py",
+        "work/tmp/linked-ground-field-review-tools/27c737913b0a3c52a3ba13848050b5986184fb80af949566286da1f6b995293e/SharedScenePlayerGroundFieldDiagnostics.cs",
+        "work/tmp/linked-ground-field-review-tools/27c737913b0a3c52a3ba13848050b5986184fb80af949566286da1f6b995293e/SharedScenePlayerLinkedSkills.cs",
+        "work/tmp/linked-ground-field-review-tools/27c737913b0a3c52a3ba13848050b5986184fb80af949566286da1f6b995293e/SharedScenePlayerOrbitSkills.cs",
+        "work/tmp/linked-ground-field-review-tools/27c737913b0a3c52a3ba13848050b5986184fb80af949566286da1f6b995293e/ClientEffectCommandFactory.Extended.cs",
+        "work/tmp/linked-ground-field-review-tools/27c737913b0a3c52a3ba13848050b5986184fb80af949566286da1f6b995293e/ClientTargetedSkillCatalog.cs",
+        "work/tmp/linked-ground-field-review-tools/27c737913b0a3c52a3ba13848050b5986184fb80af949566286da1f6b995293e/GroundFieldPackets.cs",
+        "work/tmp/linked-ground-field-review-tools/27c737913b0a3c52a3ba13848050b5986184fb80af949566286da1f6b995293e/TargetedSkillEventPackets.cs",
+        "work/tmp/linked-ground-field-review-tools/27c737913b0a3c52a3ba13848050b5986184fb80af949566286da1f6b995293e/PlayerSkillExecutionAdapter.Linked.cs",
+        "work/tmp/linked-ground-field-review-tools/27c737913b0a3c52a3ba13848050b5986184fb80af949566286da1f6b995293e/manifest.json",
+        "work/tmp/pistol-wave029-mid30-left-child-52862-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-mid30-left-field/admission-2994.json",
+          "Sha256": "5b3ee87f4a5d0f27842269d0e7d6ed3f6e0086eff66e24ccfeb292ca3796e808"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-mid30-left-field/complete.json",
+          "Sha256": "bca83d5999428bc47eb7a9ba22f41de2516811c4983513064030f7aa12897cd4"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-mid30-left-field/frames.json",
+          "Sha256": "b8d47252690a6507ebb83f652368ccbcf09ab74eaadc9acbc5886cae2897ca8e"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-mid30-left-field/input-2994-52821-0.json",
+          "Sha256": "610fdc1e2d2a39dcfe46e4488315a515f7a5bd9ccf735c48a4968fdbd2470501"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-mid30-left-field/input-matrix-2994.json",
+          "Sha256": "926d0d3ff9746129840ff0460779bafd4fad908637f2a23d08b02a09d96fe0bd"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-mid30-left-field/matrix.json",
+          "Sha256": "9a8f85beb2467371551c38f0502b032d8172fb74f4c36c110254cade3b8980e7"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-mid30-left-field/receipts.json",
+          "Sha256": "a56d7543aa24052179318e20a79f4ccf6ebc4ee5c17e78eacd82c9952353a2a1"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-mid30-left-field/release-2994.json",
+          "Sha256": "f8586f80ebfdd37120e14fe0198de9c5b0e5a76cb8b562633cb228fc81dbc854"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-mid30-left-field/release-acceptance.json",
+          "Sha256": "9e031412fd6016f8cb78d662e7e1cfe29fbbf893a3e6313dfeb362de3c5f8027"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-mid30-left-field/setup.json",
+          "Sha256": "6514a448aff71985ed736bd2b8f93b3742298da07806fcfc332a2b191fb1faac"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-mid30-left-field/sources-2994.json",
+          "Sha256": "b74dd8a1a3486893827adfd7c89075436a2e9c8ed109c3b6bb8fa10912ff8b55"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-mid30-left-field/targets-2994.json",
+          "Sha256": "a0665419c3390c1affe85edb018bda8e0ed90d726d6ad2245a80f84504ae82ef"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-mid30-left-field/wrapper-batch.json",
+          "Sha256": "7f28132e9cc0fcf31d9c573cdb5c67ce54fa3989783b87d6578d3ba23139a3ca"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-mid30-left-field/wrapper-map-whole-append.log",
+          "Sha256": "cc13f5e6e483a2077abb3220ead3fb8ead7de8a9920d5fd451b5be36e964a6e9"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-mid30-left-field/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/pistol-wave029-mid30-left-parent-52821-review-20261022.json",
+          "Sha256": "9afbc8cc4d464c344b6f01bfd1023dc3061447c0126521725a8a89e345a4cec7"
+        },
+        {
+          "Path": "work/tmp/pistol-wave029-mid30-left-child-52862-catalog-20261022.json",
+          "Sha256": "06c4b81ab449a2f540cb3a9544da3d36d8396efdde8ec1e877eef1c75757f120"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-catalog-core/39fa911bdf530e5014c5cbba3008167d168357f95ce77f4dcf8a594785601f3d/Impact.Gameplay.Core.dll",
+          "Sha256": "39fa911bdf530e5014c5cbba3008167d168357f95ce77f4dcf8a594785601f3d"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "Sha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-20261020.json",
+          "Sha256": "87f82a921de5715b49bcd9bd50d84890ee564f359c00c7c631ea49be808d9fa9"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-linked-catalog-002-20261020.json",
+          "Sha256": "b8b0ae5c8cbdf842b26aaf38a6434d043f2e1799e74bb2e202286c938b349b22"
+        },
+        {
+          "Path": "work/tmp/retained003-reuse002-20261022-harness-proof.json",
+          "Sha256": "7b25a9e8463669eb3ee906b617232bba53007f50e3bb6f8920b27167be7b6828"
+        },
+        {
+          "Path": "work/tmp/retained003-reuse002-20261022-harness-sources.json",
+          "Sha256": "44bb5805c42901f3d95ebcd5e96eb365a3b7b0fea26037e53ddbe7db7e33d240"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/27c737913b0a3c52a3ba13848050b5986184fb80af949566286da1f6b995293e/export_linked_ground_field_acceptance_catalog.ps1",
+          "Sha256": "07506af4ba806db2302429fab71d2ae09cf672cc28e323e82d3a451155f426d3"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/27c737913b0a3c52a3ba13848050b5986184fb80af949566286da1f6b995293e/review_dedicated_skill_release.py",
+          "Sha256": "329658d7aae8103e4652df934ec619104e10cf82ecc51a93a4498935e3686fa0"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/27c737913b0a3c52a3ba13848050b5986184fb80af949566286da1f6b995293e/review_linked_ground_field_skill_release.py",
+          "Sha256": "560d2287b97f46196e65bd9bf1630f71061b7adea2872d31c50513122e73b49f"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/27c737913b0a3c52a3ba13848050b5986184fb80af949566286da1f6b995293e/review_linked_self_command_skill_release.py",
+          "Sha256": "feb7b0651b0ae50015dfb34a014e2bfb5bdfa01aae934c173e04f40f5d76ba86"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/27c737913b0a3c52a3ba13848050b5986184fb80af949566286da1f6b995293e/review_native_skill_release.py",
+          "Sha256": "9940c2dea0c45be0f054ffabb3856fc7512387fc701a8b213e734900edff3511"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/27c737913b0a3c52a3ba13848050b5986184fb80af949566286da1f6b995293e/skill_release_acceptance.py",
+          "Sha256": "0585e31fd196440b4c6ab55fd9a31f73b0a7f45db2485423e35dbfa45be95d41"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/27c737913b0a3c52a3ba13848050b5986184fb80af949566286da1f6b995293e/skill_release_tiers.py",
+          "Sha256": "da74091dae3e4046e8f96566253947b6fe987935b3548089b89afd7a1065a280"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/27c737913b0a3c52a3ba13848050b5986184fb80af949566286da1f6b995293e/SharedScenePlayerGroundFieldDiagnostics.cs",
+          "Sha256": "cfe721efabf3bf43703b3748a88192722761f41ee160900d6e5d65415ab572e5"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/27c737913b0a3c52a3ba13848050b5986184fb80af949566286da1f6b995293e/SharedScenePlayerLinkedSkills.cs",
+          "Sha256": "60ea86d151359ad87eb655668281a1c91b761c0fa1b95870365dc6fd57dc039e"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/27c737913b0a3c52a3ba13848050b5986184fb80af949566286da1f6b995293e/SharedScenePlayerOrbitSkills.cs",
+          "Sha256": "256235b0c9394a86812c2389276f1e06f566bbe5412d6ced91cb695ef0e02fbb"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/27c737913b0a3c52a3ba13848050b5986184fb80af949566286da1f6b995293e/ClientEffectCommandFactory.Extended.cs",
+          "Sha256": "5689a4a09aff7e33f420da06f6dc68ebd5a6f76abe2ed5871971339f87300ce7"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/27c737913b0a3c52a3ba13848050b5986184fb80af949566286da1f6b995293e/ClientTargetedSkillCatalog.cs",
+          "Sha256": "7e511d36a21afab5950735fbef09b7bfe7248c9b3b751212f655aaf161acac8b"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/27c737913b0a3c52a3ba13848050b5986184fb80af949566286da1f6b995293e/GroundFieldPackets.cs",
+          "Sha256": "fed620016e154579f6daf7396dbc006afc733a984ee8198f978f55906488320f"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/27c737913b0a3c52a3ba13848050b5986184fb80af949566286da1f6b995293e/TargetedSkillEventPackets.cs",
+          "Sha256": "0cccceb0a69e158c609eb2b08e0c806d21220af987ec685c03932c0004c4d2ba"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/27c737913b0a3c52a3ba13848050b5986184fb80af949566286da1f6b995293e/PlayerSkillExecutionAdapter.Linked.cs",
+          "Sha256": "8607278eac47ca671b5b8a1a0820779c3ea9498675f2a67e30a0322df0bf6b6b"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/27c737913b0a3c52a3ba13848050b5986184fb80af949566286da1f6b995293e/manifest.json",
+          "Sha256": "1108e32f80283d46025bf317cdfb5fd1695d189872f5a2c7f32db7a2db1570a4"
+        },
+        {
+          "Path": "work/tmp/pistol-wave029-mid30-left-child-52862-review-20261022.json",
+          "Sha256": "3a077a08e19dc46ec7867f20cbc0c096c6c5eb6ea2a9ae91fca5fa2bfcb09b2d"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/pistol-wave029-mid30-left-child-52862-review-20261022.json",
+        "Sha256": "3a077a08e19dc46ec7867f20cbc0c096c6c5eb6ea2a9ae91fca5fa2bfcb09b2d"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 0,
+      "SkillId": 52863,
+      "Status": "待复验",
+      "Counted": true,
+      "Batch": "skill-release-pistol-wave029-original-left-field",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "source-triggered-skill",
+      "EffectStatus": "当前子源Catalog已核；52863专审被其它实际技能的HP归因干扰拒绝，完整正式验收待复验",
+      "Issue": "2971实际左支60级，父52822真实请求及普通独审通过，当前公共ground-field和完整子图Catalog均Qualified；52863专审实际以AssertionError: Another spell/source obscures exact field HP attribution退出。同窗有同一2971来源的51913/51914/51915/51916等其它技能S8941，不能将总HP归因给52863，未生成子技通过输出。保留原始捕获及Confirmed释放，不改审核合同、不复跑；本次记待复验，尚不判定产品故障。",
+      "TriggerSource": {
+        "ParentSkillId": 52822,
+        "ChildSkillId": 52863,
+        "RawLink": "52863$4$0",
+        "ParentRootEffectIds": [
+          51907
+        ],
+        "ChildRootEffectIds": [
+          52863
+        ],
+        "SeedSkillId": 52822,
+        "SkillPath": [
+          52822,
+          52863
+        ],
+        "SourceKind": "current-explicit-linked-ground-field"
+      },
+      "Facts": {},
+      "Evidence": [
+        "work/logs/20261022/skill-release-pistol-wave029-original-left-field/input-2971-52822-0.json",
+        "work/logs/20261022/skill-release-pistol-wave029-original-left-field/frames.json",
+        "work/logs/20261022/skill-release-pistol-wave029-original-left-field/sources-2971.json",
+        "work/logs/20261022/skill-release-pistol-wave029-original-left-field/admission-2971.json",
+        "work/logs/20261022/skill-release-pistol-wave029-original-left-field/release-2971.json",
+        "work/logs/20261022/skill-release-pistol-wave029-original-left-field/wrapper-batch.json",
+        "work/logs/20261022/skill-release-pistol-wave029-original-left-field/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-pistol-wave029-original-left-field/wrapper-map-whole-append.stderr.log",
+        "work/logs/20261022/skill-release-pistol-wave029-original-left-field/setup.json",
+        "work/logs/20261022/skill-release-pistol-wave029-original-left-field/complete.json",
+        "work/logs/20261022/skill-release-pistol-wave029-original-left-field/input-matrix-2971.json",
+        "work/logs/20261022/skill-release-pistol-wave029-original-left-field/matrix.json",
+        "work/logs/20261022/skill-release-pistol-wave029-original-left-field/receipts.json",
+        "work/logs/20261022/skill-release-pistol-wave029-original-left-field/targets-2971.json",
+        "work/logs/20261022/skill-release-pistol-wave029-original-left-field/release-acceptance.json",
+        "work/tmp/pistol-wave029-original-left-child-52863-catalog-20261022.json",
+        "work/tmp/pistol-wave029-original-left-parent-52822-review-20261022.json",
+        "work/tmp/pistol-wave029-original-child-52863-rejected-review-20261022.json",
+        "work/tmp/pistol-wave029-original-child-52863-review-rejection-transcript-20261022.log",
+        "work/tmp/skill-release-pistol-wave029-original-left-field-console.log",
+        "work/tmp/retained003-reuse002-20261022-harness-proof.json",
+        "work/tmp/retained003-reuse002-20261022-harness-sources.json",
+        "work/tmp/retained003-reuse002-20261022-product-proof.json",
+        "work/tmp/lance-choice-start-fleet002-20261022.json",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "scripts/dev/review_linked_ground_field_skill_release.py",
+        "work/tmp/pistol-wave029-original-child-52863-pending-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-original-left-field/input-2971-52822-0.json",
+          "Sha256": "fbb5e086240b5e3ea10ee854b0e55fdb0a8d35a2a2e9fd02ced7a3622c026645"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-original-left-field/frames.json",
+          "Sha256": "f95cad2c9feee30326bedba288a3408ad3d22ae32f196bbc4d6be0b370fb5791"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-original-left-field/sources-2971.json",
+          "Sha256": "306a7b794357209e5dd6e97e2a0cabcafe92f84751335c3d0b54fc98879a0d92"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-original-left-field/admission-2971.json",
+          "Sha256": "9aa427767f50a687ec858bb1736a087540c8f42ebb198eeba3f1f350e6337fda"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-original-left-field/release-2971.json",
+          "Sha256": "54319dc208ca5e745fdb295d7aca7774d314faa2f9e73b9903722bb897d4670d"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-original-left-field/wrapper-batch.json",
+          "Sha256": "e22290592b63178d9ffa2ee0751c32763dedf8b027784ce30d40d5cc6800909c"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-original-left-field/wrapper-map-whole-append.log",
+          "Sha256": "b616b2368b3fd1fed228e92b43098744e89cbf8a833f16b84b49ef8a84ae2fee"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-original-left-field/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-original-left-field/setup.json",
+          "Sha256": "500b4fb547dab6a8fb4c8f795b294109afedf9ba6279da9bdb6605d17cc457b7"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-original-left-field/complete.json",
+          "Sha256": "7d42c9de5b3eb09fd8701818d91f35e3f533eb9f5380629cd505aa211aed05b4"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-original-left-field/input-matrix-2971.json",
+          "Sha256": "72374bf017e689ec1876e116a29b58dc77554753404ecc75584aa1c14dfcc451"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-original-left-field/matrix.json",
+          "Sha256": "4ee5d09e9578d9bf142ba0381d602ad7a1691a53868587781878892190169718"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-original-left-field/receipts.json",
+          "Sha256": "21965364b893a873ef51c9035ae5fd00d5b312ed72c401f11f532ac971b9c478"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-original-left-field/targets-2971.json",
+          "Sha256": "a8e8ba501639a02f56c2aec739d854a7bf26176014d79c27d259f21e2c0dc870"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-pistol-wave029-original-left-field/release-acceptance.json",
+          "Sha256": "a931bc4fe8b6fa77c964a41590fb89df9d55318b44543df9ab7564e0926df736"
+        },
+        {
+          "Path": "work/tmp/pistol-wave029-original-left-child-52863-catalog-20261022.json",
+          "Sha256": "c342c588149e6610f67d37c3573f128fd49b75b5d276605d3f189f5bf8e31ac5"
+        },
+        {
+          "Path": "work/tmp/pistol-wave029-original-left-parent-52822-review-20261022.json",
+          "Sha256": "9856e8dc466b8ae6329893bcd7f237084773d69372d1694b5b1bcd49ee0a77d9"
+        },
+        {
+          "Path": "work/tmp/pistol-wave029-original-child-52863-rejected-review-20261022.json",
+          "Sha256": "07a607b5821d1b20bf43755dd338dc2d513d4b81b136845e2bf704d59f7b79b1"
+        },
+        {
+          "Path": "work/tmp/pistol-wave029-original-child-52863-review-rejection-transcript-20261022.log",
+          "Sha256": "dda1e0dafd7fa99b940d3f1237eb3b7abd6e71987f62ec1df86ca929c9468313"
+        },
+        {
+          "Path": "work/tmp/skill-release-pistol-wave029-original-left-field-console.log",
+          "Sha256": "9caa8e2d3f73021f56307a5339665f3286778e772658a2d0faa1ff1d50ab7162"
+        },
+        {
+          "Path": "work/tmp/retained003-reuse002-20261022-harness-proof.json",
+          "Sha256": "7b25a9e8463669eb3ee906b617232bba53007f50e3bb6f8920b27167be7b6828"
+        },
+        {
+          "Path": "work/tmp/retained003-reuse002-20261022-harness-sources.json",
+          "Sha256": "44bb5805c42901f3d95ebcd5e96eb365a3b7b0fea26037e53ddbe7db7e33d240"
+        },
+        {
+          "Path": "work/tmp/retained003-reuse002-20261022-product-proof.json",
+          "Sha256": "1fd5bf01ae407f693bd1c6504f98fd061b70c79d33f97584a55e1910d8f09866"
+        },
+        {
+          "Path": "work/tmp/lance-choice-start-fleet002-20261022.json",
+          "Sha256": "1a2d5cd8a21452eed7692a39e1bcd86342dc779851c8051df215197bbe2f0db2"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "scripts/dev/review_linked_ground_field_skill_release.py",
+          "Sha256": "560d2287b97f46196e65bd9bf1630f71061b7adea2872d31c50513122e73b49f"
+        },
+        {
+          "Path": "work/tmp/pistol-wave029-original-child-52863-pending-review-20261022.json",
+          "Sha256": "241960b16c31170ddc24dfc0222545e25681daec77437f36a5685e7a9b37ae0c"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/pistol-wave029-original-child-52863-pending-review-20261022.json",
+        "Sha256": "241960b16c31170ddc24dfc0222545e25681daec77437f36a5685e7a9b37ae0c"
+      }
+    },
+    {
+      "ClassMask": 16384,
+      "Branch": 0,
+      "SkillId": 52957,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-lance-choice029-b0-52957-20261022",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "paired-marker-resource-choice",
+      "ReviewKind": "typed-paired-marker-resource-choice",
+      "PairedMarkerChoice": {
+        "Controller": 52965,
+        "ActualControllerRank": 88,
+        "Choice": 52957,
+        "PermanentChildRank": 0,
+        "ControllerQualification": {
+          "SchemaVersion": 1,
+          "SourceKind": "actual-selected-paired-marker-controller",
+          "Source": {
+            "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+            "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+            "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+            "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+            "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+            "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+            "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+            "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+            "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+            "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+          },
+          "ClassMask": 16384,
+          "Branch": 0,
+          "SkillId": 52965,
+          "ActualCharacterLevel": 85,
+          "ActualExpertLevel": 60,
+          "RangeId": "16384:0:60-89",
+          "FromLevel": 60,
+          "ToLevel": 89,
+          "Choices": [
+            52957,
+            52958,
+            52959,
+            52960
+          ],
+          "SelectedRange": {
+            "RangeId": "16384:0:60-89",
+            "OwnerClassMask": 16384,
+            "Profession": "魔枪",
+            "Branch": 0,
+            "FromLevel": 60,
+            "ToLevel": 89,
+            "ProbeCharacterLevel": 85,
+            "ProbeOppositeBranchLevel": 1,
+            "CommonAllocationEmpty": true,
+            "ProbeOnly": true,
+            "BothEndpointsProjected": true,
+            "Qualified": true,
+            "Diagnostic": null,
+            "DefinitionRoots": [
+              {
+                "DefinitionId": 29,
+                "EffectIds": [
+                  120101,
+                  120105,
+                  120122,
+                  120503,
+                  120108,
+                  120126
+                ]
+              }
+            ],
+            "RootSelectionFingerprintSha256": "45d9f47fbb0e813c45fa2b10a2e1a13bde05bd38f7c357745e4e722e81626f54",
+            "GrantedSkills": [
+              52888,
+              52962,
+              52967
+            ],
+            "Swaps": [
+              {
+                "From": 52952,
+                "To": 52888
+              },
+              {
+                "From": 52953,
+                "To": 52967
+              }
+            ],
+            "EffectiveRegistrationCandidates": [
+              52888,
+              52951,
+              52954,
+              52955,
+              52956,
+              52961,
+              52962,
+              52965,
+              52967,
+              62005,
+              62006,
+              62009,
+              62029
+            ]
+          },
+          "Boundary": "Controller source only. Positive controller wire rank, temporary unlearned child, exact owned resources and full native release remain independent requirements."
+        },
+        "TemporaryOnly": true,
+        "FirstRequired": 3,
+        "SecondRequired": 0
+      },
+      "EffectStatus": "真实双印记3+0，自然准备3次；选择子技实际接纳/完整End及精确源消费通过。",
+      "Issue": "临时选择资格来自本分支真实正登记控制器；子技能永久登记0。完整伤害/恢复、全部Buff寿命、返印机制、官服算法与图形界面另验。",
+      "Facts": {
+        "LegalSource": true,
+        "ParentPositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "CurrentPairedMarkerFamilyQualified": true,
+        "ActualControllerPositiveRegistration": true,
+        "ActualUniqueOwnedMarkerCombinationAtDispatch": true,
+        "NoPersistentChildRegistrationAdded": true,
+        "NaturalProducerInputsFullyObserved": true,
+        "ExactOwnedMarkerConsumption": true,
+        "WholeLocalFrameBijection": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-lance-choice029-b0-52957-20261022/admission-2966.json",
+        "work/logs/20261022/skill-release-lance-choice029-b0-52957-20261022/frames.json",
+        "work/logs/20261022/skill-release-lance-choice029-b0-52957-20261022/lance-choice-control-2966-52957.json",
+        "work/logs/20261022/skill-release-lance-choice029-b0-52957-20261022/release-2966.json",
+        "work/logs/20261022/skill-release-lance-choice029-b0-52957-20261022/setup.json",
+        "work/logs/20261022/skill-release-lance-choice029-b0-52957-20261022/sources-2966.json",
+        "work/logs/20261022/skill-release-lance-choice029-b0-52957-20261022/wrapper-batch.json",
+        "work/logs/20261022/skill-release-lance-choice029-b0-52957-20261022/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-lance-choice029-b0-52957-20261022/wrapper-map-whole-append.stderr.log",
+        "work/tmp/lance-choice-harness002-20261022-artifacts.json",
+        "work/tmp/lance-choice-harness002-20261022-proof.json",
+        "work/tmp/lance-choice-harness002-20261022-sources.json",
+        "work/tmp/lance-choice-post-harness-fleet-20261022.json",
+        "work/tmp/lance-choice029-b0-52957-catalog-20261022.json",
+        "work/tmp/lance-paired-marker-catalog-binaries/2413d4a7b49bf6ad55de0fabf00aa88619d240d99e4a38b99dbe2793938970d3/Impact.Map.dll",
+        "work/tmp/lance-paired-marker-catalog-binaries/39fa911bdf530e5014c5cbba3008167d168357f95ce77f4dcf8a594785601f3d/Impact.Gameplay.Core.dll",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/export_book_queue_control_acceptance_catalog.ps1",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/export_lance_paired_marker_acceptance_catalog.ps1",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_book_queue_control_skill_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_dedicated_skill_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_lance_paired_marker_skill_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_native_skill_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_book_queue_control.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_lance_paired_marker_catalog.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_lance_paired_marker_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_tiers.py",
+        "work/tmp/retained003-reuse002-20261022-product-artifacts.json",
+        "work/tmp/retained003-reuse002-20261022-product-proof.json",
+        "work/tmp/retained003-reuse002-20261022-product-sources.json",
+        "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/lance-choice029-b0-52957-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b0-52957-20261022/admission-2966.json",
+          "Sha256": "116c4f802ede237b852aacddd0a023b0717ffb9f2f0a67223ef199b62a533b22"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b0-52957-20261022/frames.json",
+          "Sha256": "bdfe4dd5b5599b695d2440a601b73292518432d7fb4435b4770ff51ef22f6619"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b0-52957-20261022/lance-choice-control-2966-52957.json",
+          "Sha256": "cc575fdd33b53c37caaa6c0704eb84ab2f795bd90a18cd82ea0da102cd81e94e"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b0-52957-20261022/release-2966.json",
+          "Sha256": "7eba3117d7cb15636add554eb760cbe936cb4c6d438c47289bbef116c4d0c865"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b0-52957-20261022/setup.json",
+          "Sha256": "360ee60ac804ae20339193ca3d96a1537329f55668a394f3191d9e7a2508e031"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b0-52957-20261022/sources-2966.json",
+          "Sha256": "2edd5a9c1eea3d1470dd4223465fe785674950fd2c237ee1f75456b8619bf87e"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b0-52957-20261022/wrapper-batch.json",
+          "Sha256": "ff9f6eb9a534292619cc4a9acc98e5e5d749fe32ba6619fe0f82b0ef435b4a4d"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b0-52957-20261022/wrapper-map-whole-append.log",
+          "Sha256": "2f848bb80204c694bda69184f6a73ec54b192ed5106a185b391be82a68e94371"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b0-52957-20261022/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/lance-choice-harness002-20261022-artifacts.json",
+          "Sha256": "af48f0bdb0e24f26a67052baa85e09928425275fabee8f08afbd06e3f4005556"
+        },
+        {
+          "Path": "work/tmp/lance-choice-harness002-20261022-proof.json",
+          "Sha256": "38aaf9ae40e39a7e13d4abfdd31620e01dc41ad96247958dd9c8b0a55cc1cf06"
+        },
+        {
+          "Path": "work/tmp/lance-choice-harness002-20261022-sources.json",
+          "Sha256": "289196e0494ae73bf018a41763da92eb0981e7c9fd44232816c1f56021fc7176"
+        },
+        {
+          "Path": "work/tmp/lance-choice-post-harness-fleet-20261022.json",
+          "Sha256": "f950d9fc7e1dd7cc12cae81c4502d953b4b630405c0da9988e50e8cb6aa3b1c5"
+        },
+        {
+          "Path": "work/tmp/lance-choice029-b0-52957-catalog-20261022.json",
+          "Sha256": "8b8a5a6b38b65002ab9462d02320c1c8f4eea9af61834173f7c9101a66dd8a66"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-catalog-binaries/2413d4a7b49bf6ad55de0fabf00aa88619d240d99e4a38b99dbe2793938970d3/Impact.Map.dll",
+          "Sha256": "2413d4a7b49bf6ad55de0fabf00aa88619d240d99e4a38b99dbe2793938970d3"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-catalog-binaries/39fa911bdf530e5014c5cbba3008167d168357f95ce77f4dcf8a594785601f3d/Impact.Gameplay.Core.dll",
+          "Sha256": "39fa911bdf530e5014c5cbba3008167d168357f95ce77f4dcf8a594785601f3d"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/export_book_queue_control_acceptance_catalog.ps1",
+          "Sha256": "02e344aa70ae1f40f8959cf4c669591d94c6df2ec2efbdf9e7c66062c2e06b5c"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/export_lance_paired_marker_acceptance_catalog.ps1",
+          "Sha256": "669788e9759a92dc233e4735293282020cb8e93461a3c0678475593bc74faa81"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_book_queue_control_skill_release.py",
+          "Sha256": "840d902de16a70521bed233fd1f0fbbbae8d53963f09f0dcbcc625353374105b"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_dedicated_skill_release.py",
+          "Sha256": "329658d7aae8103e4652df934ec619104e10cf82ecc51a93a4498935e3686fa0"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_lance_paired_marker_skill_release.py",
+          "Sha256": "e443499bc81ad971c0eb38c5104a56039fad0a6e6e1ce25095c78262d6f2fbb5"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_native_skill_release.py",
+          "Sha256": "9940c2dea0c45be0f054ffabb3856fc7512387fc701a8b213e734900edff3511"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_book_queue_control.py",
+          "Sha256": "4200392902fb2030439b90038743065a853fb1c63350456b833e33ea30522b5e"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_lance_paired_marker_catalog.py",
+          "Sha256": "c4eb680f1ffdf39a91e503601672978321ab4fc26a91a557316c7df75e2e7ad9"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_lance_paired_marker_release.py",
+          "Sha256": "debe4649a134fcd032b2f11e97785dd7b98671d9f8753f8d77c15bcb62579b72"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_tiers.py",
+          "Sha256": "da74091dae3e4046e8f96566253947b6fe987935b3548089b89afd7a1065a280"
+        },
+        {
+          "Path": "work/tmp/retained003-reuse002-20261022-product-artifacts.json",
+          "Sha256": "2311699276c97d1f9e8027f25c5bba994374cd7aa490d0123ed2d9285b2f6ae2"
+        },
+        {
+          "Path": "work/tmp/retained003-reuse002-20261022-product-proof.json",
+          "Sha256": "1fd5bf01ae407f693bd1c6504f98fd061b70c79d33f97584a55e1910d8f09866"
+        },
+        {
+          "Path": "work/tmp/retained003-reuse002-20261022-product-sources.json",
+          "Sha256": "73750a08465c2c95a7860bfe6e5fa2a2ef13d62f6caa36bb64f85def298bf7e8"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "Sha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/lance-choice029-b0-52957-review-20261022.json",
+          "Sha256": "db8313c349f4525358769d66ecee18ecf243084fc145b9a25651b594fc108aa2"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/lance-choice029-b0-52957-review-20261022.json",
+        "Sha256": "db8313c349f4525358769d66ecee18ecf243084fc145b9a25651b594fc108aa2"
+      }
+    },
+    {
+      "ClassMask": 16384,
+      "Branch": 0,
+      "SkillId": 52958,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-lance-choice029-b0-52958-20261022",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "paired-marker-resource-choice",
+      "ReviewKind": "typed-paired-marker-resource-choice",
+      "PairedMarkerChoice": {
+        "Controller": 52965,
+        "ActualControllerRank": 88,
+        "Choice": 52958,
+        "PermanentChildRank": 0,
+        "ControllerQualification": {
+          "SchemaVersion": 1,
+          "SourceKind": "actual-selected-paired-marker-controller",
+          "Source": {
+            "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+            "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+            "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+            "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+            "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+            "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+            "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+            "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+            "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+            "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+          },
+          "ClassMask": 16384,
+          "Branch": 0,
+          "SkillId": 52965,
+          "ActualCharacterLevel": 85,
+          "ActualExpertLevel": 60,
+          "RangeId": "16384:0:60-89",
+          "FromLevel": 60,
+          "ToLevel": 89,
+          "Choices": [
+            52957,
+            52958,
+            52959,
+            52960
+          ],
+          "SelectedRange": {
+            "RangeId": "16384:0:60-89",
+            "OwnerClassMask": 16384,
+            "Profession": "魔枪",
+            "Branch": 0,
+            "FromLevel": 60,
+            "ToLevel": 89,
+            "ProbeCharacterLevel": 85,
+            "ProbeOppositeBranchLevel": 1,
+            "CommonAllocationEmpty": true,
+            "ProbeOnly": true,
+            "BothEndpointsProjected": true,
+            "Qualified": true,
+            "Diagnostic": null,
+            "DefinitionRoots": [
+              {
+                "DefinitionId": 29,
+                "EffectIds": [
+                  120101,
+                  120105,
+                  120122,
+                  120503,
+                  120108,
+                  120126
+                ]
+              }
+            ],
+            "RootSelectionFingerprintSha256": "45d9f47fbb0e813c45fa2b10a2e1a13bde05bd38f7c357745e4e722e81626f54",
+            "GrantedSkills": [
+              52888,
+              52962,
+              52967
+            ],
+            "Swaps": [
+              {
+                "From": 52952,
+                "To": 52888
+              },
+              {
+                "From": 52953,
+                "To": 52967
+              }
+            ],
+            "EffectiveRegistrationCandidates": [
+              52888,
+              52951,
+              52954,
+              52955,
+              52956,
+              52961,
+              52962,
+              52965,
+              52967,
+              62005,
+              62006,
+              62009,
+              62029
+            ]
+          },
+          "Boundary": "Controller source only. Positive controller wire rank, temporary unlearned child, exact owned resources and full native release remain independent requirements."
+        },
+        "TemporaryOnly": true,
+        "FirstRequired": 2,
+        "SecondRequired": 1
+      },
+      "EffectStatus": "真实双印记2+1，自然准备3次；选择子技实际接纳/完整End及精确源消费通过。",
+      "Issue": "临时选择资格来自本分支真实正登记控制器；子技能永久登记0。完整伤害/恢复、全部Buff寿命、返印机制、官服算法与图形界面另验。",
+      "Facts": {
+        "LegalSource": true,
+        "ParentPositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "CurrentPairedMarkerFamilyQualified": true,
+        "ActualControllerPositiveRegistration": true,
+        "ActualUniqueOwnedMarkerCombinationAtDispatch": true,
+        "NoPersistentChildRegistrationAdded": true,
+        "NaturalProducerInputsFullyObserved": true,
+        "ExactOwnedMarkerConsumption": true,
+        "WholeLocalFrameBijection": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-lance-choice029-b0-52958-20261022/admission-2966.json",
+        "work/logs/20261022/skill-release-lance-choice029-b0-52958-20261022/frames.json",
+        "work/logs/20261022/skill-release-lance-choice029-b0-52958-20261022/lance-choice-control-2966-52958.json",
+        "work/logs/20261022/skill-release-lance-choice029-b0-52958-20261022/release-2966.json",
+        "work/logs/20261022/skill-release-lance-choice029-b0-52958-20261022/setup.json",
+        "work/logs/20261022/skill-release-lance-choice029-b0-52958-20261022/sources-2966.json",
+        "work/logs/20261022/skill-release-lance-choice029-b0-52958-20261022/wrapper-batch.json",
+        "work/logs/20261022/skill-release-lance-choice029-b0-52958-20261022/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-lance-choice029-b0-52958-20261022/wrapper-map-whole-append.stderr.log",
+        "work/tmp/lance-choice-harness002-20261022-artifacts.json",
+        "work/tmp/lance-choice-harness002-20261022-proof.json",
+        "work/tmp/lance-choice-harness002-20261022-sources.json",
+        "work/tmp/lance-choice-post-harness-fleet-20261022.json",
+        "work/tmp/lance-choice029-b0-52958-catalog-20261022.json",
+        "work/tmp/lance-paired-marker-catalog-binaries/2413d4a7b49bf6ad55de0fabf00aa88619d240d99e4a38b99dbe2793938970d3/Impact.Map.dll",
+        "work/tmp/lance-paired-marker-catalog-binaries/39fa911bdf530e5014c5cbba3008167d168357f95ce77f4dcf8a594785601f3d/Impact.Gameplay.Core.dll",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/export_book_queue_control_acceptance_catalog.ps1",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/export_lance_paired_marker_acceptance_catalog.ps1",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_book_queue_control_skill_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_dedicated_skill_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_lance_paired_marker_skill_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_native_skill_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_book_queue_control.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_lance_paired_marker_catalog.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_lance_paired_marker_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_tiers.py",
+        "work/tmp/retained003-reuse002-20261022-product-artifacts.json",
+        "work/tmp/retained003-reuse002-20261022-product-proof.json",
+        "work/tmp/retained003-reuse002-20261022-product-sources.json",
+        "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/lance-choice029-b0-52958-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b0-52958-20261022/admission-2966.json",
+          "Sha256": "19a302c0d477e20deb4cf7016d8dcf1000a5270276cd55dc3c454486d326b568"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b0-52958-20261022/frames.json",
+          "Sha256": "8438e65a025742a794ad2c970557108886a42093685e8df0a6d4f8394c53674c"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b0-52958-20261022/lance-choice-control-2966-52958.json",
+          "Sha256": "f83ecf3ccc50a2e8ef551f567d2cc1045ee39ab98cd00b4499b010423f6e98c1"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b0-52958-20261022/release-2966.json",
+          "Sha256": "4aa9433ea106a24d497f0330992aea5338d8ce6164a84a2860e4f576ed56e454"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b0-52958-20261022/setup.json",
+          "Sha256": "0fbafbb39a4576c86b5ab6bd8f68f73ce9f280e668fbb03587e26bf0f4441b0e"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b0-52958-20261022/sources-2966.json",
+          "Sha256": "06f35110fff60eaf214cea2e22b78c406c6a26357baf6b18b32b9ec898f90ae6"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b0-52958-20261022/wrapper-batch.json",
+          "Sha256": "c4e0e5e202175c025f92ddefeb7d5abffc2e9f1b455e59db0300b394f752d442"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b0-52958-20261022/wrapper-map-whole-append.log",
+          "Sha256": "eb22ef0c8953e2a8f4c231f0cc1d6404986e7a817befd3fa348ebc21e946b9a3"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b0-52958-20261022/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/lance-choice-harness002-20261022-artifacts.json",
+          "Sha256": "af48f0bdb0e24f26a67052baa85e09928425275fabee8f08afbd06e3f4005556"
+        },
+        {
+          "Path": "work/tmp/lance-choice-harness002-20261022-proof.json",
+          "Sha256": "38aaf9ae40e39a7e13d4abfdd31620e01dc41ad96247958dd9c8b0a55cc1cf06"
+        },
+        {
+          "Path": "work/tmp/lance-choice-harness002-20261022-sources.json",
+          "Sha256": "289196e0494ae73bf018a41763da92eb0981e7c9fd44232816c1f56021fc7176"
+        },
+        {
+          "Path": "work/tmp/lance-choice-post-harness-fleet-20261022.json",
+          "Sha256": "f950d9fc7e1dd7cc12cae81c4502d953b4b630405c0da9988e50e8cb6aa3b1c5"
+        },
+        {
+          "Path": "work/tmp/lance-choice029-b0-52958-catalog-20261022.json",
+          "Sha256": "38e9161271db379e77850e870122f7671ec5bda66fbc24541404a6ed02c2efa5"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-catalog-binaries/2413d4a7b49bf6ad55de0fabf00aa88619d240d99e4a38b99dbe2793938970d3/Impact.Map.dll",
+          "Sha256": "2413d4a7b49bf6ad55de0fabf00aa88619d240d99e4a38b99dbe2793938970d3"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-catalog-binaries/39fa911bdf530e5014c5cbba3008167d168357f95ce77f4dcf8a594785601f3d/Impact.Gameplay.Core.dll",
+          "Sha256": "39fa911bdf530e5014c5cbba3008167d168357f95ce77f4dcf8a594785601f3d"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/export_book_queue_control_acceptance_catalog.ps1",
+          "Sha256": "02e344aa70ae1f40f8959cf4c669591d94c6df2ec2efbdf9e7c66062c2e06b5c"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/export_lance_paired_marker_acceptance_catalog.ps1",
+          "Sha256": "669788e9759a92dc233e4735293282020cb8e93461a3c0678475593bc74faa81"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_book_queue_control_skill_release.py",
+          "Sha256": "840d902de16a70521bed233fd1f0fbbbae8d53963f09f0dcbcc625353374105b"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_dedicated_skill_release.py",
+          "Sha256": "329658d7aae8103e4652df934ec619104e10cf82ecc51a93a4498935e3686fa0"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_lance_paired_marker_skill_release.py",
+          "Sha256": "e443499bc81ad971c0eb38c5104a56039fad0a6e6e1ce25095c78262d6f2fbb5"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_native_skill_release.py",
+          "Sha256": "9940c2dea0c45be0f054ffabb3856fc7512387fc701a8b213e734900edff3511"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_book_queue_control.py",
+          "Sha256": "4200392902fb2030439b90038743065a853fb1c63350456b833e33ea30522b5e"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_lance_paired_marker_catalog.py",
+          "Sha256": "c4eb680f1ffdf39a91e503601672978321ab4fc26a91a557316c7df75e2e7ad9"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_lance_paired_marker_release.py",
+          "Sha256": "debe4649a134fcd032b2f11e97785dd7b98671d9f8753f8d77c15bcb62579b72"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_tiers.py",
+          "Sha256": "da74091dae3e4046e8f96566253947b6fe987935b3548089b89afd7a1065a280"
+        },
+        {
+          "Path": "work/tmp/retained003-reuse002-20261022-product-artifacts.json",
+          "Sha256": "2311699276c97d1f9e8027f25c5bba994374cd7aa490d0123ed2d9285b2f6ae2"
+        },
+        {
+          "Path": "work/tmp/retained003-reuse002-20261022-product-proof.json",
+          "Sha256": "1fd5bf01ae407f693bd1c6504f98fd061b70c79d33f97584a55e1910d8f09866"
+        },
+        {
+          "Path": "work/tmp/retained003-reuse002-20261022-product-sources.json",
+          "Sha256": "73750a08465c2c95a7860bfe6e5fa2a2ef13d62f6caa36bb64f85def298bf7e8"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "Sha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/lance-choice029-b0-52958-review-20261022.json",
+          "Sha256": "dd28276f528d52c73a452f58acb55a58299c0c931410dc641c790e489746ce7f"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/lance-choice029-b0-52958-review-20261022.json",
+        "Sha256": "dd28276f528d52c73a452f58acb55a58299c0c931410dc641c790e489746ce7f"
+      }
+    },
+    {
+      "ClassMask": 16384,
+      "Branch": 0,
+      "SkillId": 52959,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-lance-choice029-b0-52959-20261022",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "paired-marker-resource-choice",
+      "ReviewKind": "typed-paired-marker-resource-choice",
+      "PairedMarkerChoice": {
+        "Controller": 52965,
+        "ActualControllerRank": 88,
+        "Choice": 52959,
+        "PermanentChildRank": 0,
+        "ControllerQualification": {
+          "SchemaVersion": 1,
+          "SourceKind": "actual-selected-paired-marker-controller",
+          "Source": {
+            "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+            "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+            "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+            "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+            "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+            "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+            "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+            "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+            "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+            "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+          },
+          "ClassMask": 16384,
+          "Branch": 0,
+          "SkillId": 52965,
+          "ActualCharacterLevel": 85,
+          "ActualExpertLevel": 60,
+          "RangeId": "16384:0:60-89",
+          "FromLevel": 60,
+          "ToLevel": 89,
+          "Choices": [
+            52957,
+            52958,
+            52959,
+            52960
+          ],
+          "SelectedRange": {
+            "RangeId": "16384:0:60-89",
+            "OwnerClassMask": 16384,
+            "Profession": "魔枪",
+            "Branch": 0,
+            "FromLevel": 60,
+            "ToLevel": 89,
+            "ProbeCharacterLevel": 85,
+            "ProbeOppositeBranchLevel": 1,
+            "CommonAllocationEmpty": true,
+            "ProbeOnly": true,
+            "BothEndpointsProjected": true,
+            "Qualified": true,
+            "Diagnostic": null,
+            "DefinitionRoots": [
+              {
+                "DefinitionId": 29,
+                "EffectIds": [
+                  120101,
+                  120105,
+                  120122,
+                  120503,
+                  120108,
+                  120126
+                ]
+              }
+            ],
+            "RootSelectionFingerprintSha256": "45d9f47fbb0e813c45fa2b10a2e1a13bde05bd38f7c357745e4e722e81626f54",
+            "GrantedSkills": [
+              52888,
+              52962,
+              52967
+            ],
+            "Swaps": [
+              {
+                "From": 52952,
+                "To": 52888
+              },
+              {
+                "From": 52953,
+                "To": 52967
+              }
+            ],
+            "EffectiveRegistrationCandidates": [
+              52888,
+              52951,
+              52954,
+              52955,
+              52956,
+              52961,
+              52962,
+              52965,
+              52967,
+              62005,
+              62006,
+              62009,
+              62029
+            ]
+          },
+          "Boundary": "Controller source only. Positive controller wire rank, temporary unlearned child, exact owned resources and full native release remain independent requirements."
+        },
+        "TemporaryOnly": true,
+        "FirstRequired": 1,
+        "SecondRequired": 2
+      },
+      "EffectStatus": "真实双印记1+2，自然准备3次；选择子技实际接纳/完整End及精确源消费通过。",
+      "Issue": "临时选择资格来自本分支真实正登记控制器；子技能永久登记0。完整伤害/恢复、全部Buff寿命、返印机制、官服算法与图形界面另验。",
+      "Facts": {
+        "LegalSource": true,
+        "ParentPositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "CurrentPairedMarkerFamilyQualified": true,
+        "ActualControllerPositiveRegistration": true,
+        "ActualUniqueOwnedMarkerCombinationAtDispatch": true,
+        "NoPersistentChildRegistrationAdded": true,
+        "NaturalProducerInputsFullyObserved": true,
+        "ExactOwnedMarkerConsumption": true,
+        "WholeLocalFrameBijection": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-lance-choice029-b0-52959-20261022/admission-2966.json",
+        "work/logs/20261022/skill-release-lance-choice029-b0-52959-20261022/frames.json",
+        "work/logs/20261022/skill-release-lance-choice029-b0-52959-20261022/lance-choice-control-2966-52959.json",
+        "work/logs/20261022/skill-release-lance-choice029-b0-52959-20261022/release-2966.json",
+        "work/logs/20261022/skill-release-lance-choice029-b0-52959-20261022/setup.json",
+        "work/logs/20261022/skill-release-lance-choice029-b0-52959-20261022/sources-2966.json",
+        "work/logs/20261022/skill-release-lance-choice029-b0-52959-20261022/wrapper-batch.json",
+        "work/logs/20261022/skill-release-lance-choice029-b0-52959-20261022/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-lance-choice029-b0-52959-20261022/wrapper-map-whole-append.stderr.log",
+        "work/tmp/lance-choice-harness002-20261022-artifacts.json",
+        "work/tmp/lance-choice-harness002-20261022-proof.json",
+        "work/tmp/lance-choice-harness002-20261022-sources.json",
+        "work/tmp/lance-choice-post-harness-fleet-20261022.json",
+        "work/tmp/lance-choice029-b0-52959-catalog-20261022.json",
+        "work/tmp/lance-paired-marker-catalog-binaries/2413d4a7b49bf6ad55de0fabf00aa88619d240d99e4a38b99dbe2793938970d3/Impact.Map.dll",
+        "work/tmp/lance-paired-marker-catalog-binaries/39fa911bdf530e5014c5cbba3008167d168357f95ce77f4dcf8a594785601f3d/Impact.Gameplay.Core.dll",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/export_book_queue_control_acceptance_catalog.ps1",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/export_lance_paired_marker_acceptance_catalog.ps1",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_book_queue_control_skill_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_dedicated_skill_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_lance_paired_marker_skill_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_native_skill_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_book_queue_control.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_lance_paired_marker_catalog.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_lance_paired_marker_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_tiers.py",
+        "work/tmp/retained003-reuse002-20261022-product-artifacts.json",
+        "work/tmp/retained003-reuse002-20261022-product-proof.json",
+        "work/tmp/retained003-reuse002-20261022-product-sources.json",
+        "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/lance-choice029-b0-52959-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b0-52959-20261022/admission-2966.json",
+          "Sha256": "9714aed3df46d2163166c9d309f55e1a3fd3e0e7e4239fbe68681221ab1d2beb"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b0-52959-20261022/frames.json",
+          "Sha256": "aa7b39c23e2cad3b5db78a4ac05915e99cf8a650be5ba0b85dac858d24384887"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b0-52959-20261022/lance-choice-control-2966-52959.json",
+          "Sha256": "93d72c8ae7b0c7817b2ac172b12c016c50c97a9c9f1c7a6f117c22515806533b"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b0-52959-20261022/release-2966.json",
+          "Sha256": "1e229eb811b2cbdc7f3fb9ca50ac1d290fbafd2d67a99753daf4ef1b79cd7bab"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b0-52959-20261022/setup.json",
+          "Sha256": "f5e9a6620c289e1fa66ed1c7a8d7bca2356d519d9224b3efaf785c7b33631b67"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b0-52959-20261022/sources-2966.json",
+          "Sha256": "06f35110fff60eaf214cea2e22b78c406c6a26357baf6b18b32b9ec898f90ae6"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b0-52959-20261022/wrapper-batch.json",
+          "Sha256": "9d8eebc961956ed0e32bfdbc7dca3fa71bb9f284199ea6500d334fc6296e2f21"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b0-52959-20261022/wrapper-map-whole-append.log",
+          "Sha256": "0341871548e124833b23658bc02387277f5cc46bc182a5d768b17ec0cbcadd79"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b0-52959-20261022/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/lance-choice-harness002-20261022-artifacts.json",
+          "Sha256": "af48f0bdb0e24f26a67052baa85e09928425275fabee8f08afbd06e3f4005556"
+        },
+        {
+          "Path": "work/tmp/lance-choice-harness002-20261022-proof.json",
+          "Sha256": "38aaf9ae40e39a7e13d4abfdd31620e01dc41ad96247958dd9c8b0a55cc1cf06"
+        },
+        {
+          "Path": "work/tmp/lance-choice-harness002-20261022-sources.json",
+          "Sha256": "289196e0494ae73bf018a41763da92eb0981e7c9fd44232816c1f56021fc7176"
+        },
+        {
+          "Path": "work/tmp/lance-choice-post-harness-fleet-20261022.json",
+          "Sha256": "f950d9fc7e1dd7cc12cae81c4502d953b4b630405c0da9988e50e8cb6aa3b1c5"
+        },
+        {
+          "Path": "work/tmp/lance-choice029-b0-52959-catalog-20261022.json",
+          "Sha256": "c13cb0f0a82c8159c57915e57c22e3286a726b5c0a335f6f7f9bd99cb3639870"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-catalog-binaries/2413d4a7b49bf6ad55de0fabf00aa88619d240d99e4a38b99dbe2793938970d3/Impact.Map.dll",
+          "Sha256": "2413d4a7b49bf6ad55de0fabf00aa88619d240d99e4a38b99dbe2793938970d3"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-catalog-binaries/39fa911bdf530e5014c5cbba3008167d168357f95ce77f4dcf8a594785601f3d/Impact.Gameplay.Core.dll",
+          "Sha256": "39fa911bdf530e5014c5cbba3008167d168357f95ce77f4dcf8a594785601f3d"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/export_book_queue_control_acceptance_catalog.ps1",
+          "Sha256": "02e344aa70ae1f40f8959cf4c669591d94c6df2ec2efbdf9e7c66062c2e06b5c"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/export_lance_paired_marker_acceptance_catalog.ps1",
+          "Sha256": "669788e9759a92dc233e4735293282020cb8e93461a3c0678475593bc74faa81"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_book_queue_control_skill_release.py",
+          "Sha256": "840d902de16a70521bed233fd1f0fbbbae8d53963f09f0dcbcc625353374105b"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_dedicated_skill_release.py",
+          "Sha256": "329658d7aae8103e4652df934ec619104e10cf82ecc51a93a4498935e3686fa0"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_lance_paired_marker_skill_release.py",
+          "Sha256": "e443499bc81ad971c0eb38c5104a56039fad0a6e6e1ce25095c78262d6f2fbb5"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_native_skill_release.py",
+          "Sha256": "9940c2dea0c45be0f054ffabb3856fc7512387fc701a8b213e734900edff3511"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_book_queue_control.py",
+          "Sha256": "4200392902fb2030439b90038743065a853fb1c63350456b833e33ea30522b5e"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_lance_paired_marker_catalog.py",
+          "Sha256": "c4eb680f1ffdf39a91e503601672978321ab4fc26a91a557316c7df75e2e7ad9"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_lance_paired_marker_release.py",
+          "Sha256": "debe4649a134fcd032b2f11e97785dd7b98671d9f8753f8d77c15bcb62579b72"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_tiers.py",
+          "Sha256": "da74091dae3e4046e8f96566253947b6fe987935b3548089b89afd7a1065a280"
+        },
+        {
+          "Path": "work/tmp/retained003-reuse002-20261022-product-artifacts.json",
+          "Sha256": "2311699276c97d1f9e8027f25c5bba994374cd7aa490d0123ed2d9285b2f6ae2"
+        },
+        {
+          "Path": "work/tmp/retained003-reuse002-20261022-product-proof.json",
+          "Sha256": "1fd5bf01ae407f693bd1c6504f98fd061b70c79d33f97584a55e1910d8f09866"
+        },
+        {
+          "Path": "work/tmp/retained003-reuse002-20261022-product-sources.json",
+          "Sha256": "73750a08465c2c95a7860bfe6e5fa2a2ef13d62f6caa36bb64f85def298bf7e8"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "Sha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/lance-choice029-b0-52959-review-20261022.json",
+          "Sha256": "1b4c393377b49cbfbcdd42f2fdcad318dd5233c9662b632b7fdf7a792c401e19"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/lance-choice029-b0-52959-review-20261022.json",
+        "Sha256": "1b4c393377b49cbfbcdd42f2fdcad318dd5233c9662b632b7fdf7a792c401e19"
+      }
+    },
+    {
+      "ClassMask": 16384,
+      "Branch": 0,
+      "SkillId": 52960,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-lance-choice029-b0-52960-20261022",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "paired-marker-resource-choice",
+      "ReviewKind": "typed-paired-marker-resource-choice",
+      "PairedMarkerChoice": {
+        "Controller": 52965,
+        "ActualControllerRank": 88,
+        "Choice": 52960,
+        "PermanentChildRank": 0,
+        "ControllerQualification": {
+          "SchemaVersion": 1,
+          "SourceKind": "actual-selected-paired-marker-controller",
+          "Source": {
+            "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+            "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+            "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+            "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+            "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+            "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+            "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+            "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+            "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+            "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+          },
+          "ClassMask": 16384,
+          "Branch": 0,
+          "SkillId": 52965,
+          "ActualCharacterLevel": 85,
+          "ActualExpertLevel": 60,
+          "RangeId": "16384:0:60-89",
+          "FromLevel": 60,
+          "ToLevel": 89,
+          "Choices": [
+            52957,
+            52958,
+            52959,
+            52960
+          ],
+          "SelectedRange": {
+            "RangeId": "16384:0:60-89",
+            "OwnerClassMask": 16384,
+            "Profession": "魔枪",
+            "Branch": 0,
+            "FromLevel": 60,
+            "ToLevel": 89,
+            "ProbeCharacterLevel": 85,
+            "ProbeOppositeBranchLevel": 1,
+            "CommonAllocationEmpty": true,
+            "ProbeOnly": true,
+            "BothEndpointsProjected": true,
+            "Qualified": true,
+            "Diagnostic": null,
+            "DefinitionRoots": [
+              {
+                "DefinitionId": 29,
+                "EffectIds": [
+                  120101,
+                  120105,
+                  120122,
+                  120503,
+                  120108,
+                  120126
+                ]
+              }
+            ],
+            "RootSelectionFingerprintSha256": "45d9f47fbb0e813c45fa2b10a2e1a13bde05bd38f7c357745e4e722e81626f54",
+            "GrantedSkills": [
+              52888,
+              52962,
+              52967
+            ],
+            "Swaps": [
+              {
+                "From": 52952,
+                "To": 52888
+              },
+              {
+                "From": 52953,
+                "To": 52967
+              }
+            ],
+            "EffectiveRegistrationCandidates": [
+              52888,
+              52951,
+              52954,
+              52955,
+              52956,
+              52961,
+              52962,
+              52965,
+              52967,
+              62005,
+              62006,
+              62009,
+              62029
+            ]
+          },
+          "Boundary": "Controller source only. Positive controller wire rank, temporary unlearned child, exact owned resources and full native release remain independent requirements."
+        },
+        "TemporaryOnly": true,
+        "FirstRequired": 0,
+        "SecondRequired": 3
+      },
+      "EffectStatus": "真实双印记0+3，自然准备3次；选择子技实际接纳/完整End及精确源消费通过。",
+      "Issue": "临时选择资格来自本分支真实正登记控制器；子技能永久登记0。完整伤害/恢复、全部Buff寿命、返印机制、官服算法与图形界面另验。",
+      "Facts": {
+        "LegalSource": true,
+        "ParentPositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "CurrentPairedMarkerFamilyQualified": true,
+        "ActualControllerPositiveRegistration": true,
+        "ActualUniqueOwnedMarkerCombinationAtDispatch": true,
+        "NoPersistentChildRegistrationAdded": true,
+        "NaturalProducerInputsFullyObserved": true,
+        "ExactOwnedMarkerConsumption": true,
+        "WholeLocalFrameBijection": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-lance-choice029-b0-52960-20261022/admission-2966.json",
+        "work/logs/20261022/skill-release-lance-choice029-b0-52960-20261022/frames.json",
+        "work/logs/20261022/skill-release-lance-choice029-b0-52960-20261022/lance-choice-control-2966-52960.json",
+        "work/logs/20261022/skill-release-lance-choice029-b0-52960-20261022/release-2966.json",
+        "work/logs/20261022/skill-release-lance-choice029-b0-52960-20261022/setup.json",
+        "work/logs/20261022/skill-release-lance-choice029-b0-52960-20261022/sources-2966.json",
+        "work/logs/20261022/skill-release-lance-choice029-b0-52960-20261022/wrapper-batch.json",
+        "work/logs/20261022/skill-release-lance-choice029-b0-52960-20261022/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-lance-choice029-b0-52960-20261022/wrapper-map-whole-append.stderr.log",
+        "work/tmp/lance-choice-harness002-20261022-artifacts.json",
+        "work/tmp/lance-choice-harness002-20261022-proof.json",
+        "work/tmp/lance-choice-harness002-20261022-sources.json",
+        "work/tmp/lance-choice-post-harness-fleet-20261022.json",
+        "work/tmp/lance-choice029-b0-52960-catalog-20261022.json",
+        "work/tmp/lance-paired-marker-catalog-binaries/2413d4a7b49bf6ad55de0fabf00aa88619d240d99e4a38b99dbe2793938970d3/Impact.Map.dll",
+        "work/tmp/lance-paired-marker-catalog-binaries/39fa911bdf530e5014c5cbba3008167d168357f95ce77f4dcf8a594785601f3d/Impact.Gameplay.Core.dll",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/export_book_queue_control_acceptance_catalog.ps1",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/export_lance_paired_marker_acceptance_catalog.ps1",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_book_queue_control_skill_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_dedicated_skill_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_lance_paired_marker_skill_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_native_skill_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_book_queue_control.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_lance_paired_marker_catalog.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_lance_paired_marker_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_tiers.py",
+        "work/tmp/retained003-reuse002-20261022-product-artifacts.json",
+        "work/tmp/retained003-reuse002-20261022-product-proof.json",
+        "work/tmp/retained003-reuse002-20261022-product-sources.json",
+        "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/lance-choice029-b0-52960-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b0-52960-20261022/admission-2966.json",
+          "Sha256": "85690540b49c501f3e3a91fba67cc10f1511da225d0818f543d8b16b57a67f6d"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b0-52960-20261022/frames.json",
+          "Sha256": "a4083860dc01adc5807acdca809a7bb4a205c76f23276ed38e94cad1932217f5"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b0-52960-20261022/lance-choice-control-2966-52960.json",
+          "Sha256": "8f0c549b7bb4a4d4d7f344c8643de8301a385ac09b01d33ea94ff61766b2183e"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b0-52960-20261022/release-2966.json",
+          "Sha256": "1093a5547d05fb322ac81a5e5f65f965a48da5d87eac9ae8c50cf2b0506d71fc"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b0-52960-20261022/setup.json",
+          "Sha256": "4a09956da4fd5f929f914a537d5b5081c78131241e8ad01025f43b134c4e8585"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b0-52960-20261022/sources-2966.json",
+          "Sha256": "06f35110fff60eaf214cea2e22b78c406c6a26357baf6b18b32b9ec898f90ae6"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b0-52960-20261022/wrapper-batch.json",
+          "Sha256": "122118779dc8920d196e92e3c55f9be72af1bc55a93c17fe4ed5551b5749e2c0"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b0-52960-20261022/wrapper-map-whole-append.log",
+          "Sha256": "7845c042936869ae8e0a74db3a0d054269ea7c287262d0e733682ff2f99fd424"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b0-52960-20261022/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/lance-choice-harness002-20261022-artifacts.json",
+          "Sha256": "af48f0bdb0e24f26a67052baa85e09928425275fabee8f08afbd06e3f4005556"
+        },
+        {
+          "Path": "work/tmp/lance-choice-harness002-20261022-proof.json",
+          "Sha256": "38aaf9ae40e39a7e13d4abfdd31620e01dc41ad96247958dd9c8b0a55cc1cf06"
+        },
+        {
+          "Path": "work/tmp/lance-choice-harness002-20261022-sources.json",
+          "Sha256": "289196e0494ae73bf018a41763da92eb0981e7c9fd44232816c1f56021fc7176"
+        },
+        {
+          "Path": "work/tmp/lance-choice-post-harness-fleet-20261022.json",
+          "Sha256": "f950d9fc7e1dd7cc12cae81c4502d953b4b630405c0da9988e50e8cb6aa3b1c5"
+        },
+        {
+          "Path": "work/tmp/lance-choice029-b0-52960-catalog-20261022.json",
+          "Sha256": "300bad00cb56160731e11b2f997fd093f93daf25a9638d6b268317846a756b2a"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-catalog-binaries/2413d4a7b49bf6ad55de0fabf00aa88619d240d99e4a38b99dbe2793938970d3/Impact.Map.dll",
+          "Sha256": "2413d4a7b49bf6ad55de0fabf00aa88619d240d99e4a38b99dbe2793938970d3"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-catalog-binaries/39fa911bdf530e5014c5cbba3008167d168357f95ce77f4dcf8a594785601f3d/Impact.Gameplay.Core.dll",
+          "Sha256": "39fa911bdf530e5014c5cbba3008167d168357f95ce77f4dcf8a594785601f3d"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/export_book_queue_control_acceptance_catalog.ps1",
+          "Sha256": "02e344aa70ae1f40f8959cf4c669591d94c6df2ec2efbdf9e7c66062c2e06b5c"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/export_lance_paired_marker_acceptance_catalog.ps1",
+          "Sha256": "669788e9759a92dc233e4735293282020cb8e93461a3c0678475593bc74faa81"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_book_queue_control_skill_release.py",
+          "Sha256": "840d902de16a70521bed233fd1f0fbbbae8d53963f09f0dcbcc625353374105b"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_dedicated_skill_release.py",
+          "Sha256": "329658d7aae8103e4652df934ec619104e10cf82ecc51a93a4498935e3686fa0"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_lance_paired_marker_skill_release.py",
+          "Sha256": "e443499bc81ad971c0eb38c5104a56039fad0a6e6e1ce25095c78262d6f2fbb5"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_native_skill_release.py",
+          "Sha256": "9940c2dea0c45be0f054ffabb3856fc7512387fc701a8b213e734900edff3511"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_book_queue_control.py",
+          "Sha256": "4200392902fb2030439b90038743065a853fb1c63350456b833e33ea30522b5e"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_lance_paired_marker_catalog.py",
+          "Sha256": "c4eb680f1ffdf39a91e503601672978321ab4fc26a91a557316c7df75e2e7ad9"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_lance_paired_marker_release.py",
+          "Sha256": "debe4649a134fcd032b2f11e97785dd7b98671d9f8753f8d77c15bcb62579b72"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_tiers.py",
+          "Sha256": "da74091dae3e4046e8f96566253947b6fe987935b3548089b89afd7a1065a280"
+        },
+        {
+          "Path": "work/tmp/retained003-reuse002-20261022-product-artifacts.json",
+          "Sha256": "2311699276c97d1f9e8027f25c5bba994374cd7aa490d0123ed2d9285b2f6ae2"
+        },
+        {
+          "Path": "work/tmp/retained003-reuse002-20261022-product-proof.json",
+          "Sha256": "1fd5bf01ae407f693bd1c6504f98fd061b70c79d33f97584a55e1910d8f09866"
+        },
+        {
+          "Path": "work/tmp/retained003-reuse002-20261022-product-sources.json",
+          "Sha256": "73750a08465c2c95a7860bfe6e5fa2a2ef13d62f6caa36bb64f85def298bf7e8"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "Sha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/lance-choice029-b0-52960-review-20261022.json",
+          "Sha256": "d93693e5fcdad0380cb0aaff4731761f9156b1876a5afdfa1527e5ae53d8aa13"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/lance-choice029-b0-52960-review-20261022.json",
+        "Sha256": "d93693e5fcdad0380cb0aaff4731761f9156b1876a5afdfa1527e5ae53d8aa13"
+      }
+    },
+    {
+      "ClassMask": 16384,
+      "Branch": 1,
+      "SkillId": 52957,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-lance-choice029-b1-52957-20261022",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "paired-marker-resource-choice",
+      "ReviewKind": "typed-paired-marker-resource-choice",
+      "PairedMarkerChoice": {
+        "Controller": 52974,
+        "ActualControllerRank": 88,
+        "Choice": 52957,
+        "PermanentChildRank": 0,
+        "ControllerQualification": {
+          "SchemaVersion": 1,
+          "SourceKind": "actual-selected-paired-marker-controller",
+          "Source": {
+            "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+            "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+            "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+            "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+            "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+            "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+            "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+            "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+            "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+            "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+          },
+          "ClassMask": 16384,
+          "Branch": 1,
+          "SkillId": 52974,
+          "ActualCharacterLevel": 85,
+          "ActualExpertLevel": 60,
+          "RangeId": "16384:1:60-89",
+          "FromLevel": 60,
+          "ToLevel": 89,
+          "Choices": [
+            52957,
+            52958,
+            52973,
+            52972
+          ],
+          "SelectedRange": {
+            "RangeId": "16384:1:60-89",
+            "OwnerClassMask": 16384,
+            "Profession": "魔枪",
+            "Branch": 1,
+            "FromLevel": 60,
+            "ToLevel": 89,
+            "ProbeCharacterLevel": 85,
+            "ProbeOppositeBranchLevel": 1,
+            "CommonAllocationEmpty": true,
+            "ProbeOnly": true,
+            "BothEndpointsProjected": true,
+            "Qualified": true,
+            "Diagnostic": null,
+            "DefinitionRoots": [
+              {
+                "DefinitionId": 30,
+                "EffectIds": [
+                  120102,
+                  120111,
+                  120130,
+                  120114,
+                  120671
+                ]
+              }
+            ],
+            "RootSelectionFingerprintSha256": "f65571f696d1662ccf52cc9a59484b4e5a155912132b1280ca35d50e83806565",
+            "GrantedSkills": [
+              52963,
+              52971,
+              52972,
+              52973,
+              52974
+            ],
+            "Swaps": [
+              {
+                "From": 52956,
+                "To": 52971
+              },
+              {
+                "From": 52959,
+                "To": 52973
+              },
+              {
+                "From": 52960,
+                "To": 52972
+              },
+              {
+                "From": 52965,
+                "To": 52974
+              }
+            ],
+            "EffectiveRegistrationCandidates": [
+              52951,
+              52952,
+              52953,
+              52954,
+              52955,
+              52961,
+              52963,
+              52971,
+              52972,
+              52973,
+              52974,
+              62005,
+              62006,
+              62009,
+              62029
+            ]
+          },
+          "Boundary": "Controller source only. Positive controller wire rank, temporary unlearned child, exact owned resources and full native release remain independent requirements."
+        },
+        "TemporaryOnly": true,
+        "FirstRequired": 3,
+        "SecondRequired": 0
+      },
+      "EffectStatus": "真实双印记3+0，自然准备3次；选择子技实际接纳/完整End及精确源消费通过。",
+      "Issue": "临时选择资格来自本分支真实正登记控制器；子技能永久登记0。完整伤害/恢复、全部Buff寿命、返印机制、官服算法与图形界面另验。",
+      "Facts": {
+        "LegalSource": true,
+        "ParentPositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "CurrentPairedMarkerFamilyQualified": true,
+        "ActualControllerPositiveRegistration": true,
+        "ActualUniqueOwnedMarkerCombinationAtDispatch": true,
+        "NoPersistentChildRegistrationAdded": true,
+        "NaturalProducerInputsFullyObserved": true,
+        "ExactOwnedMarkerConsumption": true,
+        "WholeLocalFrameBijection": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-lance-choice029-b1-52957-20261022/admission-2966.json",
+        "work/logs/20261022/skill-release-lance-choice029-b1-52957-20261022/frames.json",
+        "work/logs/20261022/skill-release-lance-choice029-b1-52957-20261022/lance-choice-control-2966-52957.json",
+        "work/logs/20261022/skill-release-lance-choice029-b1-52957-20261022/release-2966.json",
+        "work/logs/20261022/skill-release-lance-choice029-b1-52957-20261022/setup.json",
+        "work/logs/20261022/skill-release-lance-choice029-b1-52957-20261022/sources-2966.json",
+        "work/logs/20261022/skill-release-lance-choice029-b1-52957-20261022/wrapper-batch.json",
+        "work/logs/20261022/skill-release-lance-choice029-b1-52957-20261022/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-lance-choice029-b1-52957-20261022/wrapper-map-whole-append.stderr.log",
+        "work/tmp/lance-choice-harness002-20261022-artifacts.json",
+        "work/tmp/lance-choice-harness002-20261022-proof.json",
+        "work/tmp/lance-choice-harness002-20261022-sources.json",
+        "work/tmp/lance-choice-post-harness-fleet-20261022.json",
+        "work/tmp/lance-choice029-b1-52957-catalog-20261022.json",
+        "work/tmp/lance-paired-marker-catalog-binaries/2413d4a7b49bf6ad55de0fabf00aa88619d240d99e4a38b99dbe2793938970d3/Impact.Map.dll",
+        "work/tmp/lance-paired-marker-catalog-binaries/39fa911bdf530e5014c5cbba3008167d168357f95ce77f4dcf8a594785601f3d/Impact.Gameplay.Core.dll",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/export_book_queue_control_acceptance_catalog.ps1",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/export_lance_paired_marker_acceptance_catalog.ps1",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_book_queue_control_skill_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_dedicated_skill_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_lance_paired_marker_skill_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_native_skill_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_book_queue_control.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_lance_paired_marker_catalog.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_lance_paired_marker_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_tiers.py",
+        "work/tmp/retained003-reuse002-20261022-product-artifacts.json",
+        "work/tmp/retained003-reuse002-20261022-product-proof.json",
+        "work/tmp/retained003-reuse002-20261022-product-sources.json",
+        "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/lance-choice029-b1-52957-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b1-52957-20261022/admission-2966.json",
+          "Sha256": "4921931de28b6d34bf04958ec504d2e185599c51d6194130485ca5974dacaacc"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b1-52957-20261022/frames.json",
+          "Sha256": "7e782d423e3db86272eeb453fe0b9e886d6249e7b8350dd9d29f62349e45fbd9"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b1-52957-20261022/lance-choice-control-2966-52957.json",
+          "Sha256": "4879738f796e0360bfa0d2cc0ae09a8c6f75fec10c60f2208eb2192538885acb"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b1-52957-20261022/release-2966.json",
+          "Sha256": "c72424b6dd9a73e956e530489cd0e21d742d919ddb005f8659eb648f287d710c"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b1-52957-20261022/setup.json",
+          "Sha256": "9ca5b641b6aac884083871efa9de00000978b578211eca8d4a95cb7a47aca7d7"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b1-52957-20261022/sources-2966.json",
+          "Sha256": "19a9844c71139fa66e0eb9887650c0bf8afe909c94139947575c6e3b030d5004"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b1-52957-20261022/wrapper-batch.json",
+          "Sha256": "54b577f47ac44136ae632b62a3ff81d04f368cc2f8d8eefcdc9b18f1da881c92"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b1-52957-20261022/wrapper-map-whole-append.log",
+          "Sha256": "d3d47b771374b64169cb177f9776fcf9d96fbe7467e8ffa599fd004658461ea5"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b1-52957-20261022/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/lance-choice-harness002-20261022-artifacts.json",
+          "Sha256": "af48f0bdb0e24f26a67052baa85e09928425275fabee8f08afbd06e3f4005556"
+        },
+        {
+          "Path": "work/tmp/lance-choice-harness002-20261022-proof.json",
+          "Sha256": "38aaf9ae40e39a7e13d4abfdd31620e01dc41ad96247958dd9c8b0a55cc1cf06"
+        },
+        {
+          "Path": "work/tmp/lance-choice-harness002-20261022-sources.json",
+          "Sha256": "289196e0494ae73bf018a41763da92eb0981e7c9fd44232816c1f56021fc7176"
+        },
+        {
+          "Path": "work/tmp/lance-choice-post-harness-fleet-20261022.json",
+          "Sha256": "f950d9fc7e1dd7cc12cae81c4502d953b4b630405c0da9988e50e8cb6aa3b1c5"
+        },
+        {
+          "Path": "work/tmp/lance-choice029-b1-52957-catalog-20261022.json",
+          "Sha256": "d3cb4004b3120bd9f66dfd7d6f22575cae3a2e71792b9e5138881c018d7bf8a9"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-catalog-binaries/2413d4a7b49bf6ad55de0fabf00aa88619d240d99e4a38b99dbe2793938970d3/Impact.Map.dll",
+          "Sha256": "2413d4a7b49bf6ad55de0fabf00aa88619d240d99e4a38b99dbe2793938970d3"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-catalog-binaries/39fa911bdf530e5014c5cbba3008167d168357f95ce77f4dcf8a594785601f3d/Impact.Gameplay.Core.dll",
+          "Sha256": "39fa911bdf530e5014c5cbba3008167d168357f95ce77f4dcf8a594785601f3d"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/export_book_queue_control_acceptance_catalog.ps1",
+          "Sha256": "02e344aa70ae1f40f8959cf4c669591d94c6df2ec2efbdf9e7c66062c2e06b5c"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/export_lance_paired_marker_acceptance_catalog.ps1",
+          "Sha256": "669788e9759a92dc233e4735293282020cb8e93461a3c0678475593bc74faa81"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_book_queue_control_skill_release.py",
+          "Sha256": "840d902de16a70521bed233fd1f0fbbbae8d53963f09f0dcbcc625353374105b"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_dedicated_skill_release.py",
+          "Sha256": "329658d7aae8103e4652df934ec619104e10cf82ecc51a93a4498935e3686fa0"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_lance_paired_marker_skill_release.py",
+          "Sha256": "e443499bc81ad971c0eb38c5104a56039fad0a6e6e1ce25095c78262d6f2fbb5"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_native_skill_release.py",
+          "Sha256": "9940c2dea0c45be0f054ffabb3856fc7512387fc701a8b213e734900edff3511"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_book_queue_control.py",
+          "Sha256": "4200392902fb2030439b90038743065a853fb1c63350456b833e33ea30522b5e"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_lance_paired_marker_catalog.py",
+          "Sha256": "c4eb680f1ffdf39a91e503601672978321ab4fc26a91a557316c7df75e2e7ad9"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_lance_paired_marker_release.py",
+          "Sha256": "debe4649a134fcd032b2f11e97785dd7b98671d9f8753f8d77c15bcb62579b72"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_tiers.py",
+          "Sha256": "da74091dae3e4046e8f96566253947b6fe987935b3548089b89afd7a1065a280"
+        },
+        {
+          "Path": "work/tmp/retained003-reuse002-20261022-product-artifacts.json",
+          "Sha256": "2311699276c97d1f9e8027f25c5bba994374cd7aa490d0123ed2d9285b2f6ae2"
+        },
+        {
+          "Path": "work/tmp/retained003-reuse002-20261022-product-proof.json",
+          "Sha256": "1fd5bf01ae407f693bd1c6504f98fd061b70c79d33f97584a55e1910d8f09866"
+        },
+        {
+          "Path": "work/tmp/retained003-reuse002-20261022-product-sources.json",
+          "Sha256": "73750a08465c2c95a7860bfe6e5fa2a2ef13d62f6caa36bb64f85def298bf7e8"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "Sha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/lance-choice029-b1-52957-review-20261022.json",
+          "Sha256": "0ceca75faf5ffba857d3523c27b9b0573ce3308b38d92cef8c39bcc0f7d107db"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/lance-choice029-b1-52957-review-20261022.json",
+        "Sha256": "0ceca75faf5ffba857d3523c27b9b0573ce3308b38d92cef8c39bcc0f7d107db"
+      }
+    }
+  ]
+}

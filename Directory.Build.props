@@ -1,0 +1,15 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <HxsyBuildRoot Condition="'$(HxsyBuildRoot)' == ''">$(MSBuildThisFileDirectory)work/build/</HxsyBuildRoot>
+    <BaseOutputPath>$(HxsyBuildRoot)$(MSBuildProjectName)/bin/</BaseOutputPath>
+    <BaseIntermediateOutputPath>$(HxsyBuildRoot)$(MSBuildProjectName)/obj/</BaseIntermediateOutputPath>
+    <HxsySqliteCompatibility Condition="'$(HxsySqliteCompatibility)' == ''">false</HxsySqliteCompatibility>
+    <DefineConstants Condition="'$(HxsySqliteCompatibility)' == 'true'">$(DefineConstants);HXSY_SQLITE_COMPATIBILITY</DefineConstants>
+    <RestorePackagesWithLockFile Condition="'$(HxsySqliteCompatibility)' != 'true'">true</RestorePackagesWithLockFile>
+    <NuGetLockFilePath Condition="'$(HxsySqliteCompatibility)' == 'true'">$(BaseIntermediateOutputPath)packages.compatibility.lock.json</NuGetLockFilePath>
+  </PropertyGroup>
+</Project>

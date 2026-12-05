@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Description>Shared bounded Archive-compatible transport, framing, payload assembly and authentication without runtime or database dependencies.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Impact.Persistence.Contracts/Impact.Persistence.Contracts.csproj" />
+  </ItemGroup>
+</Project>

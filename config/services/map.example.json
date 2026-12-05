@@ -1,0 +1,15 @@
+{
+  "workspace": "../../../..",
+  "kind": "Map",
+  "deploymentId": "00000000-0000-0000-0000-000000000000",
+  "managementAddress": "127.0.0.1",
+  "managementPort": 6604,
+  "managementPrincipalId": "00000000-0000-0000-0000-000000000000",
+  "managementAuthenticationKeyFile": "../.keys/map-management.local.key",
+  "applicationConfigurationFile": "application.local.json",
+  "startupTimeoutMilliseconds": 10000,
+  "drainTimeoutMilliseconds": 120000,
+  "quiesceTimeoutMilliseconds": 10000,
+  "maximumControlConnections": 8,
+  "maximumControlFrameBytes": 65536
+}

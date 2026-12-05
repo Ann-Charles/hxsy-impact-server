@@ -1,0 +1,726 @@
+{
+  "gameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+  "packageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+  "policySource": "Local seasonal operation policy requested 2026-10-09; reviewed current canonical NPC/mission relationships, not recovered official activity dates.",
+  "maps": [
+    {
+      "mapClientId": 2,
+      "sceneKey": "S002",
+      "sceneSourceSha256": "7377611ffc4979b98ab05a0fd929a26ab20156c1db19fb9c1d4c14e4d6e2ee40",
+      "activities": [
+        {
+          "key": "halloween",
+          "assignmentSource": "Current C_Mission 8705-8707 and 8612; reviewed local seasonal operation assignment.",
+          "enabled": false,
+          "startsUtc": null,
+          "endsUtc": null,
+          "placements": [
+            {
+              "placementId": 40,
+              "biologyClientId": 15941
+            },
+            {
+              "placementId": 41,
+              "biologyClientId": 49759
+            },
+            {
+              "placementId": 445,
+              "biologyClientId": 15573
+            }
+          ]
+        },
+        {
+          "key": "thanksgiving",
+          "assignmentSource": "Current C_Mission 8097 and S002 turkey stages; fishing entries 280-288 excluded.",
+          "enabled": false,
+          "startsUtc": null,
+          "endsUtc": null,
+          "placements": [
+            {
+              "placementId": 278,
+              "biologyClientId": 12030
+            },
+            {
+              "placementId": 279,
+              "biologyClientId": 44580
+            },
+            {
+              "placementId": 289,
+              "biologyClientId": 44580
+            },
+            {
+              "placementId": 290,
+              "biologyClientId": 44580
+            },
+            {
+              "placementId": 291,
+              "biologyClientId": 44580
+            },
+            {
+              "placementId": 292,
+              "biologyClientId": 44580
+            },
+            {
+              "placementId": 293,
+              "biologyClientId": 44581
+            },
+            {
+              "placementId": 294,
+              "biologyClientId": 44581
+            },
+            {
+              "placementId": 295,
+              "biologyClientId": 44581
+            },
+            {
+              "placementId": 296,
+              "biologyClientId": 44581
+            },
+            {
+              "placementId": 297,
+              "biologyClientId": 44581
+            },
+            {
+              "placementId": 298,
+              "biologyClientId": 44582
+            },
+            {
+              "placementId": 299,
+              "biologyClientId": 44582
+            },
+            {
+              "placementId": 300,
+              "biologyClientId": 44582
+            },
+            {
+              "placementId": 301,
+              "biologyClientId": 44582
+            },
+            {
+              "placementId": 302,
+              "biologyClientId": 44582
+            },
+            {
+              "placementId": 303,
+              "biologyClientId": 44583
+            },
+            {
+              "placementId": 304,
+              "biologyClientId": 44583
+            },
+            {
+              "placementId": 305,
+              "biologyClientId": 44583
+            },
+            {
+              "placementId": 306,
+              "biologyClientId": 44583
+            },
+            {
+              "placementId": 307,
+              "biologyClientId": 44583
+            },
+            {
+              "placementId": 308,
+              "biologyClientId": 12035
+            },
+            {
+              "placementId": 309,
+              "biologyClientId": 12035
+            },
+            {
+              "placementId": 310,
+              "biologyClientId": 12035
+            },
+            {
+              "placementId": 311,
+              "biologyClientId": 12035
+            },
+            {
+              "placementId": 312,
+              "biologyClientId": 12035
+            }
+          ]
+        },
+        {
+          "key": "valentine",
+          "assignmentSource": "Current C_Mission 8103-8104 and its current S002 NPC participants.",
+          "enabled": false,
+          "startsUtc": null,
+          "endsUtc": null,
+          "placements": [
+            {
+              "placementId": 313,
+              "biologyClientId": 12069
+            },
+            {
+              "placementId": 314,
+              "biologyClientId": 12070
+            },
+            {
+              "placementId": 315,
+              "biologyClientId": 12067
+            },
+            {
+              "placementId": 316,
+              "biologyClientId": 12068
+            }
+          ]
+        },
+        {
+          "key": "makeup-festival",
+          "assignmentSource": "Current C_Mission 8107; reviewed local event operation assignment.",
+          "enabled": false,
+          "startsUtc": null,
+          "endsUtc": null,
+          "placements": [
+            {
+              "placementId": 317,
+              "biologyClientId": 12081
+            }
+          ]
+        },
+        {
+          "key": "midautumn",
+          "assignmentSource": "Current C_Mission 8150-8152 and S002 moon-event participants/objects.",
+          "enabled": false,
+          "startsUtc": null,
+          "endsUtc": null,
+          "placements": [
+            {
+              "placementId": 318,
+              "biologyClientId": 12372
+            },
+            {
+              "placementId": 319,
+              "biologyClientId": 12375
+            },
+            {
+              "placementId": 320,
+              "biologyClientId": 12373
+            },
+            {
+              "placementId": 321,
+              "biologyClientId": 12376
+            },
+            {
+              "placementId": 322,
+              "biologyClientId": 12376
+            },
+            {
+              "placementId": 323,
+              "biologyClientId": 12376
+            },
+            {
+              "placementId": 324,
+              "biologyClientId": 12376
+            },
+            {
+              "placementId": 325,
+              "biologyClientId": 12376
+            },
+            {
+              "placementId": 326,
+              "biologyClientId": 12374
+            },
+            {
+              "placementId": 327,
+              "biologyClientId": 12370
+            },
+            {
+              "placementId": 328,
+              "biologyClientId": 12371
+            }
+          ]
+        },
+        {
+          "key": "pet-trainer-festival",
+          "assignmentSource": "Current C_Mission 8160-8163/8172 and S002 event participants/objects.",
+          "enabled": false,
+          "startsUtc": null,
+          "endsUtc": null,
+          "placements": [
+            {
+              "placementId": 329,
+              "biologyClientId": 12388
+            },
+            {
+              "placementId": 330,
+              "biologyClientId": 55290
+            },
+            {
+              "placementId": 331,
+              "biologyClientId": 55290
+            },
+            {
+              "placementId": 332,
+              "biologyClientId": 55290
+            },
+            {
+              "placementId": 333,
+              "biologyClientId": 12390
+            },
+            {
+              "placementId": 334,
+              "biologyClientId": 12389
+            },
+            {
+              "placementId": 335,
+              "biologyClientId": 12387
+            },
+            {
+              "placementId": 336,
+              "biologyClientId": 12392
+            },
+            {
+              "placementId": 337,
+              "biologyClientId": 12394
+            },
+            {
+              "placementId": 338,
+              "biologyClientId": 12393
+            },
+            {
+              "placementId": 339,
+              "biologyClientId": 12391
+            }
+          ]
+        },
+        {
+          "key": "rescue-haida-festival",
+          "assignmentSource": "Current C_Mission 8183-8184 and reviewed S002 event participants/objects.",
+          "enabled": false,
+          "startsUtc": null,
+          "endsUtc": null,
+          "placements": [
+            {
+              "placementId": 340,
+              "biologyClientId": 12524
+            },
+            {
+              "placementId": 341,
+              "biologyClientId": 12525
+            },
+            {
+              "placementId": 342,
+              "biologyClientId": 12522
+            },
+            {
+              "placementId": 343,
+              "biologyClientId": 12523
+            },
+            {
+              "placementId": 344,
+              "biologyClientId": 12527
+            },
+            {
+              "placementId": 345,
+              "biologyClientId": 12526
+            },
+            {
+              "placementId": 346,
+              "biologyClientId": 55295
+            }
+          ]
+        },
+        {
+          "key": "christmas",
+          "assignmentSource": "Current C_Mission 8240-8242 and S002 Christmas participants, tree and thieves; includes placement348.",
+          "enabled": false,
+          "startsUtc": null,
+          "endsUtc": null,
+          "placements": [
+            {
+              "placementId": 347,
+              "biologyClientId": 12912
+            },
+            {
+              "placementId": 348,
+              "biologyClientId": 12909
+            },
+            {
+              "placementId": 349,
+              "biologyClientId": 12907
+            },
+            {
+              "placementId": 350,
+              "biologyClientId": 12908
+            },
+            {
+              "placementId": 351,
+              "biologyClientId": 12910
+            },
+            {
+              "placementId": 352,
+              "biologyClientId": 12911
+            },
+            {
+              "placementId": 353,
+              "biologyClientId": 12911
+            },
+            {
+              "placementId": 354,
+              "biologyClientId": 12911
+            }
+          ]
+        },
+        {
+          "key": "spring-festival",
+          "assignmentSource": "Current C_Mission 8247-8248 and S002 new-year participants/objects.",
+          "enabled": false,
+          "startsUtc": null,
+          "endsUtc": null,
+          "placements": [
+            {
+              "placementId": 355,
+              "biologyClientId": 13023
+            },
+            {
+              "placementId": 356,
+              "biologyClientId": 13023
+            },
+            {
+              "placementId": 357,
+              "biologyClientId": 13023
+            },
+            {
+              "placementId": 358,
+              "biologyClientId": 13019
+            },
+            {
+              "placementId": 359,
+              "biologyClientId": 13020
+            },
+            {
+              "placementId": 360,
+              "biologyClientId": 13024
+            },
+            {
+              "placementId": 361,
+              "biologyClientId": 13021
+            },
+            {
+              "placementId": 362,
+              "biologyClientId": 13025
+            },
+            {
+              "placementId": 363,
+              "biologyClientId": 13021
+            },
+            {
+              "placementId": 364,
+              "biologyClientId": 13027
+            },
+            {
+              "placementId": 365,
+              "biologyClientId": 13021
+            },
+            {
+              "placementId": 366,
+              "biologyClientId": 13026
+            },
+            {
+              "placementId": 367,
+              "biologyClientId": 13021
+            },
+            {
+              "placementId": 368,
+              "biologyClientId": 13026
+            },
+            {
+              "placementId": 369,
+              "biologyClientId": 13021
+            },
+            {
+              "placementId": 370,
+              "biologyClientId": 13027
+            },
+            {
+              "placementId": 371,
+              "biologyClientId": 13021
+            },
+            {
+              "placementId": 372,
+              "biologyClientId": 13025
+            },
+            {
+              "placementId": 373,
+              "biologyClientId": 24541
+            },
+            {
+              "placementId": 374,
+              "biologyClientId": 24540
+            },
+            {
+              "placementId": 375,
+              "biologyClientId": 24539
+            }
+          ]
+        },
+        {
+          "key": "cooking-stall-festival",
+          "assignmentSource": "Current C_Mission 8304-8306 and reviewed S002 event participants/objects; invalid source393 is not a loadable biology reference.",
+          "enabled": false,
+          "startsUtc": null,
+          "endsUtc": null,
+          "placements": [
+            {
+              "placementId": 386,
+              "biologyClientId": 13347
+            },
+            {
+              "placementId": 387,
+              "biologyClientId": 13349
+            },
+            {
+              "placementId": 388,
+              "biologyClientId": 13350
+            },
+            {
+              "placementId": 389,
+              "biologyClientId": 13351
+            },
+            {
+              "placementId": 390,
+              "biologyClientId": 13352
+            },
+            {
+              "placementId": 391,
+              "biologyClientId": 13353
+            },
+            {
+              "placementId": 392,
+              "biologyClientId": 13354
+            },
+            {
+              "placementId": 394,
+              "biologyClientId": 13348
+            }
+          ]
+        },
+        {
+          "key": "anniversary-17",
+          "assignmentSource": "Current C_Mission 8344-8346 and S002 anniversary participants/objects.",
+          "enabled": false,
+          "startsUtc": null,
+          "endsUtc": null,
+          "placements": [
+            {
+              "placementId": 401,
+              "biologyClientId": 13663
+            },
+            {
+              "placementId": 402,
+              "biologyClientId": 13664
+            },
+            {
+              "placementId": 403,
+              "biologyClientId": 13665
+            },
+            {
+              "placementId": 404,
+              "biologyClientId": 13666
+            },
+            {
+              "placementId": 405,
+              "biologyClientId": 13667
+            },
+            {
+              "placementId": 406,
+              "biologyClientId": 13668
+            },
+            {
+              "placementId": 407,
+              "biologyClientId": 13669
+            },
+            {
+              "placementId": 408,
+              "biologyClientId": 13670
+            },
+            {
+              "placementId": 409,
+              "biologyClientId": 13671
+            }
+          ]
+        },
+        {
+          "key": "firework-revolution",
+          "assignmentSource": "Current C_Mission 8457 and current S002 events881-886. Initial0 stage remains deferred.",
+          "enabled": false,
+          "startsUtc": null,
+          "endsUtc": null,
+          "placements": [
+            {
+              "placementId": 411,
+              "biologyClientId": 14314
+            },
+            {
+              "placementId": 412,
+              "biologyClientId": 14315
+            },
+            {
+              "placementId": 413,
+              "biologyClientId": 14313
+            }
+          ]
+        },
+        {
+          "key": "anniversary-19",
+          "assignmentSource": "Current C_Mission 8473-8475 and S002 anniversary19 participants/objects.",
+          "enabled": false,
+          "startsUtc": null,
+          "endsUtc": null,
+          "placements": [
+            {
+              "placementId": 414,
+              "biologyClientId": 14524
+            },
+            {
+              "placementId": 415,
+              "biologyClientId": 47707
+            },
+            {
+              "placementId": 416,
+              "biologyClientId": 47707
+            },
+            {
+              "placementId": 417,
+              "biologyClientId": 47707
+            },
+            {
+              "placementId": 418,
+              "biologyClientId": 47707
+            },
+            {
+              "placementId": 419,
+              "biologyClientId": 47707
+            },
+            {
+              "placementId": 420,
+              "biologyClientId": 47708
+            },
+            {
+              "placementId": 421,
+              "biologyClientId": 47708
+            },
+            {
+              "placementId": 422,
+              "biologyClientId": 47708
+            },
+            {
+              "placementId": 423,
+              "biologyClientId": 47708
+            },
+            {
+              "placementId": 424,
+              "biologyClientId": 47708
+            },
+            {
+              "placementId": 425,
+              "biologyClientId": 47709
+            },
+            {
+              "placementId": 426,
+              "biologyClientId": 47709
+            },
+            {
+              "placementId": 427,
+              "biologyClientId": 47709
+            },
+            {
+              "placementId": 428,
+              "biologyClientId": 47709
+            },
+            {
+              "placementId": 429,
+              "biologyClientId": 47709
+            },
+            {
+              "placementId": 430,
+              "biologyClientId": 14529
+            },
+            {
+              "placementId": 431,
+              "biologyClientId": 14530
+            }
+          ]
+        },
+        {
+          "key": "firework-festival",
+          "assignmentSource": "Current C_Mission 8519 and current S002 events891-896. Initial0 stage remains deferred.",
+          "enabled": false,
+          "startsUtc": null,
+          "endsUtc": null,
+          "placements": [
+            {
+              "placementId": 432,
+              "biologyClientId": 14858
+            },
+            {
+              "placementId": 433,
+              "biologyClientId": 14859
+            },
+            {
+              "placementId": 434,
+              "biologyClientId": 14857
+            }
+          ]
+        },
+        {
+          "key": "anniversary-current",
+          "assignmentSource": "Current C_Mission 8633-8638 and S002 current anniversary participants/objects.",
+          "enabled": false,
+          "startsUtc": null,
+          "endsUtc": null,
+          "placements": [
+            {
+              "placementId": 446,
+              "biologyClientId": 15766
+            },
+            {
+              "placementId": 447,
+              "biologyClientId": 15767
+            },
+            {
+              "placementId": 448,
+              "biologyClientId": 15768
+            },
+            {
+              "placementId": 449,
+              "biologyClientId": 15770
+            },
+            {
+              "placementId": 450,
+              "biologyClientId": 15769
+            },
+            {
+              "placementId": 451,
+              "biologyClientId": 49212
+            }
+          ]
+        },
+        {
+          "key": "love-journey-festival",
+          "assignmentSource": "Current C_Mission 8714-8716 and S002 event NPC/photo markers.",
+          "enabled": false,
+          "startsUtc": null,
+          "endsUtc": null,
+          "placements": [
+            {
+              "placementId": 468,
+              "biologyClientId": 15960
+            },
+            {
+              "placementId": 469,
+              "biologyClientId": 15961
+            },
+            {
+              "placementId": 470,
+              "biologyClientId": 15962
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

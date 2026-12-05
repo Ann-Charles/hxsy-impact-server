@@ -1,0 +1,1922 @@
+{
+  "SchemaVersion": 1,
+  "Records": [
+    {
+      "ClassMask": 128,
+      "Branch": 1,
+      "SkillId": 51712,
+      "Status": "待复验",
+      "Counted": true,
+      "Batch": "skill-release-harp-field035-right-parent-51711-001",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "source-triggered-skill",
+      "EffectStatus": "无子效果观察",
+      "Issue": "唯一父51711为合法当前源普通请求，正常动作释放并产生真实Miss(Value0/Flags8)；完整20010ms木桩窗口没有51712创建、结果或完整地面场生命周期。旧targeted-only审核门失败日志已保留，公共centered显式门修复后同原件review002仍unproven、Records=[]。仅记待复验，不判技能失败，不补测、不把旧3.446秒记录补绿；负变体因缺正向完整生命周期基线未执行。",
+      "Facts": {},
+      "GroundFieldAttemptReview": {
+        "Path": "work/tmp/harp-field035-child-51712-review002-20261022.json",
+        "Sha256": "b74b6fe8b37483932f64d1444cfcdabe053f7863cf979e87f0266c63777812ce",
+        "Status": "unproven",
+        "RecordCount": 0
+      },
+      "Evidence": [
+        "work/tmp/harp-field035-001-group.json",
+        "work/tmp/harp-field035-native-business-handoff-20261022.json",
+        "work/logs/20261022/retained-harp-field035-final-001/inspect.json",
+        "work/tmp/harp-field035-parent-51711-review-20261022.json",
+        "work/tmp/harp-field035-parent-51711-review-console-20261022.log",
+        "work/tmp/harp-field035-child-51712-ground-catalog-20261022.json",
+        "work/tmp/harp-field035-child-51712-ground-catalog-console-20261022.log",
+        "work/tmp/harp-field035-child-51712-review-console-20261022.log",
+        "work/tmp/harp-field035-child-51712-review002-20261022.json",
+        "work/tmp/harp-field035-child-51712-review002-console-20261022.log",
+        "work/tmp/harp-field035-execution-start-native-fence-20261022.json",
+        "work/logs/20261022/skill-release-harp-field035-right-parent-51711-001/admission-2963.json",
+        "work/logs/20261022/skill-release-harp-field035-right-parent-51711-001/complete.json",
+        "work/logs/20261022/skill-release-harp-field035-right-parent-51711-001/frames.json",
+        "work/logs/20261022/skill-release-harp-field035-right-parent-51711-001/input-2963-51711-0.json",
+        "work/logs/20261022/skill-release-harp-field035-right-parent-51711-001/input-matrix-2963.json",
+        "work/logs/20261022/skill-release-harp-field035-right-parent-51711-001/matrix.json",
+        "work/logs/20261022/skill-release-harp-field035-right-parent-51711-001/receipts.json",
+        "work/logs/20261022/skill-release-harp-field035-right-parent-51711-001/release-2963.json",
+        "work/logs/20261022/skill-release-harp-field035-right-parent-51711-001/release-acceptance.json",
+        "work/logs/20261022/skill-release-harp-field035-right-parent-51711-001/setup.json",
+        "work/logs/20261022/skill-release-harp-field035-right-parent-51711-001/sources-2963.json",
+        "work/logs/20261022/skill-release-harp-field035-right-parent-51711-001/targets-2963.json",
+        "work/logs/20261022/skill-release-harp-field035-right-parent-51711-001/wrapper-batch.json",
+        "work/logs/20261022/skill-release-harp-field035-right-parent-51711-001/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-harp-field035-right-parent-51711-001/wrapper-map-whole-append.stderr.log",
+        "work/tmp/low-rate034-20261022-harness-proof.json",
+        "work/tmp/low-rate034-20261022-harness-sources.json",
+        "work/tmp/harp-field035-preflight-fleet-20261022.json",
+        "work/tmp/low-rate034-20261022-harness-artifacts.json",
+        "work/tmp/run-harp-field035-once-20261022.ps1",
+        "work/logs/20261022/harp-field035-preflight-inspect/inspect.json",
+        "work/logs/20261022/retained-harp-field035-before-001/inspect.json",
+        "work/tmp/harp-field035-before-001-inspect.log",
+        "work/logs/20261022/retained-harp-field035-after-select-right-001/inspect.json",
+        "work/tmp/harp-field035-after-select-right-001-inspect.log",
+        "work/logs/20261022/retained-harp-field035-after-native-001/inspect.json",
+        "work/tmp/harp-field035-after-native-001-inspect.log",
+        "work/logs/20261022/retained-harp-field035-restore-before-001/inspect.json",
+        "work/tmp/harp-field035-restore-before-001-inspect.log",
+        "work/tmp/harp-field035-final-001-inspect.log",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/export_linked_ground_field_acceptance_catalog.ps1",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/review_dedicated_skill_release.py",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/review_linked_ground_field_skill_release.py",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/review_linked_self_command_skill_release.py",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/review_native_skill_release.py",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/skill_release_acceptance.py",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/skill_release_tiers.py",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/SharedScenePlayerGroundFieldDiagnostics.cs",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/SharedScenePlayerLinkedSkills.cs",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/SharedScenePlayerOrbitSkills.cs",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/ClientEffectCommandFactory.Extended.cs",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/ClientTargetedSkillCatalog.cs",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/GroundFieldPackets.cs",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/TargetedSkillEventPackets.cs",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/PlayerSkillExecutionAdapter.Linked.cs",
+        "work/tmp/harp-field035-child-51712-pending-record-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/tmp/harp-field035-001-group.json",
+          "Sha256": "4d003a7de8ac879c5e723a0398b22d37ddb94c4874c07a5225147653050a926b"
+        },
+        {
+          "Path": "work/tmp/harp-field035-native-business-handoff-20261022.json",
+          "Sha256": "c4fd41a2d66dd5403632b6d16cedb6aa2c09c19ce625c3d56d821d516ec6815f"
+        },
+        {
+          "Path": "work/logs/20261022/retained-harp-field035-final-001/inspect.json",
+          "Sha256": "e718a60f196f39d0c2e3c0beacd488cb63ee21b8df1f1f59f24a1ad55408eb92"
+        },
+        {
+          "Path": "work/tmp/harp-field035-parent-51711-review-20261022.json",
+          "Sha256": "c3e49ebcd4a483bef4838978334e9eb1961d906c428dc10bb276d572d2e8989f"
+        },
+        {
+          "Path": "work/tmp/harp-field035-parent-51711-review-console-20261022.log",
+          "Sha256": "54179cdaf686c9eca248b887b780341fd14b467d86bf7564af40b746fb6f1053"
+        },
+        {
+          "Path": "work/tmp/harp-field035-child-51712-ground-catalog-20261022.json",
+          "Sha256": "8520e3ef96411fb5bd5e88716f1792ad177ab4a829f573c3fdb2119022eafb46"
+        },
+        {
+          "Path": "work/tmp/harp-field035-child-51712-ground-catalog-console-20261022.log",
+          "Sha256": "b3d0752b05a782e8796da493202f219112b31386d7623d9d3ad715dc9ec8ce4b"
+        },
+        {
+          "Path": "work/tmp/harp-field035-child-51712-review-console-20261022.log",
+          "Sha256": "3769b06fafa86ada5d2a80fed32d572a2fb3adba4cd2bb2ad9e6cef4c760bb2a"
+        },
+        {
+          "Path": "work/tmp/harp-field035-child-51712-review002-20261022.json",
+          "Sha256": "b74b6fe8b37483932f64d1444cfcdabe053f7863cf979e87f0266c63777812ce"
+        },
+        {
+          "Path": "work/tmp/harp-field035-child-51712-review002-console-20261022.log",
+          "Sha256": "676132b8ae3e94a4e9c39bfdfb404d39691eb425094879006b13ce2c36deab8d"
+        },
+        {
+          "Path": "work/tmp/harp-field035-execution-start-native-fence-20261022.json",
+          "Sha256": "2c8acb0f76996b3525f340704da22a81ae593e4f195a19d8bb58fb123d262d96"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-harp-field035-right-parent-51711-001/admission-2963.json",
+          "Sha256": "9cf6f82c5d21df99aed221309df80ef23bc43dd72f14be238319ab6715e56cd7"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-harp-field035-right-parent-51711-001/complete.json",
+          "Sha256": "b985f798c3657ff1d78c7174927cddd9c49e037d630498207c40b1c6920e35ec"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-harp-field035-right-parent-51711-001/frames.json",
+          "Sha256": "66323c5fa1f348fef474b22199a22011227a742a3a2461cb14276e6a96032043"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-harp-field035-right-parent-51711-001/input-2963-51711-0.json",
+          "Sha256": "a3eba4600559b511b327e5eee0720e8ce5e41954b393d4e81e03d3c2bbf618d7"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-harp-field035-right-parent-51711-001/input-matrix-2963.json",
+          "Sha256": "c403b43514afa3fdfdb15ed15ed7c476b69c954c37df8804aecebacc887e0293"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-harp-field035-right-parent-51711-001/matrix.json",
+          "Sha256": "6b832c6de85d9be034831f60eb07740f892ac6d89accbc52fefbe948ee36ce5c"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-harp-field035-right-parent-51711-001/receipts.json",
+          "Sha256": "656be75b1c27b5a75fa1d4d9fda63117617f17dda19b9f5846ccde6a598c951c"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-harp-field035-right-parent-51711-001/release-2963.json",
+          "Sha256": "9023b45473ac66f87c7e07205b0cd7cbc1271a8b5f98da24b10cb6eec97d0c38"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-harp-field035-right-parent-51711-001/release-acceptance.json",
+          "Sha256": "8e667495432f9450182763118a44bbd9cedefd2a4d3b118ae2705fa8873cea99"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-harp-field035-right-parent-51711-001/setup.json",
+          "Sha256": "bbdbd74ab77a6c51b2246a31fbd5474dd7bce0482952dc7ad631f45db8d2ee54"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-harp-field035-right-parent-51711-001/sources-2963.json",
+          "Sha256": "074c1284533516fb8260f01c27287b55280fe9626711529262b907b5e4f5e79d"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-harp-field035-right-parent-51711-001/targets-2963.json",
+          "Sha256": "c6f518af530539838b68b38edbd6e2d090e90330471d3e15002ee08f253203ba"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-harp-field035-right-parent-51711-001/wrapper-batch.json",
+          "Sha256": "6ec0bd70b588fd3cad3db3307a3c46a5ebde84507346533d7a48e03ca54aa588"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-harp-field035-right-parent-51711-001/wrapper-map-whole-append.log",
+          "Sha256": "814c1036444286bc8009488ed8eea9b938544d02d68092b0764f599521771512"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-harp-field035-right-parent-51711-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/low-rate034-20261022-harness-proof.json",
+          "Sha256": "5219f4f7b936c4da2c1de3b326e3b86ced9d7acc173e62c875f7fb65bb863291"
+        },
+        {
+          "Path": "work/tmp/low-rate034-20261022-harness-sources.json",
+          "Sha256": "b911fab6c6a30791521f0ebacef814db971bf49618ed295d5d6df2761fe8891a"
+        },
+        {
+          "Path": "work/tmp/harp-field035-preflight-fleet-20261022.json",
+          "Sha256": "7c5cbe9678f64a89f6c06b56c797e56e37f2aaef595b9bec58d229dc2cceb52b"
+        },
+        {
+          "Path": "work/tmp/low-rate034-20261022-harness-artifacts.json",
+          "Sha256": "e5c554d389c8da3b65f6ea48c009acb5b604d2a1fbc5a224e4cd11832d875489"
+        },
+        {
+          "Path": "work/tmp/run-harp-field035-once-20261022.ps1",
+          "Sha256": "cc853860635f6fbea9662342c4bce08e2cd27f6241a97e7c600262d7c6350580"
+        },
+        {
+          "Path": "work/logs/20261022/harp-field035-preflight-inspect/inspect.json",
+          "Sha256": "eea358cc72906c2ea3880dbcdc44830529da9c5dff6d925508e4088d516ecfac"
+        },
+        {
+          "Path": "work/logs/20261022/retained-harp-field035-before-001/inspect.json",
+          "Sha256": "58e22d5f02432c981106c3a72bbc79cf0cdd470c524cee1f3b48aaec031530f0"
+        },
+        {
+          "Path": "work/tmp/harp-field035-before-001-inspect.log",
+          "Sha256": "f8b43e404d9527a9253330640d770082664543632d1a924509d622aba59a990c"
+        },
+        {
+          "Path": "work/logs/20261022/retained-harp-field035-after-select-right-001/inspect.json",
+          "Sha256": "27100e5a9e789f1d412ea13e8376ab126cf85a1e9f2bfd98b113e99c64a783f6"
+        },
+        {
+          "Path": "work/tmp/harp-field035-after-select-right-001-inspect.log",
+          "Sha256": "738b2456d01df62da470c1c43bce76355e6fab13f1b08448ce51562130514f71"
+        },
+        {
+          "Path": "work/logs/20261022/retained-harp-field035-after-native-001/inspect.json",
+          "Sha256": "fdb7fedb0e05379d6b45a548a5ada57ea01876b4243b34c78398bdd850d0c4d4"
+        },
+        {
+          "Path": "work/tmp/harp-field035-after-native-001-inspect.log",
+          "Sha256": "0539e114019865ebaa3fda93ac74eb9faae72ff26612f4167f584c27ce140155"
+        },
+        {
+          "Path": "work/logs/20261022/retained-harp-field035-restore-before-001/inspect.json",
+          "Sha256": "b62188ba82158bc9c7504e0192c49ce77792730b392beaebb8b6cb2a1d0caf0a"
+        },
+        {
+          "Path": "work/tmp/harp-field035-restore-before-001-inspect.log",
+          "Sha256": "6dfec1be5371d33f15291b6285f1556b74986df97dabe6c6efd93f4d8e50ae05"
+        },
+        {
+          "Path": "work/tmp/harp-field035-final-001-inspect.log",
+          "Sha256": "f5779b320e1f6f784384370c01fb7efd6cb34b5f755b862a4a34405cb7a09103"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/export_linked_ground_field_acceptance_catalog.ps1",
+          "Sha256": "07506af4ba806db2302429fab71d2ae09cf672cc28e323e82d3a451155f426d3"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/review_dedicated_skill_release.py",
+          "Sha256": "329658d7aae8103e4652df934ec619104e10cf82ecc51a93a4498935e3686fa0"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/review_linked_ground_field_skill_release.py",
+          "Sha256": "94348ac7c0528aabee6ea29783debcc711d73a0bff3719779faf8b49901d115f"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/review_linked_self_command_skill_release.py",
+          "Sha256": "48381c11e761f5d721f24ee437e8cb6c1d9d9484f371363a3964fe2b9d9a561b"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/review_native_skill_release.py",
+          "Sha256": "9940c2dea0c45be0f054ffabb3856fc7512387fc701a8b213e734900edff3511"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/skill_release_acceptance.py",
+          "Sha256": "1b59efb5c2f37a924eb4117e7db1d383194377eee822f56dfb4a07c0f377bab6"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/skill_release_tiers.py",
+          "Sha256": "da74091dae3e4046e8f96566253947b6fe987935b3548089b89afd7a1065a280"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/SharedScenePlayerGroundFieldDiagnostics.cs",
+          "Sha256": "cfe721efabf3bf43703b3748a88192722761f41ee160900d6e5d65415ab572e5"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/SharedScenePlayerLinkedSkills.cs",
+          "Sha256": "60ea86d151359ad87eb655668281a1c91b761c0fa1b95870365dc6fd57dc039e"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/SharedScenePlayerOrbitSkills.cs",
+          "Sha256": "256235b0c9394a86812c2389276f1e06f566bbe5412d6ced91cb695ef0e02fbb"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/ClientEffectCommandFactory.Extended.cs",
+          "Sha256": "5689a4a09aff7e33f420da06f6dc68ebd5a6f76abe2ed5871971339f87300ce7"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/ClientTargetedSkillCatalog.cs",
+          "Sha256": "7e511d36a21afab5950735fbef09b7bfe7248c9b3b751212f655aaf161acac8b"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/GroundFieldPackets.cs",
+          "Sha256": "fed620016e154579f6daf7396dbc006afc733a984ee8198f978f55906488320f"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/TargetedSkillEventPackets.cs",
+          "Sha256": "0cccceb0a69e158c609eb2b08e0c806d21220af987ec685c03932c0004c4d2ba"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/PlayerSkillExecutionAdapter.Linked.cs",
+          "Sha256": "8607278eac47ca671b5b8a1a0820779c3ea9498675f2a67e30a0322df0bf6b6b"
+        },
+        {
+          "Path": "work/tmp/harp-field035-child-51712-pending-record-20261022.json",
+          "Sha256": "7e6c12a3109f6a4af9dc802d07a13876b64763e4d4a0d00501b571e08c0bb8a9"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/harp-field035-child-51712-pending-record-20261022.json",
+        "Sha256": "7e6c12a3109f6a4af9dc802d07a13876b64763e4d4a0d00501b571e08c0bb8a9"
+      }
+    },
+    {
+      "ClassMask": 8,
+      "Branch": 0,
+      "SkillId": 52806,
+      "Status": "待复验",
+      "Counted": true,
+      "Batch": "skill-release-staff-field036-001-mid30-b0-52809",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "source-triggered-skill",
+      "EffectStatus": "已观察6条子正结果；完整严格地面场验收待复验",
+      "Issue": "唯一合法父52809普通独审通过，当前Catalog Qualified；20秒原件实际有52806六次正结果/合计25697及地面场记录。但子严格独审在Placement, final native target and committed victim-centered field differ门AssertionError退出，未生成正式子审核输出：created场中心与before为458.575/651.895，原生placement及final目标为458.5625/651.875，1/16位置量化一致性未闭合。保留原始失败及两组坐标，仅记待复验，不判技能失败、不改审核器、不重审、不补测；本项负变体未执行。",
+      "Facts": {},
+      "GroundFieldAttemptReview": {
+        "OutputProduced": false,
+        "ExitCode": 1,
+        "FailureConsole": {
+          "Path": "work/tmp/staff-field036-mid30-b0-child-52806-review-console-20261022.log",
+          "Sha256": "90266a91809ef0e20b3ae3c9fe7e67227fd48146d8abc43225310d560cb98abe"
+        },
+        "ExpectedOutputPathMetadataOnly": "work/tmp/staff-field036-mid30-b0-child-52806-review-20261022.json"
+      },
+      "GroundFieldAttemptAudit": {
+        "BeforeTargetPosition": {
+          "X": 458.575,
+          "Y": 651.895
+        },
+        "BornFieldPosition": {
+          "X": 458.575,
+          "Y": 651.895
+        },
+        "NativePlacementPosition": {
+          "X": 458.5625,
+          "Y": 651.875
+        },
+        "FinalTargetPosition": {
+          "X": 458.5625,
+          "Y": 651.875
+        },
+        "NativePlacementOriginalFrame": {
+          "At": 1106682602713,
+          "Opcode": 44113,
+          "Hex": "51AC5A0300C0A91CBE28650000000000000000000000000000000000000000000000"
+        },
+        "Gate": "Placement, final native target and committed victim-centered field differ",
+        "Boundary": "Original floats and native1/16 positions differ; strict audit is not complete. No confirmed gameplay defect or child success inferred."
+      },
+      "Evidence": [
+        "work/tmp/staff-field036-001-group.json",
+        "work/tmp/staff-field036-four-parent-child-review-execution-20261022.json",
+        "work/tmp/staff-field036-execution-start-native-fence-20261022.json",
+        "work/tmp/staff-field036-group-001-invocation-20261022.log",
+        "work/tmp/low-rate034-20261022-harness-proof.json",
+        "work/tmp/low-rate034-20261022-harness-sources.json",
+        "work/tmp/low-rate034-20261022-harness-artifacts.json",
+        "work/tmp/staff-field036-preflight-fleet003-20261022.json",
+        "work/tmp/run-staff-ground-field036-mid-high-20261022.ps1",
+        "work/tmp/run-skill-survey-native-20261022.ps1",
+        "scripts/dev/run_retained_expert_selection.ps1",
+        "work/logs/20261022/retained-staff-field036-001-mid30-before/inspect.json",
+        "work/tmp/staff-field036-001-mid30-before-inspect.log",
+        "work/logs/20261022/retained-staff-field036-001-mid30-after-select-b0/inspect.json",
+        "work/tmp/staff-field036-001-mid30-after-select-b0-inspect.log",
+        "work/logs/20261022/retained-staff-field036-001-mid30-after-b0/inspect.json",
+        "work/tmp/staff-field036-001-mid30-after-b0-inspect.log",
+        "work/logs/20261022/retained-staff-field036-001-mid30-after-select-b1/inspect.json",
+        "work/tmp/staff-field036-001-mid30-after-select-b1-inspect.log",
+        "work/logs/20261022/retained-staff-field036-001-mid30-after-b1/inspect.json",
+        "work/tmp/staff-field036-001-mid30-after-b1-inspect.log",
+        "work/logs/20261022/retained-staff-field036-001-mid30-restore-before/inspect.json",
+        "work/tmp/staff-field036-001-mid30-restore-before-inspect.log",
+        "work/logs/20261022/retained-staff-field036-001-mid30-final/inspect.json",
+        "work/tmp/staff-field036-001-mid30-final-inspect.log",
+        "work/logs/20261022/retained-staff-field036-001-high60-before/inspect.json",
+        "work/tmp/staff-field036-001-high60-before-inspect.log",
+        "work/logs/20261022/retained-staff-field036-001-high60-after-b0/inspect.json",
+        "work/tmp/staff-field036-001-high60-after-b0-inspect.log",
+        "work/logs/20261022/retained-staff-field036-001-high60-after-select-b1/inspect.json",
+        "work/tmp/staff-field036-001-high60-after-select-b1-inspect.log",
+        "work/logs/20261022/retained-staff-field036-001-high60-after-b1/inspect.json",
+        "work/tmp/staff-field036-001-high60-after-b1-inspect.log",
+        "work/logs/20261022/retained-staff-field036-001-high60-restore-before/inspect.json",
+        "work/tmp/staff-field036-001-high60-restore-before-inspect.log",
+        "work/logs/20261022/retained-staff-field036-001-high60-after-restore/inspect.json",
+        "work/tmp/staff-field036-001-high60-after-restore-inspect.log",
+        "work/logs/20261022/retained-staff-field036-001-high60-final/inspect.json",
+        "work/tmp/staff-field036-001-high60-final-inspect.log",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b0-52809/admission-2988.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b0-52809/complete.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b0-52809/frames.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b0-52809/input-2988-52809-0.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b0-52809/input-matrix-2988.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b0-52809/matrix.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b0-52809/receipts.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b0-52809/release-2988.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b0-52809/release-acceptance.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b0-52809/setup.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b0-52809/sources-2988.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b0-52809/targets-2988.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b0-52809/wrapper-batch.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b0-52809/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b0-52809/wrapper-map-whole-append.stderr.log",
+        "work/tmp/staff-field036-001-mid30-b0-52809-native-invocation.log",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/admission-2988.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/complete.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/frames.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/input-2988-52812-0.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/input-matrix-2988.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/matrix.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/receipts.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/release-2988.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/release-acceptance.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/setup.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/sources-2988.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/targets-2988.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/wrapper-batch.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/wrapper-map-whole-append.stderr.log",
+        "work/tmp/staff-field036-001-mid30-b1-52812-native-invocation.log",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/admission-2964.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/complete.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/frames.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/input-2964-52810-0.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/input-matrix-2964.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/matrix.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/receipts.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/release-2964.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/release-acceptance.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/setup.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/sources-2964.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/targets-2964.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/wrapper-batch.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/wrapper-map-whole-append.stderr.log",
+        "work/tmp/staff-field036-001-high60-b0-52810-native-invocation.log",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/admission-2964.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/complete.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/frames.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/input-2964-52813-0.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/input-matrix-2964.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/matrix.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/receipts.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/release-2964.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/release-acceptance.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/setup.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/sources-2964.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/targets-2964.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/wrapper-batch.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/wrapper-map-whole-append.stderr.log",
+        "work/tmp/staff-field036-001-high60-b1-52813-native-invocation.log",
+        "work/tmp/staff-field036-001-mid30-select-b0-selection-invocation.log",
+        "work/logs/20261022/retained-expert-selection-staff-field036-001-mid30-select-b0/wrapper-batch.json",
+        "work/logs/20261022/retained-expert-selection-staff-field036-001-mid30-select-b0/result.json",
+        "work/logs/20261022/retained-expert-selection-staff-field036-001-mid30-select-b0/release.json",
+        "work/logs/20261022/retained-expert-selection-staff-field036-001-mid30-select-b0/native-whole.json",
+        "work/tmp/staff-field036-001-mid30-select-b1-selection-invocation.log",
+        "work/logs/20261022/retained-expert-selection-staff-field036-001-mid30-select-b1/wrapper-batch.json",
+        "work/logs/20261022/retained-expert-selection-staff-field036-001-mid30-select-b1/result.json",
+        "work/logs/20261022/retained-expert-selection-staff-field036-001-mid30-select-b1/release.json",
+        "work/logs/20261022/retained-expert-selection-staff-field036-001-mid30-select-b1/native-whole.json",
+        "work/tmp/staff-field036-001-high60-select-b1-selection-invocation.log",
+        "work/logs/20261022/retained-expert-selection-staff-field036-001-high60-select-b1/wrapper-batch.json",
+        "work/logs/20261022/retained-expert-selection-staff-field036-001-high60-select-b1/result.json",
+        "work/logs/20261022/retained-expert-selection-staff-field036-001-high60-select-b1/release.json",
+        "work/logs/20261022/retained-expert-selection-staff-field036-001-high60-select-b1/native-whole.json",
+        "work/tmp/staff-field036-001-high60-restore-selection-invocation.log",
+        "work/logs/20261022/retained-expert-selection-staff-field036-001-high60-restore/wrapper-batch.json",
+        "work/logs/20261022/retained-expert-selection-staff-field036-001-high60-restore/result.json",
+        "work/logs/20261022/retained-expert-selection-staff-field036-001-high60-restore/release.json",
+        "work/logs/20261022/retained-expert-selection-staff-field036-001-high60-restore/native-whole.json",
+        "work/tmp/staff-field036-mid30-b0-parent-52809-review-20261022.json",
+        "work/tmp/staff-field036-mid30-b0-child-52806-ground-catalog-20261022.json",
+        "work/tmp/staff-field036-mid30-b0-parent-52809-review-console-20261022.log",
+        "work/tmp/staff-field036-mid30-b0-child-52806-ground-catalog-console-20261022.log",
+        "work/tmp/staff-field036-mid30-b0-child-52806-review-console-20261022.log",
+        "work/tmp/staff-field036-mid30-b1-parent-52812-review-20261022.json",
+        "work/tmp/staff-field036-mid30-b1-child-52815-ground-catalog-20261022.json",
+        "work/tmp/staff-field036-mid30-b1-child-52815-review-20261022.json",
+        "work/tmp/staff-field036-mid30-b1-parent-52812-review-console-20261022.log",
+        "work/tmp/staff-field036-mid30-b1-child-52815-ground-catalog-console-20261022.log",
+        "work/tmp/staff-field036-mid30-b1-child-52815-review-console-20261022.log",
+        "work/tmp/staff-field036-high60-b0-parent-52810-review-20261022.json",
+        "work/tmp/staff-field036-high60-b0-child-52807-ground-catalog-20261022.json",
+        "work/tmp/staff-field036-high60-b0-child-52807-review-20261022.json",
+        "work/tmp/staff-field036-high60-b0-parent-52810-review-console-20261022.log",
+        "work/tmp/staff-field036-high60-b0-child-52807-ground-catalog-console-20261022.log",
+        "work/tmp/staff-field036-high60-b0-child-52807-review-console-20261022.log",
+        "work/tmp/staff-field036-high60-b1-parent-52813-review-20261022.json",
+        "work/tmp/staff-field036-high60-b1-child-52816-ground-catalog-20261022.json",
+        "work/tmp/staff-field036-high60-b1-child-52816-review-20261022.json",
+        "work/tmp/staff-field036-high60-b1-parent-52813-review-console-20261022.log",
+        "work/tmp/staff-field036-high60-b1-child-52816-ground-catalog-console-20261022.log",
+        "work/tmp/staff-field036-high60-b1-child-52816-review-console-20261022.log",
+        "work/tmp/staff-field036-native-business-handoff-20261022.json",
+        "work/tmp/staff-field036-mid30-b0-child-52806-pending-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/tmp/staff-field036-001-group.json",
+          "Sha256": "c4c97034a2ab641a9f3121bac80c23256acfabbbd79245506de6355c88f7f399"
+        },
+        {
+          "Path": "work/tmp/staff-field036-four-parent-child-review-execution-20261022.json",
+          "Sha256": "5367168f93e378c84925817fd0c1c0501d7573e438b4b1647a53c8e3d7bfcf28"
+        },
+        {
+          "Path": "work/tmp/staff-field036-execution-start-native-fence-20261022.json",
+          "Sha256": "767cafa6c2cce5421f88a05317fa180d51c1d5f51892c3d14fea90308424508c"
+        },
+        {
+          "Path": "work/tmp/staff-field036-group-001-invocation-20261022.log",
+          "Sha256": "5fbf9ea7adf783a244fe1b689c4788e09d83c69393a1a36a65eb57dbc03a6e1d"
+        },
+        {
+          "Path": "work/tmp/low-rate034-20261022-harness-proof.json",
+          "Sha256": "5219f4f7b936c4da2c1de3b326e3b86ced9d7acc173e62c875f7fb65bb863291"
+        },
+        {
+          "Path": "work/tmp/low-rate034-20261022-harness-sources.json",
+          "Sha256": "b911fab6c6a30791521f0ebacef814db971bf49618ed295d5d6df2761fe8891a"
+        },
+        {
+          "Path": "work/tmp/low-rate034-20261022-harness-artifacts.json",
+          "Sha256": "e5c554d389c8da3b65f6ea48c009acb5b604d2a1fbc5a224e4cd11832d875489"
+        },
+        {
+          "Path": "work/tmp/staff-field036-preflight-fleet003-20261022.json",
+          "Sha256": "ba101e4a18a94e52f92a60e7d8b9bd3e708137df70d1b54e04fac51f9ed87583"
+        },
+        {
+          "Path": "work/tmp/run-staff-ground-field036-mid-high-20261022.ps1",
+          "Sha256": "79d9b786f2e28c69d8df474b67b735c238750387354d6e233b6b0ee27dee4d9b"
+        },
+        {
+          "Path": "work/tmp/run-skill-survey-native-20261022.ps1",
+          "Sha256": "d7478d5422f36c7532b31fb668b5a8b20ef0b215529fd496040ef6d4d9409972"
+        },
+        {
+          "Path": "scripts/dev/run_retained_expert_selection.ps1",
+          "Sha256": "e5c06cfd4dd64ad1bbb3fdc10421ad426fd031b103afa7a65347bb929a1866ef"
+        },
+        {
+          "Path": "work/logs/20261022/retained-staff-field036-001-mid30-before/inspect.json",
+          "Sha256": "5490e76f6e883a2284fc2012a8dcc079e5a26dc66155267dda193d4bdb71dc82"
+        },
+        {
+          "Path": "work/tmp/staff-field036-001-mid30-before-inspect.log",
+          "Sha256": "32a9a4ec0ceaad6e2ed6d31224cab571347b48a764336032fd7e0aa94421fc04"
+        },
+        {
+          "Path": "work/logs/20261022/retained-staff-field036-001-mid30-after-select-b0/inspect.json",
+          "Sha256": "0eb165f173b3550405b98056cf5a98f61b670b7ea5ccaf36af521afecadc15b5"
+        },
+        {
+          "Path": "work/tmp/staff-field036-001-mid30-after-select-b0-inspect.log",
+          "Sha256": "7715443ae8ee78cfa0a7bf325436f391979fc90a9dcc07721dc8846e28332a50"
+        },
+        {
+          "Path": "work/logs/20261022/retained-staff-field036-001-mid30-after-b0/inspect.json",
+          "Sha256": "cdb87a49bc1934ba94fc33fc20e07163d12ff035221c7dbd77afb627e6023474"
+        },
+        {
+          "Path": "work/tmp/staff-field036-001-mid30-after-b0-inspect.log",
+          "Sha256": "60cf794613d21257479467d7bf5b1a5bad6857a7061a6cfee1e736866a099465"
+        },
+        {
+          "Path": "work/logs/20261022/retained-staff-field036-001-mid30-after-select-b1/inspect.json",
+          "Sha256": "af365f80eb6a5b5bfcccd3d33af9df8b366a33b2bd62ed3590f56ba4c7b1e832"
+        },
+        {
+          "Path": "work/tmp/staff-field036-001-mid30-after-select-b1-inspect.log",
+          "Sha256": "35f02a54b36a172d2e88523dbedbab4c17b4b8020ba5bd83bd7a6463c48e7d2f"
+        },
+        {
+          "Path": "work/logs/20261022/retained-staff-field036-001-mid30-after-b1/inspect.json",
+          "Sha256": "fa94fd0d5ece62e283a1b768edf428f4ce5ebae6a24f16c8b6ebbf1916fbc37c"
+        },
+        {
+          "Path": "work/tmp/staff-field036-001-mid30-after-b1-inspect.log",
+          "Sha256": "22d064b70bb8ebbe82e4a6b98cbbfdb55a4b431638ccb6e8213b5ab8e393f3c5"
+        },
+        {
+          "Path": "work/logs/20261022/retained-staff-field036-001-mid30-restore-before/inspect.json",
+          "Sha256": "4f6776008a5db299816384c7c9e5e08a0bf8c4fa7fdf468c51a5955cb8fe085f"
+        },
+        {
+          "Path": "work/tmp/staff-field036-001-mid30-restore-before-inspect.log",
+          "Sha256": "f8132748c89dccf7fff0b76f809f277cd86eba80bc1e3bd5df972425c58bc58f"
+        },
+        {
+          "Path": "work/logs/20261022/retained-staff-field036-001-mid30-final/inspect.json",
+          "Sha256": "618d243e96fb087f085409c83d9a5b738dd9e9ee91aad192d066b81de3d092f7"
+        },
+        {
+          "Path": "work/tmp/staff-field036-001-mid30-final-inspect.log",
+          "Sha256": "4e00ed5e901cbc8b1460d701cb37e3d0228d197c73e86d3c827c933816bf31e0"
+        },
+        {
+          "Path": "work/logs/20261022/retained-staff-field036-001-high60-before/inspect.json",
+          "Sha256": "838cd7373ab40440812531d8b09318266f5f84ce9f8790aebef57845d43b719a"
+        },
+        {
+          "Path": "work/tmp/staff-field036-001-high60-before-inspect.log",
+          "Sha256": "92eddfc21d8a0a150c49aed039130f56daee71e555e365301f10d1762b8afa71"
+        },
+        {
+          "Path": "work/logs/20261022/retained-staff-field036-001-high60-after-b0/inspect.json",
+          "Sha256": "c2a378ad4d37db01869fda746e618fb269521c2659edff3ddf01e1efd17985fe"
+        },
+        {
+          "Path": "work/tmp/staff-field036-001-high60-after-b0-inspect.log",
+          "Sha256": "ec3df6becbfb11b8c8527447f5497a863208a8b2e1fb61767524f4e87a133506"
+        },
+        {
+          "Path": "work/logs/20261022/retained-staff-field036-001-high60-after-select-b1/inspect.json",
+          "Sha256": "abfb645ce6e95cdd678e8233d9e0260d3a5023fdba0e534b5baf7773bf04cf05"
+        },
+        {
+          "Path": "work/tmp/staff-field036-001-high60-after-select-b1-inspect.log",
+          "Sha256": "84543087d08e3832b15c70e8bbc461590fc06747e4472ca7c51c165934339659"
+        },
+        {
+          "Path": "work/logs/20261022/retained-staff-field036-001-high60-after-b1/inspect.json",
+          "Sha256": "2ee4f0aa7202a52420f20366acd52e46ffb5aac673701a9ec498a835d9e665a9"
+        },
+        {
+          "Path": "work/tmp/staff-field036-001-high60-after-b1-inspect.log",
+          "Sha256": "f75e81cd0d5fc3b091a37850e64a0585be3c0c409cecd40435ad441253c83472"
+        },
+        {
+          "Path": "work/logs/20261022/retained-staff-field036-001-high60-restore-before/inspect.json",
+          "Sha256": "20c1f1141b55d345ef292692c3545b461e0ac148078aca71b3f0ecf131015d41"
+        },
+        {
+          "Path": "work/tmp/staff-field036-001-high60-restore-before-inspect.log",
+          "Sha256": "eacc8aa082e1e589d979aadd3d4df0e504cd4187e53487c0c720617503b463bd"
+        },
+        {
+          "Path": "work/logs/20261022/retained-staff-field036-001-high60-after-restore/inspect.json",
+          "Sha256": "7edd3536e1cb64d194b8ab577a95f752ea197e3e14dd71904f090ef7d9636df7"
+        },
+        {
+          "Path": "work/tmp/staff-field036-001-high60-after-restore-inspect.log",
+          "Sha256": "c05379f9a81bf31f4fd7de29f2de3bb35951844dd278c0134216fa82e17ef56a"
+        },
+        {
+          "Path": "work/logs/20261022/retained-staff-field036-001-high60-final/inspect.json",
+          "Sha256": "9d98137bd976f88cecc884ba8238bbd67352eb8e1b80acfc8b1da565f7022848"
+        },
+        {
+          "Path": "work/tmp/staff-field036-001-high60-final-inspect.log",
+          "Sha256": "30b9a7176300078785649d65844431168d4842a5ec6053db9e50dd2b39557cc3"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b0-52809/admission-2988.json",
+          "Sha256": "d9f31e83b9a3ff0abec704610855ba225e8d79a914bccd5c9c70204f2bfc5d6b"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b0-52809/complete.json",
+          "Sha256": "634afdcf3c2eb522d85d61e1563196312c80b3935f10f518535c0269eedc785c"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b0-52809/frames.json",
+          "Sha256": "2ec38367200866bc22a4836fd71b788c3cd5855ce97e391fc28284dacc5d87f9"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b0-52809/input-2988-52809-0.json",
+          "Sha256": "f20b4d22a3ca3957cd41b5348dcfe7cf5d4e8857707f6edaf95523e256585c5f"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b0-52809/input-matrix-2988.json",
+          "Sha256": "ef27977e14f797704b129b0356b0e93589291cbc62a8135346aedba3d0f3f5c0"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b0-52809/matrix.json",
+          "Sha256": "132ff5a6d7999420f862befb3fbe9166eed5f15be1b8b15a23b0dcc7cd04c964"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b0-52809/receipts.json",
+          "Sha256": "d304c8c41a8a98805a102a24846d4580316a793522e12b12dae68a43788a43c6"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b0-52809/release-2988.json",
+          "Sha256": "a1a43aaa60bfccdb8cfd32aa99e24d8d31e5294183c3a4fca66d246bafacc250"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b0-52809/release-acceptance.json",
+          "Sha256": "ab5af931051aac02004b6cbe8a73e72f5cd03d2cdfcfa5a42a38e418dacfab37"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b0-52809/setup.json",
+          "Sha256": "258882cdfe787d5672beeefa40c93311ab8931fd56f328eae76ebaa02a1c9dc2"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b0-52809/sources-2988.json",
+          "Sha256": "5afb1126f44fc677ea750263cca4640d1cd07b3c3ebabc1f42e71777adeefc58"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b0-52809/targets-2988.json",
+          "Sha256": "8e8d5763399c9b62e59943c399439f85ed19364c2ef596cb429d8390096eda92"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b0-52809/wrapper-batch.json",
+          "Sha256": "69c798c133f3af76b6d8f3e58b718090f64965a9fcc8ca408eb53cc6745a93db"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b0-52809/wrapper-map-whole-append.log",
+          "Sha256": "44427aaef291b0355633d6970bc0af1b9ba00172ed896bfe70afd8ed93aa698d"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b0-52809/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/staff-field036-001-mid30-b0-52809-native-invocation.log",
+          "Sha256": "033c365f8be3d6be00cee594b6f62676ffd8a686f5fd2df77053144fb4bbfd20"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/admission-2988.json",
+          "Sha256": "171cabd5bb486bdd98477d4e6df9d1596b92eb03367d60fc45b39b3135b395c5"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/complete.json",
+          "Sha256": "634afdcf3c2eb522d85d61e1563196312c80b3935f10f518535c0269eedc785c"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/frames.json",
+          "Sha256": "669dc13d7e275bc8747524c88e80a21793469d56578160c9f1e533c2af3d58b8"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/input-2988-52812-0.json",
+          "Sha256": "12e3f47ee65351416656a39035f4be2009fd520c411c4d9dee5ac74559d87d55"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/input-matrix-2988.json",
+          "Sha256": "6019987ae660fd798d8465b4821f16c67d03f5ce6c3da0dfc06c2892174bb6f5"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/matrix.json",
+          "Sha256": "e8259cd6b76d2677e474965a5c5054f4526543c27846b50aad61e2dec0150bd6"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/receipts.json",
+          "Sha256": "c5cb3765eff22b70f18e5961d48a09ddb79983bdde5cf45f53721a917f002df8"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/release-2988.json",
+          "Sha256": "85f15a51a2cc373c66d64adcb3c5f4a3897e8beefc443bdd445c339cdf5e1861"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/release-acceptance.json",
+          "Sha256": "d82322bf6d7a1b791a612c2ba41a59aa1549f4a0e364b29b8e666e6e431df5f5"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/setup.json",
+          "Sha256": "5ea9e444406379aae58cd7bfb9c3d444cd5e3e237f5eb1d418f9ebb2d00e2b32"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/sources-2988.json",
+          "Sha256": "19d1707e1b43e78929d6b24ac7c9b8eb4ce992d1d695a75b5a3db838f7b6b72e"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/targets-2988.json",
+          "Sha256": "5c674eca3db66ee9982d209ae05c9eb65fed57c8355ac355c031a4a5bde87ab5"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/wrapper-batch.json",
+          "Sha256": "4a8b34dd5e1339bc802f82eae263f999cebc6a043d34ee0f6da5ece7db19d200"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/wrapper-map-whole-append.log",
+          "Sha256": "48c0fc0d46e15fe25142b8adfb88e1d32da3db0ee308a666ee0df21f03977776"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/staff-field036-001-mid30-b1-52812-native-invocation.log",
+          "Sha256": "033c365f8be3d6be00cee594b6f62676ffd8a686f5fd2df77053144fb4bbfd20"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/admission-2964.json",
+          "Sha256": "d5dea1d4c691555b1fbec0798d0175561915145a1f256d56d7c54e50205d218e"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/complete.json",
+          "Sha256": "1b3243be1daeffa9cf337fe5ba8317576334a921e2ad8be8fb4e697d894a747c"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/frames.json",
+          "Sha256": "1eceded738cd8e42779ab2e0bd46fbf0e771a16fa8b7e397e39ab02af581f985"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/input-2964-52810-0.json",
+          "Sha256": "dec0c1819327a3938e8846430389fb4843b3e8263b3a1b89ff3bf7c3ed881822"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/input-matrix-2964.json",
+          "Sha256": "1d09457aaca2637055d17ee708d6b5a172fd7bd89cf619eac2926e63ce72577d"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/matrix.json",
+          "Sha256": "30c85c4e96cec0d28cd6b9bfcfa10de8e306c582a43eb12a19f4ba5b96a72048"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/receipts.json",
+          "Sha256": "654597ad75668673364ee7d0ca318abf8d0d19889c7ceaa0e3cc9c9e75f4dad1"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/release-2964.json",
+          "Sha256": "441bfe1f2bc27adc694a5db03edd1244385dc113d23f8202f807285ec9ea3968"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/release-acceptance.json",
+          "Sha256": "a51833280417744e9515159567f863f174be60e9a14938a1f0d3c31a6f1998a4"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/setup.json",
+          "Sha256": "cb4db6ea96dc29712d1b9c1dcda4d78735fb1f8ce055c034bb186933570217b8"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/sources-2964.json",
+          "Sha256": "e7fbc62083cfff51b06d4fd0ff8348e80375e35c0215f4e708fc0fdedb1d9784"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/targets-2964.json",
+          "Sha256": "885098282f356ffb62a6fcb8ef190efceaeb2122b0c008e5118d7cd44230f667"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/wrapper-batch.json",
+          "Sha256": "1ef96b71d52989ec2d1eaa268eb9e0936588f4cca9dae66cc1d1a3615b2d26d8"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/wrapper-map-whole-append.log",
+          "Sha256": "0860c23a7553089be07c6402ddfb71fb56d88c87ac7ae65e29fa279868a34b80"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/staff-field036-001-high60-b0-52810-native-invocation.log",
+          "Sha256": "3dcdf2f9e7030583c7926188fe678b4f9c7516b85ab3cd3e2e8c634605c1c21d"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/admission-2964.json",
+          "Sha256": "477f297493cf908a458d98d0ad583e597af36aed30da13c2e85042a4ac622c52"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/complete.json",
+          "Sha256": "1b3243be1daeffa9cf337fe5ba8317576334a921e2ad8be8fb4e697d894a747c"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/frames.json",
+          "Sha256": "d37107be5b207bb0b874606eb9677f9bcabc652571546e8b6e0d1129f4378c05"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/input-2964-52813-0.json",
+          "Sha256": "9785a092c15359d117ebce9f642701ce692f17c2a3820da485c395afc03d08a2"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/input-matrix-2964.json",
+          "Sha256": "661522acb845700a9414ed65a88548755682ca6cd81d7319afefe54ebd62bc0a"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/matrix.json",
+          "Sha256": "fe5dd17068dba56a07e13b86f6f1c23c0c3dbbd83024d315a10328a4c2cbfa64"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/receipts.json",
+          "Sha256": "604f67ece53d9c713ac56c9b503e68d6242a2da3cb21d05271afd5bc6cea4fed"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/release-2964.json",
+          "Sha256": "b9598304b093d8abda74454d3243ec4cd2ce71a47f40b68b3c98563421c01451"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/release-acceptance.json",
+          "Sha256": "dfd54c54d760398f4bf23148a1bd22b843d4a51196edee19fd6c226aa524b6c7"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/setup.json",
+          "Sha256": "94102c97c4c9a4241475474119ed43a456a45572834dcc058714551b0eecc815"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/sources-2964.json",
+          "Sha256": "df20c573c6d266010becea3556bfb1c0716de29daa9c092163c785e0177a7ec1"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/targets-2964.json",
+          "Sha256": "255e2dc6f7f210738ddfc47cd753d0c59bc27aca646a92ddb91ee606d65914ba"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/wrapper-batch.json",
+          "Sha256": "626d6de2a6f433ed1328283579a00cd66bcc5b07e5400a901285395f1c9b58af"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/wrapper-map-whole-append.log",
+          "Sha256": "41b380ee46de9d9edf6b0260f1eaa2a146b88f73dba61352325680824e56f06c"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/staff-field036-001-high60-b1-52813-native-invocation.log",
+          "Sha256": "3dcdf2f9e7030583c7926188fe678b4f9c7516b85ab3cd3e2e8c634605c1c21d"
+        },
+        {
+          "Path": "work/tmp/staff-field036-001-mid30-select-b0-selection-invocation.log",
+          "Sha256": "011abc5fb366131cef1f6dccc8a6a891d37e3310cc7a18a9ab84932b990c9e37"
+        },
+        {
+          "Path": "work/logs/20261022/retained-expert-selection-staff-field036-001-mid30-select-b0/wrapper-batch.json",
+          "Sha256": "90e8982d8ed0a28e5cc988746a2b78d5df94f71c9f9eeeb54bd8e0aa43537903"
+        },
+        {
+          "Path": "work/logs/20261022/retained-expert-selection-staff-field036-001-mid30-select-b0/result.json",
+          "Sha256": "5da597abee9cd3095b7757f9544ba90216069163c50918bf3bdfc36c7df4392d"
+        },
+        {
+          "Path": "work/logs/20261022/retained-expert-selection-staff-field036-001-mid30-select-b0/release.json",
+          "Sha256": "2f637fe6674becae3807f7ecfe5a0da025426af0ef10e2ba0a3e20aab3fad3cc"
+        },
+        {
+          "Path": "work/logs/20261022/retained-expert-selection-staff-field036-001-mid30-select-b0/native-whole.json",
+          "Sha256": "dff8979dab96390cb739032b66e3353f7c15702fe88a6be442944ba527623dde"
+        },
+        {
+          "Path": "work/tmp/staff-field036-001-mid30-select-b1-selection-invocation.log",
+          "Sha256": "0974952ceff74228a1ec89c45ec2ae5291eee2ef587b11670afaf0705a3a5aca"
+        },
+        {
+          "Path": "work/logs/20261022/retained-expert-selection-staff-field036-001-mid30-select-b1/wrapper-batch.json",
+          "Sha256": "669a513734fc3c45c6e4a659692188744fe37f84218dac5aba582b1ec986bdc4"
+        },
+        {
+          "Path": "work/logs/20261022/retained-expert-selection-staff-field036-001-mid30-select-b1/result.json",
+          "Sha256": "1c681d2f7e174a4abc5d62ec7829c548236fc5092f4cc9be8be07a4db644346f"
+        },
+        {
+          "Path": "work/logs/20261022/retained-expert-selection-staff-field036-001-mid30-select-b1/release.json",
+          "Sha256": "46f447fd0ea08b3ca8ecc28461c10f6a419b7b92e1f948559f37fc5add1515df"
+        },
+        {
+          "Path": "work/logs/20261022/retained-expert-selection-staff-field036-001-mid30-select-b1/native-whole.json",
+          "Sha256": "0372327dbb52cda181866cd75c9155a40cdda53f6e09e553a49c333bb225d447"
+        },
+        {
+          "Path": "work/tmp/staff-field036-001-high60-select-b1-selection-invocation.log",
+          "Sha256": "38e11398befebb1067ca372481c9f7b8b7b979595b13b182f3a7258995f4e6d6"
+        },
+        {
+          "Path": "work/logs/20261022/retained-expert-selection-staff-field036-001-high60-select-b1/wrapper-batch.json",
+          "Sha256": "7f86fd703d5d81d16a2690db60cbbc711c81f2d6240cd1fcd0e0cd6a82a33e37"
+        },
+        {
+          "Path": "work/logs/20261022/retained-expert-selection-staff-field036-001-high60-select-b1/result.json",
+          "Sha256": "376328f8d68b5cde3f2ddc18a4c4f0da874c65f4f5269fa4b94cd9dda8b50bde"
+        },
+        {
+          "Path": "work/logs/20261022/retained-expert-selection-staff-field036-001-high60-select-b1/release.json",
+          "Sha256": "a6c7781dc336fb23263337d0bda7fce4da67d2a45e91390557ec653cfee8a20b"
+        },
+        {
+          "Path": "work/logs/20261022/retained-expert-selection-staff-field036-001-high60-select-b1/native-whole.json",
+          "Sha256": "b0c18dd16cb7148ff4487e585f7055fed8bd10fd8805bab705c0f01fd7098833"
+        },
+        {
+          "Path": "work/tmp/staff-field036-001-high60-restore-selection-invocation.log",
+          "Sha256": "a7425507e475d3f70b3f67191d9041bca788843b62fb5e00207360e76fd26a99"
+        },
+        {
+          "Path": "work/logs/20261022/retained-expert-selection-staff-field036-001-high60-restore/wrapper-batch.json",
+          "Sha256": "b43e5e770ecbe81f91eb97b02c3b38b8eeb595b80ecfd5f2dafaded81e3e4696"
+        },
+        {
+          "Path": "work/logs/20261022/retained-expert-selection-staff-field036-001-high60-restore/result.json",
+          "Sha256": "2eae0b9c7d0087b8890a32c1aab89826b862cafbd7d250ea581b090999c330ef"
+        },
+        {
+          "Path": "work/logs/20261022/retained-expert-selection-staff-field036-001-high60-restore/release.json",
+          "Sha256": "471e62f51cd228893ea7e9249245c2f0e0c4433c02a11f9ee4059d24a47cd85c"
+        },
+        {
+          "Path": "work/logs/20261022/retained-expert-selection-staff-field036-001-high60-restore/native-whole.json",
+          "Sha256": "3fe383d1e20c73f3fa84fc3399cb656e557ee67662becd9b75df42e439e147b1"
+        },
+        {
+          "Path": "work/tmp/staff-field036-mid30-b0-parent-52809-review-20261022.json",
+          "Sha256": "109ed26600c9915b66e8eb95d15f28e4376785e8e5da2cfb3e62efad62c41b14"
+        },
+        {
+          "Path": "work/tmp/staff-field036-mid30-b0-child-52806-ground-catalog-20261022.json",
+          "Sha256": "d47f0ce5c25fd986daa887401bd436e9c0298d2276262d6a2c50a0b9dab1d002"
+        },
+        {
+          "Path": "work/tmp/staff-field036-mid30-b0-parent-52809-review-console-20261022.log",
+          "Sha256": "90751786998a6b4a84f71e4f981db638f862a75c87d9e379889eec8f59641867"
+        },
+        {
+          "Path": "work/tmp/staff-field036-mid30-b0-child-52806-ground-catalog-console-20261022.log",
+          "Sha256": "040c28ac8522ad38dc9ec4944f097f5f1ed8bff21dbd5071bb4acbdcdbf960d6"
+        },
+        {
+          "Path": "work/tmp/staff-field036-mid30-b0-child-52806-review-console-20261022.log",
+          "Sha256": "90266a91809ef0e20b3ae3c9fe7e67227fd48146d8abc43225310d560cb98abe"
+        },
+        {
+          "Path": "work/tmp/staff-field036-mid30-b1-parent-52812-review-20261022.json",
+          "Sha256": "a9be3c010ace9f20c61891f01ee5904d47ab3714d318d405c2e6b54129bb0ada"
+        },
+        {
+          "Path": "work/tmp/staff-field036-mid30-b1-child-52815-ground-catalog-20261022.json",
+          "Sha256": "2aac4c87184534587b99c368f9f68de7abe8561c2732c476da77b5b41db9159a"
+        },
+        {
+          "Path": "work/tmp/staff-field036-mid30-b1-child-52815-review-20261022.json",
+          "Sha256": "f1f4b05f19bfcb4f73b133fed51d6183f9308b319af281fa21fce55ea6d56b14"
+        },
+        {
+          "Path": "work/tmp/staff-field036-mid30-b1-parent-52812-review-console-20261022.log",
+          "Sha256": "8bb5d35b0cbaaadd9bf7ca2074b0d299e77a81138e6aeeec469e7a1d51864714"
+        },
+        {
+          "Path": "work/tmp/staff-field036-mid30-b1-child-52815-ground-catalog-console-20261022.log",
+          "Sha256": "2ad01e11ce4cfe06e145f939140e5a71bd200daed790cd57cf83ec9c0c1b1739"
+        },
+        {
+          "Path": "work/tmp/staff-field036-mid30-b1-child-52815-review-console-20261022.log",
+          "Sha256": "8556e82983029c9a3e0866313b9bde9ba9fb65bdb9fba3d8a50097258a6b387b"
+        },
+        {
+          "Path": "work/tmp/staff-field036-high60-b0-parent-52810-review-20261022.json",
+          "Sha256": "0f5229abb64725b5be20bac57755e54da9b1d08de7e589cfed01d643822ea1b6"
+        },
+        {
+          "Path": "work/tmp/staff-field036-high60-b0-child-52807-ground-catalog-20261022.json",
+          "Sha256": "f85a365bb45ab658b1c72f23df187eedde4c3a14a469d2145bec7a6a869a9774"
+        },
+        {
+          "Path": "work/tmp/staff-field036-high60-b0-child-52807-review-20261022.json",
+          "Sha256": "d23abd141522bdbe5ce299ff84bc2d544ab6c4000d865cbeb24431debba1c99c"
+        },
+        {
+          "Path": "work/tmp/staff-field036-high60-b0-parent-52810-review-console-20261022.log",
+          "Sha256": "b733651e0be20927dad4dfe1317abeae40e0ee5b30aab5e47185686a40742b93"
+        },
+        {
+          "Path": "work/tmp/staff-field036-high60-b0-child-52807-ground-catalog-console-20261022.log",
+          "Sha256": "0a95db1de2a4a44b9562b8f6810ecaf550800f2f1d3c135691def916b6459a32"
+        },
+        {
+          "Path": "work/tmp/staff-field036-high60-b0-child-52807-review-console-20261022.log",
+          "Sha256": "729a5e911da261a56aeb0f2ef88b01acfa8c1f9ef5589454766624fd549b6a0d"
+        },
+        {
+          "Path": "work/tmp/staff-field036-high60-b1-parent-52813-review-20261022.json",
+          "Sha256": "d524ac3409b3c712232d40abeb5f89969527125ea1978d73531294e289ab6459"
+        },
+        {
+          "Path": "work/tmp/staff-field036-high60-b1-child-52816-ground-catalog-20261022.json",
+          "Sha256": "a0b195680b33dac39937d1e268547cc9246f4a6d04b188c93a04ad4d9d1fd9d7"
+        },
+        {
+          "Path": "work/tmp/staff-field036-high60-b1-child-52816-review-20261022.json",
+          "Sha256": "863972f6b10540d4cfa2613b9b5b72528433a943732a161b3f17973947085f10"
+        },
+        {
+          "Path": "work/tmp/staff-field036-high60-b1-parent-52813-review-console-20261022.log",
+          "Sha256": "db7a858d75e0f671b9b6338f37dcf1d83d4d0d380f90a696285f2d5b003437e2"
+        },
+        {
+          "Path": "work/tmp/staff-field036-high60-b1-child-52816-ground-catalog-console-20261022.log",
+          "Sha256": "3784797c1fe8711547b99ae76603b3e291a90110152785ed412f53377c45da33"
+        },
+        {
+          "Path": "work/tmp/staff-field036-high60-b1-child-52816-review-console-20261022.log",
+          "Sha256": "f5f7ea8428e41f53e23d42cf90fd35a295d5474783a4e16b2a2994ead6c4829f"
+        },
+        {
+          "Path": "work/tmp/staff-field036-native-business-handoff-20261022.json",
+          "Sha256": "7b0b314f04d0d3e1083ab6e7a218ba46e99967698ba9b4ad2ea2d4e133576bd9"
+        },
+        {
+          "Path": "work/tmp/staff-field036-mid30-b0-child-52806-pending-review-20261022.json",
+          "Sha256": "eab5fe3963aedc8afeb09edef1bd464a431f073ad2f243f52fea99a88ab52b03"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/staff-field036-mid30-b0-child-52806-pending-review-20261022.json",
+        "Sha256": "eab5fe3963aedc8afeb09edef1bd464a431f073ad2f243f52fea99a88ab52b03"
+      }
+    },
+    {
+      "ClassMask": 8,
+      "Branch": 1,
+      "SkillId": 52815,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-staff-field036-001-mid30-b1-52812",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "source-triggered-skill",
+      "EffectStatus": "真实父52812触发地面场，1场完整周期/自然到期，子技6次正结果/合计83839及HP闭合；完整Buff效果另验",
+      "Issue": "按实际档位和真实父来源独审；没有子直接输入或伪造子正登记，未由父通过推定子通过。",
+      "TriggerSource": {
+        "ParentSkillId": 52812,
+        "ChildSkillId": 52815,
+        "ParentRootEffectIds": [
+          52812
+        ],
+        "ChildRootEffectIds": [
+          52815
+        ],
+        "SourceKind": "current-explicit-linked-ground-field",
+        "RawLink": "52815$1$0",
+        "SeedSkillId": 52812,
+        "SkillPath": [
+          52812,
+          52815
+        ]
+      },
+      "Facts": {
+        "LegalSource": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "ParentPositiveNativeRegistration": true,
+        "CurrentTriggerGraphQualified": true,
+        "SourceActiveAtInvocation": true,
+        "ExactTriggeredSkillResult": true,
+        "NoDirectChildRequest": true,
+        "CompleteGroundFieldLifetime": true,
+        "NaturalExpiredRetirement": true,
+        "ExactGroundFieldNativeVisual": true,
+        "WholeChildStreamBijection": true,
+        "PositiveNativeRegistration": false
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/admission-2988.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/complete.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/frames.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/input-2988-52812-0.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/input-matrix-2988.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/matrix.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/receipts.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/release-2988.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/release-acceptance.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/setup.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/sources-2988.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/targets-2988.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/wrapper-batch.json",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/wrapper-map-whole-append.stderr.log",
+        "work/tmp/staff-field036-mid30-b1-parent-52812-review-20261022.json",
+        "work/tmp/staff-field036-mid30-b1-child-52815-ground-catalog-20261022.json",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/linked-ground-field-catalog-core/bd04382565ba88572786a0bcdba41cb8c386b025671fa9952b08d757708dd8b2/Impact.Gameplay.Core.dll",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+        "work/tmp/skill-acceptance-inventory-20261020.json",
+        "work/tmp/skill-acceptance-linked-catalog-002-20261020.json",
+        "work/tmp/low-rate034-20261022-harness-proof.json",
+        "work/tmp/low-rate034-20261022-harness-sources.json",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/export_linked_ground_field_acceptance_catalog.ps1",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/review_dedicated_skill_release.py",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/review_linked_ground_field_skill_release.py",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/review_linked_self_command_skill_release.py",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/review_native_skill_release.py",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/skill_release_acceptance.py",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/skill_release_tiers.py",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/SharedScenePlayerGroundFieldDiagnostics.cs",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/SharedScenePlayerLinkedSkills.cs",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/SharedScenePlayerOrbitSkills.cs",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/ClientEffectCommandFactory.Extended.cs",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/ClientTargetedSkillCatalog.cs",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/GroundFieldPackets.cs",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/TargetedSkillEventPackets.cs",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/PlayerSkillExecutionAdapter.Linked.cs",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/manifest.json",
+        "work/tmp/staff-field036-mid30-b1-child-52815-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/admission-2988.json",
+          "Sha256": "171cabd5bb486bdd98477d4e6df9d1596b92eb03367d60fc45b39b3135b395c5"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/complete.json",
+          "Sha256": "634afdcf3c2eb522d85d61e1563196312c80b3935f10f518535c0269eedc785c"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/frames.json",
+          "Sha256": "669dc13d7e275bc8747524c88e80a21793469d56578160c9f1e533c2af3d58b8"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/input-2988-52812-0.json",
+          "Sha256": "12e3f47ee65351416656a39035f4be2009fd520c411c4d9dee5ac74559d87d55"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/input-matrix-2988.json",
+          "Sha256": "6019987ae660fd798d8465b4821f16c67d03f5ce6c3da0dfc06c2892174bb6f5"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/matrix.json",
+          "Sha256": "e8259cd6b76d2677e474965a5c5054f4526543c27846b50aad61e2dec0150bd6"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/receipts.json",
+          "Sha256": "c5cb3765eff22b70f18e5961d48a09ddb79983bdde5cf45f53721a917f002df8"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/release-2988.json",
+          "Sha256": "85f15a51a2cc373c66d64adcb3c5f4a3897e8beefc443bdd445c339cdf5e1861"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/release-acceptance.json",
+          "Sha256": "d82322bf6d7a1b791a612c2ba41a59aa1549f4a0e364b29b8e666e6e431df5f5"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/setup.json",
+          "Sha256": "5ea9e444406379aae58cd7bfb9c3d444cd5e3e237f5eb1d418f9ebb2d00e2b32"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/sources-2988.json",
+          "Sha256": "19d1707e1b43e78929d6b24ac7c9b8eb4ce992d1d695a75b5a3db838f7b6b72e"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/targets-2988.json",
+          "Sha256": "5c674eca3db66ee9982d209ae05c9eb65fed57c8355ac355c031a4a5bde87ab5"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/wrapper-batch.json",
+          "Sha256": "4a8b34dd5e1339bc802f82eae263f999cebc6a043d34ee0f6da5ece7db19d200"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/wrapper-map-whole-append.log",
+          "Sha256": "48c0fc0d46e15fe25142b8adfb88e1d32da3db0ee308a666ee0df21f03977776"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-mid30-b1-52812/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/staff-field036-mid30-b1-parent-52812-review-20261022.json",
+          "Sha256": "a9be3c010ace9f20c61891f01ee5904d47ab3714d318d405c2e6b54129bb0ada"
+        },
+        {
+          "Path": "work/tmp/staff-field036-mid30-b1-child-52815-ground-catalog-20261022.json",
+          "Sha256": "2aac4c87184534587b99c368f9f68de7abe8561c2732c476da77b5b41db9159a"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-catalog-core/bd04382565ba88572786a0bcdba41cb8c386b025671fa9952b08d757708dd8b2/Impact.Gameplay.Core.dll",
+          "Sha256": "bd04382565ba88572786a0bcdba41cb8c386b025671fa9952b08d757708dd8b2"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "Sha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-20261020.json",
+          "Sha256": "87f82a921de5715b49bcd9bd50d84890ee564f359c00c7c631ea49be808d9fa9"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-linked-catalog-002-20261020.json",
+          "Sha256": "b8b0ae5c8cbdf842b26aaf38a6434d043f2e1799e74bb2e202286c938b349b22"
+        },
+        {
+          "Path": "work/tmp/low-rate034-20261022-harness-proof.json",
+          "Sha256": "5219f4f7b936c4da2c1de3b326e3b86ced9d7acc173e62c875f7fb65bb863291"
+        },
+        {
+          "Path": "work/tmp/low-rate034-20261022-harness-sources.json",
+          "Sha256": "b911fab6c6a30791521f0ebacef814db971bf49618ed295d5d6df2761fe8891a"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/export_linked_ground_field_acceptance_catalog.ps1",
+          "Sha256": "07506af4ba806db2302429fab71d2ae09cf672cc28e323e82d3a451155f426d3"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/review_dedicated_skill_release.py",
+          "Sha256": "329658d7aae8103e4652df934ec619104e10cf82ecc51a93a4498935e3686fa0"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/review_linked_ground_field_skill_release.py",
+          "Sha256": "94348ac7c0528aabee6ea29783debcc711d73a0bff3719779faf8b49901d115f"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/review_linked_self_command_skill_release.py",
+          "Sha256": "48381c11e761f5d721f24ee437e8cb6c1d9d9484f371363a3964fe2b9d9a561b"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/review_native_skill_release.py",
+          "Sha256": "9940c2dea0c45be0f054ffabb3856fc7512387fc701a8b213e734900edff3511"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/skill_release_acceptance.py",
+          "Sha256": "1b59efb5c2f37a924eb4117e7db1d383194377eee822f56dfb4a07c0f377bab6"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/skill_release_tiers.py",
+          "Sha256": "da74091dae3e4046e8f96566253947b6fe987935b3548089b89afd7a1065a280"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/SharedScenePlayerGroundFieldDiagnostics.cs",
+          "Sha256": "cfe721efabf3bf43703b3748a88192722761f41ee160900d6e5d65415ab572e5"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/SharedScenePlayerLinkedSkills.cs",
+          "Sha256": "60ea86d151359ad87eb655668281a1c91b761c0fa1b95870365dc6fd57dc039e"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/SharedScenePlayerOrbitSkills.cs",
+          "Sha256": "256235b0c9394a86812c2389276f1e06f566bbe5412d6ced91cb695ef0e02fbb"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/ClientEffectCommandFactory.Extended.cs",
+          "Sha256": "5689a4a09aff7e33f420da06f6dc68ebd5a6f76abe2ed5871971339f87300ce7"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/ClientTargetedSkillCatalog.cs",
+          "Sha256": "7e511d36a21afab5950735fbef09b7bfe7248c9b3b751212f655aaf161acac8b"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/GroundFieldPackets.cs",
+          "Sha256": "fed620016e154579f6daf7396dbc006afc733a984ee8198f978f55906488320f"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/TargetedSkillEventPackets.cs",
+          "Sha256": "0cccceb0a69e158c609eb2b08e0c806d21220af987ec685c03932c0004c4d2ba"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/PlayerSkillExecutionAdapter.Linked.cs",
+          "Sha256": "8607278eac47ca671b5b8a1a0820779c3ea9498675f2a67e30a0322df0bf6b6b"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/manifest.json",
+          "Sha256": "2c6b57c647316eec2ddec7fc05fe76c42ae5eac4cb6d3f3d2046de43f5e32313"
+        },
+        {
+          "Path": "work/tmp/staff-field036-mid30-b1-child-52815-review-20261022.json",
+          "Sha256": "f1f4b05f19bfcb4f73b133fed51d6183f9308b319af281fa21fce55ea6d56b14"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/staff-field036-mid30-b1-child-52815-review-20261022.json",
+        "Sha256": "f1f4b05f19bfcb4f73b133fed51d6183f9308b319af281fa21fce55ea6d56b14"
+      }
+    },
+    {
+      "ClassMask": 8,
+      "Branch": 0,
+      "SkillId": 52807,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-staff-field036-001-high60-b0-52810",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "source-triggered-skill",
+      "EffectStatus": "真实父52810触发地面场，1场完整周期/自然到期，子技6次正结果/合计102405及HP闭合；完整Buff效果另验",
+      "Issue": "按实际档位和真实父来源独审；没有子直接输入或伪造子正登记，未由父通过推定子通过。",
+      "TriggerSource": {
+        "ParentSkillId": 52810,
+        "ChildSkillId": 52807,
+        "ParentRootEffectIds": [
+          51603
+        ],
+        "ChildRootEffectIds": [
+          52807
+        ],
+        "SourceKind": "current-explicit-linked-ground-field",
+        "RawLink": "52807$5$0",
+        "SeedSkillId": 52810,
+        "SkillPath": [
+          52810,
+          52807
+        ]
+      },
+      "Facts": {
+        "LegalSource": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "ParentPositiveNativeRegistration": true,
+        "CurrentTriggerGraphQualified": true,
+        "SourceActiveAtInvocation": true,
+        "ExactTriggeredSkillResult": true,
+        "NoDirectChildRequest": true,
+        "CompleteGroundFieldLifetime": true,
+        "NaturalExpiredRetirement": true,
+        "ExactGroundFieldNativeVisual": true,
+        "WholeChildStreamBijection": true,
+        "PositiveNativeRegistration": false
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/admission-2964.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/complete.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/frames.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/input-2964-52810-0.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/input-matrix-2964.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/matrix.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/receipts.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/release-2964.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/release-acceptance.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/setup.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/sources-2964.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/targets-2964.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/wrapper-batch.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/wrapper-map-whole-append.stderr.log",
+        "work/tmp/staff-field036-high60-b0-parent-52810-review-20261022.json",
+        "work/tmp/staff-field036-high60-b0-child-52807-ground-catalog-20261022.json",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/linked-ground-field-catalog-core/bd04382565ba88572786a0bcdba41cb8c386b025671fa9952b08d757708dd8b2/Impact.Gameplay.Core.dll",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+        "work/tmp/skill-acceptance-inventory-20261020.json",
+        "work/tmp/skill-acceptance-linked-catalog-002-20261020.json",
+        "work/tmp/low-rate034-20261022-harness-proof.json",
+        "work/tmp/low-rate034-20261022-harness-sources.json",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/export_linked_ground_field_acceptance_catalog.ps1",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/review_dedicated_skill_release.py",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/review_linked_ground_field_skill_release.py",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/review_linked_self_command_skill_release.py",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/review_native_skill_release.py",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/skill_release_acceptance.py",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/skill_release_tiers.py",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/SharedScenePlayerGroundFieldDiagnostics.cs",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/SharedScenePlayerLinkedSkills.cs",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/SharedScenePlayerOrbitSkills.cs",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/ClientEffectCommandFactory.Extended.cs",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/ClientTargetedSkillCatalog.cs",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/GroundFieldPackets.cs",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/TargetedSkillEventPackets.cs",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/PlayerSkillExecutionAdapter.Linked.cs",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/manifest.json",
+        "work/tmp/staff-field036-high60-b0-child-52807-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/admission-2964.json",
+          "Sha256": "d5dea1d4c691555b1fbec0798d0175561915145a1f256d56d7c54e50205d218e"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/complete.json",
+          "Sha256": "1b3243be1daeffa9cf337fe5ba8317576334a921e2ad8be8fb4e697d894a747c"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/frames.json",
+          "Sha256": "1eceded738cd8e42779ab2e0bd46fbf0e771a16fa8b7e397e39ab02af581f985"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/input-2964-52810-0.json",
+          "Sha256": "dec0c1819327a3938e8846430389fb4843b3e8263b3a1b89ff3bf7c3ed881822"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/input-matrix-2964.json",
+          "Sha256": "1d09457aaca2637055d17ee708d6b5a172fd7bd89cf619eac2926e63ce72577d"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/matrix.json",
+          "Sha256": "30c85c4e96cec0d28cd6b9bfcfa10de8e306c582a43eb12a19f4ba5b96a72048"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/receipts.json",
+          "Sha256": "654597ad75668673364ee7d0ca318abf8d0d19889c7ceaa0e3cc9c9e75f4dad1"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/release-2964.json",
+          "Sha256": "441bfe1f2bc27adc694a5db03edd1244385dc113d23f8202f807285ec9ea3968"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/release-acceptance.json",
+          "Sha256": "a51833280417744e9515159567f863f174be60e9a14938a1f0d3c31a6f1998a4"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/setup.json",
+          "Sha256": "cb4db6ea96dc29712d1b9c1dcda4d78735fb1f8ce055c034bb186933570217b8"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/sources-2964.json",
+          "Sha256": "e7fbc62083cfff51b06d4fd0ff8348e80375e35c0215f4e708fc0fdedb1d9784"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/targets-2964.json",
+          "Sha256": "885098282f356ffb62a6fcb8ef190efceaeb2122b0c008e5118d7cd44230f667"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/wrapper-batch.json",
+          "Sha256": "1ef96b71d52989ec2d1eaa268eb9e0936588f4cca9dae66cc1d1a3615b2d26d8"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/wrapper-map-whole-append.log",
+          "Sha256": "0860c23a7553089be07c6402ddfb71fb56d88c87ac7ae65e29fa279868a34b80"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b0-52810/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/staff-field036-high60-b0-parent-52810-review-20261022.json",
+          "Sha256": "0f5229abb64725b5be20bac57755e54da9b1d08de7e589cfed01d643822ea1b6"
+        },
+        {
+          "Path": "work/tmp/staff-field036-high60-b0-child-52807-ground-catalog-20261022.json",
+          "Sha256": "f85a365bb45ab658b1c72f23df187eedde4c3a14a469d2145bec7a6a869a9774"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-catalog-core/bd04382565ba88572786a0bcdba41cb8c386b025671fa9952b08d757708dd8b2/Impact.Gameplay.Core.dll",
+          "Sha256": "bd04382565ba88572786a0bcdba41cb8c386b025671fa9952b08d757708dd8b2"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "Sha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-20261020.json",
+          "Sha256": "87f82a921de5715b49bcd9bd50d84890ee564f359c00c7c631ea49be808d9fa9"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-linked-catalog-002-20261020.json",
+          "Sha256": "b8b0ae5c8cbdf842b26aaf38a6434d043f2e1799e74bb2e202286c938b349b22"
+        },
+        {
+          "Path": "work/tmp/low-rate034-20261022-harness-proof.json",
+          "Sha256": "5219f4f7b936c4da2c1de3b326e3b86ced9d7acc173e62c875f7fb65bb863291"
+        },
+        {
+          "Path": "work/tmp/low-rate034-20261022-harness-sources.json",
+          "Sha256": "b911fab6c6a30791521f0ebacef814db971bf49618ed295d5d6df2761fe8891a"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/export_linked_ground_field_acceptance_catalog.ps1",
+          "Sha256": "07506af4ba806db2302429fab71d2ae09cf672cc28e323e82d3a451155f426d3"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/review_dedicated_skill_release.py",
+          "Sha256": "329658d7aae8103e4652df934ec619104e10cf82ecc51a93a4498935e3686fa0"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/review_linked_ground_field_skill_release.py",
+          "Sha256": "94348ac7c0528aabee6ea29783debcc711d73a0bff3719779faf8b49901d115f"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/review_linked_self_command_skill_release.py",
+          "Sha256": "48381c11e761f5d721f24ee437e8cb6c1d9d9484f371363a3964fe2b9d9a561b"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/review_native_skill_release.py",
+          "Sha256": "9940c2dea0c45be0f054ffabb3856fc7512387fc701a8b213e734900edff3511"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/skill_release_acceptance.py",
+          "Sha256": "1b59efb5c2f37a924eb4117e7db1d383194377eee822f56dfb4a07c0f377bab6"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/skill_release_tiers.py",
+          "Sha256": "da74091dae3e4046e8f96566253947b6fe987935b3548089b89afd7a1065a280"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/SharedScenePlayerGroundFieldDiagnostics.cs",
+          "Sha256": "cfe721efabf3bf43703b3748a88192722761f41ee160900d6e5d65415ab572e5"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/SharedScenePlayerLinkedSkills.cs",
+          "Sha256": "60ea86d151359ad87eb655668281a1c91b761c0fa1b95870365dc6fd57dc039e"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/SharedScenePlayerOrbitSkills.cs",
+          "Sha256": "256235b0c9394a86812c2389276f1e06f566bbe5412d6ced91cb695ef0e02fbb"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/ClientEffectCommandFactory.Extended.cs",
+          "Sha256": "5689a4a09aff7e33f420da06f6dc68ebd5a6f76abe2ed5871971339f87300ce7"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/ClientTargetedSkillCatalog.cs",
+          "Sha256": "7e511d36a21afab5950735fbef09b7bfe7248c9b3b751212f655aaf161acac8b"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/GroundFieldPackets.cs",
+          "Sha256": "fed620016e154579f6daf7396dbc006afc733a984ee8198f978f55906488320f"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/TargetedSkillEventPackets.cs",
+          "Sha256": "0cccceb0a69e158c609eb2b08e0c806d21220af987ec685c03932c0004c4d2ba"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/PlayerSkillExecutionAdapter.Linked.cs",
+          "Sha256": "8607278eac47ca671b5b8a1a0820779c3ea9498675f2a67e30a0322df0bf6b6b"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/manifest.json",
+          "Sha256": "2c6b57c647316eec2ddec7fc05fe76c42ae5eac4cb6d3f3d2046de43f5e32313"
+        },
+        {
+          "Path": "work/tmp/staff-field036-high60-b0-child-52807-review-20261022.json",
+          "Sha256": "d23abd141522bdbe5ce299ff84bc2d544ab6c4000d865cbeb24431debba1c99c"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/staff-field036-high60-b0-child-52807-review-20261022.json",
+        "Sha256": "d23abd141522bdbe5ce299ff84bc2d544ab6c4000d865cbeb24431debba1c99c"
+      }
+    },
+    {
+      "ClassMask": 8,
+      "Branch": 1,
+      "SkillId": 52816,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-staff-field036-001-high60-b1-52813",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "source-triggered-skill",
+      "EffectStatus": "真实父52813触发地面场，1场完整周期/自然到期，子技6次正结果/合计337310及HP闭合；完整Buff效果另验",
+      "Issue": "按实际档位和真实父来源独审；没有子直接输入或伪造子正登记，未由父通过推定子通过。",
+      "TriggerSource": {
+        "ParentSkillId": 52813,
+        "ChildSkillId": 52816,
+        "ParentRootEffectIds": [
+          52813
+        ],
+        "ChildRootEffectIds": [
+          52816
+        ],
+        "SourceKind": "current-explicit-linked-ground-field",
+        "RawLink": "52816$1$0",
+        "SeedSkillId": 52813,
+        "SkillPath": [
+          52813,
+          52816
+        ]
+      },
+      "Facts": {
+        "LegalSource": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "ParentPositiveNativeRegistration": true,
+        "CurrentTriggerGraphQualified": true,
+        "SourceActiveAtInvocation": true,
+        "ExactTriggeredSkillResult": true,
+        "NoDirectChildRequest": true,
+        "CompleteGroundFieldLifetime": true,
+        "NaturalExpiredRetirement": true,
+        "ExactGroundFieldNativeVisual": true,
+        "WholeChildStreamBijection": true,
+        "PositiveNativeRegistration": false
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/admission-2964.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/complete.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/frames.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/input-2964-52813-0.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/input-matrix-2964.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/matrix.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/receipts.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/release-2964.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/release-acceptance.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/setup.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/sources-2964.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/targets-2964.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/wrapper-batch.json",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/wrapper-map-whole-append.stderr.log",
+        "work/tmp/staff-field036-high60-b1-parent-52813-review-20261022.json",
+        "work/tmp/staff-field036-high60-b1-child-52816-ground-catalog-20261022.json",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/linked-ground-field-catalog-core/bd04382565ba88572786a0bcdba41cb8c386b025671fa9952b08d757708dd8b2/Impact.Gameplay.Core.dll",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+        "work/tmp/skill-acceptance-inventory-20261020.json",
+        "work/tmp/skill-acceptance-linked-catalog-002-20261020.json",
+        "work/tmp/low-rate034-20261022-harness-proof.json",
+        "work/tmp/low-rate034-20261022-harness-sources.json",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/export_linked_ground_field_acceptance_catalog.ps1",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/review_dedicated_skill_release.py",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/review_linked_ground_field_skill_release.py",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/review_linked_self_command_skill_release.py",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/review_native_skill_release.py",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/skill_release_acceptance.py",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/skill_release_tiers.py",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/SharedScenePlayerGroundFieldDiagnostics.cs",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/SharedScenePlayerLinkedSkills.cs",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/SharedScenePlayerOrbitSkills.cs",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/ClientEffectCommandFactory.Extended.cs",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/ClientTargetedSkillCatalog.cs",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/GroundFieldPackets.cs",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/TargetedSkillEventPackets.cs",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/PlayerSkillExecutionAdapter.Linked.cs",
+        "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/manifest.json",
+        "work/tmp/staff-field036-high60-b1-child-52816-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/admission-2964.json",
+          "Sha256": "477f297493cf908a458d98d0ad583e597af36aed30da13c2e85042a4ac622c52"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/complete.json",
+          "Sha256": "1b3243be1daeffa9cf337fe5ba8317576334a921e2ad8be8fb4e697d894a747c"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/frames.json",
+          "Sha256": "d37107be5b207bb0b874606eb9677f9bcabc652571546e8b6e0d1129f4378c05"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/input-2964-52813-0.json",
+          "Sha256": "9785a092c15359d117ebce9f642701ce692f17c2a3820da485c395afc03d08a2"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/input-matrix-2964.json",
+          "Sha256": "661522acb845700a9414ed65a88548755682ca6cd81d7319afefe54ebd62bc0a"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/matrix.json",
+          "Sha256": "fe5dd17068dba56a07e13b86f6f1c23c0c3dbbd83024d315a10328a4c2cbfa64"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/receipts.json",
+          "Sha256": "604f67ece53d9c713ac56c9b503e68d6242a2da3cb21d05271afd5bc6cea4fed"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/release-2964.json",
+          "Sha256": "b9598304b093d8abda74454d3243ec4cd2ce71a47f40b68b3c98563421c01451"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/release-acceptance.json",
+          "Sha256": "dfd54c54d760398f4bf23148a1bd22b843d4a51196edee19fd6c226aa524b6c7"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/setup.json",
+          "Sha256": "94102c97c4c9a4241475474119ed43a456a45572834dcc058714551b0eecc815"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/sources-2964.json",
+          "Sha256": "df20c573c6d266010becea3556bfb1c0716de29daa9c092163c785e0177a7ec1"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/targets-2964.json",
+          "Sha256": "255e2dc6f7f210738ddfc47cd753d0c59bc27aca646a92ddb91ee606d65914ba"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/wrapper-batch.json",
+          "Sha256": "626d6de2a6f433ed1328283579a00cd66bcc5b07e5400a901285395f1c9b58af"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/wrapper-map-whole-append.log",
+          "Sha256": "41b380ee46de9d9edf6b0260f1eaa2a146b88f73dba61352325680824e56f06c"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-staff-field036-001-high60-b1-52813/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/staff-field036-high60-b1-parent-52813-review-20261022.json",
+          "Sha256": "d524ac3409b3c712232d40abeb5f89969527125ea1978d73531294e289ab6459"
+        },
+        {
+          "Path": "work/tmp/staff-field036-high60-b1-child-52816-ground-catalog-20261022.json",
+          "Sha256": "a0b195680b33dac39937d1e268547cc9246f4a6d04b188c93a04ad4d9d1fd9d7"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-catalog-core/bd04382565ba88572786a0bcdba41cb8c386b025671fa9952b08d757708dd8b2/Impact.Gameplay.Core.dll",
+          "Sha256": "bd04382565ba88572786a0bcdba41cb8c386b025671fa9952b08d757708dd8b2"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "Sha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-20261020.json",
+          "Sha256": "87f82a921de5715b49bcd9bd50d84890ee564f359c00c7c631ea49be808d9fa9"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-linked-catalog-002-20261020.json",
+          "Sha256": "b8b0ae5c8cbdf842b26aaf38a6434d043f2e1799e74bb2e202286c938b349b22"
+        },
+        {
+          "Path": "work/tmp/low-rate034-20261022-harness-proof.json",
+          "Sha256": "5219f4f7b936c4da2c1de3b326e3b86ced9d7acc173e62c875f7fb65bb863291"
+        },
+        {
+          "Path": "work/tmp/low-rate034-20261022-harness-sources.json",
+          "Sha256": "b911fab6c6a30791521f0ebacef814db971bf49618ed295d5d6df2761fe8891a"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/export_linked_ground_field_acceptance_catalog.ps1",
+          "Sha256": "07506af4ba806db2302429fab71d2ae09cf672cc28e323e82d3a451155f426d3"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/review_dedicated_skill_release.py",
+          "Sha256": "329658d7aae8103e4652df934ec619104e10cf82ecc51a93a4498935e3686fa0"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/review_linked_ground_field_skill_release.py",
+          "Sha256": "94348ac7c0528aabee6ea29783debcc711d73a0bff3719779faf8b49901d115f"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/review_linked_self_command_skill_release.py",
+          "Sha256": "48381c11e761f5d721f24ee437e8cb6c1d9d9484f371363a3964fe2b9d9a561b"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/review_native_skill_release.py",
+          "Sha256": "9940c2dea0c45be0f054ffabb3856fc7512387fc701a8b213e734900edff3511"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/skill_release_acceptance.py",
+          "Sha256": "1b59efb5c2f37a924eb4117e7db1d383194377eee822f56dfb4a07c0f377bab6"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/skill_release_tiers.py",
+          "Sha256": "da74091dae3e4046e8f96566253947b6fe987935b3548089b89afd7a1065a280"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/SharedScenePlayerGroundFieldDiagnostics.cs",
+          "Sha256": "cfe721efabf3bf43703b3748a88192722761f41ee160900d6e5d65415ab572e5"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/SharedScenePlayerLinkedSkills.cs",
+          "Sha256": "60ea86d151359ad87eb655668281a1c91b761c0fa1b95870365dc6fd57dc039e"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/SharedScenePlayerOrbitSkills.cs",
+          "Sha256": "256235b0c9394a86812c2389276f1e06f566bbe5412d6ced91cb695ef0e02fbb"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/ClientEffectCommandFactory.Extended.cs",
+          "Sha256": "5689a4a09aff7e33f420da06f6dc68ebd5a6f76abe2ed5871971339f87300ce7"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/ClientTargetedSkillCatalog.cs",
+          "Sha256": "7e511d36a21afab5950735fbef09b7bfe7248c9b3b751212f655aaf161acac8b"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/GroundFieldPackets.cs",
+          "Sha256": "fed620016e154579f6daf7396dbc006afc733a984ee8198f978f55906488320f"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/TargetedSkillEventPackets.cs",
+          "Sha256": "0cccceb0a69e158c609eb2b08e0c806d21220af987ec685c03932c0004c4d2ba"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/PlayerSkillExecutionAdapter.Linked.cs",
+          "Sha256": "8607278eac47ca671b5b8a1a0820779c3ea9498675f2a67e30a0322df0bf6b6b"
+        },
+        {
+          "Path": "work/tmp/linked-ground-field-review-tools/e34eace6a18530d16370a6df047e137068a034da354d76f0c6f683e9df340c08/manifest.json",
+          "Sha256": "2c6b57c647316eec2ddec7fc05fe76c42ae5eac4cb6d3f3d2046de43f5e32313"
+        },
+        {
+          "Path": "work/tmp/staff-field036-high60-b1-child-52816-review-20261022.json",
+          "Sha256": "863972f6b10540d4cfa2613b9b5b72528433a943732a161b3f17973947085f10"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/staff-field036-high60-b1-child-52816-review-20261022.json",
+        "Sha256": "863972f6b10540d4cfa2613b9b5b72528433a943732a161b3f17973947085f10"
+      }
+    }
+  ]
+}

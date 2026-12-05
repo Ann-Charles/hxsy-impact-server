@@ -1,0 +1,2164 @@
+﻿version: '3'
+
+tasks:
+  server:quest:abandon:repro:
+    desc: Minimal current operation5 abandonment, inventory/trace reset, reacceptance and selected PG reload reproduction
+    cmds:
+      - dotnet build tests/Impact.Server.Tests --no-restore
+      - dotnet "{{.ROOT_DIR}}/work/build/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll" "Quest abandon native operation lifecycle and PG reload reproduction"
+
+  server:quest:gather:repro:
+    desc: Reproduce collection through the actual Map source gate and canonical task inventory notification chain only
+    cmds:
+      - dotnet build tests/Impact.Server.Tests --no-restore
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Map collection natural source qualification and task inventory reproduction"
+        "Map canonical reward qualification and entry isolation"
+
+  server:quest:trace:repro:
+    desc: Minimal native item-bound QuestTraceWnd add, stack, replacement and consumption reproduction
+    cmds:
+      - dotnet build tests/Impact.Server.Tests --no-restore
+      - dotnet "{{.ROOT_DIR}}/work/build/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll" "Natural inventory PMS and item-bound QuestTraceWnd publication regression"
+
+  server:quest:trace:wire:
+    desc: One temporary role on the selected running five-service fleet, exact blood and trace notification wire reproduction
+    cmds:
+      - dotnet build tests/Impact.Server.Tests --no-restore
+      - dotnet "{{.ROOT_DIR}}/work/build/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll" "Live five-service natural inventory quest wire reproduction"
+
+  server:quest:retest:repro:
+    desc: Focused GM quest retest PG preview, owner fence, commit and reconnect reproduction
+    cmds:
+      - dotnet build tests/Impact.Server.Tests --no-restore
+      - dotnet "{{.ROOT_DIR}}/work/build/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll" "GM quest retest dependency closure, offline fence and durable replay"
+
+  server:quest:items:repro:
+    desc: Minimal completion cleanup reproduction including selected development PG save/reload
+    cmds:
+      - dotnet build tests/Impact.Server.Tests --no-restore
+      - dotnet "{{.ROOT_DIR}}/work/build/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll" "Quest completion cleanup list, bounded inventory and selected PG repair"
+
+  server:quest:items:repair:
+    desc: Explicit selected completed quest cleanup via the exclusive asset owner (offline role only)
+    cmds:
+      - dotnet "{{.ROOT_DIR}}/work/build/Impact.PostgresSetup/bin/Debug/net8.0/Impact.PostgresSetup.dll" repair-completed-quest-items "{{.ROOT_DIR}}" {{.CLI_ARGS}}
+
+  server:characters:customize:prepare:
+    desc: Prepare scoped offline body, distinct costume and feature changes; ignored request and report JSON paths after --
+    cmds:
+      - uv run --frozen task server:postgres:tool -- prepare-character-customization "{{.ROOT_DIR}}" {{.CLI_ARGS}}
+
+  server:characters:customize:apply:
+    desc: Apply prepared account character customization atomically while the selected fleet and GM are stopped
+    cmds:
+      - uv run --frozen task server:postgres:tool -- apply-character-customization "{{.ROOT_DIR}}" {{.CLI_ARGS}}
+
+  server:quest:tool-cast:repro:
+    desc: Minimal native target-tool preparation and completion reproduction without business IO
+    cmds:
+      - dotnet build tests/Impact.Server.Tests --no-restore
+      - dotnet "{{.ROOT_DIR}}/work/build/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll" "Target tool native preparation and exact completion lifecycle"
+
+  server:quest:tracking:repro:
+    desc: Explicit minimal reproduction for native tracing preference PG save/reload and quest tool frame order
+    cmds:
+      - dotnet build tests/Impact.Server.Tests --no-restore
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Quest tracking native preferences PG reload and quick tool frame ordering"
+        "Quest reentry Archive history, native initialization and successor eligibility"
+
+  server:quest:reentry:repro:
+    desc: Explicit minimal reproduction for quest history and objective initialization on reentry; no business database or fleet changes
+    cmds:
+      - dotnet build tests/Impact.Server.Tests --no-restore
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Quest reentry Archive history, native initialization and successor eligibility"
+
+  server:quest:reward-owner:repro:
+    desc: Explicit minimal reproduction for memory quest reward ownership and native pickup frames; no database or fleet changes
+    cmds:
+      - dotnet build tests/Impact.Server.Tests --no-restore
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Quest reward prototype owner binding and native pickup publication regression"
+
+  server:mmo-foundation:check:
+    desc: Explicit focused verification of character scheduling, scene commit and connection pipelines
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/mmo-foundation/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/mmo-foundation/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/mmo-foundation/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Character command scheduler FIFO, coroutine authority, fairness and shutdown foundation"
+        "Scene memory commit exact authority, atomic receipts and health rebase foundation"
+        "Connection input/output FIFO, RC4, bounded admission and physical drain foundation"
+        {{.CLI_ARGS}}
+
+  server:foundation:build:
+    desc: Build the service foundation production graph and affected tools once; no tests or runtime changes
+    cmds:
+      - dotnet build Hxsy.ServiceFoundation.slnf
+
+  server:services:dependencies:
+    desc: Check pure service libraries and production project dependencies without tests or runtime access
+    cmds:
+      - uv run --frozen python scripts/dev/check_service_dependencies.py {{.CLI_ARGS}}
+
+  services:config:init:
+    desc: Explicitly create ignored five-host configurations and management keys; preserves existing files and requires existing native Archive configuration
+    cmds:
+      - dotnet "{{.ROOT_DIR}}/work/build/Impact.Service.Manager/bin/Debug/net8.0/Impact.Service.Manager.dll" config-init --workspace "{{.ROOT_DIR}}"
+
+  services:build:
+    desc: Incrementally build all five production hosts and manager once; no tests or runtime changes
+    cmds:
+      - dotnet build Hxsy.ServiceFoundation.slnf
+
+  services:config:applications:
+    desc: Prepare ignored five-service application peers from exact built hosts; refresh pins only after stopping the fleet
+    cmds:
+      - powershell -NoProfile -ExecutionPolicy Bypass -File scripts/dev/configure_services.ps1 {{.CLI_ARGS}}
+
+  services:build:role:
+    desc: Incrementally build one exact service role and its dependencies; requires the existing built manager
+    cmds:
+      - dotnet "{{.ROOT_DIR}}/work/build/Impact.Service.Manager/bin/Debug/net8.0/Impact.Service.Manager.dll" build {{.CLI_ARGS}} --workspace "{{.ROOT_DIR}}"
+
+  services:validate:
+    desc: Validate selected role or all local configurations without starting any application
+    cmds:
+      - dotnet "{{.ROOT_DIR}}/work/build/Impact.Service.Manager/bin/Debug/net8.0/Impact.Service.Manager.dll" validate {{.CLI_ARGS}} --workspace "{{.ROOT_DIR}}"
+
+  services:deploy:
+    desc: Explicitly copy a complete existing build for selected stopped role or all into an immutable runtime snapshot; no build or start
+    cmds:
+      - dotnet "{{.ROOT_DIR}}/work/build/Impact.Service.Manager/bin/Debug/net8.0/Impact.Service.Manager.dll" deploy {{.CLI_ARGS}} --workspace "{{.ROOT_DIR}}"
+
+  services:start:
+    desc: Explicitly start or reuse selected role or all from prepared complete snapshots, with authenticated lifecycle health
+    cmds:
+      - dotnet "{{.ROOT_DIR}}/work/build/Impact.Service.Manager/bin/Debug/net8.0/Impact.Service.Manager.dll" start {{.CLI_ARGS}} --workspace "{{.ROOT_DIR}}"
+
+  services:status:
+    desc: Read authenticated health of selected role or all; management listening is separate from gameplay readiness
+    cmds:
+      - dotnet "{{.ROOT_DIR}}/work/build/Impact.Service.Manager/bin/Debug/net8.0/Impact.Service.Manager.dll" status {{.CLI_ARGS}} --workspace "{{.ROOT_DIR}}"
+
+  services:inspect:
+    desc: Read each role independently as one fleet JSON document; no lifecycle mutation
+    cmds:
+      - dotnet "{{.ROOT_DIR}}/work/build/Impact.Service.Manager/bin/Debug/net8.0/Impact.Service.Manager.dll" inspect {{.CLI_ARGS}} --workspace "{{.ROOT_DIR}}"
+
+  services:recover:crashed:
+    desc: Explicitly retire an entirely dead fleet while preserving original failure records and durable business recovery
+    cmds:
+      - dotnet "{{.ROOT_DIR}}/work/build/Impact.Service.Manager/bin/Debug/net8.0/Impact.Service.Manager.dll" recover-crashed all --workspace "{{.ROOT_DIR}}"
+
+  services:stop:
+    desc: Explicitly drain selected role or all through original authenticated operation roots; Archive last and no forced kill
+    cmds:
+      - dotnet "{{.ROOT_DIR}}/work/build/Impact.Service.Manager/bin/Debug/net8.0/Impact.Service.Manager.dll" stop {{.CLI_ARGS}} --workspace "{{.ROOT_DIR}}"
+
+  services:restart:
+    desc: Explicitly drain and restart one selected service using its prepared runtime snapshot
+    cmds:
+      - dotnet "{{.ROOT_DIR}}/work/build/Impact.Service.Manager/bin/Debug/net8.0/Impact.Service.Manager.dll" restart {{.CLI_ARGS}} --workspace "{{.ROOT_DIR}}"
+
+  services:up:
+    desc: Explicitly start all prepared hosts in dependency order; no implicit compile, deploy or schema upgrade
+    cmds:
+      - dotnet "{{.ROOT_DIR}}/work/build/Impact.Service.Manager/bin/Debug/net8.0/Impact.Service.Manager.dll" up all --workspace "{{.ROOT_DIR}}"
+
+  services:down:
+    desc: Explicitly stop all hosts with shared Game/Map drain before quiesce and Archive last
+    cmds:
+      - dotnet "{{.ROOT_DIR}}/work/build/Impact.Service.Manager/bin/Debug/net8.0/Impact.Service.Manager.dll" down all --workspace "{{.ROOT_DIR}}"
+
+  archive:build:
+    desc: Incrementally build the Archive production host and required dependencies; no database or tests
+    cmds:
+      - powershell -NoProfile -File scripts/dev/local_archive.ps1 -Mode build
+
+  archive:run:
+    desc: Explicit foreground Archive startup from ignored local configuration; schema upgrades require --upgrade-schema
+    cmds:
+      - dotnet "{{.ROOT_DIR}}/work/build/Impact.PersistenceHost/bin/Debug/net8.0/Impact.PersistenceHost.dll" {{.CLI_ARGS}}
+
+  archive:start:
+    desc: Start or reuse the authenticated ready Archive from a complete prepared build
+    cmds:
+      - powershell -NoProfile -File scripts/dev/local_archive.ps1 -Mode start {{.CLI_ARGS}}
+
+  archive:deploy:
+    desc: Deploy the complete prepared Archive build after Game has finished final-save shutdown
+    cmds:
+      - powershell -NoProfile -File scripts/dev/local_archive.ps1 -Mode deploy {{.CLI_ARGS}}
+
+  archive:stop:
+    desc: Drain Archive after Game shutdown without forcing outstanding PG operations
+    cmds:
+      - powershell -NoProfile -File scripts/dev/local_archive.ps1 -Mode stop
+
+  archive:status:
+    desc: Read Archive ownership and authenticated capability readiness
+    cmds:
+      - powershell -NoProfile -File scripts/dev/local_archive.ps1 -Mode status {{.CLI_ARGS}}
+
+  archive:schema:upgrade:
+    desc: Explicitly install required Archive receipt and owner fields using the prepared host and ignored configuration
+    cmds:
+      - dotnet "{{.ROOT_DIR}}/work/build/Impact.PersistenceHost/bin/Debug/net8.0/Impact.PersistenceHost.dll" --config "{{.ROOT_DIR}}/work/runtime/persistence-host.local.json" --upgrade-schema
+
+  server:quest:window:repro:
+    desc: Explicit minimal reproduction for task-card trailing NPC close against the selected development PG memory owner
+    cmds:
+      - dotnet build tests/Impact.Server.Tests --no-restore
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Quest card native close ordering and memory acceptance regression PG"
+
+  server:regression:concentrated:
+    desc: Run current server regression with a per-group JSON report in the shared development database
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/concentrated-regression/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/concentrated-regression/"
+      - dotnet "{{.ROOT_DIR}}/work/build/concentrated-regression/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll" --exclude-load "--report={{.ROOT_DIR}}/work/exports/concentrated-regression/latest.json" {{.CLI_ARGS}}
+
+  server:protocol:load:
+    desc: Simulate 10/50/100 encrypted TCP Zone peers on the selected development PG and record latency and row-lock isolation
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/concentrated-regression/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/concentrated-regression/"
+      - dotnet "{{.ROOT_DIR}}/work/build/concentrated-regression/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll" "PG multiplayer encrypted protocol load, mixed operations and cross-character row lock isolation"
+
+  server:character-roster:prepare:
+    desc: Prepare all current professions at level85 from canonical equipment and costume resources; report path after --
+    cmds:
+      - uv run --frozen task server:postgres:tool -- prepare-character-roster "{{.ROOT_DIR}}" {{.CLI_ARGS}}
+
+  server:character-roster:replace:
+    desc: Explicit offline replacement of all development character-owned data with the reviewed level85 roster; report path after --
+    cmds:
+      - uv run --frozen task server:postgres:tool -- replace-character-roster "{{.ROOT_DIR}}" {{.CLI_ARGS}}
+
+  server:database-comments:apply:
+    desc: Add reviewed Chinese native comments to the selected shared PG business and mall schemas
+    cmds:
+      - dotnet restore src/tools/Impact.PostgresSetup --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/character-core/"
+      - dotnet build src/tools/Impact.PostgresSetup --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/character-core/"
+      - dotnet "{{.ROOT_DIR}}/work/build/character-core/Impact.PostgresSetup/bin/Debug/net8.0/Impact.PostgresSetup.dll" comment-schemas "{{.ROOT_DIR}}" {{.CLI_ARGS}}
+
+  server:database-comments:inspect:
+    desc: Inspect current selected PG table, view and column native comments without changing data
+    cmds:
+      - dotnet restore src/tools/Impact.PostgresSetup --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/character-core/"
+      - dotnet build src/tools/Impact.PostgresSetup --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/character-core/"
+      - dotnet "{{.ROOT_DIR}}/work/build/character-core/Impact.PostgresSetup/bin/Debug/net8.0/Impact.PostgresSetup.dll" inspect-schema-comments "{{.ROOT_DIR}}" {{.CLI_ARGS}}
+
+  server:quest:queries:check:
+    desc: Verify batched quest SQL counts and directly affected event, NPC, receipt and async asset chains only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/quest-query-batch/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/quest-query-batch/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/quest-query-batch/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Quest batched transaction queries, coherent receipts, rollback and replay SQLite"
+        "Quest batched transaction queries, coherent receipts, rollback and replay PG"
+        "Quest live projection item treasure level equipment Buff and late revision isolation"
+        "Quest live Ready atomic delivery revalidation insufficient items rollback and replay"
+        "PG quest live goals before save, late receipt isolation and strict collection delivery"
+        "Native quest inventory and currency rewards share atomic lifecycle"
+        "Quest family currency, level, derived NPC items and owned ground drops with canonical references"
+        "Quest Buff authoritative comparators, expiry before gated delivery, rollback and canonical family scan"
+        "Current quest ground pickup, derived NPC delivery and chained TCP acceptance with reentry"
+        "Target tools current capabilities, atomic quest credit, NPC removal and respawn, rejection and native TCP"
+        "Quest target tool shared transaction receipt publication and TCP replay"
+        "Quest turn-in level growth, passive sources and committed publication"
+        "Death reward memory admission, growth HP isolation and legacy replay PG"
+        "PG deferred death rewards keep quest ticks outside the skill input gate"
+      - >-
+        uv run --frozen task server:reuse:check -- --files
+        src/server/Shared/Impact.Gameplay.Core/Persistence/NativeQuestReadContext.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/NativeQuestStore.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/QuestStore.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/DeathRewardDispatcher.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/ItemTargetToolStore.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSession.Quests.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSession.QuestItemTransfers.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSession.TargetTools.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSession.cs
+
+  server:character-profiles:check:
+    desc: Verify character core structure and hydration in the selected shared development database; no test schemas or test writes
+    cmds:
+      - dotnet restore src/tools/Impact.PostgresSetup --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/character-core/"
+      - dotnet build src/tools/Impact.PostgresSetup --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/character-core/"
+      - dotnet "{{.ROOT_DIR}}/work/build/character-core/Impact.PostgresSetup/bin/Debug/net8.0/Impact.PostgresSetup.dll" verify-profiles "{{.ROOT_DIR}}"
+
+  server:character-profiles:upgrade:
+    desc: Explicitly upgrade the stopped selected PG business schema22 to23; options file and schema passed after --
+    cmds:
+      - dotnet restore src/tools/Impact.PostgresSetup --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/character-core/"
+      - dotnet build src/tools/Impact.PostgresSetup --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/character-core/"
+      - dotnet "{{.ROOT_DIR}}/work/build/character-core/Impact.PostgresSetup/bin/Debug/net8.0/Impact.PostgresSetup.dll" upgrade-profiles {{.CLI_ARGS}}
+
+  server:recovery-assets:check:
+    desc: Verify memory potion schedules, unknown routing, reward owner reload and direct asset compatibility only
+    cmds:
+      - dotnet build tests/Impact.Server.Tests --no-restore
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "PG memory recovery health bounds, cooldown refresh, expiry and reconnect"
+        "PG potion memory recovery, unknown routing and skill isolation during blocked save"
+        "PG deferred combat assets, ordered purchase consumption wear XP drops pickup and journal replay"
+        "PG character asset versions, owner fencing, batch replay and legacy writer refresh"
+        "PG encrypted item recovery, Buff, cooldown, inventory and reconnect"
+        "Item use atomic consumption, durable recovery, cooldown isolation and rollback"
+        "Item use capability routing, whole-effect rejection, reusable cooldowns and normal/batch currency"
+      - >-
+        uv run --frozen task server:reuse:check -- --files
+        src/server/Shared/Impact.Gameplay.Core/Persistence/ItemUseStore.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/ItemUseStore.Memory.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/CharacterAssetCoordinator.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/CharacterAssetCoordinator.Combat.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/Postgres/PostgresCharacterAssetPersistence.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/Postgres/PostgresCharacterAssetSchema.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/DeathRewardDispatcher.cs
+        src/server/Shared/Impact.Gameplay.Core/Domain/SharedSceneInstance.cs
+        src/server/Shared/Impact.Gameplay.Core/Domain/ItemBuffState.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSession.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSession.Routing.cs
+        src/server/Shared/Impact.Client.Protocol/Binary/Packet.cs
+
+  server:quest:assets:check:
+    desc: Verify live quest projections over async assets, late views, strict atomic delivery and directly affected quest chains
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/quest-assets-projection/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/quest-assets-projection/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/quest-assets-projection/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Quest live projection item treasure level equipment Buff and late revision isolation"
+        "Quest live Ready atomic delivery revalidation insufficient items rollback and replay"
+        "PG quest live goals before save, late receipt isolation and strict collection delivery"
+        "PG deferred death rewards keep quest ticks outside the skill input gate"
+        "Native quest inventory and currency rewards share atomic lifecycle"
+        "Quest turn-in level growth, passive sources and committed publication"
+        "Current quest ground pickup, derived NPC delivery and chained TCP acceptance with reentry"
+        "Quest Buff TCP native removal, one-shot delivery and reentry through the common scene commit"
+        "Quest scene event roots, atomic outbox, actual-time cinematic chain and native TCP delivery"
+
+  server:death-rewards:overlap:check:
+    desc: Verify async asset and death reward overlap, owner replacement recovery, growth and HP only
+    cmds:
+      - task: server:combat-assets:check
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/combat-memory-assets/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "PG deferred death rewards keep quest ticks outside the skill input gate"
+        "Death reward PG row lock preserves real TCP skill casting and ordered inventory mutations"
+        "Native quest inventory and currency rewards share atomic lifecycle"
+        "Quest turn-in level growth, passive sources and committed publication"
+        "Current experience thresholds, atomic rewards, qualified level growth, active attributes and XP wire bytes"
+        "Player HP online memory, retired final checkpoints and uncertain commit receipts"
+      - >-
+        uv run --frozen task server:reuse:check -- --files
+        src/server/Shared/Impact.Gameplay.Core/Domain/CharacterGrowthProcessor.cs
+        src/server/Shared/Impact.Gameplay.Core/Domain/SharedSceneInstance.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSceneRuntime.cs
+        src/server/Services/Impact.Game/Composition/LocalServer.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSession.Quests.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSession.QuestProjection.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/NativeQuestProjection.cs
+        src/server/Shared/Impact.Gameplay.Core/Domain/Quests/QuestSnapshotMerge.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/NativeQuestStore.cs
+
+  server:combat-assets:check:
+    desc: Verify ordinary memory combat assets, deferred growth/drop/pickup, PG recovery and directly affected paths only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/combat-memory-assets/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/combat-memory-assets/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/combat-memory-assets/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "PG deferred combat assets, ordered purchase consumption wear XP drops pickup and journal replay"
+        "PG native memory rewards and first skill hit during blocked asset persistence"
+        "Character assets hundred-role partitions, ordered memory purchase and strict barriers"
+        "Character assets unknown commit replay, rejection atomicity and detach recovery"
+        "PG character asset versions, owner fencing, batch replay and legacy writer refresh"
+        "PG native continuous shop purchase during blocked save, stable instances and reconnect"
+        "Death reward constant database round trips, sequential growth, replay and rollback PG"
+        "Death reward memory admission, growth HP isolation and legacy replay SQLite"
+        "Death reward memory admission, growth HP isolation and legacy replay PG"
+        "Combat equipment memory snapshots, no-op database isolation and atomic wear/consumption"
+        "PG combat equipment snapshots and atomic real wear/consumption"
+        "Scene resource waits isolate other players, preserve incoming HP, cancel stale hits and release reservations"
+        "TCP monster death tick, native XP, ground visibility, full-bag refusal, reentry and atomic pickup"
+      - >-
+        uv run --frozen task server:reuse:check -- --files
+        src/server/Shared/Impact.Gameplay.Core/Domain/SceneAutomaticOrdinaryAttackProfile.cs
+        src/server/Shared/Impact.Gameplay.Core/Domain/SharedScenePlayerResourceCommits.cs
+        src/server/Shared/Impact.Gameplay.Core/Domain/SharedScenePlayerOrdinaryCombat.cs
+        src/server/Shared/Impact.Gameplay.Core/Domain/SharedScenePlayerTargetSkill.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/CharacterAssetCoordinator.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/CharacterAssetCoordinator.Combat.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/CharacterExperienceStore.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/InventoryStore.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/PlayerWeaponResourceStore.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/PlayerWeaponResourceStore.Snapshot.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/MonsterRewardStore.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/MonsterRewardStore.Deferred.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/GroundTreasureTransaction.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/GroundTreasureProjection.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/DeathRewardDispatcher.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/Postgres/PostgresCharacterAssetPersistence.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/Postgres/PostgresCharacterAssetSchema.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSession.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSession.DeathRewards.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSession.MonsterRewards.cs
+
+  server:character-assets:check:
+    desc: Verify role asset partitions, versions, deferred shops and directly affected asset/scene paths only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/character-assets/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/character-assets/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/character-assets/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Character assets hundred-role partitions, ordered memory purchase and strict barriers"
+        "Character assets unknown commit replay, rejection atomicity and detach recovery"
+        "PG character asset versions, owner fencing, batch replay and legacy writer refresh"
+        "PG native continuous shop purchase during blocked save, stable instances and reconnect"
+        "NPC shop atomic purchase, capacity rollback, fresh money and current goods indices"
+        "Native equipment shop purchase, quality fields, full-bag rollback and reconnect"
+        "Inventory ownership, persistent instances, atomic split/merge/swap and concurrent quantity conservation"
+        "Reusable inventory consumption, container selection, stale rejection and currency rollback"
+        "Current currency ledger migration, atomic balances and snapshot reload"
+        "Native hotbar framing, durable slot removal and character ownership"
+        "Item-mall atomic debit, persistent orders, claim rollback and concurrent isolation"
+        "Native quest inventory and currency rewards share atomic lifecycle"
+        "Scene resource waits isolate other players, preserve incoming HP, cancel stale hits and release reservations"
+        "Death reward PG row lock preserves real TCP skill casting and ordered inventory mutations"
+        "Activity operation state, timed births, live removal and current scene binding isolation"
+        "NPC source dialogues, conditional-script isolation, native shop opening and scoped conversation validation"
+      - >-
+        uv run --frozen task server:reuse:check -- --files
+        src/server/Shared/Impact.Gameplay.Core/Domain/InventoryDeliveryPlanner.cs
+        src/server/Shared/Impact.Gameplay.Core/Domain/SharedSceneNpcShopAccess.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/CharacterAssetCoordinator.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/BusinessConnection.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/BusinessDatabase.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/BusinessDatabaseTarget.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/InventoryStore.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/CharacterCurrencyStore.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/HotbarStore.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/NpcShopPurchaseStore.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/Postgres/PostgresCharacterAssetSchema.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/Postgres/PostgresCharacterAssetPersistence.cs
+        src/server/Services/Impact.Game/Composition/LocalServer.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSession.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSession.DeathRewards.cs
+
+  server:character-assets:upgrade:
+    desc: Explicit stopped-server PG asset schema upgrade; pass ignored options file and business schema after --
+    cmds:
+      - uv run --frozen task server:postgres:tool -- upgrade-assets {{.CLI_ARGS}}
+
+  server:health-checkpoints:upgrade:
+    desc: Explicit additive PG HP checkpoint receipt upgrade for the selected development business schema
+    cmds:
+      - uv run --frozen task server:postgres:tool -- upgrade-health-checkpoints "{{.ROOT_DIR}}"
+
+  server:death-rewards:check:
+    desc: Verify bounded death reward PG round trips, shared inventory delivery and atomic replay only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/death-reward-pg-20261012/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/death-reward-pg-20261012/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/death-reward-pg-20261012/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Death reward constant database round trips, sequential growth, replay and rollback SQLite"
+        "Death reward constant database round trips, sequential growth, replay and rollback PG"
+        "High-frequency permanent attributes, bounded death rewards, rollback and ground maintenance PG"
+        "Login atomic initialization and committed scene ground projection PG"
+        "Current experience thresholds, atomic rewards, qualified level growth, active attributes and XP wire bytes"
+        "Monster canonical rewards, high-level sources, death ownership, atomic XP, full-bag ground fallback and exactly-once pickup"
+        "TCP monster death tick, native XP, ground visibility, full-bag refusal, reentry and atomic pickup"
+        "Inventory ownership, persistent instances, atomic split/merge/swap and concurrent quantity conservation"
+        "Item-mall atomic debit, persistent orders, claim rollback and concurrent isolation"
+        "Native quest inventory and currency rewards share atomic lifecycle"
+      - >-
+        uv run --frozen task server:reuse:check -- --files
+        src/server/Shared/Impact.Gameplay.Core/Persistence/BusinessConnection.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/InventoryStore.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/CharacterExperienceStore.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/MonsterRewardStore.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSession.MonsterRewards.cs
+
+  server:postgres:backup:
+    desc: Explicit manual historical SQLite cutover backup only; never a routine development or deployment prerequisite
+    cmds:
+      - uv run --frozen python scripts/dev/postgres_source_backup.py
+
+  server:postgres:tool:
+    desc: Build explicit PG migration/verification/offline export tool; arguments passed after --
+    cmds:
+      - dotnet restore src/tools/Impact.PostgresSetup --locked-mode --source https://api.nuget.org/v3/index.json "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/postgres-cutover/"
+      - dotnet build src/tools/Impact.PostgresSetup --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/postgres-cutover/"
+      - dotnet "{{.ROOT_DIR}}/work/build/postgres-cutover/Impact.PostgresSetup/bin/Debug/net8.0/Impact.PostgresSetup.dll" {{.CLI_ARGS}}
+
+  server:mall-limits:upgrade:
+    desc: Explicitly add mall lifetime/weekly/monthly quota tables and Chinese comments to selected shared development schemas, without restarting services
+    cmds:
+      - task: server:postgres:tool
+        vars:
+          CLI_ARGS: 'upgrade-mall-limits "{{.ROOT_DIR}}"'
+
+  server:postgres-runtime:check:
+    desc: Check selected development PG Stores, authentication, encrypted sessions and transaction invariants
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode --source https://api.nuget.org/v3/index.json "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/postgres-cutover/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/postgres-cutover/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/postgres-cutover/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "PG foundation configuration, failure classification and shared asset algorithms"
+        "PG asset concurrency, atomic rollback, receipts, read isolation and bounded pooling"
+        "PG current development stores, authentication, profiles, Buffs and mall concurrency"
+        "PG encrypted login, character selection, World-Zone inventory, mall and reconnect"
+        "PG encrypted item recovery, Buff, cooldown, inventory and reconnect"
+        "PG encrypted initial skill registration and saved equipment initialization"
+
+  server:postgres-test:prepare:
+    desc: Explicitly create the configured empty PG test database if missing; never drop or import databases
+    cmds:
+      - dotnet restore src/tools/Impact.PostgresSetup --locked-mode --source https://api.nuget.org/v3/index.json "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/postgres-foundation/"
+      - dotnet build src/tools/Impact.PostgresSetup --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/postgres-foundation/"
+      - dotnet "{{.ROOT_DIR}}/work/build/postgres-foundation/Impact.PostgresSetup/bin/Debug/net8.0/Impact.PostgresSetup.dll" "{{.ROOT_DIR}}/work/runtime/postgres-test.local.json"
+
+  server:postgres-foundation:check:
+    desc: Verify PG pool/transaction foundation and inventory/currency only; requires an existing independent PG test database
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode --source https://api.nuget.org/v3/index.json "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/postgres-foundation/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/postgres-foundation/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/postgres-foundation/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "PG foundation configuration, failure classification and shared asset algorithms"
+        "Reusable inventory consumption, container selection, stale rejection and currency rollback"
+        "Current currency ledger migration, atomic balances and snapshot reload"
+        "PG asset concurrency, atomic rollback, receipts, read isolation and bounded pooling"
+      - >-
+        uv run --frozen task server:reuse:check -- --files
+        src/server/Shared/Impact.Gameplay.Core/Persistence/InventoryConsumption.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/InventoryStore.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/CharacterCurrencyStore.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/Postgres/PostgresDatabaseOptions.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/Postgres/PostgresTransaction.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/Postgres/PostgresDatabaseFault.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/Postgres/PostgresDatabase.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/Postgres/PostgresAssetSchema.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/Postgres/PostgresTestDatabaseProvisioner.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/Postgres/InventoryConsumption.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/Postgres/InventoryStore.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/Postgres/CharacterCurrencyStore.cs
+
+  server:write-optimization:check:
+    desc: Verify permanent/runtime attributes, bounded death batches and location/expiry persistence only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/write-optimization/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/write-optimization/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/write-optimization/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "High-frequency permanent attributes, bounded death rewards, rollback and ground maintenance SQLite"
+        "High-frequency permanent attributes, bounded death rewards, rollback and ground maintenance PG"
+        "Current main weapon equipment, cache and atomic durability"
+        "Current experience thresholds, atomic rewards, qualified level growth, active attributes and XP wire bytes"
+        "Native quest inventory and currency rewards share atomic lifecycle"
+        "Monster canonical rewards, high-level sources, death ownership, atomic XP, full-bag ground fallback and exactly-once pickup"
+        "TCP monster death tick, native XP, ground visibility, full-bag refusal, reentry and atomic pickup"
+        "Shared Fury area damage, atomic retries and native first-impact phases"
+        "Level-two shared growth, current skill combat and Fury preservation"
+        "Canonical target skill Session native chain, first-hit wear and reconnect"
+        "Character source location persistence, ownership and stale checkpoint isolation"
+        "TCP character location checkpoints, disconnect flush and reconnect scene coordinates"
+      - >-
+        uv run --frozen task server:reuse:check -- --files
+        src/server/Shared/Impact.Gameplay.Core/Domain/MainWeaponCombat.cs
+        src/server/Shared/Impact.Gameplay.Core/Domain/ServerRuntimePolicy.cs
+        src/server/Shared/Impact.Gameplay.Core/Domain/SharedScenePlayerFury.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/PlayerWeaponResourceStore.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/CharacterExperienceStore.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/CharacterLocationStore.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/MonsterRewardStore.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/NativeQuestStore.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSession.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSession.WeaponClasses.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSession.MonsterRewards.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSession.Quests.cs
+
+  server:login-ground:check:
+    desc: Verify PG login read batching, schema preparation and scene ground projection only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode --source https://api.nuget.org/v3/index.json "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/login-ground-optimization/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/login-ground-optimization/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/login-ground-optimization/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Ground projection shared load, memory expiry, rollback and lease retirement"
+        "Login atomic initialization and committed scene ground projection SQLite"
+        "Login atomic initialization and committed scene ground projection PG"
+        "PG encrypted login, character selection, World-Zone inventory, mall and reconnect"
+        "PG encrypted initial skill registration and saved equipment initialization"
+        "High-frequency permanent attributes, bounded death rewards, rollback and ground maintenance SQLite"
+        "High-frequency permanent attributes, bounded death rewards, rollback and ground maintenance PG"
+        "Current quest ground pickup, derived NPC delivery and chained TCP acceptance with reentry"
+        "TCP monster death tick, native XP, ground visibility, full-bag refusal, reentry and atomic pickup"
+      - >-
+        uv run --frozen task server:reuse:check -- --files
+        src/server/Shared/Impact.Gameplay.Core/Persistence/BusinessDatabase.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/BusinessConnection.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/BusinessDatabaseTarget.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/CharacterProgressStore.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/CharacterSessionInitialization.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/InventoryStore.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/StrengtheningStore.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/GroundTreasureTransaction.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/GroundTreasureProjection.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/MonsterRewardStore.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSession.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSession.MonsterRewards.cs
+
+  server:notifications:check:
+    desc: Verify classified reward notifications and directly affected combat/quest paths only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/notifications/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/notifications/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/notifications/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Player notification categories, committed gains, inventory moves and native damage deduplication"
+        "Player notification ordinary outgoing TCP cuts and cursor deduplication"
+        "Common currency state exit, refresh ordering, removal clearing, full-width balances and failed transport"
+        "Current experience thresholds, atomic rewards, qualified level growth, active attributes and XP wire bytes"
+        "Native quest inventory and currency rewards share atomic lifecycle"
+        "Monster canonical rewards, high-level sources, death ownership, atomic XP, full-bag ground fallback and exactly-once pickup"
+        "Automatic combat TCP own-player filtering, committed HP ordering, reconnect cursors and persistence retries"
+        "Current quest ground pickup, derived NPC delivery and chained TCP acceptance with reentry"
+      - >-
+        uv run --frozen task server:reuse:check -- --files
+        src/server/Shared/Impact.Gameplay.Core/Protocol/PlayerNotificationPackets.cs
+        src/server/Shared/Impact.Gameplay.Core/Protocol/ChannelTextPackets.cs
+        src/server/Shared/Impact.Gameplay.Core/Protocol/GroundTreasurePackets.cs
+        src/server/Services/Impact.Game/Characters/PlayerNotificationPublisher.cs
+        src/server/Services/Impact.Game/Characters/PlayerProgressPublisher.cs
+        src/server/Services/Impact.Game/Characters/CurrencyStatePublisher.cs
+        src/server/Services/Impact.Game/Characters/InventoryStatePublisher.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSession.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSession.Quests.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSession.MonsterRewards.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSceneRuntime.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/CharacterExperienceStore.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/QuestTransactionalEffects.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/NativeQuestStore.cs
+
+  server:chat:check:
+    desc: Verify plain player chat codecs, routing and authenticated TCP sessions only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/chat/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/chat/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/chat/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Player chat native codecs, strict text and connection-specific layouts"
+        "Player chat scene-lock isolation, bounded slow-peer drops and unchanged RC4 on rejection"
+        "Player chat channel scopes, whispers, membership, failures and stale sessions"
+        "Player chat authenticated World-Zone TCP broadcasts, bidirectional whispers and rejection"
+      - >-
+        uv run --frozen task server:reuse:check -- --files
+        src/server/Shared/Impact.Client.Protocol/Codecs/PlayerChatPackets.cs
+        src/server/Shared/Impact.Gameplay.Core/Protocol/ChannelTextPackets.cs
+        src/server/Services/Impact.Game/Characters/PlayerChatService.cs
+        src/server/Services/Impact.Game/Composition/LocalServer.Chat.cs
+        src/server/Services/Impact.Game/Characters/ChatDeliveryQueue.cs
+        src/server/Shared/Impact.Gameplay.Core/Domain/SharedSceneChatPresence.cs
+        src/server/Shared/Impact.Gameplay.Core/Domain/SharedSceneInstance.cs
+        src/server/Shared/Impact.Client.Protocol/Transport/GameConnection.cs
+        src/server/Services/Impact.Game/Composition/LocalServer.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSession.Chat.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSession.cs
+
+  default:
+    desc: List available tasks
+    cmds:
+      - task --list
+
+  setup:
+    desc: Restore pinned tools, create work directories and install Git hooks
+    cmds:
+      - uv sync --frozen
+      - task: init
+      - uv run --frozen pre-commit install
+
+  init:
+    desc: Create local work directories without moving existing files
+    cmds:
+      - uv run --frozen python scripts/dev/workspace.py init
+
+  doctor:
+    desc: Check workspace paths, tools, Git hooks and IDA MCP
+    cmds:
+      - uv run --frozen python scripts/dev/workspace.py doctor
+
+  ida:check:
+    desc: Check IDA MCP (default 192.168.1.9:13336; optional --host/--port) without analyzing binaries
+    cmds:
+      - uv run --frozen python scripts/dev/check_ida_mcp.py {{.CLI_ARGS}}
+
+  mcp:sqlite:check:
+    desc: Verify the read-only SQLite MCP server handshake, tool surface and write rejection
+    cmds:
+      - uvx --with "mcp>=2,<3" python scripts/dev/check_sqlite_mcp.py {{.CLI_ARGS}}
+
+  mcp:sqlite:serve:
+    desc: Run the read-only SQLite MCP server for the canonical reference database on stdio
+    cmds:
+      - >-
+        uvx --with "mcp>=2,<3" python scripts/dev/sqlite_mcp.py
+        --db-path work/runtime/sqlite/impact_client_18_0_1_58.db {{.CLI_ARGS}}
+
+  data:self-item-audit:
+    desc: Classify current self-event item blockers and full event dependencies (read-only)
+    cmds:
+      - dotnet build src/tools/Impact.ClientData -p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/client-data-tools/
+      - dotnet "{{.ROOT_DIR}}/work/build/client-data-tools/Impact.ClientData/bin/Debug/net8.0/Impact.ClientData.dll" self-item-audit {{.CLI_ARGS}}
+
+  ida:read:
+    desc: Check IDA MCP and archive an audited inspection job from work/exports (optional --host/--port)
+    cmds:
+      - uv run --frozen python scripts/ida/read_batch.py {{.CLI_ARGS}}
+
+  rmi:annotate:
+    desc: Join the verified RMI registry with sample-bound semantic annotations into a new CSV under work/exports
+    cmds:
+      - uv run --frozen python scripts/dev/annotate_rmi_map.py {{.CLI_ARGS}}
+
+  rmi:compare:
+    desc: Compare MCP-exported V15 and Impact RMI registries with explicit business anchors and candidate ranges
+    cmds:
+      - uv run --frozen python scripts/dev/compare_rmi_reference.py {{.CLI_ARGS}}
+
+  rmi:progress:
+    desc: Audit sample-bound full RMI inventory and separate research, codec, handling and client-subset progress axes
+    cmds:
+      - uv run --frozen python scripts/dev/audit_rmi_migration.py {{.CLI_ARGS}}
+
+  client:data:
+    desc: Extract selected NFS tables from a local snapshot into work/exports
+    cmds:
+      - uv run --frozen python src/tools/nfs_tables.py {{.CLI_ARGS}}
+
+  client:dump:
+    desc: Read AMD64 client crash metadata and save a private summary under work/
+    cmds:
+      - uv run --frozen python scripts/dev/read_client_dump.py {{.CLI_ARGS}}
+
+  client:db:build:
+    desc: Build the C# client reference database importer with locked dependencies
+    cmds:
+      - dotnet restore src/tools/Impact.ClientData/Impact.ClientData.csproj --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/client-data-tools/"
+      - dotnet build src/tools/Impact.ClientData/Impact.ClientData.csproj --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/client-data-tools/"
+
+  client:db:import:
+    desc: Build and verify the single client-version SQLite database, then atomically publish it
+    cmds:
+      - task: client:db:build
+      - dotnet "{{.ROOT_DIR}}/work/build/client-data-tools/Impact.ClientData/bin/Debug/net8.0/Impact.ClientData.dll" import {{.CLI_ARGS}}
+
+  client:reference:export:
+    desc: Snapshot and export all audited client tables and associated scene configurations
+    cmds:
+      - uv run --frozen python scripts/dev/export_client_reference.py {{.CLI_ARGS}}
+
+  client:reference:update:snapshot:
+    desc: Snapshot updated client tables, referenced KFM and collision resources into new hash-isolated directories
+    cmds:
+      - uv run --frozen python scripts/dev/snapshot_client_update.py {{.CLI_ARGS}}
+
+  client:collision:archive:
+    desc: Archive verified collision resources for a new revision without reusing old field confirmation
+    cmds:
+      - task: client:db:build
+      - dotnet "{{.ROOT_DIR}}/work/build/client-data-tools/Impact.ClientData/bin/Debug/net8.0/Impact.ClientData.dll" collision-archive {{.CLI_ARGS}}
+
+  client:reference:encoding:repair:
+    desc: Back up and atomically repair legacy Latin-1 config/scene imports (stop consumers first)
+    cmds:
+      - uv run --frozen python scripts/dev/repair_client_reference_encoding.py {{.CLI_ARGS}}
+
+  client:reference:encoding:check:
+    desc: Verify encoding recovery, atomic repair, reference imports and GM resource browsing only
+    cmds:
+      - uv run --frozen python -m unittest discover -s tests -p test_client_reference_encoding.py
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/resource-encoding-check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/resource-encoding-check/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/resource-encoding-check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Full reference row identities, duplicate/string keys, scene fields and stable rebuilds"
+        "Canonical GM presentation resource browsing, models, provenance and pagination"
+
+  client:db:verify:
+    desc: Compare every database ID and raw field with the selected client tables
+    cmds:
+      - task: client:db:build
+      - dotnet "{{.ROOT_DIR}}/work/build/client-data-tools/Impact.ClientData/bin/Debug/net8.0/Impact.ClientData.dll" verify {{.CLI_ARGS}}
+
+  client:db:verify:independent:
+    desc: Independently verify every reference source byte, field, key and map link
+    cmds:
+      - uv run --frozen python scripts/dev/verify_client_reference.py {{.CLI_ARGS}}
+
+  client:level:evidence:
+    desc: Register six confirmed Impact level UI fields after coordinating the resource database write window
+    cmds:
+      - task: client:db:build
+      - dotnet "{{.ROOT_DIR}}/work/build/client-data-tools/Impact.ClientData/bin/Debug/net8.0/Impact.ClientData.dll" level-evidence {{.CLI_ARGS}}
+
+  client:level:experience:evidence:
+    desc: Register only the current C_Level experience threshold evidence after coordinating a metadata write window
+    cmds:
+      - task: client:db:build
+      - dotnet "{{.ROOT_DIR}}/work/build/client-data-tools/Impact.ClientData/bin/Debug/net8.0/Impact.ClientData.dll" level-experience-evidence {{.CLI_ARGS}}
+
+  client:spell-root:evidence:
+    desc: Refresh only original C_Spell fields 64/65 evidence after coordinating a metadata write window
+    cmds:
+      - task: client:db:build
+      - dotnet "{{.ROOT_DIR}}/work/build/client-data-tools/Impact.ClientData/bin/Debug/net8.0/Impact.ClientData.dll" spell-root-evidence {{.CLI_ARGS}}
+
+  client:fields:rename:
+    desc: Atomically rename confirmed current resource fields and update the field dictionary
+    cmds:
+      - task: client:db:build
+      - dotnet "{{.ROOT_DIR}}/work/build/client-data-tools/Impact.ClientData/bin/Debug/net8.0/Impact.ClientData.dll" semantic-names {{.CLI_ARGS}}
+
+  client:scene-ai:fields:
+    desc: Register current scene and AI fields with bounded reference evidence in one source-checked transaction
+    cmds:
+      - task: client:db:build
+      - dotnet "{{.ROOT_DIR}}/work/build/client-data-tools/Impact.ClientData/bin/Debug/net8.0/Impact.ClientData.dll" scene-ai-fields {{.CLI_ARGS}}
+
+  server:quest:fields:check:
+    desc: Verify Mission and related table names, scoped migration and directly affected quest consumers
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/quest-fields-check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/quest-fields-check/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/quest-fields-check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Current Mission semantic columns, all source rows, fresh import, scoped migration and atomic rejection"
+        "Current quest-related table fields, complete source rows and atomic family migration"
+        "Confirmed semantic SQL names, unchanged resource arrays, idempotence and atomic DDL rollback"
+        "Quest script slots, fail-closed preflight, authoritative goals and atomic exactly-once delivery"
+        "Native quest inventory and currency rewards share atomic lifecycle"
+
+  client:quest:fields:rename:
+    desc: Build isolated field tools and run source-scoped renames after stopping database consumers
+    cmds:
+      - dotnet restore src/tools/Impact.ClientData/Impact.ClientData.csproj --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/quest-fields-tools/"
+      - dotnet build src/tools/Impact.ClientData/Impact.ClientData.csproj --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/quest-fields-tools/"
+      - dotnet "{{.ROOT_DIR}}/work/build/quest-fields-tools/Impact.ClientData/bin/Debug/net8.0/Impact.ClientData.dll" semantic-names {{.CLI_ARGS}}
+
+  client:item-fields:check:
+    desc: Verify item/shop semantic field migration and directly affected catalog consumers only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/item-field-semantics/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/item-field-semantics/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/item-field-semantics/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Current item and NPC goods field semantics, scoped DDL, unchanged values and atomic rollback"
+        "Confirmed semantic SQL names, unchanged resource arrays, idempotence and atomic DDL rollback"
+        "Impact item columns, stack/durability policies and observed starter equipment"
+        "GM read-only item browsing, classification, source identities, pagination and raw-field evidence"
+        "NPC shop native restriction producer, complete goods indices and cached canonical rows"
+
+  client:fortune:append:
+    desc: Append one complete hash-verified operational S46230 capture into canonical SQLite atomically
+    cmds:
+      - task: client:db:build
+      - dotnet "{{.ROOT_DIR}}/work/build/client-data-tools/Impact.ClientData/bin/Debug/net8.0/Impact.ClientData.dll" fortune-append {{.CLI_ARGS}}
+
+  client:item-containers:audit:
+    desc: Report current box-family qualification from canonical resource catalogs without changing data
+    cmds:
+      - task: client:db:build
+      - dotnet "{{.ROOT_DIR}}/work/build/client-data-tools/Impact.ClientData/bin/Debug/net8.0/Impact.ClientData.dll" item-container-audit {{.CLI_ARGS}}
+
+  server:quest:dungeon:repro:
+    desc: Run only the dungeon public event fault reproduction using the existing test build
+    cmds:
+      - dotnet "{{.ROOT_DIR}}/work/build/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll" "Dungeon public event fault reproduction"
+
+  server:quest:transfer:repro:
+    desc: Run only the mission transfer fault reproduction using the existing test build
+    cmds:
+      - dotnet "{{.ROOT_DIR}}/work/build/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll" "Mission transfer destination generator lifecycle reproduction"
+
+  server:reuse:check:
+    desc: Check selected server files and optional confirmed resource field naming
+    cmds:
+      - uv run --frozen python scripts/dev/check_server_reuse.py {{.CLI_ARGS}}
+
+  server:weapon-gems:upgrade:
+    desc: Install weapon gem ownership kind in the selected development PG schema after stopping writers, using the latest tool build
+    cmds:
+      - dotnet run --project src/tools/Impact.PostgresSetup --no-build --no-restore -- upgrade-weapon-gems "{{.ROOT_DIR}}"
+
+  server:item-lifetimes:upgrade:
+    desc: Install absolute inventory deadlines in the selected development PG schema using the latest tool build
+    cmds:
+      - dotnet run --project src/tools/Impact.PostgresSetup --no-build --no-restore -- upgrade-item-lifetimes "{{.ROOT_DIR}}"
+
+  server:costumes:upgrade:
+    desc: Install costume ability and enchant state in the selected development PG schema using the latest tool build
+    cmds:
+      - dotnet run --project src/tools/Impact.PostgresSetup --no-build --no-restore -- upgrade-costumes "{{.ROOT_DIR}}"
+
+  server:effect-factory:check:
+    desc: Verify macro command families and directly affected effect Runtime consumers only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/effect-factory-check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/effect-factory-check/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/effect-factory-check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Effect command factory families, atomic decoding, explicit gaps and shared recursive lifecycle"
+        "Combat effect stacking, exclusion, source incarnations, periodic scheduling and explicit native buff metadata"
+        "2055 movement stop, exact incarnations, patrol/AI preservation and natural expiry transport"
+        "Basic Buff compiled core, shared melee/skill/panel values and authoritative HP lifecycle"
+        "Canonical source cannon multi-hit native results, conserved damage and first-cut effects"
+        "Monster skill scene ownership, native actions, cooldown, cut retry and lease cancellation"
+
+  server:health-checkpoint:check:
+    desc: Verify coalesced player HP saves and directly affected combat, revival, resource and configuration chains only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/health-checkpoint-check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/health-checkpoint-check/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/health-checkpoint-check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Player HP online memory, retired final checkpoints and uncertain commit receipts"
+        "Periodic3001 shared HP transactions and2217 skill group damage lifecycle"
+        "Instance-owned automatic melee, ordered cuts, persistence retries, target qualifications and current S219 presentation"
+        "Item use atomic consumption, durable recovery, cooldown isolation and rollback"
+        "Player ordinary attack deadlines, target incarnations, cancel and explicit inventory resources"
+        "TCP single item use, denied contexts/cooldown, timed HP and persistent quantity"
+        "Canonical source cannon multi-hit native results, conserved damage and first-cut effects"
+        "PG native nearby revive, atomic safe point, control cleanup and dead login 1HP"
+        "Shared Fury area damage, atomic retries and native first-impact phases"
+        "Runtime configuration migration, unified snapshots, GM API, live views and fixed-point experience"
+
+  server:effect-periodic-group:check:
+    desc: Verify3001 periodic HP and2217 target skill groups plus directly affected damage and Runtime paths only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/effect-periodic-group-check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/effect-periodic-group-check/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/effect-periodic-group-check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Periodic3001 shared HP transactions and2217 skill group damage lifecycle"
+        "Effect command factory families, atomic decoding, explicit gaps and shared recursive lifecycle"
+        "Player target skill hit, formula, defence and critical candidate"
+        "Combat effect stacking, exclusion, source incarnations, periodic scheduling and explicit native buff metadata"
+        "Canonical source cannon multi-hit native results, conserved damage and first-cut effects"
+        "Monster skill scene ownership, native actions, cooldown, cut retry and lease cancellation"
+
+  server:unified-modifier-damage:check:
+    desc: Verify shared element, spell-group and periodic sources with their directly affected battle lifecycle only
+    cmds:
+      - dotnet build tests/Impact.Server.Tests --configuration Debug "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/unified-damage-completion/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/unified-damage-completion/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Shared element, spell group and periodic damage sources with preserved native stages"
+        "Unified combat entry, independent conditional selectors, staged snapshots and no consumer aggregation"
+        "Conditional attribute families, native stages, category and weapon snapshots, Buff decoder and expiry"
+        "Immutable battle attribute exit, precompiled expiry, atomic publication and scene authority"
+        "Buff attribute source batches, watermarks, orphan reconciliation and complete scene lifecycle"
+        "Periodic3001 shared HP transactions and2217 skill group damage lifecycle"
+        "Effect command factory families, atomic decoding, explicit gaps and shared recursive lifecycle"
+        "Combat effect stacking, exclusion, source incarnations, periodic scheduling and explicit native buff metadata"
+        "Player target skill capability, native transport and distinct timing gates"
+        "Monster skill scene ownership, native actions, cooldown, cut retry and lease cancellation"
+        "Shared Fury area damage, atomic retries and native first-impact phases"
+        "Current attribute factory, canonical native inventory, conditional channels, source lifecycle and macro gaps"
+        "Adventure road current grids, point budgets, native packets, atomic learning/reset and passive rebuild"
+        "Equipment and level unified source production, compiled panel/combat output and live Buff expiry"
+        "Basic Buff compiled core, shared melee/skill/panel values and authoritative HP lifecycle"
+
+  server:character-list:check:
+    desc: Verify saved character-list progress, preview, refresh, World return and account isolation only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/character-list-check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/character-list-check/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/character-list-check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Character list preview uses saved equipment, fresh owner reads and current DataItem encoding"
+        "Two-stage original World character selection, concurrent cleanup and lease-safe reentry"
+        "Current remaining armour, accessories, dual trophy slots, secondary weapons and all fishing families"
+        "Launcher HTTP authentication, one-use SDK tickets and account isolation"
+        "World global capability update layout and required UI wrappers"
+        "TCP owned scene entry, inventory ACK/update operations and ticket isolation"
+
+  server:reuse:integration:check:
+    desc: Verify currency, item creation/consumption and directly affected state exits only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/reuse-integration/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/reuse-integration/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/reuse-integration/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Common currency state exit, refresh ordering, removal clearing, full-width balances and failed transport"
+        "Common derived state exit, concurrent producer deduplication, changed values and reconnect isolation"
+        "Current currency ledger migration, atomic balances and snapshot reload"
+        "Reusable inventory consumption, container selection, stale rejection and currency rollback"
+        "Ordinary equipment generation, gold parameter routing, fixed effects and native affix slots"
+        "Item-mall atomic debit, persistent orders, claim rollback and concurrent isolation"
+        "NPC shop atomic purchase, capacity rollback, fresh money and current goods indices"
+        "Native equipment shop purchase, quality fields, full-bag rollback and reconnect"
+        "Strengthening native session ordering, gold synchronization, rejection and reconnect"
+        "Native quest inventory and currency rewards share atomic lifecycle"
+        "Current quest ground pickup, derived NPC delivery and chained TCP acceptance with reentry"
+        "Item use atomic consumption, durable recovery, cooldown isolation and rollback"
+        "Item use capability routing, whole-effect rejection, reusable cooldowns and normal/batch currency"
+        "Canonical target skill Session native chain, first-hit wear and reconnect"
+        "Own-player Fury permanent tier transport, current snapshots and cursor recovery"
+        "Player stat point native encrypted allocation, rejection, progress publication and reconnect"
+        "Adventure road encrypted session opening, rejection, passive sources, reset and reconnect"
+      - uv run --frozen python -m unittest discover -s tests -p test_server_reuse.py
+      - >-
+        uv run --frozen task server:reuse:check -- --files
+        src/server/Shared/Impact.Gameplay.Core/Persistence/ItemUseStore.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/CharacterCurrencyStore.cs
+        src/server/Services/Impact.Game/Characters/InventoryStatePublisher.cs
+        src/server/Services/Impact.Game/Characters/CurrencyStatePublisher.cs
+        src/server/Services/Impact.Game/Characters/PlayerDerivedStatsPublisher.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSession.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSceneRuntime.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSession.Quests.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSession.AdventureRoad.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSession.StatPoints.cs
+
+  server:trophy-equipment:check:
+    desc: Concentrated test entry for current trophy slots and permanent/event source isolation
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/trophy-equipment/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/trophy-equipment/"
+      - dotnet "{{.ROOT_DIR}}/work/build/trophy-equipment/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll" "Current trophies, dual slots, permanent and event graph isolation, stack and cooldown inputs"
+
+  server:weapon-class-reset:check:
+    desc: Check current reset vouchers and directly affected class, item, road and field chains only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/class-change-scroll/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/class-change-scroll/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/class-change-scroll/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Current class reset vouchers, complete effect preflight, atomic consumption, all classes and native reconnect"
+        "Equipment score qualifications and native weapon class selection transactions"
+        "Item use capability routing, whole-effect rejection, reusable cooldowns and normal/batch currency"
+        "Item use native request layouts and authoritative slot state"
+        "Strengthening full equipment contributions and persistent attributes"
+        "Adventure road encrypted session opening, rejection, passive sources, reset and reconnect"
+        "Confirmed semantic SQL names, unchanged resource arrays, idempotence and atomic DDL rollback"
+        "Version-bound RMI annotations, channel isolation and unknown-field preservation"
+      - >-
+        uv run --frozen python scripts/dev/check_server_reuse.py --files
+        src/server/Shared/Impact.Gameplay.Core/Domain/ItemUseRouting.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/ClientData/ClientItemUseRoutingCatalog.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/ClientData/ClientWeaponClassResetCatalog.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/ClientData/ClientItemFieldEvidence.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/CharacterProgressStore.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/ItemUseStore.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/ItemUseStore.WeaponClasses.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSession.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSession.WeaponClasses.cs
+        src/server/Shared/Impact.Gameplay.Core/Protocol/WeaponClassPackets.cs
+        --database work/runtime/sqlite/impact_client_18_0_1_58.db
+
+  server:quest:effects:check:
+    desc: Check quest effect macros, BuffCheck, persistence and directly affected scene/item chains only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/quest-effects-check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/quest-effects-check/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/quest-effects-check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Quest effect macros, current BuffCheck branches, marker lifetime and canonical task delivery"
+        "Shared scene event compiler, ordered branches, short-circuit conditions and authority preflight"
+        "Combat effect stacking, exclusion, source incarnations, periodic scheduling and explicit native buff metadata"
+        "2055 movement stop, exact incarnations, patrol/AI preservation and natural expiry transport"
+        "Self event item canonical doctor task, casting, interruption, complete delayed graph and Buff recycling"
+        "Quest scene event roots, atomic outbox, actual-time cinematic chain and native TCP delivery"
+        "Quest Buff atomic recycling, exact scope, reward rollback, controls, attributes and expiry"
+
+  server:quest:summons:check:
+    desc: Check1070 summon presentation, mode2 births and generator killer context with directly affected chains only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/quest-summons-check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/quest-summons-check/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/quest-summons-check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Current1070 atomic summons, native item birth and expiry, exact generator killer context and task delivery"
+        "Current1070 special presentation family, native birth ordering, exact observers and common GM encoder"
+        "Canonical GM presentation resource browsing, models, provenance and pagination"
+        "Read-only scene catalog identities, missing definitions and complete patrol fields"
+        "PG local GM HP commands, online isolation, native death/revive and recovery consistency"
+        "Shared multi-actor generation, phase0 population handoff, fresh birth clocks and bounded incarnation history"
+        "V15 mode3 population reservations, source-slot tickets, actual-time rebirth and generator controls"
+        "Current fixed-point generator qualification, separate float ranges and complete side-effect isolation"
+        "Shared scene event compiler, ordered branches, short-circuit conditions and authority preflight"
+        "Combat effect stacking, exclusion, source incarnations, periodic scheduling and explicit native buff metadata"
+        "2055 movement stop, exact incarnations, patrol/AI preservation and natural expiry transport"
+        "Quest effect macros, current BuffCheck branches, marker lifetime and canonical task delivery"
+        "Self event item canonical doctor task, casting, interruption, complete delayed graph and Buff recycling"
+        "Quest scene event roots, atomic outbox, actual-time cinematic chain and native TCP delivery"
+        "Quest Buff atomic recycling, exact scope, reward rollback, controls, attributes and expiry"
+
+  client:collision:export:
+    desc: Export current scene-referenced collision bytes with package provenance
+    cmds:
+      - uv run --frozen python scripts/dev/export_scene_collision.py {{.CLI_ARGS}}
+
+  client:collision:append:
+    desc: Append validated current collision resources and confirmed scene fields atomically
+    cmds:
+      - task: client:db:build
+      - dotnet "{{.ROOT_DIR}}/work/build/client-data-tools/Impact.ClientData/bin/Debug/net8.0/Impact.ClientData.dll" collision-append {{.CLI_ARGS}}
+
+  client:collision:fields:
+    desc: Refresh only confirmed collision source fields atomically
+    cmds:
+      - task: client:db:build
+      - dotnet "{{.ROOT_DIR}}/work/build/client-data-tools/Impact.ClientData/bin/Debug/net8.0/Impact.ClientData.dll" collision-fields {{.CLI_ARGS}}
+
+  server:collision:check:
+    desc: Check current collision resources and directly affected monster movement and native transport only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/scene-collision-check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/scene-collision-check/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/scene-collision-check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Current scene collision resources, swept walls, dynamic masks, provenance and atomic field migration"
+        "Monster skill scene ownership, native actions, cooldown, cut retry and lease cancellation"
+        "Automatic combat TCP own-player filtering, committed HP ordering, reconnect cursors and persistence retries"
+        "2055 movement stop, exact incarnations, patrol/AI preservation and natural expiry transport"
+        "Generic map registry, canonical other-map births, death replenishment and world isolation"
+        "Read-only scene catalog identities, missing definitions and complete patrol fields"
+        "Full reference row identities, duplicate/string keys, scene fields and stable rebuilds"
+
+  client:item-icons:append:
+    desc: Materialize referenced item icon presence from the selected hash-verified packageindex
+    cmds:
+      - task: client:db:build
+      - dotnet "{{.ROOT_DIR}}/work/build/client-data-tools/Impact.ClientData/bin/Debug/net8.0/Impact.ClientData.dll" item-icons-append {{.CLI_ARGS}}
+
+  client:mall-listings:audit:
+    desc: Report qualified mall listings and source diagnostics without changing canonical data
+    cmds:
+      - task: client:db:build
+      - dotnet "{{.ROOT_DIR}}/work/build/client-data-tools/Impact.ClientData/bin/Debug/net8.0/Impact.ClientData.dll" mall-listing-audit {{.CLI_ARGS}}
+
+  server:mall:check:
+    desc: Check mall search registration, body filters, icon resources and transaction/session boundaries only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/mall-check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/mall-check/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/mall-check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Item-mall opening state, strict queries, zero balance and empty catalog"
+        "Item-mall native categories, child selectors and classification coverage"
+        "Item-mall canonical icon index, listing exclusions and retained delivery definitions"
+        "Item-mall atomic debit, persistent orders, claim rollback and concurrent isolation"
+        "Independent mall management, capture import, live revisions and existing deliveries"
+        "Mall lifetime weekly monthly quota calendar and validation"
+        "Full reference row identities, duplicate/string keys, scene fields and stable rebuilds"
+        "Confirmed semantic SQL names, unchanged resource arrays, idempotence and atomic DDL rollback"
+        "TCP mall browse/buy/pending/claim with World replies and Zone inventory updates"
+
+  mall:import:
+    desc: Import complete official S362 into empty independent mall.db and archive filtered mall-only catalog packets
+    cmds:
+      - dotnet restore src/tools/Impact.Gm --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/mall-management/"
+      - dotnet build src/tools/Impact.Gm --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/mall-management/"
+      - dotnet "{{.ROOT_DIR}}/work/build/mall-management/Impact.Gm/bin/Debug/net8.0/Impact.Gm.dll" --mall-import {{.CLI_ARGS}}
+
+  server:jump:check:
+    desc: Verify jump origins, bounded double jumps, landing timing and native session replies only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/jump-check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/jump-check/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/jump-check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Jump wire layouts, bounded double jump and per-flight state"
+        "Movement request widths, finite coordinates and source position acknowledgements"
+        "TCP owned scene entry, inventory ACK/update operations and ticket isolation"
+        "TCP signed water jump origin, double jump and native failure boundaries"
+
+  server:equipment-generation:check:
+    desc: Verify ordinary equipment generation and directly affected shop, wire and field migration paths
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/equipment-generation/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/equipment-generation/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/equipment-generation/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Ordinary equipment generation, gold parameter routing, fixed effects and native affix slots"
+        "Current item quality type/level/group pools, native lower-bound selection and creation boundaries"
+        "Native equipment shop purchase, quality fields, full-bag rollback and reconnect"
+        "Inventory wire bitmaps, item records, strict requests and move ACK ordering"
+        "Confirmed semantic SQL names, unchanged resource arrays, idempotence and atomic DDL rollback"
+
+  server:item-icon-quality:check:
+    desc: Verify template icon quality, legacy instances, stacking and directly affected native inventory exits
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/item-containers/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/item-containers/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/item-containers/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Canonical icon quality, legacy missing values, instance precedence and shared native inventory exits"
+        "Inventory ownership, persistent instances, atomic split/merge/swap and concurrent quantity conservation"
+        "Inventory wire bitmaps, item records, strict requests and move ACK ordering"
+        "Ordinary equipment generation, gold parameter routing, fixed effects and native affix slots"
+        "NPC shop atomic purchase, capacity rollback, fresh money and current goods indices"
+        "Native equipment shop purchase, quality fields, full-bag rollback and reconnect"
+        "TCP costume ACK ordering, native auto-unequip and reconnect equipment state"
+        "Native weapon box selection and random opening, rejection, common quality state and reconnect"
+        "Item-mall atomic debit, persistent orders, claim rollback and concurrent isolation"
+
+  server:item-containers:check:
+    desc: Verify equipment containers and directly affected item routes, wire, field and monster reward consumers
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/item-containers/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/item-containers/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/item-containers/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Current equipment containers, static selection, operational draws, atomic creation and additive source publication"
+        "Native weapon box selection and random opening, rejection, common quality state and reconnect"
+        "Item use capability routing, whole-effect rejection, reusable cooldowns and normal/batch currency"
+        "Item use native request layouts and authoritative slot state"
+        "Ordinary equipment generation, gold parameter routing, fixed effects and native affix slots"
+        "Confirmed semantic SQL names, unchanged resource arrays, idempotence and atomic DDL rollback"
+        "Monster canonical rewards, high-level sources, death ownership, atomic XP, full-bag ground fallback and exactly-once pickup"
+
+  server:item-use:check:
+    desc: Verify item capability routing, consumption, currency, cooldown and directly affected buff transport
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/item-use-routing/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/item-use-routing/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/item-use-routing/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Item use capability routing, whole-effect rejection, reusable cooldowns and normal/batch currency"
+        "Data-driven item use, fixed HP effect families, shared cooldowns and unsupported diagnostics"
+        "Item use atomic consumption, durable recovery, cooldown isolation and rollback"
+        "Item use native request layouts and authoritative slot state"
+        "TCP single item use, denied contexts/cooldown, timed HP and persistent quantity"
+        "Confirmed semantic SQL names, unchanged resource arrays, idempotence and atomic DDL rollback"
+        "Current currency ledger migration, atomic balances and snapshot reload"
+        "Buff session remaining time on reconnect, expiry and same-effect refresh"
+
+  server:quest-tools:check:
+    desc: Verify target tool transactions, current3235 TCP and directly affected item/quest/scene lifecycle
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/quest-tool-use/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/quest-tool-use/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/quest-tool-use/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Target tools current capabilities, atomic quest credit, NPC removal and respawn, rejection and native TCP"
+        "Shared scene event compiler, ordered branches, short-circuit conditions and authority preflight"
+        "Item use capability routing, whole-effect rejection, reusable cooldowns and normal/batch currency"
+        "Native quest inventory and currency rewards share atomic lifecycle"
+        "Quest script slots, fail-closed preflight, authoritative goals and atomic exactly-once delivery"
+        "Current fixed-point generator qualification, separate float ranges and complete side-effect isolation"
+        "Biology death incarnation journal, ordinary cleanup and Boss actual-execution retention"
+        "Shared multi-actor generation, phase0 population handoff, fresh birth clocks and bounded incarnation history"
+        "Shared scene clock, leases, atomic health commits and single death transitions"
+
+  server:quest-families:check:
+    desc: Verify quest currency, level, NPCItem, ground-drop and Buff observation/recycling families with directly affected transactions and TCP chains
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/quest-family-check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/quest-family-check/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/quest-family-check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Quest family currency, level, derived NPC items and owned ground drops with canonical references"
+        "Quest Buff authoritative comparators, expiry before gated delivery, rollback and canonical family scan"
+        "Quest Buff atomic recycling, exact scope, reward rollback, controls, attributes and expiry"
+        "Quest Buff TCP native removal, one-shot delivery and reentry through the common scene commit"
+        "Current quest ground pickup, derived NPC delivery and chained TCP acceptance with reentry"
+        "Quest script slots, fail-closed preflight, authoritative goals and atomic exactly-once delivery"
+        "Native quest inventory and currency rewards share atomic lifecycle"
+        "Quest scene event roots, atomic outbox, actual-time cinematic chain and native TCP delivery"
+        "Monster canonical rewards, high-level sources, death ownership, atomic XP, full-bag ground fallback and exactly-once pickup"
+        "TCP monster death tick, native XP, ground visibility, full-bag refusal, reentry and atomic pickup"
+        "Current currency ledger migration, atomic balances and snapshot reload"
+
+  server:quest:events:check:
+    desc: Verify post-commit quest/item/arrival notifications, PG read isolation, idle/deadline silence and affected TCP event chains
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/quest-notifications/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/quest-notifications/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/quest-notifications/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Scene event post-commit notifications, rollback, isolation and recovery SQLite"
+        "Scene event post-commit notifications, rollback, isolation and read-only arrival PG"
+        "Quest scene event cold recovery, idle and delayed database silence PG"
+        "Quest scene event roots, atomic outbox, actual-time cinematic chain and native TCP delivery"
+        "Self event item committed roots, delayed dispatch, casting and reconnect"
+        "Quest travel, private admission, gateway production, source stage rewards and body event families"
+
+  server:quest:travel:check:
+    desc: Verify quest transport, automatic World handoff, source stage rewards and body events only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/quest-transfer-eidolon-gender/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/quest-transfer-eidolon-gender/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/quest-transfer-eidolon-gender/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Quest travel, private admission, gateway production, source stage rewards and body event families"
+        "Two-stage original World character selection, concurrent cleanup and lease-safe reentry"
+        "Quest scene event roots, atomic outbox, actual-time cinematic chain and native TCP delivery"
+        "Quest turn-in level growth, passive sources and committed publication"
+        "Quest reward instance families, shared generation and durable canonical grants"
+
+  server:quest:items:check:
+    desc: Verify NPC task item transfer families and directly affected gathering, inventory and NPC interaction chains
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/quest-item-transfer/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/quest-item-transfer/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/quest-item-transfer/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Current NPC task item transfer families, acceptance grants, quantity, atomic failure and native PMS3/4"
+        "Quest turn-in level growth, passive sources and committed publication"
+        "Quest reward instance families, shared generation and durable canonical grants"
+        "Current full NPC delivery task, native menus, exact range, shop preservation and TCP reconnect"
+        "Current built-in gathering family, owned death, interruption and generator replenishment"
+        "Quest family currency, level, derived NPC items and owned ground drops with canonical references"
+        "Current quest ground pickup, derived NPC delivery and chained TCP acceptance with reentry"
+        "Native quest inventory and currency rewards share atomic lifecycle"
+        "NPC source dialogues, conditional-script isolation, native shop opening and scoped conversation validation"
+
+  server:quest:gather:check:
+    desc: Verify built-in gathering, inventory goal counts, automatic task loot and capacity fallback with directly affected scene/reward chains
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/quest-gather-loot/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/quest-gather-loot/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/quest-gather-loot/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Current built-in gathering family, owned death, interruption and generator replenishment"
+        "Quest family currency, level, derived NPC items and owned ground drops with canonical references"
+        "Current quest ground pickup, derived NPC delivery and chained TCP acceptance with reentry"
+        "Native quest inventory and currency rewards share atomic lifecycle"
+        "Current1070 atomic summons, native item birth and expiry, exact generator killer context and task delivery"
+        "Shared multi-actor generation, phase0 population handoff, fresh birth clocks and bounded incarnation history"
+        "Monster canonical rewards, high-level sources, death ownership, atomic XP, full-bag ground fallback and exactly-once pickup"
+        "TCP monster death tick, native XP, ground visibility, full-bag refusal, reentry and atomic pickup"
+        "Strengthened equipment full cache composition, effects and first-impact resource transactions"
+
+  server:quest:gather-motion:check:
+    desc: Verify collection edge range, native preparation and terminal action, interruption/retry, task delivery and scoped field migration
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/quest-gather-motion/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/quest-gather-motion/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/quest-gather-motion/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Current built-in gathering family, owned death, interruption and generator replenishment"
+        "Current quest ground pickup, derived NPC delivery and chained TCP acceptance with reentry"
+        "Confirmed semantic SQL names, unchanged resource arrays, idempotence and atomic DDL rollback"
+        "Current spell execution field names, scoped migration, unchanged typed combat and atomic rollback"
+        "Distinct ordinary/targeted attack widths, opaque modes, context and refusal framing"
+        "Movement request widths, finite coordinates and source position acknowledgements"
+        "Native quest inventory and currency rewards share atomic lifecycle"
+        "TCP monster death tick, native XP, ground visibility, full-bag refusal, reentry and atomic pickup"
+
+  server:scene-events:check:
+    desc: Verify shared event execution and directly affected target tools and generator lifecycles
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/scene-events/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/scene-events/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/scene-events/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Shared scene event compiler, ordered branches, short-circuit conditions and authority preflight"
+        "Target tools current capabilities, atomic quest credit, NPC removal and respawn, rejection and native TCP"
+        "Current fixed-point generator qualification, separate float ranges and complete side-effect isolation"
+        "Shared multi-actor generation, phase0 population handoff, fresh birth clocks and bounded incarnation history"
+
+  client:models:import:
+    desc: Verify original current KFM resources and atomically supplement the canonical SQLite database after stopping consumers
+    cmds:
+      - task: client:db:build
+      - dotnet "{{.ROOT_DIR}}/work/build/client-data-tools/Impact.ClientData/bin/Debug/net8.0/Impact.ClientData.dll" model-import {{.CLI_ARGS}}
+
+  server:monster-skills:test:
+    desc: Build and test only monster skill ownership, timing, persistence and common root effects
+    cmds:
+      - dotnet build "{{.ROOT_DIR}}/tests/Impact.Server.Tests/Impact.Server.Tests.csproj"
+      - dotnet "{{.ROOT_DIR}}/work/build/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll" "Monster skill scene ownership, native actions, cooldown, cut retry and lease cancellation"
+
+  client:models:append:
+    desc: Append verified current KFM resources and actions in one bounded canonical SQLite transaction
+    cmds:
+      - task: client:db:build
+      - dotnet "{{.ROOT_DIR}}/work/build/client-data-tools/Impact.ClientData/bin/Debug/net8.0/Impact.ClientData.dll" model-append {{.CLI_ARGS}}
+
+  client:models:verify:independent:
+    desc: Independently verify original KFM bytes, package provenance and unchanged core rows in the canonical reference DB
+    cmds:
+      - uv run --frozen python scripts/dev/verify_model_reference.py {{.CLI_ARGS}}
+
+  client:models:actions:import:
+    desc: Materialize current KFM actions in a bounded additive transaction after coordinating the canonical write window
+    cmds:
+      - task: client:db:build
+      - dotnet "{{.ROOT_DIR}}/work/build/client-data-tools/Impact.ClientData/bin/Debug/net8.0/Impact.ClientData.dll" model-actions-import {{.CLI_ARGS}}
+
+  client:quest:audit:
+    desc: Audit all mission scripts against a hash-matched local client reference database without executing them
+    cmds:
+      - task: client:db:build
+      - dotnet "{{.ROOT_DIR}}/work/build/client-data-tools/Impact.ClientData/bin/Debug/net8.0/Impact.ClientData.dll" quest-audit {{.CLI_ARGS}}
+
+  client:quest:capabilities:
+    desc: Report quest-module production static capability gaps by macro and parameters, without executing tasks
+    cmds:
+      - task: client:db:build
+      - dotnet "{{.ROOT_DIR}}/work/build/client-data-tools/Impact.ClientData/bin/Debug/net8.0/Impact.ClientData.dll" quest-capabilities {{.CLI_ARGS}}
+
+  client:scene:audit:
+    desc: Audit S002 birth decisions and five minutes of shared movement from the hash-matched reference database
+    cmds:
+      - task: client:db:build
+      - dotnet "{{.ROOT_DIR}}/work/build/client-data-tools/Impact.ClientData/bin/Debug/net8.0/Impact.ClientData.dll" scene-audit {{.CLI_ARGS}}
+
+  client:attributes:audit:
+    desc: Inventory current player attribute channels and effect macro coverage from the hash-matched canonical catalog
+    cmds:
+      - task: client:db:build
+      - dotnet "{{.ROOT_DIR}}/work/build/client-data-tools/Impact.ClientData/bin/Debug/net8.0/Impact.ClientData.dll" attributes-audit {{.CLI_ARGS}}
+
+  check:
+    desc: Run pre-commit on tracked and untracked non-ignored project files
+    cmds:
+      - uv run --frozen python scripts/dev/check.py
+      - task: gm:build
+      - task: launcher:bridge:build
+      - uv run --frozen python -m unittest discover -s tests -p "test_*.py"
+      - uv run --frozen python scripts/dev/annotate_rmi_map.py --self-test
+      - uv run --frozen python scripts/dev/compare_rmi_reference.py --self-test
+      - uv run --frozen python scripts/dev/audit_rmi_migration.py --self-test
+      - task: server:test
+      - task: launcher:test
+      - task: capture:keys:test
+      - uv run --frozen python scripts/dev/decrypt_game_capture.py --self-test
+      - uv run --frozen python scripts/dev/read_client_dump.py --self-test
+
+  client:skills:audit:
+    desc: Read hash-matched profession skill requirements and write a findings report from SQLite
+    cmds:
+      - task: client:db:build
+      - dotnet "{{.ROOT_DIR}}/work/build/client-data-tools/Impact.ClientData/bin/Debug/net8.0/Impact.ClientData.dll" skills-audit {{.CLI_ARGS}}
+
+  client:skills:evidence:
+    desc: Refresh confirmed skill field metadata in the existing reference database after stopping consumers
+    cmds:
+      - task: client:db:build
+      - dotnet "{{.ROOT_DIR}}/work/build/client-data-tools/Impact.ClientData/bin/Debug/net8.0/Impact.ClientData.dll" skills-evidence {{.CLI_ARGS}}
+
+  server:restore:
+    desc: Restore locked C# dependencies
+    cmds:
+      - dotnet restore Hxsy.sln --locked-mode
+
+  server:scene-population:check:
+    desc: Verify scene generator capacities, death replenishment, activity gates and shared TCP views
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/scene-population-check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/scene-population-check/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/scene-population-check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "V15 mode3 population reservations, source-slot tickets, actual-time rebirth and generator controls"
+        "Current fixed-point generator qualification, separate float ranges and complete side-effect isolation"
+        "Shared multi-actor generation, phase0 population handoff, fresh birth clocks and bounded incarnation history"
+        "Activity operation state, timed births, live removal and current scene binding isolation"
+        "Shared scene TCP views, HP deltas, independent interest and stale lease isolation"
+        "2055 movement stop, exact incarnations, patrol/AI preservation and natural expiry transport"
+
+  server:maps:check:
+    desc: Verify generic map admission, saved locations, World reselection and isolated population
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/multi-map-check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/multi-map-check/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/multi-map-check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Generic map registry, canonical other-map births, death replenishment and world isolation"
+        "Two-stage original World character selection, concurrent cleanup and lease-safe reentry"
+        "TCP character location checkpoints, disconnect flush and reconnect scene coordinates"
+        "Shared multi-actor generation, phase0 population handoff, fresh birth clocks and bounded incarnation history"
+        "Shared scene TCP views, HP deltas, independent interest and stale lease isolation"
+
+  server:build:
+    desc: Build the local C# server and integration checks
+    deps: [server:restore]
+    cmds:
+      - dotnet build Hxsy.sln --no-restore
+
+  server:run:
+    desc: Run loopback launcher accounts 6545, game login 6546, world 6547 and Zone 6548 with SQLite
+    cmds:
+      - dotnet run --project src/server/Compatibility/Impact.Server
+
+  server:gm:presentation:check:
+    desc: Verify native GM chat/HTTP presentation previews and canonical resource browsing only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/gm-presentation-check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/gm-presentation-check/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/gm-presentation-check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "PG local GM HP commands, online isolation, native death/revive and recovery consistency"
+        "Version-bound RMI annotations, channel isolation and unknown-field preservation"
+        "Canonical GM presentation resource browsing, models, provenance and pagination"
+
+  gm:presentation:check:
+    desc: Build GM website and verify its native preview/catalog server chain only
+    cmds:
+      - task: gm:build
+      - task: server:gm:presentation:check
+
+  server:buff:check:
+    desc: Build privately and verify only buff lifecycle and directly affected runtime chains
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/buff-lifecycle-check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/buff-lifecycle-check/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/buff-lifecycle-check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Shared buff lifecycle origins, clocks, multisource cleanup, renewal, leases and publication rollback"
+        "Native buff add/refresh/removal identities and finite duration units"
+        "Buff session remaining time on reconnect, expiry and same-effect refresh"
+        "Item use atomic consumption, durable recovery, cooldown isolation and rollback"
+        "Own-player Fury permanent tier transport, current snapshots and cursor recovery"
+        "Combat effect stacking, exclusion, source incarnations, periodic scheduling and explicit native buff metadata"
+        "PG native nearby revive, atomic safe point, control cleanup and dead login 1HP"
+        "PG local GM HP commands, online isolation, native death/revive and recovery consistency"
+        "2055 movement stop, exact incarnations, patrol/AI preservation and natural expiry transport"
+        "Shared scene TCP views, HP deltas, independent interest and stale lease isolation"
+        "Effect damage journal HP correction, leases, terminals and history"
+        "Player target skill capability, native transport and distinct timing gates"
+
+  server:combat-snapshot:check:
+    desc: Verify combat equipment memory reuse, no-op database isolation and actual resource transactions only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/combat-equipment-cache/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/combat-equipment-cache/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/combat-equipment-cache/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Combat equipment memory snapshots, no-op database isolation and atomic wear/consumption"
+        "PG combat equipment snapshots and atomic real wear/consumption"
+        "Online combat equipment snapshot reuse, bag isolation and native equip/unequip invalidation"
+        "Holy Sword ordinary targeted skill families, native actions, repeated damage and one wear"
+        "Level-two shared growth, current skill combat and Fury preservation"
+        "Player target skill capability, native transport and distinct timing gates"
+        "Canonical source cannon multi-hit native results, conserved damage and first-cut effects"
+        "Strengthened equipment full cache composition, effects and first-impact resource transactions"
+
+  server:holy-sword:check:
+    desc: Verify Holy Sword active families, shared fields, resource lifecycle and directly affected combat paths only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/holy-sword-check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/holy-sword-check/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/holy-sword-check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Holy Sword ordinary targeted skill families, native actions, repeated damage and one wear"
+        "Holy Sword burst graph, meter consumption and master cooldown ownership"
+        "Holy Sword advanced normal skills"
+        "Holy Sword advanced burst skills and periodic aura"
+        "Holy Sword resource ticks, native publication, death and reconnect"
+        "Shared buff lifecycle origins, clocks, multisource cleanup, renewal, leases and publication rollback"
+        "Effect command factory families, atomic decoding, explicit gaps and shared recursive lifecycle"
+        "Periodic3001 shared HP transactions and2217 skill group damage lifecycle"
+        "Immutable battle attribute exit, precompiled expiry, atomic publication and scene authority"
+        "Unified combat entry, independent conditional selectors, staged snapshots and no consumer aggregation"
+        "Conditional attribute families, native stages, category and weapon snapshots, Buff decoder and expiry"
+        "Buff attribute source batches, watermarks, orphan reconciliation and complete scene lifecycle"
+        "Player target skill capability, native transport and distinct timing gates"
+        "Canonical source cannon multi-hit native results, conserved damage and first-cut effects"
+
+  server:player-skill-movement:check:
+    desc: Verify shared player cast movement and Holy Sword leap with direct skill transport only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/player-skill-movement-check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/player-skill-movement-check/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/player-skill-movement-check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Player cast movement phase, wall clipping, preparation, miss and resource rejection"
+        "Canonical Holy Sword ordinary and burst leap landing and native movement TCP"
+        "Player skill native preparation phases, delayed action, cancellation and lease isolation"
+        "Player target skill capability, native transport and distinct timing gates"
+
+  server:holy-held-input:check:
+    desc: Verify native Holy Sword short/held release, energy reservation and non-interrupting completed actions only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/holy-held-input-check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/holy-held-input-check/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/holy-held-input-check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Holy Sword native held input, short release, energy reservation and successful action without interruption"
+        "Player skill native preparation phases, delayed action, cancellation and lease isolation"
+        "Canonical Holy Sword ordinary and burst leap landing and native movement TCP"
+        "PG potion memory recovery, unknown routing and skill isolation during blocked save"
+
+  server:holy-centered-chain:check:
+    desc: Verify native centered Holy Sword input and ordered chain targets plus directly affected skill/jump routing only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/holy-centered-chain-check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/holy-centered-chain-check/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/holy-centered-chain-check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Holy Sword native centered requests and ordered chain presentation and damage"
+        "Holy Sword native held input, short release, energy reservation and successful action without interruption"
+        "Player target skill capability, native transport and distinct timing gates"
+        "TCP signed water jump origin, double jump and native failure boundaries"
+        "Version-bound RMI annotations, channel isolation and unknown-field preservation"
+
+  server:periodic-buff-display:check:
+    desc: Verify periodic Buff display jitter, real renewal, stacks, healing and expiry only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/periodic-buff-display-check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/periodic-buff-display-check/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/periodic-buff-display-check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Holy Sword periodic healing jitter without repeated native Buff additions"
+        "Shared buff lifecycle origins, clocks, multisource cleanup, renewal, leases and publication rollback"
+
+  server:skill-preparation:check:
+    desc: Verify player skill preparation, Holy Sword charge phases and directly affected skill transport only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/skill-preparation-check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/skill-preparation-check/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/skill-preparation-check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Player skill native preparation phases, delayed action, cancellation and lease isolation"
+        "Holy Sword ordinary targeted skill families, native actions, repeated damage and one wear"
+        "Holy Sword burst graph, meter consumption and master cooldown ownership"
+        "Holy Sword advanced normal skills"
+        "Holy Sword advanced burst skills and periodic aura"
+        "Holy Sword resource ticks, native publication, death and reconnect"
+        "Player target skill capability, native transport and distinct timing gates"
+        "Canonical source cannon multi-hit native results, conserved damage and first-cut effects"
+
+  server:buff-core:check:
+    desc: Verify ordinary basic Buff snapshots, panel/combat values, health resources and their direct lifecycle paths only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/buff-basic-core-check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/buff-basic-core-check/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/buff-basic-core-check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Basic Buff compiled core, shared melee/skill/panel values and authoritative HP lifecycle"
+        "Canonical basic Buff Session skill, ordinary resources, temporary HP and login isolation"
+        "Equipment and level unified source production, compiled panel/combat output and live Buff expiry"
+        "Player target skill capability, native transport and distinct timing gates"
+        "Player ordinary attack deadlines, target incarnations, cancel and explicit inventory resources"
+        "Ordinary attack cut ownership, deadlines, stale-plan isolation and atomic SQLite player HP"
+        "Monster skill scene ownership, native actions, cooldown, cut retry and lease cancellation"
+        "Own-player Fury permanent tier transport, current snapshots and cursor recovery"
+        "PG local GM HP commands, online isolation, native death/revive and recovery consistency"
+        "Item use atomic consumption, durable recovery, cooldown isolation and rollback"
+        "Canonical source cannon multi-hit native results, conserved damage and first-cut effects"
+        "Current player defence/dodge cache provenance, committed profile revisions and stale attack invalidation"
+        "Current offensive cache field identities, float bits, independent revisions and incoming damage isolation"
+        "Character list preview uses saved equipment, fresh owner reads and current DataItem encoding"
+        "Strengthened equipment full cache composition, effects and first-impact resource transactions"
+        "Buff attribute source batches, watermarks, orphan reconciliation and complete scene lifecycle"
+
+  server:buff-panel:check:
+    desc: Verify Buff panel publication and the directly affected skill, ordinary and passive combat paths only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/buff-panel-check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/buff-panel-check/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/buff-panel-check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Own-player basic attribute rate packets, native consumer offsets, zero clearing and profile compatibility"
+        "Buff attribute source batches, watermarks, orphan reconciliation and complete scene lifecycle"
+        "Player target skill capability, native transport and distinct timing gates"
+        "Player ordinary attack deadlines, target incarnations, cancel and explicit inventory resources"
+        "Adventure road encrypted session opening, rejection, passive sources, reset and reconnect"
+        "Unified combat entry, independent conditional selectors, staged snapshots and no consumer aggregation"
+
+  server:buff-attributes:check:
+    desc: Verify Buff contribution batches, attribute snapshots and directly affected lifecycle chains only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/buff-attributes-check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/buff-attributes-check/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/buff-attributes-check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Buff attribute source batches, watermarks, orphan reconciliation and complete scene lifecycle"
+        "Unified attribute contribution sink, atomic source batches and idempotent notifications"
+        "Immutable battle attribute exit, precompiled expiry, atomic publication and scene authority"
+        "Current attribute factory, canonical native inventory, conditional channels, source lifecycle and macro gaps"
+        "Current player defence/dodge cache provenance, committed profile revisions and stale attack invalidation"
+        "Current offensive cache field identities, float bits, independent revisions and incoming damage isolation"
+        "Combat effect stacking, exclusion, source incarnations, periodic scheduling and explicit native buff metadata"
+        "Player target skill capability, native transport and distinct timing gates"
+        "Player ordinary attack deadlines, target incarnations, cancel and explicit inventory resources"
+        "Own-player Fury permanent tier transport, current snapshots and cursor recovery"
+        "Shared Fury area damage, atomic retries and native first-impact phases"
+        "PG native nearby revive, atomic safe point, control cleanup and dead login 1HP"
+        "Canonical target skill Session native chain, first-hit wear and reconnect"
+        "Buff session remaining time on reconnect, expiry and same-effect refresh"
+
+  server:combat-attributes:check:
+    desc: Verify unified combat formulas, conditional snapshot consumers and directly affected scene chains only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/combat-attributes-check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/combat-attributes-check/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/combat-attributes-check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Unified combat entry, independent conditional selectors, staged snapshots and no consumer aggregation"
+        "V15 ordinary melee hit/critical thresholds, float32 damage and explicit unsupported branches"
+        "V15 player-to-biology strict hit/critical, minimum-level rates and separate float32 physical damage"
+        "Player target skill hit, formula, defence and critical candidate"
+        "Fury tier lifecycle, attack deduplication and received damage channels"
+        "Player ordinary attack deadlines, target incarnations, cancel and explicit inventory resources"
+        "Instance-owned automatic melee, ordered cuts, persistence retries, target qualifications and current S219 presentation"
+        "Player target skill capability, native transport and distinct timing gates"
+        "Shared Fury area damage, atomic retries and native first-impact phases"
+        "Own-player Fury permanent tier transport, current snapshots and cursor recovery"
+        "Buff attribute source batches, watermarks, orphan reconciliation and complete scene lifecycle"
+        "Immutable battle attribute exit, precompiled expiry, atomic publication and scene authority"
+        "Current skill conditional child qualification"
+        "Read-only scene catalog identities, missing definitions and complete patrol fields"
+        "Confirmed semantic SQL names, unchanged resource arrays, idempotence and atomic DDL rollback"
+        "Canonical target skill Session native chain, first-hit wear and reconnect"
+
+  server:attribute-families:check:
+    desc: Verify conditional attribute decoders, compiled weapon/category stages, Buffs and directly affected combat only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/attribute-family-check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/attribute-family-check/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/attribute-family-check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Conditional attribute families, native stages, category and weapon snapshots, Buff decoder and expiry"
+        "Conditional Buff scene publication, native panel bytes, stacks and shared compiled expiry"
+        "Current attribute factory, canonical native inventory, conditional channels, source lifecycle and macro gaps"
+        "Equipment and level unified source production, compiled panel/combat output and live Buff expiry"
+        "Unified combat entry, independent conditional selectors, staged snapshots and no consumer aggregation"
+        "Immutable battle attribute exit, precompiled expiry, atomic publication and scene authority"
+        "Basic Buff compiled core, shared melee/skill/panel values and authoritative HP lifecycle"
+        "Canonical basic Buff Session skill, ordinary resources, temporary HP and login isolation"
+        "Strengthening full equipment contributions and persistent attributes"
+        "Strengthened equipment full cache composition, effects and first-impact resource transactions"
+        "Player ordinary attack deadlines, target incarnations, cancel and explicit inventory resources"
+        "Player target skill capability, native transport and distinct timing gates"
+        "Shared Fury area damage, atomic retries and native first-impact phases"
+        "Own-player Fury permanent tier transport, current snapshots and cursor recovery"
+
+  server:attribute-sources:check:
+    desc: Verify unified equipment/level/stat-point sources and directly affected snapshots, Buffs and combat only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/attribute-source-check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/attribute-source-check/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/attribute-source-check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Equipment and level unified source production, compiled panel/combat output and live Buff expiry"
+        "Unified attribute contribution sink, atomic source batches and idempotent notifications"
+        "Current attribute factory, canonical native inventory, conditional channels, source lifecycle and macro gaps"
+        "Immutable battle attribute exit, precompiled expiry, atomic publication and scene authority"
+        "Unified combat entry, independent conditional selectors, staged snapshots and no consumer aggregation"
+        "Current player defence/dodge cache provenance, committed profile revisions and stale attack invalidation"
+        "Current offensive cache field identities, float bits, independent revisions and incoming damage isolation"
+        "Strengthening full equipment contributions and persistent attributes"
+        "Strengthened equipment full cache composition, effects and first-impact resource transactions"
+        "Explicit pre-equipment baselines and candidate source boundaries"
+        "Current player stat point milestones, atomic allocation/reset, persistence and six attribute axes"
+        "Player stat point native encrypted allocation, rejection, progress publication and reconnect"
+        "Current experience thresholds, atomic rewards, qualified level growth, active attributes and XP wire bytes"
+        "Level-two shared growth, current skill combat and Fury preservation"
+        "Adventure road current grids, point budgets, native packets, atomic learning/reset and passive rebuild"
+        "Adventure road encrypted session opening, rejection, passive sources, reset and reconnect"
+        "Player ordinary attack deadlines, target incarnations, cancel and explicit inventory resources"
+        "Player target skill capability, native transport and distinct timing gates"
+        "Shared Fury area damage, atomic retries and native first-impact phases"
+        "Own-player Fury permanent tier transport, current snapshots and cursor recovery"
+
+  server:adventure-road:check:
+    desc: Verify adventure road grids, native lifecycle, atomic reset, passive composition and directly affected growth only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/adventure-road-check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/adventure-road-check/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/adventure-road-check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Adventure road current grids, point budgets, native packets, atomic learning/reset and passive rebuild"
+        "Adventure road encrypted session opening, rejection, passive sources, reset and reconnect"
+        "Current attribute factory, canonical native inventory, conditional channels, source lifecycle and macro gaps"
+        "Unified combat entry, independent conditional selectors, staged snapshots and no consumer aggregation"
+        "Unified attribute contribution sink, atomic source batches and idempotent notifications"
+        "Current own-player registered skill formula selection, WORD wrap, signed floor and source-qualified timing"
+        "Player target skill hit, formula, defence and critical candidate"
+        "Player ordinary attack deadlines, target incarnations, cancel and explicit inventory resources"
+        "Confirmed semantic SQL names, unchanged resource arrays, idempotence and atomic DDL rollback"
+        "Level-four ordinary skill registration, native incremental notice, rollback, duplicate isolation and reconnect"
+        "Current experience thresholds, atomic rewards, qualified level growth, active attributes and XP wire bytes"
+        "Strengthened equipment full cache composition, effects and first-impact resource transactions"
+        "Local GM experience, absolute levels, dynamic biology and selected monster deaths"
+        "Native quest inventory and currency rewards share atomic lifecycle"
+        "TCP monster death tick, native XP, ground visibility, full-bag refusal, reentry and atomic pickup"
+        "Version-bound RMI annotations, channel isolation and unknown-field preservation"
+
+  server:skill-level:check:
+    desc: Verify ordinary skill base levels, native registration/value batches, formula selection and affected growth chains only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/level-skill-check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/level-skill-check/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/level-skill-check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Profession skill conditions, source IDs and observed initial registration isolation"
+        "Level-four ordinary skill registration, native incremental notice, rollback, duplicate isolation and reconnect"
+        "Level-two shared growth, current skill combat and Fury preservation"
+        "Current own-player registered skill formula selection, WORD wrap, signed floor and source-qualified timing"
+        "Local GM experience, absolute levels, dynamic biology and selected monster deaths"
+        "Current experience thresholds, atomic rewards, qualified level growth, active attributes and XP wire bytes"
+        "Native quest inventory and currency rewards share atomic lifecycle"
+        "TCP monster death tick, native XP, ground visibility, full-bag refusal, reentry and atomic pickup"
+        "Version-bound RMI annotations, channel isolation and unknown-field preservation"
+
+  server:skill-multi-hit:check:
+    desc: Verify generic multi-hit expansion, damage units, current timing and source cannon native combat only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/skill-multi-hit-check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/skill-multi-hit-check/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/skill-multi-hit-check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Player target skill capability, native transport and distinct timing gates"
+        "Unified combat entry, independent conditional selectors, staged snapshots and no consumer aggregation"
+        "Canonical source cannon multi-hit native results, conserved damage and first-cut effects"
+        "Current own-player registered skill formula selection, WORD wrap, signed floor and source-qualified timing"
+
+  server:skill-fields:check:
+    desc: Verify current spell semantic fields, scoped DDL migration and directly affected skill consumers only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/skill-field-check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/skill-field-check/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/skill-field-check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Current spell execution field names, scoped migration, unchanged typed combat and atomic rollback"
+        "Profession skill conditions, source IDs and observed initial registration isolation"
+        "Current own-player registered skill formula selection, WORD wrap, signed floor and source-qualified timing"
+        "Canonical fire sword repeated native damage, biology slow expiry and conditional child tiers"
+        "Canonical source cannon multi-hit native results, conserved damage and first-cut effects"
+        "Confirmed semantic SQL names, unchanged resource arrays, idempotence and atomic DDL rollback"
+        "Monster skill scene ownership, native actions, cooldown, cut retry and lease cancellation"
+        "Current Fury complete canonical family, no associated spell and caster formula inputs"
+
+  server:conditional-skill:check:
+    desc: Verify conditional child effects, repeated fire skill damage and affected Buff/movement/AI consumers only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/conditional-skill-check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/conditional-skill-check/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/conditional-skill-check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Canonical fire sword repeated native damage, biology slow expiry and conditional child tiers"
+        "Canonical source cannon multi-hit native results, conserved damage and first-cut effects"
+        "Combat effect stacking, exclusion, source incarnations, periodic scheduling and explicit native buff metadata"
+        "Current skill conditional child qualification"
+        "Monster skill scene ownership, native actions, cooldown, cut retry and lease cancellation"
+        "Shared passive threat, target leases, Return continuity and static actor AI eligibility"
+        "Passive ordinary Hunt range, guard, native stop, target leases and Return cursor continuity"
+        "Patrol source-slot selection, independent rest, elapsed carry, repeated goals and death isolation"
+        "Player target skill capability, native transport and distinct timing gates"
+        "Buff attribute source batches, watermarks, orphan reconciliation and complete scene lifecycle"
+
+  server:stat-points:check:
+    desc: Verify current XP point milestones, native allocation/reset and the affected growth/attribute chain only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/stat-point-check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/stat-point-check/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/stat-point-check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Current player stat point milestones, atomic allocation/reset, persistence and six attribute axes"
+        "Player stat point native encrypted allocation, rejection, progress publication and reconnect"
+        "Current experience thresholds, atomic rewards, qualified level growth, active attributes and XP wire bytes"
+        "Adventure road current grids, point budgets, native packets, atomic learning/reset and passive rebuild"
+        "Adventure road encrypted session opening, rejection, passive sources, reset and reconnect"
+        "Immutable battle attribute exit, precompiled expiry, atomic publication and scene authority"
+        "Buff attribute source batches, watermarks, orphan reconciliation and complete scene lifecycle"
+        "Version-bound RMI annotations, channel isolation and unknown-field preservation"
+
+  server:test:
+    desc: Verify accounts, tickets, shared scenes, health commits, movement, inventory, buffs, mall and RMI annotations
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/check/"
+      - dotnet "{{.ROOT_DIR}}/work/build/check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll" {{.CLI_ARGS}}
+
+  server:start:
+    desc: Start the local server in the background and save logs under work/
+    cmds:
+      - powershell -NoProfile -File scripts/dev/local_server.ps1 -Mode start {{.CLI_ARGS}}
+
+  server:compile:
+    desc: Incrementally build Game and Archive once through the deployment entry without restarting or tests
+    cmds:
+      - powershell -NoProfile -File scripts/dev/local_server.ps1 -Mode build
+
+  server:deploy:
+    desc: Stop, copy the complete existing server build and dependencies, start and confirm ports and health
+    cmds:
+      - powershell -NoProfile -File scripts/dev/local_server.ps1 -Mode deploy {{.CLI_ARGS}}
+
+  server:restart-current:
+    desc: Restart only the current server runtime snapshot without compiling
+    cmds:
+      - powershell -NoProfile -File scripts/dev/local_server.ps1 -Mode restart-current
+
+  server:restart:
+    desc: Build or reuse a complete existing build, then stop, copy and start only the local server
+    cmds:
+      - powershell -NoProfile -File scripts/dev/local_server.ps1 -Mode restart {{.CLI_ARGS}}
+
+  server:stop:
+    desc: Finish the owned Game final-save shutdown and then drain the owned Archive
+    cmds:
+      - powershell -NoProfile -File scripts/dev/local_server.ps1 -Mode stop
+
+  server:status:
+    desc: Show the task-owned server process and latest log location
+    cmds:
+      - powershell -NoProfile -File scripts/dev/local_server.ps1 -Mode status
+
+  server:format:
+    desc: Format C# source
+    cmds:
+      - dotnet format Hxsy.sln --no-restore
+
+  strengthening:config:
+    desc: Show or atomically edit SQLite strengthening rules; a running server hot reloads in 2s
+    cmds:
+      - dotnet restore src/server/Compatibility/Impact.Server --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/strengthening-config/"
+      - dotnet build src/server/Compatibility/Impact.Server --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/strengthening-config/"
+      - dotnet "{{.ROOT_DIR}}/work/build/strengthening-config/Impact.Server/bin/Debug/net8.0/Impact.Server.dll" "{{.ROOT_DIR}}" strengthening-config {{.CLI_ARGS}}
+
+  server:runtime-config:check:
+    desc: Verify runtime configuration, GM, drop/mall/scene consumers and separate XP multipliers only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/runtime-configuration/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/runtime-configuration/"
+      - dotnet restore src/tools/Impact.Gm --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/runtime-configuration/"
+      - dotnet build src/tools/Impact.Gm --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/runtime-configuration/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/runtime-configuration/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Runtime configuration migration, unified snapshots, GM API, live views and fixed-point experience"
+        "Strengthening atomic batches, potential guarantee, config hot reload, native fields and source catalog"
+        "Item-mall atomic debit, persistent orders, claim rollback and concurrent isolation"
+        "TCP mall browse/buy/pending/claim with World replies and Zone inventory updates"
+        "Local scene instance identities, interest hysteresis and current goal snapshot propagation"
+        "Shared scene TCP views, HP deltas, independent interest and stale lease isolation"
+        "Instance-owned automatic melee, ordered cuts, persistence retries, target qualifications and current S219 presentation"
+        "Monster skill scene ownership, native actions, cooldown, cut retry and lease cancellation"
+        "Current experience thresholds, atomic rewards, qualified level growth, active attributes and XP wire bytes"
+        "Monster canonical rewards, high-level sources, death ownership, atomic XP, full-bag ground fallback and exactly-once pickup"
+        "TCP monster death tick, native XP, ground visibility, full-bag refusal, reentry and atomic pickup"
+        "Native quest inventory and currency rewards share atomic lifecycle"
+        "Local GM experience, absolute levels, dynamic biology and selected monster deaths"
+        "Current currency ledger migration, atomic balances and snapshot reload"
+        "Activity operation state, timed births, live removal and current scene binding isolation"
+      - >-
+        uv run --frozen python scripts/dev/check_server_reuse.py --files
+        src/server/Shared/Impact.Gameplay.Core/Domain/ServerRuntimePolicy.cs
+        src/server/Shared/Impact.Gameplay.Core/Domain/CharacterExperiencePolicy.cs
+        src/server/Shared/Impact.Gameplay.Core/Domain/LocalSceneState.cs
+        src/server/Shared/Impact.Gameplay.Core/Domain/SharedSceneInstance.cs
+        src/server/Shared/Impact.Gameplay.Core/Domain/SharedSceneAutomaticCombat.cs
+        src/server/Shared/Impact.Gameplay.Core/Domain/SharedSceneMonsterSkills.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/ConfigurationSnapshot.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/ServerRuntimeConfiguration.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/StrengtheningConfiguration.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/BusinessDatabase.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/GroundTreasureTransaction.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/MonsterRewardStore.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/ItemMallStore.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/CharacterExperienceStore.cs
+        src/server/Shared/Impact.Gameplay.Core/Persistence/NativeQuestStore.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSession.MonsterRewards.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSceneDefinition.cs
+        src/server/Services/Impact.Game/SceneCompatibility/ZoneSceneRuntime.cs
+        src/server/Services/Impact.Game/SceneCompatibility/LocalSceneRegistry.cs
+        src/server/Services/Impact.Game/Composition/LocalServer.cs
+        src/server/Services/Impact.Game/Legacy/LocalAuthenticationHost.cs
+        src/server/Services/Impact.Game/Legacy/RuntimeConfigurationEndpoints.cs
+        src/server/Compatibility/Impact.Server/Program.cs
+
+  launcher:build:
+    desc: Build the local Impact launcher and native login bridge
+    cmds:
+      - dotnet restore src/launcher/Impact.Launcher/Impact.Launcher.csproj --locked-mode
+      - dotnet build src/launcher/Impact.Launcher/Impact.Launcher.csproj --no-restore
+      - task: launcher:bridge:build
+
+  launcher:test:
+    desc: Verify Windows-encrypted remembered passwords, account binding, opt-out and settings recovery
+    cmds:
+      - dotnet restore tests/Impact.Launcher.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/check/"
+      - dotnet build tests/Impact.Launcher.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/check/"
+      - dotnet "{{.ROOT_DIR}}/work/build/check/Impact.Launcher.Tests/bin/Debug/net8.0-windows/Impact.Launcher.Tests.dll"
+
+  launcher:bridge:build:
+    desc: Compile the Windows x64 local SDK callback bridge
+    cmds:
+      - powershell -NoProfile -File scripts/dev/build_local_platform.ps1
+
+  gm:build:
+    desc: Build the loopback browser-based GM framework with locked dependencies
+    cmds:
+      - pwsh -NoProfile -File scripts/dev/build_gm.ps1
+
+  gm:
+    desc: Run local GM commands (help, hp, heal, kill, revive, exp, level, spawn, killtarget)
+    cmds:
+      - powershell -NoProfile -File scripts/dev/gm_command.ps1 {{.CLI_ARGS}}
+
+  server:gm:god:check:
+    desc: Verify GM damage immunity and directly affected scene damage paths only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/gm-god-check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/gm-god-check/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/gm-god-check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "PG local GM HP commands, online isolation, native death/revive and recovery consistency"
+        "Ordinary attack cut ownership, deadlines, stale-plan isolation and atomic SQLite player HP"
+        "Instance-owned automatic melee, ordered cuts, persistence retries, target qualifications and current S219 presentation"
+        "Monster skill scene ownership, native actions, cooldown, cut retry and lease cancellation"
+        "Player ordinary attack deadlines, target incarnations, cancel and explicit inventory resources"
+        "Player target skill capability, native transport and distinct timing gates"
+        "Local GM experience, absolute levels, dynamic biology and selected monster deaths"
+
+  server:gm:gameplay:check:
+    desc: Verify GM growth, dynamic monsters, target deaths and directly affected scene/reward paths only
+    cmds:
+      - dotnet restore tests/Impact.Server.Tests --locked-mode "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/gm-gameplay-check/"
+      - dotnet build tests/Impact.Server.Tests --no-restore "-p:HxsyBuildRoot={{.ROOT_DIR}}/work/build/gm-gameplay-check/"
+      - >-
+        dotnet "{{.ROOT_DIR}}/work/build/gm-gameplay-check/Impact.Server.Tests/bin/Debug/net8.0/Impact.Server.Tests.dll"
+        "Local GM experience, absolute levels, dynamic biology and selected monster deaths"
+        "PG local GM HP commands, online isolation, native death/revive and recovery consistency"
+        "Current experience thresholds, atomic rewards, qualified level growth, active attributes and XP wire bytes"
+        "Read-only scene catalog identities, missing definitions and complete patrol fields"
+        "Shared scene TCP views, HP deltas, independent interest and stale lease isolation"
+        "Shared Fury area damage, atomic retries and native first-impact phases"
+
+  gm:run:
+    desc: Run the browser-based GM framework on http://127.0.0.1:6580
+    cmds:
+      - task: gm:build
+      - dotnet "{{.ROOT_DIR}}/work/build/Impact.Gm/bin/Debug/net8.0/Impact.Gm.dll"
+
+  gm:test:
+    desc: Verify GM item grants, online synchronization, item definitions and schema migration only
+    cmds:
+      - task: server:test
+        vars:
+          CLI_ARGS: >-
+            "GM item delivery atomic stacks, audit, idempotency, migration and canonical source qualification"
+            "PG local GM HP commands, online isolation, native death/revive and recovery consistency"
+            "Business schema migration preserves progress and rolls back conflicts"
+            "Impact item columns, stack/durability policies and observed starter equipment"
+
+  gm:start:
+    desc: Start the browser-based GM framework in the background with private logs under work/
+    cmds:
+      - task: gm:build
+      - task: archive:build
+      - pwsh -NoProfile -File scripts/dev/local_gm.ps1 -Mode start
+
+  gm:stop:
+    desc: Stop only the task-owned GM framework host
+    cmds:
+      - pwsh -NoProfile -File scripts/dev/local_gm.ps1 -Mode stop
+
+  gm:status:
+    desc: Show the GM framework host and local address
+    cmds:
+      - pwsh -NoProfile -File scripts/dev/local_gm.ps1 -Mode status
+
+  launcher:run:
+    desc: Open the local account registration and password login window
+    cmds:
+      - task: launcher:build
+      - powershell -NoProfile -File scripts/dev/local_launcher.ps1 {{.CLI_ARGS}}
+
+  client:local:
+    desc: Back up client endpoint configuration and point it to localhost
+    cmds:
+      - powershell -NoProfile -File scripts/dev/client_endpoint.ps1 -Mode local
+
+  client:restore:
+    desc: Restore the original client endpoint configuration
+    cmds:
+      - powershell -NoProfile -File scripts/dev/client_endpoint.ps1 -Mode restore
+
+  client:status:
+    desc: Show the current client endpoint configuration
+    cmds:
+      - powershell -NoProfile -File scripts/dev/client_endpoint.ps1 -Mode status
+
+  capture:official:
+    desc: Capture official game traffic for creation and first-scene initialization
+    cmds:
+      - powershell -NoProfile -File scripts/dev/capture_official.ps1 {{.CLI_ARGS}}
+
+  capture:watch:
+    desc: Record game process TCP endpoints under work/ without account data
+    cmds:
+      - powershell -NoProfile -File scripts/dev/watch_game_connections.ps1 {{.CLI_ARGS}}
+
+  capture:mall:
+    desc: Capture only specified official game hosts for offline mall message filtering
+    cmds:
+      - powershell -NoProfile -File scripts/dev/capture_official.ps1 -Scope Mall -Purpose "Official mall catalog, categories, search and gift bag details" {{.CLI_ARGS}}
+
+  capture:mark:
+    desc: Record a timestamped operation marker in the active official gameplay capture
+    cmds:
+      - uv run --frozen python scripts/dev/capture_marker.py {{.CLI_ARGS}}
+
+  capture:analyze:
+    desc: Summarize captured TCP streams and compare process endpoints without decoding payloads
+    cmds:
+      - uv run --frozen python scripts/dev/analyze_game_capture.py {{.CLI_ARGS}}
+
+  capture:keys:build:
+    desc: Build the offline C# key-search helper with locked dependencies
+    cmds:
+      - dotnet restore src/tools/Impact.CaptureKeySearch/Impact.CaptureKeySearch.csproj --locked-mode
+      - dotnet build src/tools/Impact.CaptureKeySearch/Impact.CaptureKeySearch.csproj -c Release --no-restore
+
+  capture:keys:search:
+    desc: Search the captured client's weak random seed space using a supplied known-plaintext hypothesis
+    cmds:
+      - task: capture:keys:build
+      - dotnet "{{.ROOT_DIR}}/work/build/Impact.CaptureKeySearch/bin/Release/net8.0/Impact.CaptureKeySearch.dll" {{.CLI_ARGS}}
+
+  capture:keys:test:
+    desc: Verify RFC RC4 vectors, weak rand aliases and seed-search interval boundaries
+    cmds:
+      - task: capture:keys:build
+      - dotnet "{{.ROOT_DIR}}/work/build/Impact.CaptureKeySearch/bin/Release/net8.0/Impact.CaptureKeySearch.dll" --self-test
+
+  capture:decrypt:
+    desc: Reassemble a captured stream and apply a supplied unique key under work/
+    cmds:
+      - uv run --frozen python scripts/dev/decrypt_game_capture.py {{.CLI_ARGS}}
+
+  capture:mall:filter:
+    desc: Export verified mall messages and reconstructed catalogs from a decoded .58 stream
+    cmds:
+      - uv run --frozen python scripts/dev/filter_mall_capture.py {{.CLI_ARGS}}
+
+  capture:mall:test:
+    desc: Verify directional mall selection and strict generic fragment reassembly
+    cmds:
+      - uv run --frozen python scripts/dev/filter_mall_capture.py --self-test
+
+  lint:
+    desc: Check Python tooling
+    cmds:
+      - uv run --frozen ruff check .
+      - uv run --frozen ruff format --check .
+
+  format:
+    desc: Fix Python lint and formatting
+    cmds:
+      - uv run --frozen ruff check --fix .
+      - uv run --frozen ruff format .

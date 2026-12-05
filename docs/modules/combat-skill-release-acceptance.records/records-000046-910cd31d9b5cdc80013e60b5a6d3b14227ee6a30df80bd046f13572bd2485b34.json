@@ -1,0 +1,2626 @@
+{
+  "SchemaVersion": 1,
+  "Records": [
+    {
+      "ClassMask": 16384,
+      "Branch": 1,
+      "SkillId": 52958,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-lance-choice029-b1-52958-20261022",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "paired-marker-resource-choice",
+      "ReviewKind": "typed-paired-marker-resource-choice",
+      "PairedMarkerChoice": {
+        "Controller": 52974,
+        "ActualControllerRank": 88,
+        "Choice": 52958,
+        "PermanentChildRank": 0,
+        "ControllerQualification": {
+          "SchemaVersion": 1,
+          "SourceKind": "actual-selected-paired-marker-controller",
+          "Source": {
+            "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+            "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+            "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+            "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+            "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+            "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+            "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+            "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+            "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+            "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+          },
+          "ClassMask": 16384,
+          "Branch": 1,
+          "SkillId": 52974,
+          "ActualCharacterLevel": 85,
+          "ActualExpertLevel": 60,
+          "RangeId": "16384:1:60-89",
+          "FromLevel": 60,
+          "ToLevel": 89,
+          "Choices": [
+            52957,
+            52958,
+            52973,
+            52972
+          ],
+          "SelectedRange": {
+            "RangeId": "16384:1:60-89",
+            "OwnerClassMask": 16384,
+            "Profession": "魔枪",
+            "Branch": 1,
+            "FromLevel": 60,
+            "ToLevel": 89,
+            "ProbeCharacterLevel": 85,
+            "ProbeOppositeBranchLevel": 1,
+            "CommonAllocationEmpty": true,
+            "ProbeOnly": true,
+            "BothEndpointsProjected": true,
+            "Qualified": true,
+            "Diagnostic": null,
+            "DefinitionRoots": [
+              {
+                "DefinitionId": 30,
+                "EffectIds": [
+                  120102,
+                  120111,
+                  120130,
+                  120114,
+                  120671
+                ]
+              }
+            ],
+            "RootSelectionFingerprintSha256": "f65571f696d1662ccf52cc9a59484b4e5a155912132b1280ca35d50e83806565",
+            "GrantedSkills": [
+              52963,
+              52971,
+              52972,
+              52973,
+              52974
+            ],
+            "Swaps": [
+              {
+                "From": 52956,
+                "To": 52971
+              },
+              {
+                "From": 52959,
+                "To": 52973
+              },
+              {
+                "From": 52960,
+                "To": 52972
+              },
+              {
+                "From": 52965,
+                "To": 52974
+              }
+            ],
+            "EffectiveRegistrationCandidates": [
+              52951,
+              52952,
+              52953,
+              52954,
+              52955,
+              52961,
+              52963,
+              52971,
+              52972,
+              52973,
+              52974,
+              62005,
+              62006,
+              62009,
+              62029
+            ]
+          },
+          "Boundary": "Controller source only. Positive controller wire rank, temporary unlearned child, exact owned resources and full native release remain independent requirements."
+        },
+        "TemporaryOnly": true,
+        "FirstRequired": 2,
+        "SecondRequired": 1
+      },
+      "EffectStatus": "真实双印记2+1，自然准备3次；选择子技实际接纳/完整End及精确源消费通过。",
+      "Issue": "临时选择资格来自本分支真实正登记控制器；子技能永久登记0。完整伤害/恢复、全部Buff寿命、返印机制、官服算法与图形界面另验。",
+      "Facts": {
+        "LegalSource": true,
+        "ParentPositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "CurrentPairedMarkerFamilyQualified": true,
+        "ActualControllerPositiveRegistration": true,
+        "ActualUniqueOwnedMarkerCombinationAtDispatch": true,
+        "NoPersistentChildRegistrationAdded": true,
+        "NaturalProducerInputsFullyObserved": true,
+        "ExactOwnedMarkerConsumption": true,
+        "WholeLocalFrameBijection": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-lance-choice029-b1-52958-20261022/admission-2966.json",
+        "work/logs/20261022/skill-release-lance-choice029-b1-52958-20261022/frames.json",
+        "work/logs/20261022/skill-release-lance-choice029-b1-52958-20261022/lance-choice-control-2966-52958.json",
+        "work/logs/20261022/skill-release-lance-choice029-b1-52958-20261022/release-2966.json",
+        "work/logs/20261022/skill-release-lance-choice029-b1-52958-20261022/setup.json",
+        "work/logs/20261022/skill-release-lance-choice029-b1-52958-20261022/sources-2966.json",
+        "work/logs/20261022/skill-release-lance-choice029-b1-52958-20261022/wrapper-batch.json",
+        "work/logs/20261022/skill-release-lance-choice029-b1-52958-20261022/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-lance-choice029-b1-52958-20261022/wrapper-map-whole-append.stderr.log",
+        "work/tmp/lance-choice-harness002-20261022-artifacts.json",
+        "work/tmp/lance-choice-harness002-20261022-proof.json",
+        "work/tmp/lance-choice-harness002-20261022-sources.json",
+        "work/tmp/lance-choice-post-harness-fleet-20261022.json",
+        "work/tmp/lance-choice029-b1-52958-catalog-20261022.json",
+        "work/tmp/lance-paired-marker-catalog-binaries/2413d4a7b49bf6ad55de0fabf00aa88619d240d99e4a38b99dbe2793938970d3/Impact.Map.dll",
+        "work/tmp/lance-paired-marker-catalog-binaries/39fa911bdf530e5014c5cbba3008167d168357f95ce77f4dcf8a594785601f3d/Impact.Gameplay.Core.dll",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/export_book_queue_control_acceptance_catalog.ps1",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/export_lance_paired_marker_acceptance_catalog.ps1",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_book_queue_control_skill_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_dedicated_skill_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_lance_paired_marker_skill_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_native_skill_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_book_queue_control.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_lance_paired_marker_catalog.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_lance_paired_marker_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_tiers.py",
+        "work/tmp/retained003-reuse002-20261022-product-artifacts.json",
+        "work/tmp/retained003-reuse002-20261022-product-proof.json",
+        "work/tmp/retained003-reuse002-20261022-product-sources.json",
+        "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/lance-choice029-b1-52958-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b1-52958-20261022/admission-2966.json",
+          "Sha256": "fdefdb5ffedcd1e7ebc9601da1a049b57e1754d75432cca4fdd91c2f4a26dfc7"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b1-52958-20261022/frames.json",
+          "Sha256": "7fdef77d2a5fc0f01d6db3be50693d20e94d49f121d64d37d24918f2e08f938d"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b1-52958-20261022/lance-choice-control-2966-52958.json",
+          "Sha256": "6c9978b3159d9470ac6b1f5e523aac5c8d8dbbec5b9c535106b08721b3b3ac8c"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b1-52958-20261022/release-2966.json",
+          "Sha256": "f125076885dcf9a1a9868a75e7e110973b74efe0bb5ce9965ea6b2a1ce81cdbf"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b1-52958-20261022/setup.json",
+          "Sha256": "270b8de02b17be2d2c1f0e6164c0ce1f2ee79bcb3c4d8993ac1b589410ce2300"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b1-52958-20261022/sources-2966.json",
+          "Sha256": "411541880b30694dad13c00c24afa96b40b672d6adccee167a7d1a93ca41392e"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b1-52958-20261022/wrapper-batch.json",
+          "Sha256": "31c7d4e0e5e242326a2986804ea94616417368d872d54c21d757229f519fcb0b"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b1-52958-20261022/wrapper-map-whole-append.log",
+          "Sha256": "fc9c0a70a590295179ad45444b31a5f73e3f17ebca1b3114bfbc00389513f891"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b1-52958-20261022/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/lance-choice-harness002-20261022-artifacts.json",
+          "Sha256": "af48f0bdb0e24f26a67052baa85e09928425275fabee8f08afbd06e3f4005556"
+        },
+        {
+          "Path": "work/tmp/lance-choice-harness002-20261022-proof.json",
+          "Sha256": "38aaf9ae40e39a7e13d4abfdd31620e01dc41ad96247958dd9c8b0a55cc1cf06"
+        },
+        {
+          "Path": "work/tmp/lance-choice-harness002-20261022-sources.json",
+          "Sha256": "289196e0494ae73bf018a41763da92eb0981e7c9fd44232816c1f56021fc7176"
+        },
+        {
+          "Path": "work/tmp/lance-choice-post-harness-fleet-20261022.json",
+          "Sha256": "f950d9fc7e1dd7cc12cae81c4502d953b4b630405c0da9988e50e8cb6aa3b1c5"
+        },
+        {
+          "Path": "work/tmp/lance-choice029-b1-52958-catalog-20261022.json",
+          "Sha256": "83356fed766a0597a03f6a34bdde56f9405e089fcd693a81c6d1827a6f4b51ae"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-catalog-binaries/2413d4a7b49bf6ad55de0fabf00aa88619d240d99e4a38b99dbe2793938970d3/Impact.Map.dll",
+          "Sha256": "2413d4a7b49bf6ad55de0fabf00aa88619d240d99e4a38b99dbe2793938970d3"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-catalog-binaries/39fa911bdf530e5014c5cbba3008167d168357f95ce77f4dcf8a594785601f3d/Impact.Gameplay.Core.dll",
+          "Sha256": "39fa911bdf530e5014c5cbba3008167d168357f95ce77f4dcf8a594785601f3d"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/export_book_queue_control_acceptance_catalog.ps1",
+          "Sha256": "02e344aa70ae1f40f8959cf4c669591d94c6df2ec2efbdf9e7c66062c2e06b5c"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/export_lance_paired_marker_acceptance_catalog.ps1",
+          "Sha256": "669788e9759a92dc233e4735293282020cb8e93461a3c0678475593bc74faa81"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_book_queue_control_skill_release.py",
+          "Sha256": "840d902de16a70521bed233fd1f0fbbbae8d53963f09f0dcbcc625353374105b"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_dedicated_skill_release.py",
+          "Sha256": "329658d7aae8103e4652df934ec619104e10cf82ecc51a93a4498935e3686fa0"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_lance_paired_marker_skill_release.py",
+          "Sha256": "e443499bc81ad971c0eb38c5104a56039fad0a6e6e1ce25095c78262d6f2fbb5"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_native_skill_release.py",
+          "Sha256": "9940c2dea0c45be0f054ffabb3856fc7512387fc701a8b213e734900edff3511"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_book_queue_control.py",
+          "Sha256": "4200392902fb2030439b90038743065a853fb1c63350456b833e33ea30522b5e"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_lance_paired_marker_catalog.py",
+          "Sha256": "c4eb680f1ffdf39a91e503601672978321ab4fc26a91a557316c7df75e2e7ad9"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_lance_paired_marker_release.py",
+          "Sha256": "debe4649a134fcd032b2f11e97785dd7b98671d9f8753f8d77c15bcb62579b72"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_tiers.py",
+          "Sha256": "da74091dae3e4046e8f96566253947b6fe987935b3548089b89afd7a1065a280"
+        },
+        {
+          "Path": "work/tmp/retained003-reuse002-20261022-product-artifacts.json",
+          "Sha256": "2311699276c97d1f9e8027f25c5bba994374cd7aa490d0123ed2d9285b2f6ae2"
+        },
+        {
+          "Path": "work/tmp/retained003-reuse002-20261022-product-proof.json",
+          "Sha256": "1fd5bf01ae407f693bd1c6504f98fd061b70c79d33f97584a55e1910d8f09866"
+        },
+        {
+          "Path": "work/tmp/retained003-reuse002-20261022-product-sources.json",
+          "Sha256": "73750a08465c2c95a7860bfe6e5fa2a2ef13d62f6caa36bb64f85def298bf7e8"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "Sha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/lance-choice029-b1-52958-review-20261022.json",
+          "Sha256": "86bb5aa12bd73fc38efec962fcb15746d3fce462c1dbd190b85b8133658efdc2"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/lance-choice029-b1-52958-review-20261022.json",
+        "Sha256": "86bb5aa12bd73fc38efec962fcb15746d3fce462c1dbd190b85b8133658efdc2"
+      }
+    },
+    {
+      "ClassMask": 16384,
+      "Branch": 1,
+      "SkillId": 52973,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-lance-choice029-b1-52973-20261022",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "paired-marker-resource-choice",
+      "ReviewKind": "typed-paired-marker-resource-choice",
+      "PairedMarkerChoice": {
+        "Controller": 52974,
+        "ActualControllerRank": 88,
+        "Choice": 52973,
+        "PermanentChildRank": 0,
+        "ControllerQualification": {
+          "SchemaVersion": 1,
+          "SourceKind": "actual-selected-paired-marker-controller",
+          "Source": {
+            "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+            "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+            "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+            "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+            "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+            "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+            "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+            "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+            "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+            "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+          },
+          "ClassMask": 16384,
+          "Branch": 1,
+          "SkillId": 52974,
+          "ActualCharacterLevel": 85,
+          "ActualExpertLevel": 60,
+          "RangeId": "16384:1:60-89",
+          "FromLevel": 60,
+          "ToLevel": 89,
+          "Choices": [
+            52957,
+            52958,
+            52973,
+            52972
+          ],
+          "SelectedRange": {
+            "RangeId": "16384:1:60-89",
+            "OwnerClassMask": 16384,
+            "Profession": "魔枪",
+            "Branch": 1,
+            "FromLevel": 60,
+            "ToLevel": 89,
+            "ProbeCharacterLevel": 85,
+            "ProbeOppositeBranchLevel": 1,
+            "CommonAllocationEmpty": true,
+            "ProbeOnly": true,
+            "BothEndpointsProjected": true,
+            "Qualified": true,
+            "Diagnostic": null,
+            "DefinitionRoots": [
+              {
+                "DefinitionId": 30,
+                "EffectIds": [
+                  120102,
+                  120111,
+                  120130,
+                  120114,
+                  120671
+                ]
+              }
+            ],
+            "RootSelectionFingerprintSha256": "f65571f696d1662ccf52cc9a59484b4e5a155912132b1280ca35d50e83806565",
+            "GrantedSkills": [
+              52963,
+              52971,
+              52972,
+              52973,
+              52974
+            ],
+            "Swaps": [
+              {
+                "From": 52956,
+                "To": 52971
+              },
+              {
+                "From": 52959,
+                "To": 52973
+              },
+              {
+                "From": 52960,
+                "To": 52972
+              },
+              {
+                "From": 52965,
+                "To": 52974
+              }
+            ],
+            "EffectiveRegistrationCandidates": [
+              52951,
+              52952,
+              52953,
+              52954,
+              52955,
+              52961,
+              52963,
+              52971,
+              52972,
+              52973,
+              52974,
+              62005,
+              62006,
+              62009,
+              62029
+            ]
+          },
+          "Boundary": "Controller source only. Positive controller wire rank, temporary unlearned child, exact owned resources and full native release remain independent requirements."
+        },
+        "TemporaryOnly": true,
+        "FirstRequired": 1,
+        "SecondRequired": 2
+      },
+      "EffectStatus": "真实双印记1+2，自然准备3次；选择子技实际接纳/完整End及精确源消费通过。",
+      "Issue": "临时选择资格来自本分支真实正登记控制器；子技能永久登记0。完整伤害/恢复、全部Buff寿命、返印机制、官服算法与图形界面另验。",
+      "Facts": {
+        "LegalSource": true,
+        "ParentPositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "CurrentPairedMarkerFamilyQualified": true,
+        "ActualControllerPositiveRegistration": true,
+        "ActualUniqueOwnedMarkerCombinationAtDispatch": true,
+        "NoPersistentChildRegistrationAdded": true,
+        "NaturalProducerInputsFullyObserved": true,
+        "ExactOwnedMarkerConsumption": true,
+        "WholeLocalFrameBijection": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-lance-choice029-b1-52973-20261022/admission-2966.json",
+        "work/logs/20261022/skill-release-lance-choice029-b1-52973-20261022/frames.json",
+        "work/logs/20261022/skill-release-lance-choice029-b1-52973-20261022/lance-choice-control-2966-52973.json",
+        "work/logs/20261022/skill-release-lance-choice029-b1-52973-20261022/release-2966.json",
+        "work/logs/20261022/skill-release-lance-choice029-b1-52973-20261022/setup.json",
+        "work/logs/20261022/skill-release-lance-choice029-b1-52973-20261022/sources-2966.json",
+        "work/logs/20261022/skill-release-lance-choice029-b1-52973-20261022/wrapper-batch.json",
+        "work/logs/20261022/skill-release-lance-choice029-b1-52973-20261022/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-lance-choice029-b1-52973-20261022/wrapper-map-whole-append.stderr.log",
+        "work/tmp/lance-choice-harness002-20261022-artifacts.json",
+        "work/tmp/lance-choice-harness002-20261022-proof.json",
+        "work/tmp/lance-choice-harness002-20261022-sources.json",
+        "work/tmp/lance-choice-post-harness-fleet-20261022.json",
+        "work/tmp/lance-choice029-b1-52973-catalog-20261022.json",
+        "work/tmp/lance-paired-marker-catalog-binaries/2413d4a7b49bf6ad55de0fabf00aa88619d240d99e4a38b99dbe2793938970d3/Impact.Map.dll",
+        "work/tmp/lance-paired-marker-catalog-binaries/39fa911bdf530e5014c5cbba3008167d168357f95ce77f4dcf8a594785601f3d/Impact.Gameplay.Core.dll",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/export_book_queue_control_acceptance_catalog.ps1",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/export_lance_paired_marker_acceptance_catalog.ps1",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_book_queue_control_skill_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_dedicated_skill_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_lance_paired_marker_skill_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_native_skill_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_book_queue_control.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_lance_paired_marker_catalog.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_lance_paired_marker_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_tiers.py",
+        "work/tmp/retained003-reuse002-20261022-product-artifacts.json",
+        "work/tmp/retained003-reuse002-20261022-product-proof.json",
+        "work/tmp/retained003-reuse002-20261022-product-sources.json",
+        "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/lance-choice029-b1-52973-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b1-52973-20261022/admission-2966.json",
+          "Sha256": "d24799151563691f9a9ab946ec59ccfc12400b7cea0ddbe7f58cc79590504699"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b1-52973-20261022/frames.json",
+          "Sha256": "423dec367ef6075de07ea6625e5cf35a91b9b0310537e5445952904945f6433d"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b1-52973-20261022/lance-choice-control-2966-52973.json",
+          "Sha256": "2bab0dcc00b199b59ce9dac10bb0d8325b773e28b5cdc0187783b42f81df9569"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b1-52973-20261022/release-2966.json",
+          "Sha256": "28297dd1347661d9ab1801d1ab1153e87ac80b706bce41e6e6e8bc1927d958ea"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b1-52973-20261022/setup.json",
+          "Sha256": "9dd9a1506c7976f3b73c6928c843fda59ad3be0bdd8684f0f3607f7b56c8d548"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b1-52973-20261022/sources-2966.json",
+          "Sha256": "411541880b30694dad13c00c24afa96b40b672d6adccee167a7d1a93ca41392e"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b1-52973-20261022/wrapper-batch.json",
+          "Sha256": "b80ffc9b0b692e7fc3e5ab341f33ba6f103749e70722e06841f8571ed8bc3030"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b1-52973-20261022/wrapper-map-whole-append.log",
+          "Sha256": "f600b4abeb59c837e010f52238dd61650dc5c20ec453861d6563a5915d5d37d4"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b1-52973-20261022/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/lance-choice-harness002-20261022-artifacts.json",
+          "Sha256": "af48f0bdb0e24f26a67052baa85e09928425275fabee8f08afbd06e3f4005556"
+        },
+        {
+          "Path": "work/tmp/lance-choice-harness002-20261022-proof.json",
+          "Sha256": "38aaf9ae40e39a7e13d4abfdd31620e01dc41ad96247958dd9c8b0a55cc1cf06"
+        },
+        {
+          "Path": "work/tmp/lance-choice-harness002-20261022-sources.json",
+          "Sha256": "289196e0494ae73bf018a41763da92eb0981e7c9fd44232816c1f56021fc7176"
+        },
+        {
+          "Path": "work/tmp/lance-choice-post-harness-fleet-20261022.json",
+          "Sha256": "f950d9fc7e1dd7cc12cae81c4502d953b4b630405c0da9988e50e8cb6aa3b1c5"
+        },
+        {
+          "Path": "work/tmp/lance-choice029-b1-52973-catalog-20261022.json",
+          "Sha256": "86b5480cad65c6deebc9587fd09e55d03906a3a6f8157892b6a8ebba5ab705e8"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-catalog-binaries/2413d4a7b49bf6ad55de0fabf00aa88619d240d99e4a38b99dbe2793938970d3/Impact.Map.dll",
+          "Sha256": "2413d4a7b49bf6ad55de0fabf00aa88619d240d99e4a38b99dbe2793938970d3"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-catalog-binaries/39fa911bdf530e5014c5cbba3008167d168357f95ce77f4dcf8a594785601f3d/Impact.Gameplay.Core.dll",
+          "Sha256": "39fa911bdf530e5014c5cbba3008167d168357f95ce77f4dcf8a594785601f3d"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/export_book_queue_control_acceptance_catalog.ps1",
+          "Sha256": "02e344aa70ae1f40f8959cf4c669591d94c6df2ec2efbdf9e7c66062c2e06b5c"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/export_lance_paired_marker_acceptance_catalog.ps1",
+          "Sha256": "669788e9759a92dc233e4735293282020cb8e93461a3c0678475593bc74faa81"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_book_queue_control_skill_release.py",
+          "Sha256": "840d902de16a70521bed233fd1f0fbbbae8d53963f09f0dcbcc625353374105b"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_dedicated_skill_release.py",
+          "Sha256": "329658d7aae8103e4652df934ec619104e10cf82ecc51a93a4498935e3686fa0"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_lance_paired_marker_skill_release.py",
+          "Sha256": "e443499bc81ad971c0eb38c5104a56039fad0a6e6e1ce25095c78262d6f2fbb5"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_native_skill_release.py",
+          "Sha256": "9940c2dea0c45be0f054ffabb3856fc7512387fc701a8b213e734900edff3511"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_book_queue_control.py",
+          "Sha256": "4200392902fb2030439b90038743065a853fb1c63350456b833e33ea30522b5e"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_lance_paired_marker_catalog.py",
+          "Sha256": "c4eb680f1ffdf39a91e503601672978321ab4fc26a91a557316c7df75e2e7ad9"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_lance_paired_marker_release.py",
+          "Sha256": "debe4649a134fcd032b2f11e97785dd7b98671d9f8753f8d77c15bcb62579b72"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_tiers.py",
+          "Sha256": "da74091dae3e4046e8f96566253947b6fe987935b3548089b89afd7a1065a280"
+        },
+        {
+          "Path": "work/tmp/retained003-reuse002-20261022-product-artifacts.json",
+          "Sha256": "2311699276c97d1f9e8027f25c5bba994374cd7aa490d0123ed2d9285b2f6ae2"
+        },
+        {
+          "Path": "work/tmp/retained003-reuse002-20261022-product-proof.json",
+          "Sha256": "1fd5bf01ae407f693bd1c6504f98fd061b70c79d33f97584a55e1910d8f09866"
+        },
+        {
+          "Path": "work/tmp/retained003-reuse002-20261022-product-sources.json",
+          "Sha256": "73750a08465c2c95a7860bfe6e5fa2a2ef13d62f6caa36bb64f85def298bf7e8"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "Sha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/lance-choice029-b1-52973-review-20261022.json",
+          "Sha256": "e71c5f00acd5e6c37c5bc050ead8ad7eaab7e6434e9cf26a06c15fd959cddcaa"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/lance-choice029-b1-52973-review-20261022.json",
+        "Sha256": "e71c5f00acd5e6c37c5bc050ead8ad7eaab7e6434e9cf26a06c15fd959cddcaa"
+      }
+    },
+    {
+      "ClassMask": 16384,
+      "Branch": 1,
+      "SkillId": 52972,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-lance-choice029-b1-52972-20261022",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "paired-marker-resource-choice",
+      "ReviewKind": "typed-paired-marker-resource-choice",
+      "PairedMarkerChoice": {
+        "Controller": 52974,
+        "ActualControllerRank": 88,
+        "Choice": 52972,
+        "PermanentChildRank": 0,
+        "ControllerQualification": {
+          "SchemaVersion": 1,
+          "SourceKind": "actual-selected-paired-marker-controller",
+          "Source": {
+            "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+            "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+            "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+            "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+            "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+            "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+            "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+            "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+            "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+            "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+          },
+          "ClassMask": 16384,
+          "Branch": 1,
+          "SkillId": 52974,
+          "ActualCharacterLevel": 85,
+          "ActualExpertLevel": 60,
+          "RangeId": "16384:1:60-89",
+          "FromLevel": 60,
+          "ToLevel": 89,
+          "Choices": [
+            52957,
+            52958,
+            52973,
+            52972
+          ],
+          "SelectedRange": {
+            "RangeId": "16384:1:60-89",
+            "OwnerClassMask": 16384,
+            "Profession": "魔枪",
+            "Branch": 1,
+            "FromLevel": 60,
+            "ToLevel": 89,
+            "ProbeCharacterLevel": 85,
+            "ProbeOppositeBranchLevel": 1,
+            "CommonAllocationEmpty": true,
+            "ProbeOnly": true,
+            "BothEndpointsProjected": true,
+            "Qualified": true,
+            "Diagnostic": null,
+            "DefinitionRoots": [
+              {
+                "DefinitionId": 30,
+                "EffectIds": [
+                  120102,
+                  120111,
+                  120130,
+                  120114,
+                  120671
+                ]
+              }
+            ],
+            "RootSelectionFingerprintSha256": "f65571f696d1662ccf52cc9a59484b4e5a155912132b1280ca35d50e83806565",
+            "GrantedSkills": [
+              52963,
+              52971,
+              52972,
+              52973,
+              52974
+            ],
+            "Swaps": [
+              {
+                "From": 52956,
+                "To": 52971
+              },
+              {
+                "From": 52959,
+                "To": 52973
+              },
+              {
+                "From": 52960,
+                "To": 52972
+              },
+              {
+                "From": 52965,
+                "To": 52974
+              }
+            ],
+            "EffectiveRegistrationCandidates": [
+              52951,
+              52952,
+              52953,
+              52954,
+              52955,
+              52961,
+              52963,
+              52971,
+              52972,
+              52973,
+              52974,
+              62005,
+              62006,
+              62009,
+              62029
+            ]
+          },
+          "Boundary": "Controller source only. Positive controller wire rank, temporary unlearned child, exact owned resources and full native release remain independent requirements."
+        },
+        "TemporaryOnly": true,
+        "FirstRequired": 0,
+        "SecondRequired": 3
+      },
+      "EffectStatus": "真实双印记0+3，自然准备3次；选择子技实际接纳/完整End及精确源消费通过。",
+      "Issue": "临时选择资格来自本分支真实正登记控制器；子技能永久登记0。完整伤害/恢复、全部Buff寿命、返印机制、官服算法与图形界面另验。",
+      "Facts": {
+        "LegalSource": true,
+        "ParentPositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "CurrentPairedMarkerFamilyQualified": true,
+        "ActualControllerPositiveRegistration": true,
+        "ActualUniqueOwnedMarkerCombinationAtDispatch": true,
+        "NoPersistentChildRegistrationAdded": true,
+        "NaturalProducerInputsFullyObserved": true,
+        "ExactOwnedMarkerConsumption": true,
+        "WholeLocalFrameBijection": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-lance-choice029-b1-52972-20261022/admission-2966.json",
+        "work/logs/20261022/skill-release-lance-choice029-b1-52972-20261022/frames.json",
+        "work/logs/20261022/skill-release-lance-choice029-b1-52972-20261022/lance-choice-control-2966-52972.json",
+        "work/logs/20261022/skill-release-lance-choice029-b1-52972-20261022/release-2966.json",
+        "work/logs/20261022/skill-release-lance-choice029-b1-52972-20261022/setup.json",
+        "work/logs/20261022/skill-release-lance-choice029-b1-52972-20261022/sources-2966.json",
+        "work/logs/20261022/skill-release-lance-choice029-b1-52972-20261022/wrapper-batch.json",
+        "work/logs/20261022/skill-release-lance-choice029-b1-52972-20261022/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-lance-choice029-b1-52972-20261022/wrapper-map-whole-append.stderr.log",
+        "work/tmp/lance-choice-harness002-20261022-artifacts.json",
+        "work/tmp/lance-choice-harness002-20261022-proof.json",
+        "work/tmp/lance-choice-harness002-20261022-sources.json",
+        "work/tmp/lance-choice-post-harness-fleet-20261022.json",
+        "work/tmp/lance-choice029-b1-52972-catalog-20261022.json",
+        "work/tmp/lance-paired-marker-catalog-binaries/2413d4a7b49bf6ad55de0fabf00aa88619d240d99e4a38b99dbe2793938970d3/Impact.Map.dll",
+        "work/tmp/lance-paired-marker-catalog-binaries/39fa911bdf530e5014c5cbba3008167d168357f95ce77f4dcf8a594785601f3d/Impact.Gameplay.Core.dll",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/export_book_queue_control_acceptance_catalog.ps1",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/export_lance_paired_marker_acceptance_catalog.ps1",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_book_queue_control_skill_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_dedicated_skill_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_lance_paired_marker_skill_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_native_skill_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_book_queue_control.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_lance_paired_marker_catalog.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_lance_paired_marker_release.py",
+        "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_tiers.py",
+        "work/tmp/retained003-reuse002-20261022-product-artifacts.json",
+        "work/tmp/retained003-reuse002-20261022-product-proof.json",
+        "work/tmp/retained003-reuse002-20261022-product-sources.json",
+        "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/lance-choice029-b1-52972-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b1-52972-20261022/admission-2966.json",
+          "Sha256": "3be44ad837ac4430968e5487cdb9005a6e2ab6d8b935b5fcbebcd0863c1fdc27"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b1-52972-20261022/frames.json",
+          "Sha256": "e155654b75e8d2b26559b55941dd7d91c4275426947443e925522a23f53fcac1"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b1-52972-20261022/lance-choice-control-2966-52972.json",
+          "Sha256": "3d743eb88baf8ac7d138ef3d5b422fb35ccd7ecbbbd40ffe924fba7852973d4f"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b1-52972-20261022/release-2966.json",
+          "Sha256": "edf6d023a6e7eaea603fc3151dc6a825e67624e8cd9c673495859cac99cd6b80"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b1-52972-20261022/setup.json",
+          "Sha256": "446d5bd7edbfdab698b2b028031919751bccaa70ff09dce8ace7d5dc458b213c"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b1-52972-20261022/sources-2966.json",
+          "Sha256": "411541880b30694dad13c00c24afa96b40b672d6adccee167a7d1a93ca41392e"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b1-52972-20261022/wrapper-batch.json",
+          "Sha256": "ae85c3b33c54251563c74eaca269ea5f8b9d62674d7ce9be4ebdeb79a3a0585c"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b1-52972-20261022/wrapper-map-whole-append.log",
+          "Sha256": "801e9f1e958c400db7e43d6bac290e635f6ded5836b5a1473d2b9e564273b412"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-lance-choice029-b1-52972-20261022/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/lance-choice-harness002-20261022-artifacts.json",
+          "Sha256": "af48f0bdb0e24f26a67052baa85e09928425275fabee8f08afbd06e3f4005556"
+        },
+        {
+          "Path": "work/tmp/lance-choice-harness002-20261022-proof.json",
+          "Sha256": "38aaf9ae40e39a7e13d4abfdd31620e01dc41ad96247958dd9c8b0a55cc1cf06"
+        },
+        {
+          "Path": "work/tmp/lance-choice-harness002-20261022-sources.json",
+          "Sha256": "289196e0494ae73bf018a41763da92eb0981e7c9fd44232816c1f56021fc7176"
+        },
+        {
+          "Path": "work/tmp/lance-choice-post-harness-fleet-20261022.json",
+          "Sha256": "f950d9fc7e1dd7cc12cae81c4502d953b4b630405c0da9988e50e8cb6aa3b1c5"
+        },
+        {
+          "Path": "work/tmp/lance-choice029-b1-52972-catalog-20261022.json",
+          "Sha256": "bae10607c06adff667e22b7f96209baa9c35558cd9ba01ab12bea323e66d26cd"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-catalog-binaries/2413d4a7b49bf6ad55de0fabf00aa88619d240d99e4a38b99dbe2793938970d3/Impact.Map.dll",
+          "Sha256": "2413d4a7b49bf6ad55de0fabf00aa88619d240d99e4a38b99dbe2793938970d3"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-catalog-binaries/39fa911bdf530e5014c5cbba3008167d168357f95ce77f4dcf8a594785601f3d/Impact.Gameplay.Core.dll",
+          "Sha256": "39fa911bdf530e5014c5cbba3008167d168357f95ce77f4dcf8a594785601f3d"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/export_book_queue_control_acceptance_catalog.ps1",
+          "Sha256": "02e344aa70ae1f40f8959cf4c669591d94c6df2ec2efbdf9e7c66062c2e06b5c"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/export_lance_paired_marker_acceptance_catalog.ps1",
+          "Sha256": "669788e9759a92dc233e4735293282020cb8e93461a3c0678475593bc74faa81"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_book_queue_control_skill_release.py",
+          "Sha256": "840d902de16a70521bed233fd1f0fbbbae8d53963f09f0dcbcc625353374105b"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_dedicated_skill_release.py",
+          "Sha256": "329658d7aae8103e4652df934ec619104e10cf82ecc51a93a4498935e3686fa0"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_lance_paired_marker_skill_release.py",
+          "Sha256": "e443499bc81ad971c0eb38c5104a56039fad0a6e6e1ce25095c78262d6f2fbb5"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/review_native_skill_release.py",
+          "Sha256": "9940c2dea0c45be0f054ffabb3856fc7512387fc701a8b213e734900edff3511"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_book_queue_control.py",
+          "Sha256": "4200392902fb2030439b90038743065a853fb1c63350456b833e33ea30522b5e"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_lance_paired_marker_catalog.py",
+          "Sha256": "c4eb680f1ffdf39a91e503601672978321ab4fc26a91a557316c7df75e2e7ad9"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_lance_paired_marker_release.py",
+          "Sha256": "debe4649a134fcd032b2f11e97785dd7b98671d9f8753f8d77c15bcb62579b72"
+        },
+        {
+          "Path": "work/tmp/lance-paired-marker-review-tools/fe7eb93a23e73fe3fb889669d8f888d96ca9b1ee2d5876add9e69c6776f4ea8a/skill_release_tiers.py",
+          "Sha256": "da74091dae3e4046e8f96566253947b6fe987935b3548089b89afd7a1065a280"
+        },
+        {
+          "Path": "work/tmp/retained003-reuse002-20261022-product-artifacts.json",
+          "Sha256": "2311699276c97d1f9e8027f25c5bba994374cd7aa490d0123ed2d9285b2f6ae2"
+        },
+        {
+          "Path": "work/tmp/retained003-reuse002-20261022-product-proof.json",
+          "Sha256": "1fd5bf01ae407f693bd1c6504f98fd061b70c79d33f97584a55e1910d8f09866"
+        },
+        {
+          "Path": "work/tmp/retained003-reuse002-20261022-product-sources.json",
+          "Sha256": "73750a08465c2c95a7860bfe6e5fa2a2ef13d62f6caa36bb64f85def298bf7e8"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "Sha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/lance-choice029-b1-52972-review-20261022.json",
+          "Sha256": "634eecc392b3429687665b188df74623212a5ecfdd5b69f79a9a685ee4f1d14b"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/lance-choice029-b1-52972-review-20261022.json",
+        "Sha256": "634eecc392b3429687665b188df74623212a5ecfdd5b69f79a9a685ee4f1d14b"
+      }
+    },
+    {
+      "ClassMask": 524288,
+      "Branch": 1,
+      "SkillId": 53310,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-orb-throughput030-b1-53310-20261022",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "starball-resource-release",
+      "EffectStatus": "已确认释放及本次动作/合法状态；完整效果另验",
+      "Issue": "",
+      "RegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 524288,
+        "Branch": 1,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 1,
+        "SkillId": 53310,
+        "RangeId": "524288:1:1-29",
+        "FromLevel": 1,
+        "ToLevel": 29,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "524288:1:1-29",
+          "OwnerClassMask": 524288,
+          "Profession": "星天球",
+          "Branch": 1,
+          "FromLevel": 1,
+          "ToLevel": 29,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 40,
+              "EffectIds": [
+                122658,
+                122659,
+                122662
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "35edf5d8b5cb13e7a68323e47ec4478628844901dd99c2e7a8a6329aa98101e8",
+          "GrantedSkills": [
+            53317
+          ],
+          "Swaps": [],
+          "EffectiveRegistrationCandidates": [
+            53301,
+            53302,
+            53303,
+            53304,
+            53305,
+            53306,
+            53307,
+            53308,
+            53309,
+            53310,
+            53311,
+            53312,
+            53313,
+            53314,
+            53315,
+            53317,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-orb-throughput030-b1-53310-20261022/input-2993-53310-0.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b1-53310-20261022/frames.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b1-53310-20261022/sources-2993.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b1-53310-20261022/admission-2993.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b1-53310-20261022/release-2993.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b1-53310-20261022/wrapper-batch.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b1-53310-20261022/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-orb-throughput030-b1-53310-20261022/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/orb-throughput030-b1-53310-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b1-53310-20261022/input-2993-53310-0.json",
+          "Sha256": "17d0c06cb0a2584c551018060cc8c505b660c5cdb440df1593384d4470a64eac"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b1-53310-20261022/frames.json",
+          "Sha256": "19247608dba4abefef18a66b1fbefb1cadd04e9befd8499df5b59eb4584db153"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b1-53310-20261022/sources-2993.json",
+          "Sha256": "b945ec787b5cb9f4870bfc845f00d096b5bebe696b604a85eb373df2060c52fa"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b1-53310-20261022/admission-2993.json",
+          "Sha256": "368dc260cc1ee39810a9bcc965ff888cd1a2e9b5e236ce68ca38e2fa64aed10e"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b1-53310-20261022/release-2993.json",
+          "Sha256": "156ec037197b588d0d60cb297123b659841da98a23fca36c36d878d23b0f6e69"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b1-53310-20261022/wrapper-batch.json",
+          "Sha256": "5e1ddc9445554606e2174abedd941c4ba3e55bde8c1d287019811b1e65e082d5"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b1-53310-20261022/wrapper-map-whole-append.log",
+          "Sha256": "5c20d5a5cc490dd2ecf64805a2a50de20ed8789aec599282845ec9c7d6177681"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b1-53310-20261022/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/orb-throughput030-b1-53310-review-20261022.json",
+          "Sha256": "c3ef745a8450dc560781287f1096d50e8f8ce6e371c237d3d9c0c0e65190e5c2"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/orb-throughput030-b1-53310-review-20261022.json",
+        "Sha256": "c3ef745a8450dc560781287f1096d50e8f8ce6e371c237d3d9c0c0e65190e5c2"
+      }
+    },
+    {
+      "ClassMask": 524288,
+      "Branch": 1,
+      "SkillId": 53311,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-orb-throughput030-b1-53311-20261022",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "starball-resource-release",
+      "EffectStatus": "已确认释放及本次动作/合法状态；完整效果另验",
+      "Issue": "",
+      "RegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 524288,
+        "Branch": 1,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 1,
+        "SkillId": 53311,
+        "RangeId": "524288:1:1-29",
+        "FromLevel": 1,
+        "ToLevel": 29,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "524288:1:1-29",
+          "OwnerClassMask": 524288,
+          "Profession": "星天球",
+          "Branch": 1,
+          "FromLevel": 1,
+          "ToLevel": 29,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 40,
+              "EffectIds": [
+                122658,
+                122659,
+                122662
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "35edf5d8b5cb13e7a68323e47ec4478628844901dd99c2e7a8a6329aa98101e8",
+          "GrantedSkills": [
+            53317
+          ],
+          "Swaps": [],
+          "EffectiveRegistrationCandidates": [
+            53301,
+            53302,
+            53303,
+            53304,
+            53305,
+            53306,
+            53307,
+            53308,
+            53309,
+            53310,
+            53311,
+            53312,
+            53313,
+            53314,
+            53315,
+            53317,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-orb-throughput030-b1-53311-20261022/input-2993-53311-0.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b1-53311-20261022/frames.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b1-53311-20261022/sources-2993.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b1-53311-20261022/admission-2993.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b1-53311-20261022/release-2993.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b1-53311-20261022/wrapper-batch.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b1-53311-20261022/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-orb-throughput030-b1-53311-20261022/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/orb-throughput030-b1-53311-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b1-53311-20261022/input-2993-53311-0.json",
+          "Sha256": "98886537c6c703c9df6b19bc5921e356ea4701e9fcd3f28ad126ae15c5196aad"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b1-53311-20261022/frames.json",
+          "Sha256": "0772c060f3530f6ce1f9d71e8d39874d87977a9419ed93dc3ef6a431bb6832b2"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b1-53311-20261022/sources-2993.json",
+          "Sha256": "b945ec787b5cb9f4870bfc845f00d096b5bebe696b604a85eb373df2060c52fa"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b1-53311-20261022/admission-2993.json",
+          "Sha256": "6e31e48a769c295906237ce4a9832db4ba1e6fd48e24fc22cc90ee1ac13c60fc"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b1-53311-20261022/release-2993.json",
+          "Sha256": "9c85994c9289725d0b6ca8f823b71d63dc4d78985e1438ff5f170baccaca2bd3"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b1-53311-20261022/wrapper-batch.json",
+          "Sha256": "549c925a1d666b8b2beecfab1e78e703cddb2fb5f35e50f6b97232137fcb0617"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b1-53311-20261022/wrapper-map-whole-append.log",
+          "Sha256": "b856d094df6d0c73261daf9c7e05f3d65d96dcf48c174c722bda3ec2be74df07"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b1-53311-20261022/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/orb-throughput030-b1-53311-review-20261022.json",
+          "Sha256": "2009eb0afc4e0ec994b361247c9ab3f2855d30aab15983e607c2c98424e581ce"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/orb-throughput030-b1-53311-review-20261022.json",
+        "Sha256": "2009eb0afc4e0ec994b361247c9ab3f2855d30aab15983e607c2c98424e581ce"
+      }
+    },
+    {
+      "ClassMask": 524288,
+      "Branch": 1,
+      "SkillId": 53312,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-orb-throughput030-b1-53312-20261022",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "starball-resource-release",
+      "EffectStatus": "已确认释放及本次动作/合法状态；完整效果另验",
+      "Issue": "",
+      "RegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 524288,
+        "Branch": 1,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 1,
+        "SkillId": 53312,
+        "RangeId": "524288:1:1-29",
+        "FromLevel": 1,
+        "ToLevel": 29,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "524288:1:1-29",
+          "OwnerClassMask": 524288,
+          "Profession": "星天球",
+          "Branch": 1,
+          "FromLevel": 1,
+          "ToLevel": 29,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 40,
+              "EffectIds": [
+                122658,
+                122659,
+                122662
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "35edf5d8b5cb13e7a68323e47ec4478628844901dd99c2e7a8a6329aa98101e8",
+          "GrantedSkills": [
+            53317
+          ],
+          "Swaps": [],
+          "EffectiveRegistrationCandidates": [
+            53301,
+            53302,
+            53303,
+            53304,
+            53305,
+            53306,
+            53307,
+            53308,
+            53309,
+            53310,
+            53311,
+            53312,
+            53313,
+            53314,
+            53315,
+            53317,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-orb-throughput030-b1-53312-20261022/input-2993-53312-0.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b1-53312-20261022/frames.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b1-53312-20261022/sources-2993.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b1-53312-20261022/admission-2993.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b1-53312-20261022/release-2993.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b1-53312-20261022/wrapper-batch.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b1-53312-20261022/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-orb-throughput030-b1-53312-20261022/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/orb-throughput030-b1-53312-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b1-53312-20261022/input-2993-53312-0.json",
+          "Sha256": "a85be30ba2e30b8126d29865e226d87d2d670efb9e699a16735a7b5f7125d4a6"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b1-53312-20261022/frames.json",
+          "Sha256": "335cf9aeec5a407b63638b3754d8284c5463591c2f8090362f016af657be71b2"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b1-53312-20261022/sources-2993.json",
+          "Sha256": "b945ec787b5cb9f4870bfc845f00d096b5bebe696b604a85eb373df2060c52fa"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b1-53312-20261022/admission-2993.json",
+          "Sha256": "1c977d66e90e8d7c2164eb089dbf2068649ee629430a46a70ab852a01aa67f89"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b1-53312-20261022/release-2993.json",
+          "Sha256": "28406df9581ce616106d463c0aa5188acf38602def88d89ceee7c3c450683b92"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b1-53312-20261022/wrapper-batch.json",
+          "Sha256": "4e58341230444416d9a82f2b4c69b6efbfbfc171852e8feb36cbbf6df2faa0d3"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b1-53312-20261022/wrapper-map-whole-append.log",
+          "Sha256": "44bf362e2a7cd624ed635af444011133782eeacdd3e69126e6c1295fd5b85534"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b1-53312-20261022/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/orb-throughput030-b1-53312-review-20261022.json",
+          "Sha256": "087ec45b6941168e98f7d6da94fdec60e59a6f5fbe5f64f8f3deaeb61a509c1f"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/orb-throughput030-b1-53312-review-20261022.json",
+        "Sha256": "087ec45b6941168e98f7d6da94fdec60e59a6f5fbe5f64f8f3deaeb61a509c1f"
+      }
+    },
+    {
+      "ClassMask": 524288,
+      "Branch": 1,
+      "SkillId": 53315,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-orb-throughput030-b1-53315-20261022",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "starball-resource-release",
+      "EffectStatus": "已确认释放及本次动作/合法状态；完整效果另验",
+      "Issue": "",
+      "RegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 524288,
+        "Branch": 1,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 1,
+        "SkillId": 53315,
+        "RangeId": "524288:1:1-29",
+        "FromLevel": 1,
+        "ToLevel": 29,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "524288:1:1-29",
+          "OwnerClassMask": 524288,
+          "Profession": "星天球",
+          "Branch": 1,
+          "FromLevel": 1,
+          "ToLevel": 29,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 40,
+              "EffectIds": [
+                122658,
+                122659,
+                122662
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "35edf5d8b5cb13e7a68323e47ec4478628844901dd99c2e7a8a6329aa98101e8",
+          "GrantedSkills": [
+            53317
+          ],
+          "Swaps": [],
+          "EffectiveRegistrationCandidates": [
+            53301,
+            53302,
+            53303,
+            53304,
+            53305,
+            53306,
+            53307,
+            53308,
+            53309,
+            53310,
+            53311,
+            53312,
+            53313,
+            53314,
+            53315,
+            53317,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-orb-throughput030-b1-53315-20261022/input-2993-53315-0.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b1-53315-20261022/frames.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b1-53315-20261022/sources-2993.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b1-53315-20261022/admission-2993.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b1-53315-20261022/release-2993.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b1-53315-20261022/wrapper-batch.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b1-53315-20261022/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-orb-throughput030-b1-53315-20261022/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/orb-throughput030-b1-53315-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b1-53315-20261022/input-2993-53315-0.json",
+          "Sha256": "586ec06231aba7a9f21cfac48d31b8dee349766da54351068665954d5e8f52e0"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b1-53315-20261022/frames.json",
+          "Sha256": "9af07c9789e93123a2eaf630ab884ae130a2561baa05945cf4d9149150e1a58c"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b1-53315-20261022/sources-2993.json",
+          "Sha256": "b945ec787b5cb9f4870bfc845f00d096b5bebe696b604a85eb373df2060c52fa"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b1-53315-20261022/admission-2993.json",
+          "Sha256": "74961e9fea7a3db67275460999fc0a50b411b78afcaa30908f433e07066cd6d2"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b1-53315-20261022/release-2993.json",
+          "Sha256": "7f220f65588af6e374786f1cda89fd64fa8ccb4f76497dea408512fbbaaff4ee"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b1-53315-20261022/wrapper-batch.json",
+          "Sha256": "900c04cd29a76e04d74f205add20bfe286fabb51d4eff4753079add3b9948e9c"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b1-53315-20261022/wrapper-map-whole-append.log",
+          "Sha256": "4f69b7fe0eb9937e516eb4a5c5bac570d05e02e1082c6a88527524c4274622b9"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b1-53315-20261022/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/orb-throughput030-b1-53315-review-20261022.json",
+          "Sha256": "08f44ed0177d9c5a7c7468b187132554d2ebe87af2f2818d2b05e2cfa4d0b87d"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/orb-throughput030-b1-53315-review-20261022.json",
+        "Sha256": "08f44ed0177d9c5a7c7468b187132554d2ebe87af2f2818d2b05e2cfa4d0b87d"
+      }
+    },
+    {
+      "ClassMask": 524288,
+      "Branch": 0,
+      "SkillId": 53310,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-orb-throughput030-b0-53310-20261022",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "starball-resource-release",
+      "EffectStatus": "已确认释放及本次动作/合法状态；完整效果另验",
+      "Issue": "",
+      "RegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 524288,
+        "Branch": 0,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 1,
+        "SkillId": 53310,
+        "RangeId": "524288:0:1-29",
+        "FromLevel": 1,
+        "ToLevel": 29,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "524288:0:1-29",
+          "OwnerClassMask": 524288,
+          "Profession": "星天球",
+          "Branch": 0,
+          "FromLevel": 1,
+          "ToLevel": 29,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 39,
+              "EffectIds": [
+                122651,
+                122652,
+                122655
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "12c25a524c057b59c97725f404a34413a26f02fb57f5ad6d56f24a7684b33141",
+          "GrantedSkills": [
+            53316
+          ],
+          "Swaps": [],
+          "EffectiveRegistrationCandidates": [
+            53301,
+            53302,
+            53303,
+            53304,
+            53305,
+            53306,
+            53307,
+            53308,
+            53309,
+            53310,
+            53311,
+            53312,
+            53313,
+            53314,
+            53315,
+            53316,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53310-20261022/input-2993-53310-0.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53310-20261022/frames.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53310-20261022/sources-2993.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53310-20261022/admission-2993.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53310-20261022/release-2993.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53310-20261022/wrapper-batch.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53310-20261022/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53310-20261022/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/orb-throughput030-b0-53310-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53310-20261022/input-2993-53310-0.json",
+          "Sha256": "b290ecd4f8777d580db2e32cd7317abeaf4239df65637403e06fff7488eeddc8"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53310-20261022/frames.json",
+          "Sha256": "a5925f7d178d8b042bc1b167cf832e4edf3dfee397b04529185621019bb961e0"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53310-20261022/sources-2993.json",
+          "Sha256": "3fdb1271b196e9dc0e1c8a497e81c1c46b3095f8090bd9ee099a9cf3fbaa35d4"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53310-20261022/admission-2993.json",
+          "Sha256": "d88775103433eefc89b110d13eeec923673fd078afa815cf80cebe134ad187b3"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53310-20261022/release-2993.json",
+          "Sha256": "75d0110e2cf09df6a4552da98aa70f80d7481b2a6669ad11ed396c686f83b701"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53310-20261022/wrapper-batch.json",
+          "Sha256": "3645fe77b58823cd3cc8c62c10d36d93d37d85825cfa20cfde51c3c74fb38743"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53310-20261022/wrapper-map-whole-append.log",
+          "Sha256": "a94409266b4519a431834e859885e9bfcc05449c7e11b89db316c117113bb540"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53310-20261022/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/orb-throughput030-b0-53310-review-20261022.json",
+          "Sha256": "a0c827cde0d1daa8d18f56612a65cf04303cbd44b0aa1d6a80ca2b1624570b08"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/orb-throughput030-b0-53310-review-20261022.json",
+        "Sha256": "a0c827cde0d1daa8d18f56612a65cf04303cbd44b0aa1d6a80ca2b1624570b08"
+      }
+    },
+    {
+      "ClassMask": 524288,
+      "Branch": 0,
+      "SkillId": 53311,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-orb-throughput030-b0-53311-20261022",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "starball-resource-release",
+      "EffectStatus": "已确认释放及本次动作/合法状态；完整效果另验",
+      "Issue": "",
+      "RegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 524288,
+        "Branch": 0,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 1,
+        "SkillId": 53311,
+        "RangeId": "524288:0:1-29",
+        "FromLevel": 1,
+        "ToLevel": 29,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "524288:0:1-29",
+          "OwnerClassMask": 524288,
+          "Profession": "星天球",
+          "Branch": 0,
+          "FromLevel": 1,
+          "ToLevel": 29,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 39,
+              "EffectIds": [
+                122651,
+                122652,
+                122655
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "12c25a524c057b59c97725f404a34413a26f02fb57f5ad6d56f24a7684b33141",
+          "GrantedSkills": [
+            53316
+          ],
+          "Swaps": [],
+          "EffectiveRegistrationCandidates": [
+            53301,
+            53302,
+            53303,
+            53304,
+            53305,
+            53306,
+            53307,
+            53308,
+            53309,
+            53310,
+            53311,
+            53312,
+            53313,
+            53314,
+            53315,
+            53316,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53311-20261022/input-2993-53311-0.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53311-20261022/frames.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53311-20261022/sources-2993.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53311-20261022/admission-2993.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53311-20261022/release-2993.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53311-20261022/wrapper-batch.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53311-20261022/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53311-20261022/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/orb-throughput030-b0-53311-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53311-20261022/input-2993-53311-0.json",
+          "Sha256": "c8755d6877b46c0e0f27188798c1b2f04c6395f939197f0dcc87bff3c3ffa6dc"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53311-20261022/frames.json",
+          "Sha256": "f76af716ffc5da66b599a49b112f73ca608c2d75d6d5c81890d040f35cc7f95f"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53311-20261022/sources-2993.json",
+          "Sha256": "3fdb1271b196e9dc0e1c8a497e81c1c46b3095f8090bd9ee099a9cf3fbaa35d4"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53311-20261022/admission-2993.json",
+          "Sha256": "ad0f4b937a94775e06b0deb4f3c308542e71cf794bff15051d9a2184145055b0"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53311-20261022/release-2993.json",
+          "Sha256": "c45cf4d0ea7b776e0ea9ea1afdb764b97c01493f3fd3220007cb7d30bbed1c27"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53311-20261022/wrapper-batch.json",
+          "Sha256": "932f803b179184c0e7d4d0b1eae5742a32b2bc9213e7566991efbdd782dbc675"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53311-20261022/wrapper-map-whole-append.log",
+          "Sha256": "cb94a525c0b1b559b8d308bfc848c1001170d162eb7cbe50a628bd35943ff542"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53311-20261022/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/orb-throughput030-b0-53311-review-20261022.json",
+          "Sha256": "15d9847a6c8a19190aeb22e7aa5267918eb23fb30936866aaa015b09bbd381a9"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/orb-throughput030-b0-53311-review-20261022.json",
+        "Sha256": "15d9847a6c8a19190aeb22e7aa5267918eb23fb30936866aaa015b09bbd381a9"
+      }
+    },
+    {
+      "ClassMask": 524288,
+      "Branch": 0,
+      "SkillId": 53312,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-orb-throughput030-b0-53312-20261022",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "starball-resource-release",
+      "EffectStatus": "已确认释放及本次动作/合法状态；完整效果另验",
+      "Issue": "",
+      "RegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 524288,
+        "Branch": 0,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 1,
+        "SkillId": 53312,
+        "RangeId": "524288:0:1-29",
+        "FromLevel": 1,
+        "ToLevel": 29,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "524288:0:1-29",
+          "OwnerClassMask": 524288,
+          "Profession": "星天球",
+          "Branch": 0,
+          "FromLevel": 1,
+          "ToLevel": 29,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 39,
+              "EffectIds": [
+                122651,
+                122652,
+                122655
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "12c25a524c057b59c97725f404a34413a26f02fb57f5ad6d56f24a7684b33141",
+          "GrantedSkills": [
+            53316
+          ],
+          "Swaps": [],
+          "EffectiveRegistrationCandidates": [
+            53301,
+            53302,
+            53303,
+            53304,
+            53305,
+            53306,
+            53307,
+            53308,
+            53309,
+            53310,
+            53311,
+            53312,
+            53313,
+            53314,
+            53315,
+            53316,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53312-20261022/input-2993-53312-0.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53312-20261022/frames.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53312-20261022/sources-2993.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53312-20261022/admission-2993.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53312-20261022/release-2993.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53312-20261022/wrapper-batch.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53312-20261022/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53312-20261022/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/orb-throughput030-b0-53312-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53312-20261022/input-2993-53312-0.json",
+          "Sha256": "c84f9f60992a892e25dbdd9d30769665a94af4dfc28553a890807ee3e3f548d3"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53312-20261022/frames.json",
+          "Sha256": "652326946fb23d5412976ee3e9d94f59b6f00c7acebdc2ad1feb90f2036c937b"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53312-20261022/sources-2993.json",
+          "Sha256": "3fdb1271b196e9dc0e1c8a497e81c1c46b3095f8090bd9ee099a9cf3fbaa35d4"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53312-20261022/admission-2993.json",
+          "Sha256": "85e1abcc531dded4efb22aa03733d8ac230eded4e5fd8177619e0fe63c915672"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53312-20261022/release-2993.json",
+          "Sha256": "1e10578b60e536248eaaf8c39fee06d422576402122b8b5e52847f00d9a0858f"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53312-20261022/wrapper-batch.json",
+          "Sha256": "5891e0bc718f4e28ea5265202545c3ad538cafdd61a4d844463b9fb5d866bcbf"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53312-20261022/wrapper-map-whole-append.log",
+          "Sha256": "8c2d34e61999d276c35a8be13ed9887ba427bf5f515dca958cb01037d9dd4e6d"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53312-20261022/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/orb-throughput030-b0-53312-review-20261022.json",
+          "Sha256": "d0eb0654c5b97c83e1135a69f4036927bf94bc8a60bc2798d3c34625a8147c87"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/orb-throughput030-b0-53312-review-20261022.json",
+        "Sha256": "d0eb0654c5b97c83e1135a69f4036927bf94bc8a60bc2798d3c34625a8147c87"
+      }
+    },
+    {
+      "ClassMask": 524288,
+      "Branch": 0,
+      "SkillId": 53313,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-orb-throughput030-b0-53313-20261022",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "starball-resource-release",
+      "EffectStatus": "已确认释放及本次动作/合法状态；完整效果另验",
+      "Issue": "",
+      "RegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 524288,
+        "Branch": 0,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 1,
+        "SkillId": 53313,
+        "RangeId": "524288:0:1-29",
+        "FromLevel": 1,
+        "ToLevel": 29,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "524288:0:1-29",
+          "OwnerClassMask": 524288,
+          "Profession": "星天球",
+          "Branch": 0,
+          "FromLevel": 1,
+          "ToLevel": 29,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 39,
+              "EffectIds": [
+                122651,
+                122652,
+                122655
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "12c25a524c057b59c97725f404a34413a26f02fb57f5ad6d56f24a7684b33141",
+          "GrantedSkills": [
+            53316
+          ],
+          "Swaps": [],
+          "EffectiveRegistrationCandidates": [
+            53301,
+            53302,
+            53303,
+            53304,
+            53305,
+            53306,
+            53307,
+            53308,
+            53309,
+            53310,
+            53311,
+            53312,
+            53313,
+            53314,
+            53315,
+            53316,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53313-20261022/input-2993-53313-0.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53313-20261022/frames.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53313-20261022/sources-2993.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53313-20261022/admission-2993.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53313-20261022/release-2993.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53313-20261022/wrapper-batch.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53313-20261022/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53313-20261022/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/orb-throughput030-b0-53313-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53313-20261022/input-2993-53313-0.json",
+          "Sha256": "34f2c53d131704f1f2289d334c43a9ed4c86300fc24f7d748ba2b1b936d0a0bd"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53313-20261022/frames.json",
+          "Sha256": "99bf846df79ba7cd64f1f2f3f8ac30d2221b0d4eb89faea9a7689446279c7717"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53313-20261022/sources-2993.json",
+          "Sha256": "3fdb1271b196e9dc0e1c8a497e81c1c46b3095f8090bd9ee099a9cf3fbaa35d4"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53313-20261022/admission-2993.json",
+          "Sha256": "4e74d2d92c750095c10d67a077ca346a868352dd106eae2799d6ed8d34ace9b9"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53313-20261022/release-2993.json",
+          "Sha256": "020307fcccec9214892e5fac20eda4987aa57e76e85377d8e36e198142f0e9ac"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53313-20261022/wrapper-batch.json",
+          "Sha256": "a3a8bca2ddad89f7569479c98d97c04a6a55259dc103341eeff4a5e25a39fcf7"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53313-20261022/wrapper-map-whole-append.log",
+          "Sha256": "4cc5e8398b46dd2fb282e1b84a95ef53a4ed02e55a0b77ca8b1a86a974a04a9c"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53313-20261022/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/orb-throughput030-b0-53313-review-20261022.json",
+          "Sha256": "dc4cbfacf67f04a752fe67c66eaf3e98c01dfe799eab9f21f5422624efa0d1a8"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/orb-throughput030-b0-53313-review-20261022.json",
+        "Sha256": "dc4cbfacf67f04a752fe67c66eaf3e98c01dfe799eab9f21f5422624efa0d1a8"
+      }
+    },
+    {
+      "ClassMask": 524288,
+      "Branch": 0,
+      "SkillId": 53314,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-orb-throughput030-b0-53314-20261022",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "starball-resource-release",
+      "EffectStatus": "已确认释放及本次动作/合法状态；完整效果另验",
+      "Issue": "",
+      "RegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 524288,
+        "Branch": 0,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 1,
+        "SkillId": 53314,
+        "RangeId": "524288:0:1-29",
+        "FromLevel": 1,
+        "ToLevel": 29,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "524288:0:1-29",
+          "OwnerClassMask": 524288,
+          "Profession": "星天球",
+          "Branch": 0,
+          "FromLevel": 1,
+          "ToLevel": 29,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 39,
+              "EffectIds": [
+                122651,
+                122652,
+                122655
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "12c25a524c057b59c97725f404a34413a26f02fb57f5ad6d56f24a7684b33141",
+          "GrantedSkills": [
+            53316
+          ],
+          "Swaps": [],
+          "EffectiveRegistrationCandidates": [
+            53301,
+            53302,
+            53303,
+            53304,
+            53305,
+            53306,
+            53307,
+            53308,
+            53309,
+            53310,
+            53311,
+            53312,
+            53313,
+            53314,
+            53315,
+            53316,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53314-20261022/input-2993-53314-0.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53314-20261022/frames.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53314-20261022/sources-2993.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53314-20261022/admission-2993.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53314-20261022/release-2993.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53314-20261022/wrapper-batch.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53314-20261022/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53314-20261022/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/orb-throughput030-b0-53314-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53314-20261022/input-2993-53314-0.json",
+          "Sha256": "7bb549f0de7ab3ff66dd46a681c7cf789943b8dee754d95f3784e04c49f7417f"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53314-20261022/frames.json",
+          "Sha256": "0a009159d3ede01ba415fa00603923b931f704b99407516246a402278765c695"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53314-20261022/sources-2993.json",
+          "Sha256": "3fdb1271b196e9dc0e1c8a497e81c1c46b3095f8090bd9ee099a9cf3fbaa35d4"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53314-20261022/admission-2993.json",
+          "Sha256": "8dd70a7bd04b0d93c096d64e291ff78eed8952558f6aa152c63db87c39588a22"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53314-20261022/release-2993.json",
+          "Sha256": "2d161f332f7f770ab2f669a9396e5ebe74664940e265c4870fea38bdec875ae9"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53314-20261022/wrapper-batch.json",
+          "Sha256": "4b37e508ff17984976debcc2a793930a9d5c9900e90b79fe2e4623a77bcdb91f"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53314-20261022/wrapper-map-whole-append.log",
+          "Sha256": "b0a72ecfebb1c138b307fac656ca97e75165e5950142a85d1b56fdb503255aa6"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53314-20261022/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/orb-throughput030-b0-53314-review-20261022.json",
+          "Sha256": "20ff99485cfccc8078ea6a0bac0f120a7f3d9a9be9ad8bf3455bdb901f4b6995"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/orb-throughput030-b0-53314-review-20261022.json",
+        "Sha256": "20ff99485cfccc8078ea6a0bac0f120a7f3d9a9be9ad8bf3455bdb901f4b6995"
+      }
+    },
+    {
+      "ClassMask": 524288,
+      "Branch": 0,
+      "SkillId": 53315,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-orb-throughput030-b0-53315-20261022",
+      "VerifiedAt": "2026-10-22",
+      "InputKind": "starball-resource-release",
+      "EffectStatus": "已确认释放及本次动作/合法状态；完整效果另验",
+      "Issue": "",
+      "RegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 524288,
+        "Branch": 0,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 1,
+        "SkillId": 53315,
+        "RangeId": "524288:0:1-29",
+        "FromLevel": 1,
+        "ToLevel": 29,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "524288:0:1-29",
+          "OwnerClassMask": 524288,
+          "Profession": "星天球",
+          "Branch": 0,
+          "FromLevel": 1,
+          "ToLevel": 29,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 39,
+              "EffectIds": [
+                122651,
+                122652,
+                122655
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "12c25a524c057b59c97725f404a34413a26f02fb57f5ad6d56f24a7684b33141",
+          "GrantedSkills": [
+            53316
+          ],
+          "Swaps": [],
+          "EffectiveRegistrationCandidates": [
+            53301,
+            53302,
+            53303,
+            53304,
+            53305,
+            53306,
+            53307,
+            53308,
+            53309,
+            53310,
+            53311,
+            53312,
+            53313,
+            53314,
+            53315,
+            53316,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53315-20261022/input-2993-53315-0.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53315-20261022/frames.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53315-20261022/sources-2993.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53315-20261022/admission-2993.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53315-20261022/release-2993.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53315-20261022/wrapper-batch.json",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53315-20261022/wrapper-map-whole-append.log",
+        "work/logs/20261022/skill-release-orb-throughput030-b0-53315-20261022/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/orb-throughput030-b0-53315-review-20261022.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53315-20261022/input-2993-53315-0.json",
+          "Sha256": "d17cfc1eb690459c81031033fbcd5dadf204626b8684dfb687c37e2706e5c3c7"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53315-20261022/frames.json",
+          "Sha256": "5e1fc40f884c7c1261ad3c4a395b89690cb70d73a948a5730c25c8ca4f7d72c2"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53315-20261022/sources-2993.json",
+          "Sha256": "3fdb1271b196e9dc0e1c8a497e81c1c46b3095f8090bd9ee099a9cf3fbaa35d4"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53315-20261022/admission-2993.json",
+          "Sha256": "65254f0e5016ec3f9e188855f630a8cf801b5fbdc9c3d46daf1ff11703cf0b1d"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53315-20261022/release-2993.json",
+          "Sha256": "6e03c301b5390ee9d1e0b3d10d755669909389385eedabd42a0a579c82391091"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53315-20261022/wrapper-batch.json",
+          "Sha256": "602aad6c22b7af2149406880508f20a7273758e8d5c39465423f75fb4459a008"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53315-20261022/wrapper-map-whole-append.log",
+          "Sha256": "fa1473d68539596b5db81a27d6153540bf87f8d557895bfc6eb007e5a77bcb4c"
+        },
+        {
+          "Path": "work/logs/20261022/skill-release-orb-throughput030-b0-53315-20261022/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/orb-throughput030-b0-53315-review-20261022.json",
+          "Sha256": "a8ef28508125c27c2e6a5312f70bd73b066f050ffd8ae406f4dacc4ab056a70d"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/orb-throughput030-b0-53315-review-20261022.json",
+        "Sha256": "a8ef28508125c27c2e6a5312f70bd73b066f050ffd8ae406f4dacc4ab056a70d"
+      }
+    }
+  ]
+}

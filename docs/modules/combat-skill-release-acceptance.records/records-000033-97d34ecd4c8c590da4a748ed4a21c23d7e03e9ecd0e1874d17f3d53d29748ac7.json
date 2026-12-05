@@ -1,0 +1,2450 @@
+{
+  "SchemaVersion": 1,
+  "Records": [
+    {
+      "ClassMask": 4,
+      "Branch": 1,
+      "SkillId": 51503,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-zero5-axe-right-ordinary-001-actual-level88-71a8e2fc8e5b",
+      "VerifiedAt": "2026-10-21",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体1次正结果/合计189636；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "ActualSavedCharacterLevelQualified": true
+      },
+      "Evidence": [
+        "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/input-2961-51503-2.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/frames.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/sources-2961.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/admission-2961.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/release-2961.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/wrapper-batch.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/actual-level88-registration-catalog-001-20261021.json",
+        "work/tmp/source-policy-lane-tail025-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-level88-001-20261021.json",
+        "work/tmp/weapon-expert-input-contexts-all21-level88-001-proof-20261021.json",
+        "work/tmp/skill-release-selector-preparation-fix031-harness-build-proof-20261020.json",
+        "work/tmp/skill-release-selector-preparation-fix031-harness-source-files-20261020.json",
+        "work/runtime/services/map/snapshots/20261020-1130529570265-0e351a73f73a/Impact.Gameplay.Core.dll",
+        "work/tmp/weapon-expert-input-contexts-all21-003-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-003-proof-20261020.json",
+        "work/tmp/skill-release-expert-tail-fix025-product-build-proof-20261020.json",
+        "work/tmp/skill-release-expert-tail-fix025-product-source-files-20261020.json",
+        "work/tmp/source-policy-implementations/e648d96580af92aa228787fe95e2a002553efd8e5dd447865783f9d0fcdcb21c/WeaponExpert.cs",
+        "work/tmp/source-policy-overlay-baseline164-20261020.json",
+        "work/tmp/source-policy-qualifiers/899a2355155f086f5d953cb54b96190f9fce897993b1e4822deaf05d6e897c0f/skill_release_source_policy.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_actual_levels.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/review_actual_level_native_skill_release.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/review_actual_level_dedicated_skill_release.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_tiers.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_source_policy.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/export_weapon_expert_input_contexts.ps1",
+        "work/tmp/axe88-reuse-review-002-20261021-4-1-51503-review.json"
+      ],
+      "ActualLevelRegistrationQualification": {
+        "SchemaVersion": 1,
+        "Kind": "actual-level-registration-qualification",
+        "Catalog": {
+          "Path": "work/tmp/actual-level88-registration-catalog-001-20261021.json",
+          "Sha256": "71a8e2fc8e5ba795bd60b35c464ade50b45f4dff54a2c14e82784d1b9cfd0cc6"
+        },
+        "ClassMask": 4,
+        "Branch": 1,
+        "SkillId": 51503,
+        "ActualCharacterLevel": 88,
+        "ActualExpertLevel": 60,
+        "RangeId": "4:1:60-89",
+        "RouteKind": "ordinary",
+        "SelectedRange": {
+          "RangeId": "4:1:60-89",
+          "OwnerClassMask": 4,
+          "Profession": "双手斧",
+          "Branch": 1,
+          "FromLevel": 60,
+          "ToLevel": 89,
+          "ProbeCharacterLevel": 88,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 6,
+              "EffectIds": [
+                50768,
+                50778,
+                120579,
+                50781
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "a0fdf8a3236cb1dc9805bbb69aebc2c17f673ab87b6fb600f4593d36abf8b60b",
+          "GrantedSkills": [
+            51509,
+            51511
+          ],
+          "Swaps": [
+            {
+              "From": 51506,
+              "To": 51511
+            }
+          ],
+          "EffectiveRegistrationCandidates": [
+            51501,
+            51502,
+            51503,
+            51504,
+            51505,
+            51507,
+            51508,
+            51509,
+            51511,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Exact saved level/branch/grant/swap source only; positive native rank, real route input, complete End, cancellation and Confirmed gates remain independent."
+      },
+      "ReviewKind": "typed-actual-level-native-release",
+      "NativeBatch": "skill-release-zero5-axe-right-ordinary-001",
+      "OriginalRun": "zero5-axe-right-ordinary-001",
+      "RawReview": {
+        "Path": "work/tmp/axe88-reuse-review-002-20261021-4-1-51503-review.json",
+        "Sha256": "2267600c84ed66a8079bfff72e6644d20e74aa725f44fb493c58068d5fdbd290"
+      },
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/input-2961-51503-2.json",
+          "Sha256": "ddbf61b43e4a5ccaf5c6bdb0d417a45d9eadadcf111aad44f6a45ce3b9a3b04c"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/frames.json",
+          "Sha256": "ac07390c08663c19b3e2746ab6b3d59f0d93cb5a2c9b0485ed5df201023e5645"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/sources-2961.json",
+          "Sha256": "5ba17b1a13e8c158c183088210c4816ace9f6eecb7e0ea913a902172f9c30520"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/admission-2961.json",
+          "Sha256": "7c7c07c9ea2c56641b79b47046bb14c74e934edc8ab689379459cdd745109c6e"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/release-2961.json",
+          "Sha256": "b2fe6121f5eea3c5ea8db6f26e62cb6124a68f47fa03d063d3a7a287d384c053"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/wrapper-batch.json",
+          "Sha256": "7dbe933d07f3a44917524047930f3b589995f7c57f1897c2cc3b71ba3523e4ed"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/wrapper-map-whole-append.log",
+          "Sha256": "14ecddf53898e2c97afcc530015d4a89dab39c823b2f44453f5eb8bc05171d4f"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/actual-level88-registration-catalog-001-20261021.json",
+          "Sha256": "71a8e2fc8e5ba795bd60b35c464ade50b45f4dff54a2c14e82784d1b9cfd0cc6"
+        },
+        {
+          "Path": "work/tmp/source-policy-lane-tail025-002-20261020.json",
+          "Sha256": "bc88e5632a67c03688599cc04754da3a2bfb54e49c830953931a6fe63d3c6fc6"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-level88-001-20261021.json",
+          "Sha256": "afe2551b6ce6702b62b6ccd04f9c40dd2ca789a755de46c0509152d3a1de40ac"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-level88-001-proof-20261021.json",
+          "Sha256": "a4a415d593a67f692b33b8225606696e272b9ef6d88d5c48b036e58a4d120b82"
+        },
+        {
+          "Path": "work/tmp/skill-release-selector-preparation-fix031-harness-build-proof-20261020.json",
+          "Sha256": "c9da0fda2f37dd9cb58251a94c3ec47120166beb75999f2bf965b32eccb2bbe2"
+        },
+        {
+          "Path": "work/tmp/skill-release-selector-preparation-fix031-harness-source-files-20261020.json",
+          "Sha256": "5786e2fa1959030fa9874486c527e9880f773483e285c36c2df9eb3fc2873dad"
+        },
+        {
+          "Path": "work/runtime/services/map/snapshots/20261020-1130529570265-0e351a73f73a/Impact.Gameplay.Core.dll",
+          "Sha256": "615a51a7e3693fe21c9ce69c77e4a8c382e33d46392025e0b1bbddf09296838b"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-003-20261020.json",
+          "Sha256": "ea813d9f4c4c62226f73cfe3ff553a9b52cdccdb12853849593a392b4322f684"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-003-proof-20261020.json",
+          "Sha256": "81571eed1d00cbdcfb6db6bc0856fe94ba35f09fa8243237ffd499bda1d03a1a"
+        },
+        {
+          "Path": "work/tmp/skill-release-expert-tail-fix025-product-build-proof-20261020.json",
+          "Sha256": "056eb2e226003d32f129f5a13b98b9b39895fe0d62043a7113f4a5798c4a30aa"
+        },
+        {
+          "Path": "work/tmp/skill-release-expert-tail-fix025-product-source-files-20261020.json",
+          "Sha256": "929e70ebde3414341edfe97ae0e047f12331127e3583ecec462783dc225335b4"
+        },
+        {
+          "Path": "work/tmp/source-policy-implementations/e648d96580af92aa228787fe95e2a002553efd8e5dd447865783f9d0fcdcb21c/WeaponExpert.cs",
+          "Sha256": "e648d96580af92aa228787fe95e2a002553efd8e5dd447865783f9d0fcdcb21c"
+        },
+        {
+          "Path": "work/tmp/source-policy-overlay-baseline164-20261020.json",
+          "Sha256": "d7208e504f956889135f9721c9d67d042d5375f47f607e4ce3f1cdd5c2efc35a"
+        },
+        {
+          "Path": "work/tmp/source-policy-qualifiers/899a2355155f086f5d953cb54b96190f9fce897993b1e4822deaf05d6e897c0f/skill_release_source_policy.py",
+          "Sha256": "899a2355155f086f5d953cb54b96190f9fce897993b1e4822deaf05d6e897c0f"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_actual_levels.py",
+          "Sha256": "6306a821398a283b89f90ef0b3cba21941c7d25183e2bef167dcc2bfd6a7981d"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/review_actual_level_native_skill_release.py",
+          "Sha256": "1c896235076e547baabfc6f00096ac800b6f10dd67d653f0f189943403eb91e0"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/review_actual_level_dedicated_skill_release.py",
+          "Sha256": "f8c704464bc80a2cbb29b9345359c4f9fe6d5e97f0b78811ca0818052ebabc89"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_tiers.py",
+          "Sha256": "da74091dae3e4046e8f96566253947b6fe987935b3548089b89afd7a1065a280"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_source_policy.py",
+          "Sha256": "899a2355155f086f5d953cb54b96190f9fce897993b1e4822deaf05d6e897c0f"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/export_weapon_expert_input_contexts.ps1",
+          "Sha256": "278c4834b45c8c42a698bfef36cb6ebb15de2a9558c7f4d271a599a210255b70"
+        },
+        {
+          "Path": "work/tmp/axe88-reuse-review-002-20261021-4-1-51503-review.json",
+          "Sha256": "2267600c84ed66a8079bfff72e6644d20e74aa725f44fb493c58068d5fdbd290"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/axe88-reuse24-intake-003-20261021.json",
+        "Sha256": "f22289415b1f8da1a0ccf3723ceb6b30968c12e2f7ad01b9eee5c2ed15e01c26"
+      }
+    },
+    {
+      "ClassMask": 4,
+      "Branch": 1,
+      "SkillId": 51504,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-zero5-axe-right-ordinary-001-actual-level88-71a8e2fc8e5b",
+      "VerifiedAt": "2026-10-21",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体1次正结果/合计261657；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "ActualSavedCharacterLevelQualified": true
+      },
+      "Evidence": [
+        "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/input-2961-51504-3.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/frames.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/sources-2961.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/admission-2961.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/release-2961.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/wrapper-batch.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/actual-level88-registration-catalog-001-20261021.json",
+        "work/tmp/source-policy-lane-tail025-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-level88-001-20261021.json",
+        "work/tmp/weapon-expert-input-contexts-all21-level88-001-proof-20261021.json",
+        "work/tmp/skill-release-selector-preparation-fix031-harness-build-proof-20261020.json",
+        "work/tmp/skill-release-selector-preparation-fix031-harness-source-files-20261020.json",
+        "work/runtime/services/map/snapshots/20261020-1130529570265-0e351a73f73a/Impact.Gameplay.Core.dll",
+        "work/tmp/weapon-expert-input-contexts-all21-003-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-003-proof-20261020.json",
+        "work/tmp/skill-release-expert-tail-fix025-product-build-proof-20261020.json",
+        "work/tmp/skill-release-expert-tail-fix025-product-source-files-20261020.json",
+        "work/tmp/source-policy-implementations/e648d96580af92aa228787fe95e2a002553efd8e5dd447865783f9d0fcdcb21c/WeaponExpert.cs",
+        "work/tmp/source-policy-overlay-baseline164-20261020.json",
+        "work/tmp/source-policy-qualifiers/899a2355155f086f5d953cb54b96190f9fce897993b1e4822deaf05d6e897c0f/skill_release_source_policy.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_actual_levels.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/review_actual_level_native_skill_release.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/review_actual_level_dedicated_skill_release.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_tiers.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_source_policy.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/export_weapon_expert_input_contexts.ps1",
+        "work/tmp/axe88-reuse-review-002-20261021-4-1-51504-review.json"
+      ],
+      "ActualLevelRegistrationQualification": {
+        "SchemaVersion": 1,
+        "Kind": "actual-level-registration-qualification",
+        "Catalog": {
+          "Path": "work/tmp/actual-level88-registration-catalog-001-20261021.json",
+          "Sha256": "71a8e2fc8e5ba795bd60b35c464ade50b45f4dff54a2c14e82784d1b9cfd0cc6"
+        },
+        "ClassMask": 4,
+        "Branch": 1,
+        "SkillId": 51504,
+        "ActualCharacterLevel": 88,
+        "ActualExpertLevel": 60,
+        "RangeId": "4:1:60-89",
+        "RouteKind": "ordinary",
+        "SelectedRange": {
+          "RangeId": "4:1:60-89",
+          "OwnerClassMask": 4,
+          "Profession": "双手斧",
+          "Branch": 1,
+          "FromLevel": 60,
+          "ToLevel": 89,
+          "ProbeCharacterLevel": 88,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 6,
+              "EffectIds": [
+                50768,
+                50778,
+                120579,
+                50781
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "a0fdf8a3236cb1dc9805bbb69aebc2c17f673ab87b6fb600f4593d36abf8b60b",
+          "GrantedSkills": [
+            51509,
+            51511
+          ],
+          "Swaps": [
+            {
+              "From": 51506,
+              "To": 51511
+            }
+          ],
+          "EffectiveRegistrationCandidates": [
+            51501,
+            51502,
+            51503,
+            51504,
+            51505,
+            51507,
+            51508,
+            51509,
+            51511,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Exact saved level/branch/grant/swap source only; positive native rank, real route input, complete End, cancellation and Confirmed gates remain independent."
+      },
+      "ReviewKind": "typed-actual-level-native-release",
+      "NativeBatch": "skill-release-zero5-axe-right-ordinary-001",
+      "OriginalRun": "zero5-axe-right-ordinary-001",
+      "RawReview": {
+        "Path": "work/tmp/axe88-reuse-review-002-20261021-4-1-51504-review.json",
+        "Sha256": "193ee5c76f0fff15f304add94e0e3cd7962dd65803102c354a2e6399f1fc11fd"
+      },
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/input-2961-51504-3.json",
+          "Sha256": "09c34449585f45db2abdefcc88c954654b7ae93769494aafb061ca71596f5609"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/frames.json",
+          "Sha256": "ac07390c08663c19b3e2746ab6b3d59f0d93cb5a2c9b0485ed5df201023e5645"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/sources-2961.json",
+          "Sha256": "5ba17b1a13e8c158c183088210c4816ace9f6eecb7e0ea913a902172f9c30520"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/admission-2961.json",
+          "Sha256": "7c7c07c9ea2c56641b79b47046bb14c74e934edc8ab689379459cdd745109c6e"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/release-2961.json",
+          "Sha256": "b2fe6121f5eea3c5ea8db6f26e62cb6124a68f47fa03d063d3a7a287d384c053"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/wrapper-batch.json",
+          "Sha256": "7dbe933d07f3a44917524047930f3b589995f7c57f1897c2cc3b71ba3523e4ed"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/wrapper-map-whole-append.log",
+          "Sha256": "14ecddf53898e2c97afcc530015d4a89dab39c823b2f44453f5eb8bc05171d4f"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/actual-level88-registration-catalog-001-20261021.json",
+          "Sha256": "71a8e2fc8e5ba795bd60b35c464ade50b45f4dff54a2c14e82784d1b9cfd0cc6"
+        },
+        {
+          "Path": "work/tmp/source-policy-lane-tail025-002-20261020.json",
+          "Sha256": "bc88e5632a67c03688599cc04754da3a2bfb54e49c830953931a6fe63d3c6fc6"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-level88-001-20261021.json",
+          "Sha256": "afe2551b6ce6702b62b6ccd04f9c40dd2ca789a755de46c0509152d3a1de40ac"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-level88-001-proof-20261021.json",
+          "Sha256": "a4a415d593a67f692b33b8225606696e272b9ef6d88d5c48b036e58a4d120b82"
+        },
+        {
+          "Path": "work/tmp/skill-release-selector-preparation-fix031-harness-build-proof-20261020.json",
+          "Sha256": "c9da0fda2f37dd9cb58251a94c3ec47120166beb75999f2bf965b32eccb2bbe2"
+        },
+        {
+          "Path": "work/tmp/skill-release-selector-preparation-fix031-harness-source-files-20261020.json",
+          "Sha256": "5786e2fa1959030fa9874486c527e9880f773483e285c36c2df9eb3fc2873dad"
+        },
+        {
+          "Path": "work/runtime/services/map/snapshots/20261020-1130529570265-0e351a73f73a/Impact.Gameplay.Core.dll",
+          "Sha256": "615a51a7e3693fe21c9ce69c77e4a8c382e33d46392025e0b1bbddf09296838b"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-003-20261020.json",
+          "Sha256": "ea813d9f4c4c62226f73cfe3ff553a9b52cdccdb12853849593a392b4322f684"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-003-proof-20261020.json",
+          "Sha256": "81571eed1d00cbdcfb6db6bc0856fe94ba35f09fa8243237ffd499bda1d03a1a"
+        },
+        {
+          "Path": "work/tmp/skill-release-expert-tail-fix025-product-build-proof-20261020.json",
+          "Sha256": "056eb2e226003d32f129f5a13b98b9b39895fe0d62043a7113f4a5798c4a30aa"
+        },
+        {
+          "Path": "work/tmp/skill-release-expert-tail-fix025-product-source-files-20261020.json",
+          "Sha256": "929e70ebde3414341edfe97ae0e047f12331127e3583ecec462783dc225335b4"
+        },
+        {
+          "Path": "work/tmp/source-policy-implementations/e648d96580af92aa228787fe95e2a002553efd8e5dd447865783f9d0fcdcb21c/WeaponExpert.cs",
+          "Sha256": "e648d96580af92aa228787fe95e2a002553efd8e5dd447865783f9d0fcdcb21c"
+        },
+        {
+          "Path": "work/tmp/source-policy-overlay-baseline164-20261020.json",
+          "Sha256": "d7208e504f956889135f9721c9d67d042d5375f47f607e4ce3f1cdd5c2efc35a"
+        },
+        {
+          "Path": "work/tmp/source-policy-qualifiers/899a2355155f086f5d953cb54b96190f9fce897993b1e4822deaf05d6e897c0f/skill_release_source_policy.py",
+          "Sha256": "899a2355155f086f5d953cb54b96190f9fce897993b1e4822deaf05d6e897c0f"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_actual_levels.py",
+          "Sha256": "6306a821398a283b89f90ef0b3cba21941c7d25183e2bef167dcc2bfd6a7981d"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/review_actual_level_native_skill_release.py",
+          "Sha256": "1c896235076e547baabfc6f00096ac800b6f10dd67d653f0f189943403eb91e0"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/review_actual_level_dedicated_skill_release.py",
+          "Sha256": "f8c704464bc80a2cbb29b9345359c4f9fe6d5e97f0b78811ca0818052ebabc89"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_tiers.py",
+          "Sha256": "da74091dae3e4046e8f96566253947b6fe987935b3548089b89afd7a1065a280"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_source_policy.py",
+          "Sha256": "899a2355155f086f5d953cb54b96190f9fce897993b1e4822deaf05d6e897c0f"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/export_weapon_expert_input_contexts.ps1",
+          "Sha256": "278c4834b45c8c42a698bfef36cb6ebb15de2a9558c7f4d271a599a210255b70"
+        },
+        {
+          "Path": "work/tmp/axe88-reuse-review-002-20261021-4-1-51504-review.json",
+          "Sha256": "193ee5c76f0fff15f304add94e0e3cd7962dd65803102c354a2e6399f1fc11fd"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/axe88-reuse24-intake-003-20261021.json",
+        "Sha256": "f22289415b1f8da1a0ccf3723ceb6b30968c12e2f7ad01b9eee5c2ed15e01c26"
+      }
+    },
+    {
+      "ClassMask": 4,
+      "Branch": 1,
+      "SkillId": 51505,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-zero5-axe-right-supplement-001-actual-level88-71a8e2fc8e5b",
+      "VerifiedAt": "2026-10-21",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体1次正结果/合计200120；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "ActualSavedCharacterLevelQualified": true
+      },
+      "Evidence": [
+        "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/input-2961-51505-0.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/frames.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/sources-2961.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/admission-2961.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/release-2961.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/wrapper-batch.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/actual-level88-registration-catalog-001-20261021.json",
+        "work/tmp/source-policy-lane-tail025-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-level88-001-20261021.json",
+        "work/tmp/weapon-expert-input-contexts-all21-level88-001-proof-20261021.json",
+        "work/tmp/skill-release-selector-preparation-fix031-harness-build-proof-20261020.json",
+        "work/tmp/skill-release-selector-preparation-fix031-harness-source-files-20261020.json",
+        "work/runtime/services/map/snapshots/20261020-1130529570265-0e351a73f73a/Impact.Gameplay.Core.dll",
+        "work/tmp/weapon-expert-input-contexts-all21-003-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-003-proof-20261020.json",
+        "work/tmp/skill-release-expert-tail-fix025-product-build-proof-20261020.json",
+        "work/tmp/skill-release-expert-tail-fix025-product-source-files-20261020.json",
+        "work/tmp/source-policy-implementations/e648d96580af92aa228787fe95e2a002553efd8e5dd447865783f9d0fcdcb21c/WeaponExpert.cs",
+        "work/tmp/source-policy-overlay-baseline164-20261020.json",
+        "work/tmp/source-policy-qualifiers/899a2355155f086f5d953cb54b96190f9fce897993b1e4822deaf05d6e897c0f/skill_release_source_policy.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_actual_levels.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/review_actual_level_native_skill_release.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/review_actual_level_dedicated_skill_release.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_tiers.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_source_policy.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/export_weapon_expert_input_contexts.ps1",
+        "work/tmp/axe88-reuse-review-002-20261021-4-1-51505-review.json"
+      ],
+      "ActualLevelRegistrationQualification": {
+        "SchemaVersion": 1,
+        "Kind": "actual-level-registration-qualification",
+        "Catalog": {
+          "Path": "work/tmp/actual-level88-registration-catalog-001-20261021.json",
+          "Sha256": "71a8e2fc8e5ba795bd60b35c464ade50b45f4dff54a2c14e82784d1b9cfd0cc6"
+        },
+        "ClassMask": 4,
+        "Branch": 1,
+        "SkillId": 51505,
+        "ActualCharacterLevel": 88,
+        "ActualExpertLevel": 60,
+        "RangeId": "4:1:60-89",
+        "RouteKind": "ordinary",
+        "SelectedRange": {
+          "RangeId": "4:1:60-89",
+          "OwnerClassMask": 4,
+          "Profession": "双手斧",
+          "Branch": 1,
+          "FromLevel": 60,
+          "ToLevel": 89,
+          "ProbeCharacterLevel": 88,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 6,
+              "EffectIds": [
+                50768,
+                50778,
+                120579,
+                50781
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "a0fdf8a3236cb1dc9805bbb69aebc2c17f673ab87b6fb600f4593d36abf8b60b",
+          "GrantedSkills": [
+            51509,
+            51511
+          ],
+          "Swaps": [
+            {
+              "From": 51506,
+              "To": 51511
+            }
+          ],
+          "EffectiveRegistrationCandidates": [
+            51501,
+            51502,
+            51503,
+            51504,
+            51505,
+            51507,
+            51508,
+            51509,
+            51511,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Exact saved level/branch/grant/swap source only; positive native rank, real route input, complete End, cancellation and Confirmed gates remain independent."
+      },
+      "ReviewKind": "typed-actual-level-native-release",
+      "NativeBatch": "skill-release-zero5-axe-right-supplement-001",
+      "OriginalRun": "zero5-axe-right-supplement-001",
+      "RawReview": {
+        "Path": "work/tmp/axe88-reuse-review-002-20261021-4-1-51505-review.json",
+        "Sha256": "8a0b29dd11a58463d624f0ca73458986efefd419a1c1e56d98b50bc4675b10f3"
+      },
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/input-2961-51505-0.json",
+          "Sha256": "3b16802c306ddefd0df6510deeffe6d4995b41e359a5649fe88e898aa8503156"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/frames.json",
+          "Sha256": "96fbabfd22901dd9eb46d3e66ead4bcb107d14ea7391bd6ba17f5517e2cfc0ea"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/sources-2961.json",
+          "Sha256": "0a89a3732d6ce560adce5bf776d5b073146b4054081cf9b23fa729cc87cfbe07"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/admission-2961.json",
+          "Sha256": "d49e125e7f438868eb2233afc6d3ef4aa61c45ccb71b6d3305b8863d29ca047d"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/release-2961.json",
+          "Sha256": "516b833570a5c6f78939d38d26a33f5e2f5629d9ac8973936f67c13648f74025"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/wrapper-batch.json",
+          "Sha256": "69f64e4618434e5f539aa76c08c18d86d4a9c0f955ac16630ac5bca0ef2582db"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/wrapper-map-whole-append.log",
+          "Sha256": "4af5d50247301e39b5ca653164b1de910faae24b63faf7f24f5fe2506187d1c7"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/actual-level88-registration-catalog-001-20261021.json",
+          "Sha256": "71a8e2fc8e5ba795bd60b35c464ade50b45f4dff54a2c14e82784d1b9cfd0cc6"
+        },
+        {
+          "Path": "work/tmp/source-policy-lane-tail025-002-20261020.json",
+          "Sha256": "bc88e5632a67c03688599cc04754da3a2bfb54e49c830953931a6fe63d3c6fc6"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-level88-001-20261021.json",
+          "Sha256": "afe2551b6ce6702b62b6ccd04f9c40dd2ca789a755de46c0509152d3a1de40ac"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-level88-001-proof-20261021.json",
+          "Sha256": "a4a415d593a67f692b33b8225606696e272b9ef6d88d5c48b036e58a4d120b82"
+        },
+        {
+          "Path": "work/tmp/skill-release-selector-preparation-fix031-harness-build-proof-20261020.json",
+          "Sha256": "c9da0fda2f37dd9cb58251a94c3ec47120166beb75999f2bf965b32eccb2bbe2"
+        },
+        {
+          "Path": "work/tmp/skill-release-selector-preparation-fix031-harness-source-files-20261020.json",
+          "Sha256": "5786e2fa1959030fa9874486c527e9880f773483e285c36c2df9eb3fc2873dad"
+        },
+        {
+          "Path": "work/runtime/services/map/snapshots/20261020-1130529570265-0e351a73f73a/Impact.Gameplay.Core.dll",
+          "Sha256": "615a51a7e3693fe21c9ce69c77e4a8c382e33d46392025e0b1bbddf09296838b"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-003-20261020.json",
+          "Sha256": "ea813d9f4c4c62226f73cfe3ff553a9b52cdccdb12853849593a392b4322f684"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-003-proof-20261020.json",
+          "Sha256": "81571eed1d00cbdcfb6db6bc0856fe94ba35f09fa8243237ffd499bda1d03a1a"
+        },
+        {
+          "Path": "work/tmp/skill-release-expert-tail-fix025-product-build-proof-20261020.json",
+          "Sha256": "056eb2e226003d32f129f5a13b98b9b39895fe0d62043a7113f4a5798c4a30aa"
+        },
+        {
+          "Path": "work/tmp/skill-release-expert-tail-fix025-product-source-files-20261020.json",
+          "Sha256": "929e70ebde3414341edfe97ae0e047f12331127e3583ecec462783dc225335b4"
+        },
+        {
+          "Path": "work/tmp/source-policy-implementations/e648d96580af92aa228787fe95e2a002553efd8e5dd447865783f9d0fcdcb21c/WeaponExpert.cs",
+          "Sha256": "e648d96580af92aa228787fe95e2a002553efd8e5dd447865783f9d0fcdcb21c"
+        },
+        {
+          "Path": "work/tmp/source-policy-overlay-baseline164-20261020.json",
+          "Sha256": "d7208e504f956889135f9721c9d67d042d5375f47f607e4ce3f1cdd5c2efc35a"
+        },
+        {
+          "Path": "work/tmp/source-policy-qualifiers/899a2355155f086f5d953cb54b96190f9fce897993b1e4822deaf05d6e897c0f/skill_release_source_policy.py",
+          "Sha256": "899a2355155f086f5d953cb54b96190f9fce897993b1e4822deaf05d6e897c0f"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_actual_levels.py",
+          "Sha256": "6306a821398a283b89f90ef0b3cba21941c7d25183e2bef167dcc2bfd6a7981d"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/review_actual_level_native_skill_release.py",
+          "Sha256": "1c896235076e547baabfc6f00096ac800b6f10dd67d653f0f189943403eb91e0"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/review_actual_level_dedicated_skill_release.py",
+          "Sha256": "f8c704464bc80a2cbb29b9345359c4f9fe6d5e97f0b78811ca0818052ebabc89"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_tiers.py",
+          "Sha256": "da74091dae3e4046e8f96566253947b6fe987935b3548089b89afd7a1065a280"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_source_policy.py",
+          "Sha256": "899a2355155f086f5d953cb54b96190f9fce897993b1e4822deaf05d6e897c0f"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/export_weapon_expert_input_contexts.ps1",
+          "Sha256": "278c4834b45c8c42a698bfef36cb6ebb15de2a9558c7f4d271a599a210255b70"
+        },
+        {
+          "Path": "work/tmp/axe88-reuse-review-002-20261021-4-1-51505-review.json",
+          "Sha256": "8a0b29dd11a58463d624f0ca73458986efefd419a1c1e56d98b50bc4675b10f3"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/axe88-reuse24-intake-003-20261021.json",
+        "Sha256": "f22289415b1f8da1a0ccf3723ceb6b30968c12e2f7ad01b9eee5c2ed15e01c26"
+      }
+    },
+    {
+      "ClassMask": 4,
+      "Branch": 1,
+      "SkillId": 51507,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-zero5-axe-right-ordinary-001-actual-level88-71a8e2fc8e5b",
+      "VerifiedAt": "2026-10-21",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体3次正结果/合计120956；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "ActualSavedCharacterLevelQualified": true
+      },
+      "Evidence": [
+        "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/input-2961-51507-4.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/frames.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/sources-2961.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/admission-2961.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/release-2961.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/wrapper-batch.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/actual-level88-registration-catalog-001-20261021.json",
+        "work/tmp/source-policy-lane-tail025-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-level88-001-20261021.json",
+        "work/tmp/weapon-expert-input-contexts-all21-level88-001-proof-20261021.json",
+        "work/tmp/skill-release-selector-preparation-fix031-harness-build-proof-20261020.json",
+        "work/tmp/skill-release-selector-preparation-fix031-harness-source-files-20261020.json",
+        "work/runtime/services/map/snapshots/20261020-1130529570265-0e351a73f73a/Impact.Gameplay.Core.dll",
+        "work/tmp/weapon-expert-input-contexts-all21-003-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-003-proof-20261020.json",
+        "work/tmp/skill-release-expert-tail-fix025-product-build-proof-20261020.json",
+        "work/tmp/skill-release-expert-tail-fix025-product-source-files-20261020.json",
+        "work/tmp/source-policy-implementations/e648d96580af92aa228787fe95e2a002553efd8e5dd447865783f9d0fcdcb21c/WeaponExpert.cs",
+        "work/tmp/source-policy-overlay-baseline164-20261020.json",
+        "work/tmp/source-policy-qualifiers/899a2355155f086f5d953cb54b96190f9fce897993b1e4822deaf05d6e897c0f/skill_release_source_policy.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_actual_levels.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/review_actual_level_native_skill_release.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/review_actual_level_dedicated_skill_release.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_tiers.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_source_policy.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/export_weapon_expert_input_contexts.ps1",
+        "work/tmp/axe88-reuse-review-002-20261021-4-1-51507-review.json"
+      ],
+      "ActualLevelRegistrationQualification": {
+        "SchemaVersion": 1,
+        "Kind": "actual-level-registration-qualification",
+        "Catalog": {
+          "Path": "work/tmp/actual-level88-registration-catalog-001-20261021.json",
+          "Sha256": "71a8e2fc8e5ba795bd60b35c464ade50b45f4dff54a2c14e82784d1b9cfd0cc6"
+        },
+        "ClassMask": 4,
+        "Branch": 1,
+        "SkillId": 51507,
+        "ActualCharacterLevel": 88,
+        "ActualExpertLevel": 60,
+        "RangeId": "4:1:60-89",
+        "RouteKind": "ordinary",
+        "SelectedRange": {
+          "RangeId": "4:1:60-89",
+          "OwnerClassMask": 4,
+          "Profession": "双手斧",
+          "Branch": 1,
+          "FromLevel": 60,
+          "ToLevel": 89,
+          "ProbeCharacterLevel": 88,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 6,
+              "EffectIds": [
+                50768,
+                50778,
+                120579,
+                50781
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "a0fdf8a3236cb1dc9805bbb69aebc2c17f673ab87b6fb600f4593d36abf8b60b",
+          "GrantedSkills": [
+            51509,
+            51511
+          ],
+          "Swaps": [
+            {
+              "From": 51506,
+              "To": 51511
+            }
+          ],
+          "EffectiveRegistrationCandidates": [
+            51501,
+            51502,
+            51503,
+            51504,
+            51505,
+            51507,
+            51508,
+            51509,
+            51511,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Exact saved level/branch/grant/swap source only; positive native rank, real route input, complete End, cancellation and Confirmed gates remain independent."
+      },
+      "ReviewKind": "typed-actual-level-native-release",
+      "NativeBatch": "skill-release-zero5-axe-right-ordinary-001",
+      "OriginalRun": "zero5-axe-right-ordinary-001",
+      "RawReview": {
+        "Path": "work/tmp/axe88-reuse-review-002-20261021-4-1-51507-review.json",
+        "Sha256": "57f3e0ae8c1156ad62bed17a5801c526000da7a31af9ece0688fd216b8a43db1"
+      },
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/input-2961-51507-4.json",
+          "Sha256": "ec4b7e6332a6254b7e87939c091964fd461a54fb283c65e18dee9c413a50bb81"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/frames.json",
+          "Sha256": "ac07390c08663c19b3e2746ab6b3d59f0d93cb5a2c9b0485ed5df201023e5645"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/sources-2961.json",
+          "Sha256": "5ba17b1a13e8c158c183088210c4816ace9f6eecb7e0ea913a902172f9c30520"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/admission-2961.json",
+          "Sha256": "7c7c07c9ea2c56641b79b47046bb14c74e934edc8ab689379459cdd745109c6e"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/release-2961.json",
+          "Sha256": "b2fe6121f5eea3c5ea8db6f26e62cb6124a68f47fa03d063d3a7a287d384c053"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/wrapper-batch.json",
+          "Sha256": "7dbe933d07f3a44917524047930f3b589995f7c57f1897c2cc3b71ba3523e4ed"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/wrapper-map-whole-append.log",
+          "Sha256": "14ecddf53898e2c97afcc530015d4a89dab39c823b2f44453f5eb8bc05171d4f"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/actual-level88-registration-catalog-001-20261021.json",
+          "Sha256": "71a8e2fc8e5ba795bd60b35c464ade50b45f4dff54a2c14e82784d1b9cfd0cc6"
+        },
+        {
+          "Path": "work/tmp/source-policy-lane-tail025-002-20261020.json",
+          "Sha256": "bc88e5632a67c03688599cc04754da3a2bfb54e49c830953931a6fe63d3c6fc6"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-level88-001-20261021.json",
+          "Sha256": "afe2551b6ce6702b62b6ccd04f9c40dd2ca789a755de46c0509152d3a1de40ac"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-level88-001-proof-20261021.json",
+          "Sha256": "a4a415d593a67f692b33b8225606696e272b9ef6d88d5c48b036e58a4d120b82"
+        },
+        {
+          "Path": "work/tmp/skill-release-selector-preparation-fix031-harness-build-proof-20261020.json",
+          "Sha256": "c9da0fda2f37dd9cb58251a94c3ec47120166beb75999f2bf965b32eccb2bbe2"
+        },
+        {
+          "Path": "work/tmp/skill-release-selector-preparation-fix031-harness-source-files-20261020.json",
+          "Sha256": "5786e2fa1959030fa9874486c527e9880f773483e285c36c2df9eb3fc2873dad"
+        },
+        {
+          "Path": "work/runtime/services/map/snapshots/20261020-1130529570265-0e351a73f73a/Impact.Gameplay.Core.dll",
+          "Sha256": "615a51a7e3693fe21c9ce69c77e4a8c382e33d46392025e0b1bbddf09296838b"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-003-20261020.json",
+          "Sha256": "ea813d9f4c4c62226f73cfe3ff553a9b52cdccdb12853849593a392b4322f684"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-003-proof-20261020.json",
+          "Sha256": "81571eed1d00cbdcfb6db6bc0856fe94ba35f09fa8243237ffd499bda1d03a1a"
+        },
+        {
+          "Path": "work/tmp/skill-release-expert-tail-fix025-product-build-proof-20261020.json",
+          "Sha256": "056eb2e226003d32f129f5a13b98b9b39895fe0d62043a7113f4a5798c4a30aa"
+        },
+        {
+          "Path": "work/tmp/skill-release-expert-tail-fix025-product-source-files-20261020.json",
+          "Sha256": "929e70ebde3414341edfe97ae0e047f12331127e3583ecec462783dc225335b4"
+        },
+        {
+          "Path": "work/tmp/source-policy-implementations/e648d96580af92aa228787fe95e2a002553efd8e5dd447865783f9d0fcdcb21c/WeaponExpert.cs",
+          "Sha256": "e648d96580af92aa228787fe95e2a002553efd8e5dd447865783f9d0fcdcb21c"
+        },
+        {
+          "Path": "work/tmp/source-policy-overlay-baseline164-20261020.json",
+          "Sha256": "d7208e504f956889135f9721c9d67d042d5375f47f607e4ce3f1cdd5c2efc35a"
+        },
+        {
+          "Path": "work/tmp/source-policy-qualifiers/899a2355155f086f5d953cb54b96190f9fce897993b1e4822deaf05d6e897c0f/skill_release_source_policy.py",
+          "Sha256": "899a2355155f086f5d953cb54b96190f9fce897993b1e4822deaf05d6e897c0f"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_actual_levels.py",
+          "Sha256": "6306a821398a283b89f90ef0b3cba21941c7d25183e2bef167dcc2bfd6a7981d"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/review_actual_level_native_skill_release.py",
+          "Sha256": "1c896235076e547baabfc6f00096ac800b6f10dd67d653f0f189943403eb91e0"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/review_actual_level_dedicated_skill_release.py",
+          "Sha256": "f8c704464bc80a2cbb29b9345359c4f9fe6d5e97f0b78811ca0818052ebabc89"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_tiers.py",
+          "Sha256": "da74091dae3e4046e8f96566253947b6fe987935b3548089b89afd7a1065a280"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_source_policy.py",
+          "Sha256": "899a2355155f086f5d953cb54b96190f9fce897993b1e4822deaf05d6e897c0f"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/export_weapon_expert_input_contexts.ps1",
+          "Sha256": "278c4834b45c8c42a698bfef36cb6ebb15de2a9558c7f4d271a599a210255b70"
+        },
+        {
+          "Path": "work/tmp/axe88-reuse-review-002-20261021-4-1-51507-review.json",
+          "Sha256": "57f3e0ae8c1156ad62bed17a5801c526000da7a31af9ece0688fd216b8a43db1"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/axe88-reuse24-intake-003-20261021.json",
+        "Sha256": "f22289415b1f8da1a0ccf3723ceb6b30968c12e2f7ad01b9eee5c2ed15e01c26"
+      }
+    },
+    {
+      "ClassMask": 4,
+      "Branch": 1,
+      "SkillId": 51508,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-zero5-axe-right-ordinary-001-actual-level88-71a8e2fc8e5b",
+      "VerifiedAt": "2026-10-21",
+      "InputKind": "ordinary",
+      "EffectStatus": "已确认释放及本次动作/合法状态；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "ActualSavedCharacterLevelQualified": true
+      },
+      "Evidence": [
+        "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/input-2961-51508-5.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/frames.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/sources-2961.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/admission-2961.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/release-2961.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/wrapper-batch.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/actual-level88-registration-catalog-001-20261021.json",
+        "work/tmp/source-policy-lane-tail025-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-level88-001-20261021.json",
+        "work/tmp/weapon-expert-input-contexts-all21-level88-001-proof-20261021.json",
+        "work/tmp/skill-release-selector-preparation-fix031-harness-build-proof-20261020.json",
+        "work/tmp/skill-release-selector-preparation-fix031-harness-source-files-20261020.json",
+        "work/runtime/services/map/snapshots/20261020-1130529570265-0e351a73f73a/Impact.Gameplay.Core.dll",
+        "work/tmp/weapon-expert-input-contexts-all21-003-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-003-proof-20261020.json",
+        "work/tmp/skill-release-expert-tail-fix025-product-build-proof-20261020.json",
+        "work/tmp/skill-release-expert-tail-fix025-product-source-files-20261020.json",
+        "work/tmp/source-policy-implementations/e648d96580af92aa228787fe95e2a002553efd8e5dd447865783f9d0fcdcb21c/WeaponExpert.cs",
+        "work/tmp/source-policy-overlay-baseline164-20261020.json",
+        "work/tmp/source-policy-qualifiers/899a2355155f086f5d953cb54b96190f9fce897993b1e4822deaf05d6e897c0f/skill_release_source_policy.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_actual_levels.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/review_actual_level_native_skill_release.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/review_actual_level_dedicated_skill_release.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_tiers.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_source_policy.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/export_weapon_expert_input_contexts.ps1",
+        "work/tmp/axe88-reuse-review-002-20261021-4-1-51508-review.json"
+      ],
+      "ActualLevelRegistrationQualification": {
+        "SchemaVersion": 1,
+        "Kind": "actual-level-registration-qualification",
+        "Catalog": {
+          "Path": "work/tmp/actual-level88-registration-catalog-001-20261021.json",
+          "Sha256": "71a8e2fc8e5ba795bd60b35c464ade50b45f4dff54a2c14e82784d1b9cfd0cc6"
+        },
+        "ClassMask": 4,
+        "Branch": 1,
+        "SkillId": 51508,
+        "ActualCharacterLevel": 88,
+        "ActualExpertLevel": 60,
+        "RangeId": "4:1:60-89",
+        "RouteKind": "ordinary",
+        "SelectedRange": {
+          "RangeId": "4:1:60-89",
+          "OwnerClassMask": 4,
+          "Profession": "双手斧",
+          "Branch": 1,
+          "FromLevel": 60,
+          "ToLevel": 89,
+          "ProbeCharacterLevel": 88,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 6,
+              "EffectIds": [
+                50768,
+                50778,
+                120579,
+                50781
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "a0fdf8a3236cb1dc9805bbb69aebc2c17f673ab87b6fb600f4593d36abf8b60b",
+          "GrantedSkills": [
+            51509,
+            51511
+          ],
+          "Swaps": [
+            {
+              "From": 51506,
+              "To": 51511
+            }
+          ],
+          "EffectiveRegistrationCandidates": [
+            51501,
+            51502,
+            51503,
+            51504,
+            51505,
+            51507,
+            51508,
+            51509,
+            51511,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Exact saved level/branch/grant/swap source only; positive native rank, real route input, complete End, cancellation and Confirmed gates remain independent."
+      },
+      "ReviewKind": "typed-actual-level-native-release",
+      "NativeBatch": "skill-release-zero5-axe-right-ordinary-001",
+      "OriginalRun": "zero5-axe-right-ordinary-001",
+      "RawReview": {
+        "Path": "work/tmp/axe88-reuse-review-002-20261021-4-1-51508-review.json",
+        "Sha256": "8a95698cc6a4898ab68e43efd5b330a5811f4b189ca3a7d9502718dcefeaefd3"
+      },
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/input-2961-51508-5.json",
+          "Sha256": "b16acfd84d0bb66e8256891332b72550c98499255004f97969f5e9b44bc8e7b7"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/frames.json",
+          "Sha256": "ac07390c08663c19b3e2746ab6b3d59f0d93cb5a2c9b0485ed5df201023e5645"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/sources-2961.json",
+          "Sha256": "5ba17b1a13e8c158c183088210c4816ace9f6eecb7e0ea913a902172f9c30520"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/admission-2961.json",
+          "Sha256": "7c7c07c9ea2c56641b79b47046bb14c74e934edc8ab689379459cdd745109c6e"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/release-2961.json",
+          "Sha256": "b2fe6121f5eea3c5ea8db6f26e62cb6124a68f47fa03d063d3a7a287d384c053"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/wrapper-batch.json",
+          "Sha256": "7dbe933d07f3a44917524047930f3b589995f7c57f1897c2cc3b71ba3523e4ed"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/wrapper-map-whole-append.log",
+          "Sha256": "14ecddf53898e2c97afcc530015d4a89dab39c823b2f44453f5eb8bc05171d4f"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/actual-level88-registration-catalog-001-20261021.json",
+          "Sha256": "71a8e2fc8e5ba795bd60b35c464ade50b45f4dff54a2c14e82784d1b9cfd0cc6"
+        },
+        {
+          "Path": "work/tmp/source-policy-lane-tail025-002-20261020.json",
+          "Sha256": "bc88e5632a67c03688599cc04754da3a2bfb54e49c830953931a6fe63d3c6fc6"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-level88-001-20261021.json",
+          "Sha256": "afe2551b6ce6702b62b6ccd04f9c40dd2ca789a755de46c0509152d3a1de40ac"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-level88-001-proof-20261021.json",
+          "Sha256": "a4a415d593a67f692b33b8225606696e272b9ef6d88d5c48b036e58a4d120b82"
+        },
+        {
+          "Path": "work/tmp/skill-release-selector-preparation-fix031-harness-build-proof-20261020.json",
+          "Sha256": "c9da0fda2f37dd9cb58251a94c3ec47120166beb75999f2bf965b32eccb2bbe2"
+        },
+        {
+          "Path": "work/tmp/skill-release-selector-preparation-fix031-harness-source-files-20261020.json",
+          "Sha256": "5786e2fa1959030fa9874486c527e9880f773483e285c36c2df9eb3fc2873dad"
+        },
+        {
+          "Path": "work/runtime/services/map/snapshots/20261020-1130529570265-0e351a73f73a/Impact.Gameplay.Core.dll",
+          "Sha256": "615a51a7e3693fe21c9ce69c77e4a8c382e33d46392025e0b1bbddf09296838b"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-003-20261020.json",
+          "Sha256": "ea813d9f4c4c62226f73cfe3ff553a9b52cdccdb12853849593a392b4322f684"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-003-proof-20261020.json",
+          "Sha256": "81571eed1d00cbdcfb6db6bc0856fe94ba35f09fa8243237ffd499bda1d03a1a"
+        },
+        {
+          "Path": "work/tmp/skill-release-expert-tail-fix025-product-build-proof-20261020.json",
+          "Sha256": "056eb2e226003d32f129f5a13b98b9b39895fe0d62043a7113f4a5798c4a30aa"
+        },
+        {
+          "Path": "work/tmp/skill-release-expert-tail-fix025-product-source-files-20261020.json",
+          "Sha256": "929e70ebde3414341edfe97ae0e047f12331127e3583ecec462783dc225335b4"
+        },
+        {
+          "Path": "work/tmp/source-policy-implementations/e648d96580af92aa228787fe95e2a002553efd8e5dd447865783f9d0fcdcb21c/WeaponExpert.cs",
+          "Sha256": "e648d96580af92aa228787fe95e2a002553efd8e5dd447865783f9d0fcdcb21c"
+        },
+        {
+          "Path": "work/tmp/source-policy-overlay-baseline164-20261020.json",
+          "Sha256": "d7208e504f956889135f9721c9d67d042d5375f47f607e4ce3f1cdd5c2efc35a"
+        },
+        {
+          "Path": "work/tmp/source-policy-qualifiers/899a2355155f086f5d953cb54b96190f9fce897993b1e4822deaf05d6e897c0f/skill_release_source_policy.py",
+          "Sha256": "899a2355155f086f5d953cb54b96190f9fce897993b1e4822deaf05d6e897c0f"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_actual_levels.py",
+          "Sha256": "6306a821398a283b89f90ef0b3cba21941c7d25183e2bef167dcc2bfd6a7981d"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/review_actual_level_native_skill_release.py",
+          "Sha256": "1c896235076e547baabfc6f00096ac800b6f10dd67d653f0f189943403eb91e0"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/review_actual_level_dedicated_skill_release.py",
+          "Sha256": "f8c704464bc80a2cbb29b9345359c4f9fe6d5e97f0b78811ca0818052ebabc89"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_tiers.py",
+          "Sha256": "da74091dae3e4046e8f96566253947b6fe987935b3548089b89afd7a1065a280"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_source_policy.py",
+          "Sha256": "899a2355155f086f5d953cb54b96190f9fce897993b1e4822deaf05d6e897c0f"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/export_weapon_expert_input_contexts.ps1",
+          "Sha256": "278c4834b45c8c42a698bfef36cb6ebb15de2a9558c7f4d271a599a210255b70"
+        },
+        {
+          "Path": "work/tmp/axe88-reuse-review-002-20261021-4-1-51508-review.json",
+          "Sha256": "8a95698cc6a4898ab68e43efd5b330a5811f4b189ca3a7d9502718dcefeaefd3"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/axe88-reuse24-intake-003-20261021.json",
+        "Sha256": "f22289415b1f8da1a0ccf3723ceb6b30968c12e2f7ad01b9eee5c2ed15e01c26"
+      }
+    },
+    {
+      "ClassMask": 4,
+      "Branch": 1,
+      "SkillId": 51509,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-zero5-axe-right-supplement-001-actual-level88-71a8e2fc8e5b",
+      "VerifiedAt": "2026-10-21",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体3次正结果/合计206779；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "ActualSavedCharacterLevelQualified": true
+      },
+      "Evidence": [
+        "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/input-2961-51509-1.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/frames.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/sources-2961.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/admission-2961.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/release-2961.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/wrapper-batch.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/actual-level88-registration-catalog-001-20261021.json",
+        "work/tmp/source-policy-lane-tail025-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-level88-001-20261021.json",
+        "work/tmp/weapon-expert-input-contexts-all21-level88-001-proof-20261021.json",
+        "work/tmp/skill-release-selector-preparation-fix031-harness-build-proof-20261020.json",
+        "work/tmp/skill-release-selector-preparation-fix031-harness-source-files-20261020.json",
+        "work/runtime/services/map/snapshots/20261020-1130529570265-0e351a73f73a/Impact.Gameplay.Core.dll",
+        "work/tmp/weapon-expert-input-contexts-all21-003-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-003-proof-20261020.json",
+        "work/tmp/skill-release-expert-tail-fix025-product-build-proof-20261020.json",
+        "work/tmp/skill-release-expert-tail-fix025-product-source-files-20261020.json",
+        "work/tmp/source-policy-implementations/e648d96580af92aa228787fe95e2a002553efd8e5dd447865783f9d0fcdcb21c/WeaponExpert.cs",
+        "work/tmp/source-policy-overlay-baseline164-20261020.json",
+        "work/tmp/source-policy-qualifiers/899a2355155f086f5d953cb54b96190f9fce897993b1e4822deaf05d6e897c0f/skill_release_source_policy.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_actual_levels.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/review_actual_level_native_skill_release.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/review_actual_level_dedicated_skill_release.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_tiers.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_source_policy.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/export_weapon_expert_input_contexts.ps1",
+        "work/tmp/axe88-reuse-review-002-20261021-4-1-51509-review.json"
+      ],
+      "ActualLevelRegistrationQualification": {
+        "SchemaVersion": 1,
+        "Kind": "actual-level-registration-qualification",
+        "Catalog": {
+          "Path": "work/tmp/actual-level88-registration-catalog-001-20261021.json",
+          "Sha256": "71a8e2fc8e5ba795bd60b35c464ade50b45f4dff54a2c14e82784d1b9cfd0cc6"
+        },
+        "ClassMask": 4,
+        "Branch": 1,
+        "SkillId": 51509,
+        "ActualCharacterLevel": 88,
+        "ActualExpertLevel": 60,
+        "RangeId": "4:1:60-89",
+        "RouteKind": "ordinary",
+        "SelectedRange": {
+          "RangeId": "4:1:60-89",
+          "OwnerClassMask": 4,
+          "Profession": "双手斧",
+          "Branch": 1,
+          "FromLevel": 60,
+          "ToLevel": 89,
+          "ProbeCharacterLevel": 88,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 6,
+              "EffectIds": [
+                50768,
+                50778,
+                120579,
+                50781
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "a0fdf8a3236cb1dc9805bbb69aebc2c17f673ab87b6fb600f4593d36abf8b60b",
+          "GrantedSkills": [
+            51509,
+            51511
+          ],
+          "Swaps": [
+            {
+              "From": 51506,
+              "To": 51511
+            }
+          ],
+          "EffectiveRegistrationCandidates": [
+            51501,
+            51502,
+            51503,
+            51504,
+            51505,
+            51507,
+            51508,
+            51509,
+            51511,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Exact saved level/branch/grant/swap source only; positive native rank, real route input, complete End, cancellation and Confirmed gates remain independent."
+      },
+      "ReviewKind": "typed-actual-level-native-release",
+      "NativeBatch": "skill-release-zero5-axe-right-supplement-001",
+      "OriginalRun": "zero5-axe-right-supplement-001",
+      "RawReview": {
+        "Path": "work/tmp/axe88-reuse-review-002-20261021-4-1-51509-review.json",
+        "Sha256": "aa0686256328a801294428b25578206b9c8e912fb27320b4a0fb36e69589b989"
+      },
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/input-2961-51509-1.json",
+          "Sha256": "6bd3c84eb27c701f5038db73274282fa8a9be2589dc3285149f094d6c16130d5"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/frames.json",
+          "Sha256": "96fbabfd22901dd9eb46d3e66ead4bcb107d14ea7391bd6ba17f5517e2cfc0ea"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/sources-2961.json",
+          "Sha256": "0a89a3732d6ce560adce5bf776d5b073146b4054081cf9b23fa729cc87cfbe07"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/admission-2961.json",
+          "Sha256": "d49e125e7f438868eb2233afc6d3ef4aa61c45ccb71b6d3305b8863d29ca047d"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/release-2961.json",
+          "Sha256": "516b833570a5c6f78939d38d26a33f5e2f5629d9ac8973936f67c13648f74025"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/wrapper-batch.json",
+          "Sha256": "69f64e4618434e5f539aa76c08c18d86d4a9c0f955ac16630ac5bca0ef2582db"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/wrapper-map-whole-append.log",
+          "Sha256": "4af5d50247301e39b5ca653164b1de910faae24b63faf7f24f5fe2506187d1c7"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/actual-level88-registration-catalog-001-20261021.json",
+          "Sha256": "71a8e2fc8e5ba795bd60b35c464ade50b45f4dff54a2c14e82784d1b9cfd0cc6"
+        },
+        {
+          "Path": "work/tmp/source-policy-lane-tail025-002-20261020.json",
+          "Sha256": "bc88e5632a67c03688599cc04754da3a2bfb54e49c830953931a6fe63d3c6fc6"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-level88-001-20261021.json",
+          "Sha256": "afe2551b6ce6702b62b6ccd04f9c40dd2ca789a755de46c0509152d3a1de40ac"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-level88-001-proof-20261021.json",
+          "Sha256": "a4a415d593a67f692b33b8225606696e272b9ef6d88d5c48b036e58a4d120b82"
+        },
+        {
+          "Path": "work/tmp/skill-release-selector-preparation-fix031-harness-build-proof-20261020.json",
+          "Sha256": "c9da0fda2f37dd9cb58251a94c3ec47120166beb75999f2bf965b32eccb2bbe2"
+        },
+        {
+          "Path": "work/tmp/skill-release-selector-preparation-fix031-harness-source-files-20261020.json",
+          "Sha256": "5786e2fa1959030fa9874486c527e9880f773483e285c36c2df9eb3fc2873dad"
+        },
+        {
+          "Path": "work/runtime/services/map/snapshots/20261020-1130529570265-0e351a73f73a/Impact.Gameplay.Core.dll",
+          "Sha256": "615a51a7e3693fe21c9ce69c77e4a8c382e33d46392025e0b1bbddf09296838b"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-003-20261020.json",
+          "Sha256": "ea813d9f4c4c62226f73cfe3ff553a9b52cdccdb12853849593a392b4322f684"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-003-proof-20261020.json",
+          "Sha256": "81571eed1d00cbdcfb6db6bc0856fe94ba35f09fa8243237ffd499bda1d03a1a"
+        },
+        {
+          "Path": "work/tmp/skill-release-expert-tail-fix025-product-build-proof-20261020.json",
+          "Sha256": "056eb2e226003d32f129f5a13b98b9b39895fe0d62043a7113f4a5798c4a30aa"
+        },
+        {
+          "Path": "work/tmp/skill-release-expert-tail-fix025-product-source-files-20261020.json",
+          "Sha256": "929e70ebde3414341edfe97ae0e047f12331127e3583ecec462783dc225335b4"
+        },
+        {
+          "Path": "work/tmp/source-policy-implementations/e648d96580af92aa228787fe95e2a002553efd8e5dd447865783f9d0fcdcb21c/WeaponExpert.cs",
+          "Sha256": "e648d96580af92aa228787fe95e2a002553efd8e5dd447865783f9d0fcdcb21c"
+        },
+        {
+          "Path": "work/tmp/source-policy-overlay-baseline164-20261020.json",
+          "Sha256": "d7208e504f956889135f9721c9d67d042d5375f47f607e4ce3f1cdd5c2efc35a"
+        },
+        {
+          "Path": "work/tmp/source-policy-qualifiers/899a2355155f086f5d953cb54b96190f9fce897993b1e4822deaf05d6e897c0f/skill_release_source_policy.py",
+          "Sha256": "899a2355155f086f5d953cb54b96190f9fce897993b1e4822deaf05d6e897c0f"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_actual_levels.py",
+          "Sha256": "6306a821398a283b89f90ef0b3cba21941c7d25183e2bef167dcc2bfd6a7981d"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/review_actual_level_native_skill_release.py",
+          "Sha256": "1c896235076e547baabfc6f00096ac800b6f10dd67d653f0f189943403eb91e0"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/review_actual_level_dedicated_skill_release.py",
+          "Sha256": "f8c704464bc80a2cbb29b9345359c4f9fe6d5e97f0b78811ca0818052ebabc89"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_tiers.py",
+          "Sha256": "da74091dae3e4046e8f96566253947b6fe987935b3548089b89afd7a1065a280"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_source_policy.py",
+          "Sha256": "899a2355155f086f5d953cb54b96190f9fce897993b1e4822deaf05d6e897c0f"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/export_weapon_expert_input_contexts.ps1",
+          "Sha256": "278c4834b45c8c42a698bfef36cb6ebb15de2a9558c7f4d271a599a210255b70"
+        },
+        {
+          "Path": "work/tmp/axe88-reuse-review-002-20261021-4-1-51509-review.json",
+          "Sha256": "aa0686256328a801294428b25578206b9c8e912fb27320b4a0fb36e69589b989"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/axe88-reuse24-intake-003-20261021.json",
+        "Sha256": "f22289415b1f8da1a0ccf3723ceb6b30968c12e2f7ad01b9eee5c2ed15e01c26"
+      }
+    },
+    {
+      "ClassMask": 4,
+      "Branch": 1,
+      "SkillId": 51511,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-zero5-axe-right-supplement-001-actual-level88-71a8e2fc8e5b",
+      "VerifiedAt": "2026-10-21",
+      "InputKind": "ordinary",
+      "EffectStatus": "已确认释放及本次动作/合法状态；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "ActualSavedCharacterLevelQualified": true
+      },
+      "Evidence": [
+        "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/input-2961-51511-2.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/frames.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/sources-2961.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/admission-2961.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/release-2961.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/wrapper-batch.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/wrapper-map-whole-append.stderr.log",
+        "work/tmp/axe88-actionless-current-catalog-001-20261021.json",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/actual-level88-registration-catalog-001-20261021.json",
+        "work/tmp/axe88-actionless-current-catalog-001-proof-20261021.json",
+        "work/tmp/read-axe88-actionless-current-catalog-001-20261021.ps1",
+        "work/logs/20261021/skill-release-zero5-axe-left-ordinary-001/wrapper-batch.json",
+        "work/logs/20261021/skill-release-zero5-axe-left-ordinary-001/setup.json",
+        "work/logs/20261021/skill-release-zero5-axe-left-ordinary-001/sources-2961.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/wrapper-batch.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/setup.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/sources-2961.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/setup.json",
+        "work/logs/20261021/skill-release-zero5-axe-left-common-001/wrapper-batch.json",
+        "work/logs/20261021/skill-release-zero5-axe-left-common-001/setup.json",
+        "work/logs/20261021/skill-release-zero5-axe-left-common-001/sources-2961.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-common-001/wrapper-batch.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-common-001/setup.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-common-001/sources-2961.json",
+        "work/tmp/source-policy-lane-tail025-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-level88-001-20261021.json",
+        "work/tmp/weapon-expert-input-contexts-all21-level88-001-proof-20261021.json",
+        "work/tmp/skill-release-selector-preparation-fix031-harness-build-proof-20261020.json",
+        "work/tmp/skill-release-selector-preparation-fix031-harness-source-files-20261020.json",
+        "work/runtime/services/map/snapshots/20261020-1130529570265-0e351a73f73a/Impact.Gameplay.Core.dll",
+        "work/tmp/weapon-expert-input-contexts-all21-003-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-003-proof-20261020.json",
+        "work/tmp/skill-release-expert-tail-fix025-product-build-proof-20261020.json",
+        "work/tmp/skill-release-expert-tail-fix025-product-source-files-20261020.json",
+        "work/tmp/source-policy-implementations/e648d96580af92aa228787fe95e2a002553efd8e5dd447865783f9d0fcdcb21c/WeaponExpert.cs",
+        "work/tmp/source-policy-overlay-baseline164-20261020.json",
+        "work/tmp/source-policy-qualifiers/899a2355155f086f5d953cb54b96190f9fce897993b1e4822deaf05d6e897c0f/skill_release_source_policy.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_actual_levels.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/review_actual_level_native_skill_release.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/review_actual_level_dedicated_skill_release.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_tiers.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_source_policy.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/export_weapon_expert_input_contexts.ps1",
+        "work/tmp/axe88-reuse-review-002-20261021-4-1-51511-review.json"
+      ],
+      "ActualLevelRegistrationQualification": {
+        "SchemaVersion": 1,
+        "Kind": "actual-level-registration-qualification",
+        "Catalog": {
+          "Path": "work/tmp/actual-level88-registration-catalog-001-20261021.json",
+          "Sha256": "71a8e2fc8e5ba795bd60b35c464ade50b45f4dff54a2c14e82784d1b9cfd0cc6"
+        },
+        "ClassMask": 4,
+        "Branch": 1,
+        "SkillId": 51511,
+        "ActualCharacterLevel": 88,
+        "ActualExpertLevel": 60,
+        "RangeId": "4:1:60-89",
+        "RouteKind": "ordinary",
+        "SelectedRange": {
+          "RangeId": "4:1:60-89",
+          "OwnerClassMask": 4,
+          "Profession": "双手斧",
+          "Branch": 1,
+          "FromLevel": 60,
+          "ToLevel": 89,
+          "ProbeCharacterLevel": 88,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 6,
+              "EffectIds": [
+                50768,
+                50778,
+                120579,
+                50781
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "a0fdf8a3236cb1dc9805bbb69aebc2c17f673ab87b6fb600f4593d36abf8b60b",
+          "GrantedSkills": [
+            51509,
+            51511
+          ],
+          "Swaps": [
+            {
+              "From": 51506,
+              "To": 51511
+            }
+          ],
+          "EffectiveRegistrationCandidates": [
+            51501,
+            51502,
+            51503,
+            51504,
+            51505,
+            51507,
+            51508,
+            51509,
+            51511,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Exact saved level/branch/grant/swap source only; positive native rank, real route input, complete End, cancellation and Confirmed gates remain independent."
+      },
+      "ReviewKind": "typed-actual-level-native-release",
+      "NativeBatch": "skill-release-zero5-axe-right-supplement-001",
+      "OriginalRun": "zero5-axe-right-supplement-001",
+      "RawReview": {
+        "Path": "work/tmp/axe88-reuse-review-002-20261021-4-1-51511-review.json",
+        "Sha256": "34de875cc9ff6a6225881860733a634dda18571d1b6a9cd583685a46a7199faa"
+      },
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/input-2961-51511-2.json",
+          "Sha256": "078c442302180bf26533794e956fa1b658763ccfac34f0628eec9009d8aef5ca"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/frames.json",
+          "Sha256": "96fbabfd22901dd9eb46d3e66ead4bcb107d14ea7391bd6ba17f5517e2cfc0ea"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/sources-2961.json",
+          "Sha256": "0a89a3732d6ce560adce5bf776d5b073146b4054081cf9b23fa729cc87cfbe07"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/admission-2961.json",
+          "Sha256": "d49e125e7f438868eb2233afc6d3ef4aa61c45ccb71b6d3305b8863d29ca047d"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/release-2961.json",
+          "Sha256": "516b833570a5c6f78939d38d26a33f5e2f5629d9ac8973936f67c13648f74025"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/wrapper-batch.json",
+          "Sha256": "69f64e4618434e5f539aa76c08c18d86d4a9c0f955ac16630ac5bca0ef2582db"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/wrapper-map-whole-append.log",
+          "Sha256": "4af5d50247301e39b5ca653164b1de910faae24b63faf7f24f5fe2506187d1c7"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/axe88-actionless-current-catalog-001-20261021.json",
+          "Sha256": "b78dc4f1d99f5d96151a424c3fb23aa3b36962de12a29ccc7e3a643e37f9a44d"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/actual-level88-registration-catalog-001-20261021.json",
+          "Sha256": "71a8e2fc8e5ba795bd60b35c464ade50b45f4dff54a2c14e82784d1b9cfd0cc6"
+        },
+        {
+          "Path": "work/tmp/axe88-actionless-current-catalog-001-proof-20261021.json",
+          "Sha256": "1a03a3a893164a92d4518a2108092d9d48baba0a522e3d75cc6b1ff196d708a0"
+        },
+        {
+          "Path": "work/tmp/read-axe88-actionless-current-catalog-001-20261021.ps1",
+          "Sha256": "b9b73164b9f761a777d81be412d7d25ca68500bde22baa8ac15e4505660ed32d"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-left-ordinary-001/wrapper-batch.json",
+          "Sha256": "5ab705738f3bb47ef5cf25cffc1d62e7f3d8744afefe67063d3b857d4cba0d07"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-left-ordinary-001/setup.json",
+          "Sha256": "cf79115bee1237964275dc01ef2f51bc73960718b99e09a99f14472269130457"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-left-ordinary-001/sources-2961.json",
+          "Sha256": "48dd527517518fd2aede1080b5a2affe8345cf67884f494d0c1e200c833a4314"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/wrapper-batch.json",
+          "Sha256": "7dbe933d07f3a44917524047930f3b589995f7c57f1897c2cc3b71ba3523e4ed"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/setup.json",
+          "Sha256": "7cd56bff2a705ec66e4d85b5cc21ba6893a6c821e7a95abdd997ff7972fda8ee"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-ordinary-001/sources-2961.json",
+          "Sha256": "5ba17b1a13e8c158c183088210c4816ace9f6eecb7e0ea913a902172f9c30520"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-supplement-001/setup.json",
+          "Sha256": "d3e1b1f8b29871f109cbd196e58e28c5bbc4a4b60d3efbc17126c91a7da6e1fe"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-left-common-001/wrapper-batch.json",
+          "Sha256": "53b21d2fe0e36cecd71ed3f14eecaa5e52d5527f82a59064693053e15414a7e9"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-left-common-001/setup.json",
+          "Sha256": "da322719f46d1ab2c95758116233c504faf697056e358c3f0fd87a4b4f6dfb44"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-left-common-001/sources-2961.json",
+          "Sha256": "48dd527517518fd2aede1080b5a2affe8345cf67884f494d0c1e200c833a4314"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-common-001/wrapper-batch.json",
+          "Sha256": "b536cc95bf901779c1a13b43afec6c6fa73fc9643ac6062be5b46f826306d2f5"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-common-001/setup.json",
+          "Sha256": "794c0a62f964a0a30ca328e27ce5a66c092ddc86c5421577ca6fd3946c9ecfd0"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-common-001/sources-2961.json",
+          "Sha256": "5ba17b1a13e8c158c183088210c4816ace9f6eecb7e0ea913a902172f9c30520"
+        },
+        {
+          "Path": "work/tmp/source-policy-lane-tail025-002-20261020.json",
+          "Sha256": "bc88e5632a67c03688599cc04754da3a2bfb54e49c830953931a6fe63d3c6fc6"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-level88-001-20261021.json",
+          "Sha256": "afe2551b6ce6702b62b6ccd04f9c40dd2ca789a755de46c0509152d3a1de40ac"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-level88-001-proof-20261021.json",
+          "Sha256": "a4a415d593a67f692b33b8225606696e272b9ef6d88d5c48b036e58a4d120b82"
+        },
+        {
+          "Path": "work/tmp/skill-release-selector-preparation-fix031-harness-build-proof-20261020.json",
+          "Sha256": "c9da0fda2f37dd9cb58251a94c3ec47120166beb75999f2bf965b32eccb2bbe2"
+        },
+        {
+          "Path": "work/tmp/skill-release-selector-preparation-fix031-harness-source-files-20261020.json",
+          "Sha256": "5786e2fa1959030fa9874486c527e9880f773483e285c36c2df9eb3fc2873dad"
+        },
+        {
+          "Path": "work/runtime/services/map/snapshots/20261020-1130529570265-0e351a73f73a/Impact.Gameplay.Core.dll",
+          "Sha256": "615a51a7e3693fe21c9ce69c77e4a8c382e33d46392025e0b1bbddf09296838b"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-003-20261020.json",
+          "Sha256": "ea813d9f4c4c62226f73cfe3ff553a9b52cdccdb12853849593a392b4322f684"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-003-proof-20261020.json",
+          "Sha256": "81571eed1d00cbdcfb6db6bc0856fe94ba35f09fa8243237ffd499bda1d03a1a"
+        },
+        {
+          "Path": "work/tmp/skill-release-expert-tail-fix025-product-build-proof-20261020.json",
+          "Sha256": "056eb2e226003d32f129f5a13b98b9b39895fe0d62043a7113f4a5798c4a30aa"
+        },
+        {
+          "Path": "work/tmp/skill-release-expert-tail-fix025-product-source-files-20261020.json",
+          "Sha256": "929e70ebde3414341edfe97ae0e047f12331127e3583ecec462783dc225335b4"
+        },
+        {
+          "Path": "work/tmp/source-policy-implementations/e648d96580af92aa228787fe95e2a002553efd8e5dd447865783f9d0fcdcb21c/WeaponExpert.cs",
+          "Sha256": "e648d96580af92aa228787fe95e2a002553efd8e5dd447865783f9d0fcdcb21c"
+        },
+        {
+          "Path": "work/tmp/source-policy-overlay-baseline164-20261020.json",
+          "Sha256": "d7208e504f956889135f9721c9d67d042d5375f47f607e4ce3f1cdd5c2efc35a"
+        },
+        {
+          "Path": "work/tmp/source-policy-qualifiers/899a2355155f086f5d953cb54b96190f9fce897993b1e4822deaf05d6e897c0f/skill_release_source_policy.py",
+          "Sha256": "899a2355155f086f5d953cb54b96190f9fce897993b1e4822deaf05d6e897c0f"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_actual_levels.py",
+          "Sha256": "6306a821398a283b89f90ef0b3cba21941c7d25183e2bef167dcc2bfd6a7981d"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/review_actual_level_native_skill_release.py",
+          "Sha256": "1c896235076e547baabfc6f00096ac800b6f10dd67d653f0f189943403eb91e0"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/review_actual_level_dedicated_skill_release.py",
+          "Sha256": "f8c704464bc80a2cbb29b9345359c4f9fe6d5e97f0b78811ca0818052ebabc89"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_tiers.py",
+          "Sha256": "da74091dae3e4046e8f96566253947b6fe987935b3548089b89afd7a1065a280"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_source_policy.py",
+          "Sha256": "899a2355155f086f5d953cb54b96190f9fce897993b1e4822deaf05d6e897c0f"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/export_weapon_expert_input_contexts.ps1",
+          "Sha256": "278c4834b45c8c42a698bfef36cb6ebb15de2a9558c7f4d271a599a210255b70"
+        },
+        {
+          "Path": "work/tmp/axe88-reuse-review-002-20261021-4-1-51511-review.json",
+          "Sha256": "34de875cc9ff6a6225881860733a634dda18571d1b6a9cd583685a46a7199faa"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/axe88-reuse24-intake-003-20261021.json",
+        "Sha256": "f22289415b1f8da1a0ccf3723ceb6b30968c12e2f7ad01b9eee5c2ed15e01c26"
+      }
+    },
+    {
+      "ClassMask": 4,
+      "Branch": 1,
+      "SkillId": 62005,
+      "Status": "已通过",
+      "Batch": "skill-release-zero5-axe-right-common-001-actual-level88-71a8e2fc8e5b",
+      "VerifiedAt": "2026-10-21",
+      "InputKind": "native-ground-jump",
+      "EffectStatus": "真实原生起跳/动作/结果及当前飞行结束窗通过；没有落地ACK或图形表现证明",
+      "Counted": true,
+      "Issue": "专项入口独审；不以普通Spell回执数量判定。",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "ActualSavedCharacterLevelQualified": true
+      },
+      "Evidence": [
+        "work/logs/20261021/skill-release-zero5-axe-right-common-001/dedicated-input-2961-62005.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-common-001/frames.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-common-001/sources-2961.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-common-001/admission-2961.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-common-001/release-2961.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-common-001/wrapper-batch.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-common-001/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-zero5-axe-right-common-001/wrapper-map-whole-append.stderr.log",
+        "work/tmp/actual-level88-registration-catalog-001-20261021.json",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/source-policy-lane-tail025-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-level88-001-20261021.json",
+        "work/tmp/weapon-expert-input-contexts-all21-level88-001-proof-20261021.json",
+        "work/tmp/skill-release-selector-preparation-fix031-harness-build-proof-20261020.json",
+        "work/tmp/skill-release-selector-preparation-fix031-harness-source-files-20261020.json",
+        "work/runtime/services/map/snapshots/20261020-1130529570265-0e351a73f73a/Impact.Gameplay.Core.dll",
+        "work/tmp/weapon-expert-input-contexts-all21-003-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-003-proof-20261020.json",
+        "work/tmp/skill-release-expert-tail-fix025-product-build-proof-20261020.json",
+        "work/tmp/skill-release-expert-tail-fix025-product-source-files-20261020.json",
+        "work/tmp/source-policy-implementations/e648d96580af92aa228787fe95e2a002553efd8e5dd447865783f9d0fcdcb21c/WeaponExpert.cs",
+        "work/tmp/source-policy-overlay-baseline164-20261020.json",
+        "work/tmp/source-policy-qualifiers/899a2355155f086f5d953cb54b96190f9fce897993b1e4822deaf05d6e897c0f/skill_release_source_policy.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_actual_levels.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/review_actual_level_native_skill_release.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/review_actual_level_dedicated_skill_release.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_tiers.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_source_policy.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/export_weapon_expert_input_contexts.ps1",
+        "work/tmp/axe88-reuse-review-002-20261021-4-1-62005-review.json"
+      ],
+      "ActualLevelRegistrationQualification": {
+        "SchemaVersion": 1,
+        "Kind": "actual-level-registration-qualification",
+        "Catalog": {
+          "Path": "work/tmp/actual-level88-registration-catalog-001-20261021.json",
+          "Sha256": "71a8e2fc8e5ba795bd60b35c464ade50b45f4dff54a2c14e82784d1b9cfd0cc6"
+        },
+        "ClassMask": 4,
+        "Branch": 1,
+        "SkillId": 62005,
+        "ActualCharacterLevel": 88,
+        "ActualExpertLevel": 60,
+        "RangeId": "4:1:60-89",
+        "RouteKind": "dedicated",
+        "SelectedRange": {
+          "RangeId": "4:1:60-89",
+          "OwnerClassMask": 4,
+          "Profession": "双手斧",
+          "Branch": 1,
+          "FromLevel": 60,
+          "ToLevel": 89,
+          "ProbeCharacterLevel": 88,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 6,
+              "EffectIds": [
+                50768,
+                50778,
+                120579,
+                50781
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "a0fdf8a3236cb1dc9805bbb69aebc2c17f673ab87b6fb600f4593d36abf8b60b",
+          "GrantedSkills": [
+            51509,
+            51511
+          ],
+          "Swaps": [
+            {
+              "From": 51506,
+              "To": 51511
+            }
+          ],
+          "EffectiveRegistrationCandidates": [
+            51501,
+            51502,
+            51503,
+            51504,
+            51505,
+            51507,
+            51508,
+            51509,
+            51511,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Exact saved level/branch/grant/swap source only; positive native rank, real route input, complete End, cancellation and Confirmed gates remain independent."
+      },
+      "ReviewKind": "typed-actual-level-dedicated-release",
+      "NativeBatch": "skill-release-zero5-axe-right-common-001",
+      "OriginalRun": "zero5-axe-right-common-001",
+      "RawReview": {
+        "Path": "work/tmp/axe88-reuse-review-002-20261021-4-1-62005-review.json",
+        "Sha256": "d0c8d3dde0b625f315d1b95b16c3ca3321d9ee56a51a51ff3508d298c1fc7614"
+      },
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-common-001/dedicated-input-2961-62005.json",
+          "Sha256": "8aa43ab95316907d4ed4ca1c0dd36b7b60b92fb3a07003c282bb6e0081c50f0b"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-common-001/frames.json",
+          "Sha256": "b88dd4140b48bfbf97cd55d516a2b8d23ae8262913865332fbfbbbcd2537fae0"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-common-001/sources-2961.json",
+          "Sha256": "5ba17b1a13e8c158c183088210c4816ace9f6eecb7e0ea913a902172f9c30520"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-common-001/admission-2961.json",
+          "Sha256": "29d539d0bb6cd30d7aa1040b23e797a22e0da50c56f6cf28b4a02a7fe5ef73b2"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-common-001/release-2961.json",
+          "Sha256": "95569bf3ad34e025c5e6c3002a3766ca5a6c4e7f0557c8ca3dcab603497daa8d"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-common-001/wrapper-batch.json",
+          "Sha256": "b536cc95bf901779c1a13b43afec6c6fa73fc9643ac6062be5b46f826306d2f5"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-common-001/wrapper-map-whole-append.log",
+          "Sha256": "aa8157460df9394af6b876aefc3a5dfc3c2cb898df06bc6062f9b33b6319e8c1"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-common-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/actual-level88-registration-catalog-001-20261021.json",
+          "Sha256": "71a8e2fc8e5ba795bd60b35c464ade50b45f4dff54a2c14e82784d1b9cfd0cc6"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/source-policy-lane-tail025-002-20261020.json",
+          "Sha256": "bc88e5632a67c03688599cc04754da3a2bfb54e49c830953931a6fe63d3c6fc6"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-level88-001-20261021.json",
+          "Sha256": "afe2551b6ce6702b62b6ccd04f9c40dd2ca789a755de46c0509152d3a1de40ac"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-level88-001-proof-20261021.json",
+          "Sha256": "a4a415d593a67f692b33b8225606696e272b9ef6d88d5c48b036e58a4d120b82"
+        },
+        {
+          "Path": "work/tmp/skill-release-selector-preparation-fix031-harness-build-proof-20261020.json",
+          "Sha256": "c9da0fda2f37dd9cb58251a94c3ec47120166beb75999f2bf965b32eccb2bbe2"
+        },
+        {
+          "Path": "work/tmp/skill-release-selector-preparation-fix031-harness-source-files-20261020.json",
+          "Sha256": "5786e2fa1959030fa9874486c527e9880f773483e285c36c2df9eb3fc2873dad"
+        },
+        {
+          "Path": "work/runtime/services/map/snapshots/20261020-1130529570265-0e351a73f73a/Impact.Gameplay.Core.dll",
+          "Sha256": "615a51a7e3693fe21c9ce69c77e4a8c382e33d46392025e0b1bbddf09296838b"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-003-20261020.json",
+          "Sha256": "ea813d9f4c4c62226f73cfe3ff553a9b52cdccdb12853849593a392b4322f684"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-003-proof-20261020.json",
+          "Sha256": "81571eed1d00cbdcfb6db6bc0856fe94ba35f09fa8243237ffd499bda1d03a1a"
+        },
+        {
+          "Path": "work/tmp/skill-release-expert-tail-fix025-product-build-proof-20261020.json",
+          "Sha256": "056eb2e226003d32f129f5a13b98b9b39895fe0d62043a7113f4a5798c4a30aa"
+        },
+        {
+          "Path": "work/tmp/skill-release-expert-tail-fix025-product-source-files-20261020.json",
+          "Sha256": "929e70ebde3414341edfe97ae0e047f12331127e3583ecec462783dc225335b4"
+        },
+        {
+          "Path": "work/tmp/source-policy-implementations/e648d96580af92aa228787fe95e2a002553efd8e5dd447865783f9d0fcdcb21c/WeaponExpert.cs",
+          "Sha256": "e648d96580af92aa228787fe95e2a002553efd8e5dd447865783f9d0fcdcb21c"
+        },
+        {
+          "Path": "work/tmp/source-policy-overlay-baseline164-20261020.json",
+          "Sha256": "d7208e504f956889135f9721c9d67d042d5375f47f607e4ce3f1cdd5c2efc35a"
+        },
+        {
+          "Path": "work/tmp/source-policy-qualifiers/899a2355155f086f5d953cb54b96190f9fce897993b1e4822deaf05d6e897c0f/skill_release_source_policy.py",
+          "Sha256": "899a2355155f086f5d953cb54b96190f9fce897993b1e4822deaf05d6e897c0f"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_actual_levels.py",
+          "Sha256": "6306a821398a283b89f90ef0b3cba21941c7d25183e2bef167dcc2bfd6a7981d"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/review_actual_level_native_skill_release.py",
+          "Sha256": "1c896235076e547baabfc6f00096ac800b6f10dd67d653f0f189943403eb91e0"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/review_actual_level_dedicated_skill_release.py",
+          "Sha256": "f8c704464bc80a2cbb29b9345359c4f9fe6d5e97f0b78811ca0818052ebabc89"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_tiers.py",
+          "Sha256": "da74091dae3e4046e8f96566253947b6fe987935b3548089b89afd7a1065a280"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_source_policy.py",
+          "Sha256": "899a2355155f086f5d953cb54b96190f9fce897993b1e4822deaf05d6e897c0f"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/export_weapon_expert_input_contexts.ps1",
+          "Sha256": "278c4834b45c8c42a698bfef36cb6ebb15de2a9558c7f4d271a599a210255b70"
+        },
+        {
+          "Path": "work/tmp/axe88-reuse-review-002-20261021-4-1-62005-review.json",
+          "Sha256": "d0c8d3dde0b625f315d1b95b16c3ca3321d9ee56a51a51ff3508d298c1fc7614"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/axe88-reuse24-intake-003-20261021.json",
+        "Sha256": "f22289415b1f8da1a0ccf3723ceb6b30968c12e2f7ad01b9eee5c2ed15e01c26"
+      }
+    },
+    {
+      "ClassMask": 4,
+      "Branch": 1,
+      "SkillId": 62006,
+      "Status": "已通过",
+      "Batch": "skill-release-zero5-axe-right-common-001-actual-level88-71a8e2fc8e5b",
+      "VerifiedAt": "2026-10-21",
+      "InputKind": "native-air-jump",
+      "EffectStatus": "真实原生起跳/动作/结果及当前飞行结束窗通过；没有落地ACK或图形表现证明",
+      "Counted": true,
+      "Issue": "专项入口独审；不以普通Spell回执数量判定。",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "ActualSavedCharacterLevelQualified": true
+      },
+      "Evidence": [
+        "work/logs/20261021/skill-release-zero5-axe-right-common-001/dedicated-input-2961-62006.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-common-001/frames.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-common-001/sources-2961.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-common-001/admission-2961.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-common-001/release-2961.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-common-001/wrapper-batch.json",
+        "work/logs/20261021/skill-release-zero5-axe-right-common-001/wrapper-map-whole-append.log",
+        "work/logs/20261021/skill-release-zero5-axe-right-common-001/wrapper-map-whole-append.stderr.log",
+        "work/tmp/actual-level88-registration-catalog-001-20261021.json",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/source-policy-lane-tail025-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-level88-001-20261021.json",
+        "work/tmp/weapon-expert-input-contexts-all21-level88-001-proof-20261021.json",
+        "work/tmp/skill-release-selector-preparation-fix031-harness-build-proof-20261020.json",
+        "work/tmp/skill-release-selector-preparation-fix031-harness-source-files-20261020.json",
+        "work/runtime/services/map/snapshots/20261020-1130529570265-0e351a73f73a/Impact.Gameplay.Core.dll",
+        "work/tmp/weapon-expert-input-contexts-all21-003-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-003-proof-20261020.json",
+        "work/tmp/skill-release-expert-tail-fix025-product-build-proof-20261020.json",
+        "work/tmp/skill-release-expert-tail-fix025-product-source-files-20261020.json",
+        "work/tmp/source-policy-implementations/e648d96580af92aa228787fe95e2a002553efd8e5dd447865783f9d0fcdcb21c/WeaponExpert.cs",
+        "work/tmp/source-policy-overlay-baseline164-20261020.json",
+        "work/tmp/source-policy-qualifiers/899a2355155f086f5d953cb54b96190f9fce897993b1e4822deaf05d6e897c0f/skill_release_source_policy.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_actual_levels.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/review_actual_level_native_skill_release.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/review_actual_level_dedicated_skill_release.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_tiers.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_source_policy.py",
+        "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/export_weapon_expert_input_contexts.ps1",
+        "work/tmp/axe88-reuse-review-002-20261021-4-1-62006-review.json"
+      ],
+      "ActualLevelRegistrationQualification": {
+        "SchemaVersion": 1,
+        "Kind": "actual-level-registration-qualification",
+        "Catalog": {
+          "Path": "work/tmp/actual-level88-registration-catalog-001-20261021.json",
+          "Sha256": "71a8e2fc8e5ba795bd60b35c464ade50b45f4dff54a2c14e82784d1b9cfd0cc6"
+        },
+        "ClassMask": 4,
+        "Branch": 1,
+        "SkillId": 62006,
+        "ActualCharacterLevel": 88,
+        "ActualExpertLevel": 60,
+        "RangeId": "4:1:60-89",
+        "RouteKind": "dedicated",
+        "SelectedRange": {
+          "RangeId": "4:1:60-89",
+          "OwnerClassMask": 4,
+          "Profession": "双手斧",
+          "Branch": 1,
+          "FromLevel": 60,
+          "ToLevel": 89,
+          "ProbeCharacterLevel": 88,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 6,
+              "EffectIds": [
+                50768,
+                50778,
+                120579,
+                50781
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "a0fdf8a3236cb1dc9805bbb69aebc2c17f673ab87b6fb600f4593d36abf8b60b",
+          "GrantedSkills": [
+            51509,
+            51511
+          ],
+          "Swaps": [
+            {
+              "From": 51506,
+              "To": 51511
+            }
+          ],
+          "EffectiveRegistrationCandidates": [
+            51501,
+            51502,
+            51503,
+            51504,
+            51505,
+            51507,
+            51508,
+            51509,
+            51511,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Exact saved level/branch/grant/swap source only; positive native rank, real route input, complete End, cancellation and Confirmed gates remain independent."
+      },
+      "ReviewKind": "typed-actual-level-dedicated-release",
+      "NativeBatch": "skill-release-zero5-axe-right-common-001",
+      "OriginalRun": "zero5-axe-right-common-001",
+      "RawReview": {
+        "Path": "work/tmp/axe88-reuse-review-002-20261021-4-1-62006-review.json",
+        "Sha256": "869795acac2a6de5f229b16356d3291c2c2578d19e9853fb0be52234923dac32"
+      },
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-common-001/dedicated-input-2961-62006.json",
+          "Sha256": "fa3d1974e86cfc77ee956e230b9dc48930e9aab19473977916d5ea0945c46b49"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-common-001/frames.json",
+          "Sha256": "b88dd4140b48bfbf97cd55d516a2b8d23ae8262913865332fbfbbbcd2537fae0"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-common-001/sources-2961.json",
+          "Sha256": "5ba17b1a13e8c158c183088210c4816ace9f6eecb7e0ea913a902172f9c30520"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-common-001/admission-2961.json",
+          "Sha256": "29d539d0bb6cd30d7aa1040b23e797a22e0da50c56f6cf28b4a02a7fe5ef73b2"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-common-001/release-2961.json",
+          "Sha256": "95569bf3ad34e025c5e6c3002a3766ca5a6c4e7f0557c8ca3dcab603497daa8d"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-common-001/wrapper-batch.json",
+          "Sha256": "b536cc95bf901779c1a13b43afec6c6fa73fc9643ac6062be5b46f826306d2f5"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-common-001/wrapper-map-whole-append.log",
+          "Sha256": "aa8157460df9394af6b876aefc3a5dfc3c2cb898df06bc6062f9b33b6319e8c1"
+        },
+        {
+          "Path": "work/logs/20261021/skill-release-zero5-axe-right-common-001/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/actual-level88-registration-catalog-001-20261021.json",
+          "Sha256": "71a8e2fc8e5ba795bd60b35c464ade50b45f4dff54a2c14e82784d1b9cfd0cc6"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/source-policy-lane-tail025-002-20261020.json",
+          "Sha256": "bc88e5632a67c03688599cc04754da3a2bfb54e49c830953931a6fe63d3c6fc6"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-level88-001-20261021.json",
+          "Sha256": "afe2551b6ce6702b62b6ccd04f9c40dd2ca789a755de46c0509152d3a1de40ac"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-level88-001-proof-20261021.json",
+          "Sha256": "a4a415d593a67f692b33b8225606696e272b9ef6d88d5c48b036e58a4d120b82"
+        },
+        {
+          "Path": "work/tmp/skill-release-selector-preparation-fix031-harness-build-proof-20261020.json",
+          "Sha256": "c9da0fda2f37dd9cb58251a94c3ec47120166beb75999f2bf965b32eccb2bbe2"
+        },
+        {
+          "Path": "work/tmp/skill-release-selector-preparation-fix031-harness-source-files-20261020.json",
+          "Sha256": "5786e2fa1959030fa9874486c527e9880f773483e285c36c2df9eb3fc2873dad"
+        },
+        {
+          "Path": "work/runtime/services/map/snapshots/20261020-1130529570265-0e351a73f73a/Impact.Gameplay.Core.dll",
+          "Sha256": "615a51a7e3693fe21c9ce69c77e4a8c382e33d46392025e0b1bbddf09296838b"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-003-20261020.json",
+          "Sha256": "ea813d9f4c4c62226f73cfe3ff553a9b52cdccdb12853849593a392b4322f684"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-003-proof-20261020.json",
+          "Sha256": "81571eed1d00cbdcfb6db6bc0856fe94ba35f09fa8243237ffd499bda1d03a1a"
+        },
+        {
+          "Path": "work/tmp/skill-release-expert-tail-fix025-product-build-proof-20261020.json",
+          "Sha256": "056eb2e226003d32f129f5a13b98b9b39895fe0d62043a7113f4a5798c4a30aa"
+        },
+        {
+          "Path": "work/tmp/skill-release-expert-tail-fix025-product-source-files-20261020.json",
+          "Sha256": "929e70ebde3414341edfe97ae0e047f12331127e3583ecec462783dc225335b4"
+        },
+        {
+          "Path": "work/tmp/source-policy-implementations/e648d96580af92aa228787fe95e2a002553efd8e5dd447865783f9d0fcdcb21c/WeaponExpert.cs",
+          "Sha256": "e648d96580af92aa228787fe95e2a002553efd8e5dd447865783f9d0fcdcb21c"
+        },
+        {
+          "Path": "work/tmp/source-policy-overlay-baseline164-20261020.json",
+          "Sha256": "d7208e504f956889135f9721c9d67d042d5375f47f607e4ce3f1cdd5c2efc35a"
+        },
+        {
+          "Path": "work/tmp/source-policy-qualifiers/899a2355155f086f5d953cb54b96190f9fce897993b1e4822deaf05d6e897c0f/skill_release_source_policy.py",
+          "Sha256": "899a2355155f086f5d953cb54b96190f9fce897993b1e4822deaf05d6e897c0f"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_actual_levels.py",
+          "Sha256": "6306a821398a283b89f90ef0b3cba21941c7d25183e2bef167dcc2bfd6a7981d"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/review_actual_level_native_skill_release.py",
+          "Sha256": "1c896235076e547baabfc6f00096ac800b6f10dd67d653f0f189943403eb91e0"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/review_actual_level_dedicated_skill_release.py",
+          "Sha256": "f8c704464bc80a2cbb29b9345359c4f9fe6d5e97f0b78811ca0818052ebabc89"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_tiers.py",
+          "Sha256": "da74091dae3e4046e8f96566253947b6fe987935b3548089b89afd7a1065a280"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/skill_release_source_policy.py",
+          "Sha256": "899a2355155f086f5d953cb54b96190f9fce897993b1e4822deaf05d6e897c0f"
+        },
+        {
+          "Path": "work/tmp/actual-level-release-review-tools/a19a0764df46e1cc511352bc9a4ce274441c1da9d95092d87d926b0a06d10cf8/export_weapon_expert_input_contexts.ps1",
+          "Sha256": "278c4834b45c8c42a698bfef36cb6ebb15de2a9558c7f4d271a599a210255b70"
+        },
+        {
+          "Path": "work/tmp/axe88-reuse-review-002-20261021-4-1-62006-review.json",
+          "Sha256": "869795acac2a6de5f229b16356d3291c2c2578d19e9853fb0be52234923dac32"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/axe88-reuse24-intake-003-20261021.json",
+        "Sha256": "f22289415b1f8da1a0ccf3723ceb6b30968c12e2f7ad01b9eee5c2ed15e01c26"
+      }
+    }
+  ]
+}

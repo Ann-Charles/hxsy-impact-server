@@ -1,0 +1,1546 @@
+{
+  "schemaVersion": 1,
+  "v15Sha256": "363784bd678708bfb54c767b7a2eb33e4313e0bb18a4bc28cebec051224bd42f",
+  "impactSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+  "scope": "Business cross-version anchors only; wire layouts and numeric IDs remain version-specific. Unread V15 consumer chains and ordinal-only pairs stay candidates.",
+  "pairs": [
+    {
+      "v15Class": "CNE_CZ_ZoneServerReceiveTicket",
+      "v15TemplateDirection": "Z",
+      "v15TemplateIndex": 0,
+      "impactChannel": "Zone",
+      "impactWireId": 56142,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/world-zone.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/ZonePackets.cs"
+          ],
+          "addresses": []
+        }
+      }
+    },
+    {
+      "v15Class": "CNE_CZ_ZoneServerMoveSelf",
+      "v15TemplateDirection": "Z",
+      "v15TemplateIndex": 1,
+      "impactChannel": "Zone",
+      "impactWireId": 46982,
+      "status": "confirmed_business",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json",
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/topic-v15-function-symbols-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/movement.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/MovementRequests.cs"
+          ],
+          "addresses": [
+            "0x140387B60",
+            "0x14038CFB0"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNE_CZ_ZoneServerMigrationDone",
+      "v15TemplateDirection": "Z",
+      "v15TemplateIndex": 4,
+      "impactChannel": "Zone",
+      "impactWireId": 15433,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/scene-initialization.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/ZonePackets.cs"
+          ],
+          "addresses": []
+        }
+      }
+    },
+    {
+      "v15Class": "CNE_CZ_ZoneServerDropItem",
+      "v15TemplateDirection": "Z",
+      "v15TemplateIndex": 6,
+      "impactChannel": "Zone",
+      "impactWireId": 36629,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/inventory.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/InventoryRequests.cs"
+          ],
+          "addresses": [
+            "0x140386680"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNE_CZ_ZoneServerSwitchItemLocation",
+      "v15TemplateDirection": "Z",
+      "v15TemplateIndex": 7,
+      "impactChannel": "Zone",
+      "impactWireId": 54095,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/inventory.md",
+            "docs/findings/costume-equipment.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/InventoryRequests.cs",
+            "src/server/Impact.Server/Persistence/InventoryStore.cs",
+            "src/server/Impact.Server/Persistence/ClientData/ClientItemCatalog.cs",
+            "src/server/Impact.Server/Hosting/ZoneSession.cs",
+            "tests/Impact.Server.Tests/CostumeSessionTests.cs",
+            "tests/Impact.Server.Tests/CostumeRequirementTests.cs",
+            "tests/Impact.Server.Tests/CostumeInventoryTests.cs"
+          ],
+          "addresses": [
+            "0x140385770",
+            "0x1404BFD30",
+            "0x1404C05D4",
+            "0x140C7B710",
+            "0x1404BFCB0",
+            "0x1404BFD1E",
+            "0x1403B0070",
+            "0x14039EA50",
+            "0x1404ABEF0",
+            "0x1404ACD60",
+            "0x1404ACFE4",
+            "0x140346990"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNE_CZ_ZoneServerSpellCastToLife",
+      "v15TemplateDirection": "Z",
+      "v15TemplateIndex": 9,
+      "impactChannel": "Zone",
+      "impactWireId": 59811,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/findings/combat-client-server-authority.md",
+            "docs/findings/combat-rejection-and-nonplayer-hp.md",
+            "docs/project/shared-scene-combat-foundation.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/CombatRequests.cs",
+            "src/server/Impact.Server/Hosting/ZoneSession.cs",
+            "tests/Impact.Server.Tests/CombatRequestProtocolTests.cs"
+          ],
+          "addresses": [
+            "0x140531EC0",
+            "0x14052F990",
+            "0x1403CDE00",
+            "0x1404EC3B0"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNE_CZ_ZoneServerTalkToNPC",
+      "v15TemplateDirection": "Z",
+      "v15TemplateIndex": 10,
+      "impactChannel": "Zone",
+      "impactWireId": 27827,
+      "status": "confirmed_business",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json",
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/topic-v15-function-symbols-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/findings/quest-system-clues-20261008.md"
+          ],
+          "sourceFiles": [],
+          "addresses": [
+            "0x14038F910"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNE_CZ_ZoneServerReplyDialog",
+      "v15TemplateDirection": "Z",
+      "v15TemplateIndex": 11,
+      "impactChannel": "Zone",
+      "impactWireId": 58997,
+      "status": "confirmed_business",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json",
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/topic-v15-function-symbols-parsed.json",
+          "docs/findings/v15-npc-interaction-business-20261009.md"
+        ],
+        "impact": {
+          "documents": [
+            "docs/findings/quest-system-clues-20261008.md",
+            "docs/protocols/npc-interaction.18.0.1.58.md"
+          ],
+          "sourceFiles": [],
+          "addresses": [
+            "0x14038F820",
+            "0x140385DA0"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNE_CZ_ZoneServerPlayerAction",
+      "v15TemplateDirection": "Z",
+      "v15TemplateIndex": 14,
+      "impactChannel": "Zone",
+      "impactWireId": 51826,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/player-actions.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/PlayerActionRequests.cs"
+          ],
+          "addresses": []
+        }
+      }
+    },
+    {
+      "v15Class": "CNE_CZ_ZoneServerSpellCastToNowhere",
+      "v15TemplateDirection": "Z",
+      "v15TemplateIndex": 17,
+      "impactChannel": "Zone",
+      "impactWireId": 41097,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/jumping.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/JumpRequests.cs"
+          ],
+          "addresses": [
+            "0x1404EB160"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNE_CZ_ZoneServerItemUse",
+      "v15TemplateDirection": "Z",
+      "v15TemplateIndex": 19,
+      "impactChannel": "Zone",
+      "impactWireId": 21783,
+      "status": "confirmed_business",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/item-use.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/ItemUseRequests.cs"
+          ],
+          "addresses": [
+            "0x140387280",
+            "0x1403B1030"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNE_CZ_ZoneServerBuyItems",
+      "v15TemplateDirection": "Z",
+      "v15TemplateIndex": 21,
+      "impactChannel": "Zone",
+      "impactWireId": 56923,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json",
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/topic-v15-function-symbols-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/findings/v15-impact-rmi-comparison-20261009.md"
+          ],
+          "sourceFiles": [],
+          "addresses": []
+        }
+      }
+    },
+    {
+      "v15Class": "CNE_CZ_ZoneServerEnterNodeEquipAndSpell",
+      "v15TemplateDirection": "Z",
+      "v15TemplateIndex": 23,
+      "impactChannel": "Zone",
+      "impactWireId": 34542,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/scene-initialization.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/ZoneInitializationPackets.cs"
+          ],
+          "addresses": [
+            "0x141085850"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNE_CZ_ZoneServerEnterNodeInventory",
+      "v15TemplateDirection": "Z",
+      "v15TemplateIndex": 24,
+      "impactChannel": "Zone",
+      "impactWireId": 42145,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/scene-initialization.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/ZoneInitializationPackets.cs"
+          ],
+          "addresses": [
+            "0x141085850"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNE_CZ_ZoneServerEnterNodePlayerData",
+      "v15TemplateDirection": "Z",
+      "v15TemplateIndex": 25,
+      "impactChannel": "Zone",
+      "impactWireId": 49132,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/scene-initialization.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/ZoneInitializationPackets.cs"
+          ],
+          "addresses": [
+            "0x141085850"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNE_CZ_ZoneServerEnterNodeShortcut",
+      "v15TemplateDirection": "Z",
+      "v15TemplateIndex": 47,
+      "impactChannel": "Zone",
+      "impactWireId": 32821,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/scene-initialization.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/ZoneInitializationPackets.cs"
+          ],
+          "addresses": [
+            "0x141085850"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNE_CZ_ZoneServerDivideItem",
+      "v15TemplateDirection": "Z",
+      "v15TemplateIndex": 62,
+      "impactChannel": "Zone",
+      "impactWireId": 50553,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/inventory.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/InventoryRequests.cs"
+          ],
+          "addresses": [
+            "0x1403865C0"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNE_CZ_ZoneServerMissionListOp",
+      "v15TemplateDirection": "Z",
+      "v15TemplateIndex": 65,
+      "impactChannel": "Zone",
+      "impactWireId": 59378,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/findings/quest-system-clues-20261008.md"
+          ],
+          "sourceFiles": [],
+          "addresses": [
+            "0x140387A40"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNE_CZ_ZoneServerStrengthenItem",
+      "v15TemplateDirection": "Z",
+      "v15TemplateIndex": 91,
+      "impactChannel": "Zone",
+      "impactWireId": 64136,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/equipment-strengthening.md",
+            "docs/project/equipment-strengthening.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/StrengtheningPackets.cs",
+            "src/server/Impact.Server/Hosting/ZoneSession.cs"
+          ],
+          "addresses": [
+            "0x140388DD0",
+            "0x140CC36F0"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNE_CZ_ZoneServerGetSelectLifeTarget",
+      "v15TemplateDirection": "Z",
+      "v15TemplateIndex": 96,
+      "impactChannel": "Zone",
+      "impactWireId": 18447,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/target-selection.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/TargetSelectionRequests.cs"
+          ],
+          "addresses": [
+            "0x1403AE8B0",
+            "0x140317410"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNC_CZ_ClientMoveChar",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 2,
+      "impactChannel": "Zone",
+      "impactWireId": 65238,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/movement.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/MovementPackets.cs"
+          ],
+          "addresses": [
+            "0x1408DA3E0",
+            "0x140423E80"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNC_CZ_ClientMeleeAttack",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 9,
+      "impactChannel": "Zone",
+      "impactWireId": 219,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/findings/healing-presentation.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/HealingPackets.cs"
+          ],
+          "addresses": [
+            "0x141136600",
+            "0x1404235E0",
+            "0x1404DD490"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNC_CZ_ClientSwitchItemLocationOK",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 14,
+      "impactChannel": "Zone",
+      "impactWireId": 45251,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/inventory.md",
+            "docs/findings/costume-equipment.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/InventoryPackets.cs",
+            "src/server/Impact.Server/Hosting/ZoneSession.cs",
+            "tests/Impact.Server.Tests/CostumeSessionTests.cs"
+          ],
+          "addresses": [
+            "0x14042EFE0",
+            "0x1404335D0",
+            "0x1404336F3",
+            "0x1404AD9C0",
+            "0x1404ADDA7",
+            "0x1404AE1E2",
+            "0x1403D0830",
+            "0x1403513D0",
+            "0x1403ECA90"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNC_CZ_ClientSpellCastOK",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 16,
+      "impactChannel": "Zone",
+      "impactWireId": 40994,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/jumping.md",
+            "docs/findings/combat-client-server-authority.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/JumpPackets.cs"
+          ],
+          "addresses": [
+            "0x14113DFD0"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNC_CZ_ClientSpellHitToLife",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 18,
+      "impactChannel": "Zone",
+      "impactWireId": 8941,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/jumping.md",
+            "docs/findings/combat-client-server-authority.md",
+            "docs/protocols/ordinary-skill-results.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/JumpPackets.cs",
+            "src/server/Impact.Server/Protocol/SkillResultPackets.cs"
+          ],
+          "addresses": [
+            "0x14113E100",
+            "0x140438860",
+            "0x140476050",
+            "0x14052C260",
+            "0x1404D7830",
+            "0x1404DD490"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNC_CZ_ClientDisplayDialogView",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 22,
+      "impactChannel": "Zone",
+      "impactWireId": 19722,
+      "status": "confirmed_business",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json",
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/topic-v15-function-symbols-parsed.json",
+          "docs/findings/v15-npc-interaction-business-20261009.md"
+        ],
+        "impact": {
+          "documents": [
+            "docs/findings/quest-system-clues-20261008.md",
+            "docs/protocols/npc-interaction.18.0.1.58.md"
+          ],
+          "sourceFiles": [],
+          "addresses": [
+            "0x140830690",
+            "0x1411686A0",
+            "0x140407FA0"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNC_CZ_ClientSpellBlastOK",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 25,
+      "impactChannel": "Zone",
+      "impactWireId": 16863,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/jumping.md",
+            "docs/findings/combat-client-server-authority.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/JumpPackets.cs"
+          ],
+          "addresses": [
+            "0x14113DC80"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNC_CZ_ClientAttrRefresh",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 32,
+      "impactChannel": "Zone",
+      "impactWireId": 8825,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/findings/derived-stats-baseline.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/InitialStatsPackets.cs"
+          ],
+          "addresses": [
+            "0x141129FA0",
+            "0x140406150"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNC_CZ_ClientSeeMob",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 34,
+      "impactChannel": "Zone",
+      "impactWireId": 36124,
+      "status": "confirmed_business",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json",
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/topic-v15-function-symbols-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/scene-entities.md",
+            "docs/findings/biology-attributes-and-level.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/SceneEntityPackets.cs"
+          ],
+          "addresses": [
+            "0x14046A770",
+            "0x140425CE0",
+            "0x14045E080",
+            "0x140477D60"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNC_CZ_ClientEnchantAdd",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 35,
+      "impactChannel": "Zone",
+      "impactWireId": 17501,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/findings/healing-presentation.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/BuffPackets.cs"
+          ],
+          "addresses": [
+            "0x141130260",
+            "0x140409760",
+            "0x1404CC4F0"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNC_CZ_ClientEnchantRemove",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 36,
+      "impactChannel": "Zone",
+      "impactWireId": 28356,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/findings/healing-presentation.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/BuffPackets.cs"
+          ],
+          "addresses": [
+            "0x141130390",
+            "0x140409E70",
+            "0x1404CCAC0"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNC_CZ_ClientFlagModify",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 38,
+      "impactChannel": "Zone",
+      "impactWireId": 63709,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/findings/control-input-gate.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/ActorStatePackets.cs"
+          ],
+          "addresses": [
+            "0x141133270",
+            "0x14031796C"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNC_CZ_ClientEnterShop",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 40,
+      "impactChannel": "Zone",
+      "impactWireId": 65429,
+      "status": "confirmed_business",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json",
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/topic-v15-function-symbols-parsed.json",
+          "docs/findings/v15-npc-interaction-business-20261009.md"
+        ],
+        "impact": {
+          "documents": [
+            "docs/findings/v15-impact-rmi-comparison-20261009.md",
+            "docs/protocols/npc-interaction.18.0.1.58.md"
+          ],
+          "sourceFiles": [],
+          "addresses": [
+            "0x1411314D0",
+            "0x14116D520",
+            "0x14042F730"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNC_CZ_ClientEnterNodePlayerData",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 46,
+      "impactChannel": "Zone",
+      "impactWireId": 4038,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/scene-initialization.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/ZoneCharacterPackets.cs"
+          ],
+          "addresses": [
+            "0x1411308B0"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNC_CZ_ClientEnterNodeEquipAndSpell",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 47,
+      "impactChannel": "Zone",
+      "impactWireId": 4480,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/scene-initialization.md",
+            "docs/protocols/inventory.md",
+            "docs/findings/costume-equipment.md",
+            "docs/findings/client-town-crash-20261008.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/InventoryPackets.cs",
+            "src/server/Impact.Server/Persistence/InventoryStore.cs",
+            "src/server/Impact.Server/Hosting/ZoneSession.cs",
+            "tests/Impact.Server.Tests/CostumeSessionTests.cs",
+            "tests/Impact.Server.Tests/EquipmentDisplayDependencyTests.cs"
+          ],
+          "addresses": [
+            "0x141168AF0",
+            "0x141082B30",
+            "0x1403C3970",
+            "0x1404BC3D0",
+            "0x1404B3610",
+            "0x1403CABB0",
+            "0x1403CAC7B",
+            "0x1403D0830",
+            "0x140C7E0F0",
+            "0x140C7E210",
+            "0x140C7F9A0"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNC_CZ_ClientEnterNodeInventory",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 48,
+      "impactChannel": "Zone",
+      "impactWireId": 8383,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/scene-initialization.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/InventoryPackets.cs",
+            "src/server/Impact.Server/Protocol/AuxiliaryInventoryPackets.cs"
+          ],
+          "addresses": [
+            "0x14116A0C0"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNC_CZ_ClientEnterNodeNodeData",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 49,
+      "impactChannel": "Zone",
+      "impactWireId": 28745,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/scene-initialization.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/ZoneInitializationPackets.cs"
+          ],
+          "addresses": [
+            "0x140407F00",
+            "0x1403C3970"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNC_CZ_ClientMovePrediction",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 60,
+      "impactChannel": "Zone",
+      "impactWireId": 44113,
+      "status": "confirmed_business",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json",
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/topic-v15-function-symbols-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/scene-entities.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/SceneEntityPackets.cs"
+          ],
+          "addresses": [
+            "0x1411371B0",
+            "0x140424090"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNC_CZ_ClientModifyAttr",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 62,
+      "impactChannel": "Zone",
+      "impactWireId": 53742,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/findings/combat-client-server-authority.md",
+            "docs/findings/combat-rejection-and-nonplayer-hp.md",
+            "docs/project/shared-scene-combat-foundation.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/ActorStatePackets.cs",
+            "src/server/Impact.Server/Hosting/ZoneSceneRuntime.cs",
+            "tests/Impact.Server.Tests/ZoneSceneRuntimeTests.cs"
+          ],
+          "addresses": [
+            "0x141136F60",
+            "0x1404100C0",
+            "0x1403ECF60",
+            "0x14116DC60",
+            "0x14107C3E0"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNC_CZ_ClientMissionStates",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 82,
+      "impactChannel": "Zone",
+      "impactWireId": 18443,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/findings/quest-system-clues-20261008.md"
+          ],
+          "sourceFiles": [],
+          "addresses": [
+            "0x1411369D0"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNC_CZ_ClientEnterNodeShortcut",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 85,
+      "impactChannel": "Zone",
+      "impactWireId": 42299,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/scene-initialization.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/ZoneInitializationPackets.cs"
+          ],
+          "addresses": [
+            "0x141092D60"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNC_CZ_ClientModifyItemInfo",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 100,
+      "impactChannel": "Zone",
+      "impactWireId": 17962,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/inventory.md",
+            "docs/findings/costume-equipment.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/InventoryPackets.cs",
+            "src/server/Impact.Server/Protocol/ItemUsePackets.cs",
+            "src/server/Impact.Server/Hosting/ZoneSession.cs",
+            "tests/Impact.Server.Tests/CostumeSessionTests.cs"
+          ],
+          "addresses": [
+            "0x1411370D0",
+            "0x140431670",
+            "0x1404B74B0",
+            "0x140482900"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNC_CZ_ClientMigrationDone",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 110,
+      "impactChannel": "Zone",
+      "impactWireId": 55735,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/scene-initialization.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/ZonePackets.cs"
+          ],
+          "addresses": [
+            "0x1411368E0",
+            "0x14116F0B0",
+            "0x14040EC40"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNC_CZ_ClientEnterMissionList",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 116,
+      "impactChannel": "Zone",
+      "impactWireId": 14457,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/findings/quest-system-clues-20261008.md"
+          ],
+          "sourceFiles": [],
+          "addresses": [
+            "0x14091ED40"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNC_CZ_ClientUpdateMissionState",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 118,
+      "impactChannel": "Zone",
+      "impactWireId": 13039,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/findings/quest-system-clues-20261008.md"
+          ],
+          "sourceFiles": [],
+          "addresses": [
+            "0x141141D70"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNC_CZ_ClientCommandFailReturn",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 137,
+      "impactChannel": "Zone",
+      "impactWireId": 1978,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/player-actions.md",
+            "docs/findings/combat-rejection-and-nonplayer-hp.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/RequestFailurePackets.cs"
+          ],
+          "addresses": [
+            "0x141129850",
+            "0x140407D50",
+            "0x1403CDE00",
+            "0x1404EC3B0"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNC_CZ_ClientEnterNodeElfInfo",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 139,
+      "impactChannel": "Zone",
+      "impactWireId": 54920,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/scene-initialization.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/ZoneInitializationPackets.cs"
+          ],
+          "addresses": [
+            "0x141090E40"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNC_CZ_ClientHello",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 183,
+      "impactChannel": "Zone",
+      "impactWireId": 12767,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/world-zone.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/ZonePackets.cs"
+          ],
+          "addresses": [
+            "0x1410DD850",
+            "0x141168990"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNC_CZ_ClientEnterNodePlayerCard",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 199,
+      "impactChannel": "Zone",
+      "impactWireId": 11560,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/scene-initialization.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/ZoneInitializationPackets.cs"
+          ],
+          "addresses": [
+            "0x1411307C0"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNC_CZ_ClientEnterNodePlayerRoom",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 243,
+      "impactChannel": "Zone",
+      "impactWireId": 62507,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/scene-initialization.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/ZoneInitializationPackets.cs"
+          ],
+          "addresses": [
+            "0x14116BA40"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNC_CZ_ClientLifeFloat",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 277,
+      "impactChannel": "Zone",
+      "impactWireId": 47983,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/jumping.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/JumpPackets.cs"
+          ],
+          "addresses": [
+            "0x141134390",
+            "0x14041FFF0"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNC_CZ_ClientEnterNodeCoinsData",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 303,
+      "impactChannel": "Zone",
+      "impactWireId": 57005,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/scene-initialization.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/ZoneCharacterPackets.cs"
+          ],
+          "addresses": [
+            "0x141130480"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNC_CZ_ClientUpdateCoinsData",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 304,
+      "impactChannel": "Zone",
+      "impactWireId": 30580,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/equipment-strengthening.md",
+            "docs/project/equipment-strengthening.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/StrengtheningPackets.cs",
+            "src/server/Impact.Server/Hosting/ZoneSession.cs"
+          ],
+          "addresses": [
+            "0x1411376A0",
+            "0x141173B00",
+            "0x14042BA30"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNC_CZ_ClientCantSee",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 330,
+      "impactChannel": "Zone",
+      "impactWireId": 34024,
+      "status": "confirmed_business",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json",
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/topic-v15-function-symbols-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/scene-entities.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/SceneEntityPackets.cs"
+          ],
+          "addresses": [
+            "0x141174120",
+            "0x1404070D0"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNC_CZ_ClientUpdateItemMallStatus",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 439,
+      "impactChannel": "Zone",
+      "impactWireId": 34943,
+      "status": "business_candidate",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/item-mall.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/ItemMallPackets.cs"
+          ],
+          "addresses": [
+            "0x141140DA0",
+            "0x1404172A0"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNC_CZ_ClientMobChangeAI",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 159,
+      "impactChannel": "Zone",
+      "impactWireId": 38043,
+      "status": "confirmed_business",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/ai-notice-v15-serialize.json",
+          "work/exports/v15-server_ff7e039fe330/mob-ai-message-20261009/broadcast-change-ai.json",
+          "work/exports/v15-server_ff7e039fe330/mob-ai-message-20261009/broadcast-command.json",
+          "work/exports/v15-server_ff7e039fe330/mob-ai-message-20261009/condition-update-command.json",
+          "work/exports/v15-server_ff7e039fe330/mob-ai-message-20261009/condition-update-command-asm.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/findings/v15-impact-rmi-comparison-20261009.md",
+            "docs/findings/scene-target-relations.md",
+            "docs/protocols/scene-attack-relation-update.18.0.1.58.md"
+          ],
+          "sourceFiles": [],
+          "addresses": [
+            "0x14037FE70",
+            "0x14116FA40",
+            "0x140423BC0",
+            "0x14045FB30"
+          ]
+        },
+        "v15Addresses": [
+          "0x45E400",
+          "0x93F0E0",
+          "0x609D60",
+          "0x93D020",
+          "0x93D0AA",
+          "0x93D0B0",
+          "0x9DAF90"
+        ]
+      },
+      "confirmationScope": "Observer-specific biology attack-target relation update; not complete AI FSM or identical IsMyEnemy algorithms."
+    },
+    {
+      "v15Class": "CNC_CZ_ClientUpdateAttr",
+      "v15TemplateDirection": "C",
+      "v15TemplateIndex": 17,
+      "impactChannel": "Zone",
+      "impactWireId": 57191,
+      "status": "confirmed_business",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json",
+          "work/exports/v15-server_ff7e039fe330/patrol-runtime-20261009/change-speed.json",
+          "work/exports/v15-server_ff7e039fe330/patrol-runtime-20261009/update-attr-serialize.json",
+          "work/exports/v15-server_ff7e039fe330/patrol-runtime-20261009/update-attr-serialize-asm.json",
+          "docs/findings/v15-patrol-runtime-reconstruction-20261009.md"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/actor-movement-speed.18.0.1.58.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/ActorStatePackets.cs",
+            "src/server/Impact.Server/Hosting/ZoneSceneRuntime.cs"
+          ],
+          "addresses": [
+            "0x1410F2250",
+            "0x14113FB60",
+            "0x14116C710",
+            "0x14107C8D0",
+            "0x140415A50",
+            "0x140415AE0",
+            "0x140415AE9",
+            "0x1403F2090",
+            "0x140458730"
+          ]
+        }
+      }
+    },
+    {
+      "v15Class": "CNE_CZ_ZoneServerMeleeAttack",
+      "v15TemplateDirection": "Z",
+      "v15TemplateIndex": 5,
+      "impactChannel": "Zone",
+      "impactWireId": 31053,
+      "status": "confirmed_business",
+      "evidence": {
+        "v15": [
+          "work/exports/v15-server_ff7e039fe330/rmi-comparison-20261009/v15-pc-registration-map-parsed.json",
+          "work/exports/v15-server_ff7e039fe330/player-ordinary-attack-b19-20261009/zone-melee-request-execute-asm.json"
+        ],
+        "impact": {
+          "documents": [
+            "docs/protocols/ordinary-player-attack.18.0.1.58.md",
+            "docs/findings/player-ordinary-request-b19-20261009.md",
+            "docs/findings/v15-player-ordinary-attack-reconstruction-b19-20261009.md"
+          ],
+          "sourceFiles": [
+            "src/server/Impact.Server/Protocol/CombatRequests.cs"
+          ],
+          "addresses": [
+            "0x14114BA82",
+            "0x14114BA8C",
+            "0x14174C14C",
+            "0x140385160",
+            "0x14038CC90",
+            "0x14052FC60"
+          ]
+        }
+      }
+    }
+  ]
+}

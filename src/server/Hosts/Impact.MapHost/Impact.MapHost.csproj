@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <Description>Independent Map lifecycle host; scene authority is enabled only by a migrated application.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../Shared/Impact.Service.Hosting/Impact.Service.Hosting.csproj" />
+    <ProjectReference Include="../../Services/Impact.Map/Impact.Map.csproj" />
+  </ItemGroup>
+</Project>

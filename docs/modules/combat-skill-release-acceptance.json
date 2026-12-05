@@ -1,0 +1,392 @@
+{
+  "SchemaVersion": 2,
+  "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+  "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+  "CurrentProfession": "源核炮",
+  "CurrentClassMask": 1048576,
+  "Policy": "21职业全技能逐项木桩释放验收；当前按通过率优先推进，少数难项记录实际问题和接续位点后转其它可验项目。真实来源、登记、完整结束及正常Confirmed仍须独立核对；不打Boss、不降级既有角色，保留真实账号、角色与业务数据。",
+  "Checkpoint": {
+    "RecordedAt": "2026-10-22",
+    "State": "low-rate-lance-pistol-acceptance-active",
+    "Document": "../history/validation/lance-pistol-low-rate-dummy-acceptance-20261022.md",
+    "Next": "根据最新21职业通过率继续推进；个别来源或归因难项单独记录，不阻塞其它技能。",
+    "PhaseStartCompletedPoint": {
+      "Path": "work/tmp/low-rate-next-saved001-20261022-immutable-point.json",
+      "Sha256": "c2f382a91629921ac09c5c3c1eac7d954a421da9bd589df3174a9ef5225277a0"
+    },
+    "PhaseStartHistoricalRecords": 789,
+    "PhaseStartPassed": 599,
+    "PreviousCheckpointLedger": {
+      "Path": "work/tmp/skill-release-point-snapshots/99b13660e21a8017605710c1a4a93de255706686a2a3e900916e0b2d1810be04/combat-skill-release-acceptance.json",
+      "Sha256": "99b13660e21a8017605710c1a4a93de255706686a2a3e900916e0b2d1810be04"
+    },
+    "OriginalMetadataPreserved": {
+      "Path": "work/tmp/lance-pistol-metadata-before-20261022.json",
+      "Sha256": "99b13660e21a8017605710c1a4a93de255706686a2a3e900916e0b2d1810be04"
+    },
+    "Full21ProfessionAcceptanceComplete": false,
+    "BusinessBoundary": "原角色不降级；补充真实身份与实际材料/币/耐久/HP/选支变化保留，全部会话走正常Confirmed。"
+  },
+  "Goal": {
+    "UpdatedAt": "2026-10-22",
+    "Objective": "完成21职业全技能木桩释放验收；低通过率职业优先，少数难项留位点，先提高整体通过率。",
+    "CompletionGate": "逐项核当前合法来源、真实输入/登记/接纳、完整结束窗、非预期拒绝/取消和准确Confirmed；条件子技及专项按实际前置独审。通过一项更新原表，不把巡检候选或未执行自动标绿。",
+    "ProfessionCount": 21,
+    "NoBoss": true,
+    "NoGameplayRepairsThisSurvey": false,
+    "PreserveRealAccountsAndBusinessData": true,
+    "EarlierPassedEvidence": "保留本批开始时501项有效通过和688条历史；新项仅按真实来源、输入、完整End和Confirmed独立审核。"
+  },
+  "VerificationAudits": [
+    {
+      "Path": "work/tmp/native-buff-source-ledger-117-impact-audit-20261020.json",
+      "Sha256": "f5edcd8b356c276b1dc5ccac47c72b364afbbf8ae58086108f70e8c7b9f8cde2"
+    },
+    {
+      "Path": "work/tmp/scythe-left067-independent-raw-audit-20261020.json",
+      "Sha256": "67d50cd27db774a19b9ced764dda3c6a88c475a769e8a74b1de0e158c95f8812"
+    },
+    {
+      "Path": "work/tmp/scythe-native-068-070-independent-audit-20261020.json",
+      "Sha256": "7d0bdac6151196d511aa3f0571aae2e4c29c41a8f50ae54fb38b122a5fb9f7a5"
+    },
+    {
+      "Path": "work/tmp/scythe-material-071-072-independent-audit-20261020.json",
+      "Sha256": "581b5eafdf782cf1d5848a84e951db291e67c2eff28d7a22c05a8471d8767759"
+    },
+    {
+      "Path": "work/tmp/road093-raw-boundaries-independent-audit-20261020.json",
+      "Sha256": "e0c05cdd9bde19fcb4313c135a162a4938e12ffd1d22699c48d88ccbff92a013"
+    },
+    {
+      "Path": "work/tmp/road-source-093-final-gate-narrow-checks-20261020.json",
+      "Sha256": "367c191824cbc706324094680a7835c25cf946ce49d01f2605ff2ce6402b8ee8"
+    }
+  ],
+  "CurrentSourcePolicy": {
+    "Path": "work/tmp/source-policy-lane-tail025-002-20261020.json",
+    "Sha256": "bc88e5632a67c03688599cc04754da3a2bfb54e49c830953931a6fe63d3c6fc6"
+  },
+  "CurrentRoadSourcePolicy": {
+    "Path": "work/tmp/road-source-policy027-001-20261020.json",
+    "Sha256": "99b4131ab95c29fb06ea62b6922d965ac0179aa9781ab55a673c862b74d3ae47"
+  },
+  "CurrentSelectorPreparationPolicy": {
+    "Path": "work/tmp/selector-preparation-source-policy-001-20261020.json",
+    "Sha256": "9be72107d8e4ca15379400dec7ec261160f6344fc233200b97a5d858b21fe483"
+  },
+  "CurrentActualLevelSourcePolicy": {
+    "Path": "work/tmp/actual-level-source-policy-003-20261021.json",
+    "Sha256": "5f808ecb42b55e2bfa75cc09647c22fbb5aa32dc5f6797a5cb1209b3291bf1c5"
+  },
+  "RecordCount": 851,
+  "RecordFileMaxBytes": 131072,
+  "RecordFiles": [
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000001-f551e5959a9f6acbd167888596fdb97967f8102460551aa41fdb78403898c2e7.json",
+      "Count": 31,
+      "Bytes": 126848,
+      "Sha256": "f551e5959a9f6acbd167888596fdb97967f8102460551aa41fdb78403898c2e7"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000002-0aaac0b1d854be0ac0437a6e45c9117e0e9148b08c8944243ab00d0eca05508d.json",
+      "Count": 23,
+      "Bytes": 128272,
+      "Sha256": "0aaac0b1d854be0ac0437a6e45c9117e0e9148b08c8944243ab00d0eca05508d"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000003-f262664e0ac415c41654789132d7dea1c5cc400ba58c2314dc3cb63d86535499.json",
+      "Count": 36,
+      "Bytes": 128543,
+      "Sha256": "f262664e0ac415c41654789132d7dea1c5cc400ba58c2314dc3cb63d86535499"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000004-e0c992bd2a4dc1d7ea4f7b73457445f85401c75347ddf0c4fb73bdfa8bb18ca2.json",
+      "Count": 34,
+      "Bytes": 129613,
+      "Sha256": "e0c992bd2a4dc1d7ea4f7b73457445f85401c75347ddf0c4fb73bdfa8bb18ca2"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000005-edd287bd3b8d79dda5be612e6f9a59eba050021a5720351969aacfe6b60951f1.json",
+      "Count": 30,
+      "Bytes": 128470,
+      "Sha256": "edd287bd3b8d79dda5be612e6f9a59eba050021a5720351969aacfe6b60951f1"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000006-7d04d46ba05d0134a21c59538e6eaa60af8c536be25f1e310b8203403f54a458.json",
+      "Count": 18,
+      "Bytes": 120513,
+      "Sha256": "7d04d46ba05d0134a21c59538e6eaa60af8c536be25f1e310b8203403f54a458"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000007-07680180068d3c1162e3f951cfc3076a4b7336909f0f7f70273af45c81d90397.json",
+      "Count": 7,
+      "Bytes": 122809,
+      "Sha256": "07680180068d3c1162e3f951cfc3076a4b7336909f0f7f70273af45c81d90397"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000008-0cc1534934dcbc71e5f1dfc33ccf8117f603ba95e77485e635c4086dc2cc9463.json",
+      "Count": 9,
+      "Bytes": 120533,
+      "Sha256": "0cc1534934dcbc71e5f1dfc33ccf8117f603ba95e77485e635c4086dc2cc9463"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000009-54ac9af13e0b2f0676997f69bf39e3d13a412c2318db4ea956940feb39de5f19.json",
+      "Count": 10,
+      "Bytes": 125101,
+      "Sha256": "54ac9af13e0b2f0676997f69bf39e3d13a412c2318db4ea956940feb39de5f19"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000010-9a6b40478517c0b00519447ec2ee4bd1408f79d3e9dd4cfba3cc9d7b5f8ee682.json",
+      "Count": 7,
+      "Bytes": 118824,
+      "Sha256": "9a6b40478517c0b00519447ec2ee4bd1408f79d3e9dd4cfba3cc9d7b5f8ee682"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000011-d615677dc4250b9f29a63ed2a7bd66b47e6267f3a8b4bdbc81b31332c06f2b2a.json",
+      "Count": 13,
+      "Bytes": 124056,
+      "Sha256": "d615677dc4250b9f29a63ed2a7bd66b47e6267f3a8b4bdbc81b31332c06f2b2a"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000012-f48ac8f4f9d14d8b3bd87bb96b17f70b259015b1b5a2f49b4a3018af267edfbc.json",
+      "Count": 17,
+      "Bytes": 125001,
+      "Sha256": "f48ac8f4f9d14d8b3bd87bb96b17f70b259015b1b5a2f49b4a3018af267edfbc"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000013-29172948a0bea96f57351d1d5c376df8f68068a6caec22565f86396df382c1b7.json",
+      "Count": 17,
+      "Bytes": 126887,
+      "Sha256": "29172948a0bea96f57351d1d5c376df8f68068a6caec22565f86396df382c1b7"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000014-6ed9a4df562c98a52b55c0f4dd6f77878bf723ced2a0356ac03f7d09c03ebab2.json",
+      "Count": 17,
+      "Bytes": 125276,
+      "Sha256": "6ed9a4df562c98a52b55c0f4dd6f77878bf723ced2a0356ac03f7d09c03ebab2"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000015-8ab10b1ed1b19e8aa158add6b48f3de12b167280bacb4de9935f5090b91537de.json",
+      "Count": 17,
+      "Bytes": 126465,
+      "Sha256": "8ab10b1ed1b19e8aa158add6b48f3de12b167280bacb4de9935f5090b91537de"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000016-b267474705351f440021a97bae900be7f5e42ff74ea9ea77ddd955d20c325fca.json",
+      "Count": 17,
+      "Bytes": 127512,
+      "Sha256": "b267474705351f440021a97bae900be7f5e42ff74ea9ea77ddd955d20c325fca"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000017-308deed74d52053b5654d751bdb78b34fddeb2a392e93ed19cd39452bac789c3.json",
+      "Count": 17,
+      "Bytes": 129660,
+      "Sha256": "308deed74d52053b5654d751bdb78b34fddeb2a392e93ed19cd39452bac789c3"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000018-4fbeb002061773c429f617d0dfcf6fa5693bbdefe232a8013cd04909105be2e6.json",
+      "Count": 31,
+      "Bytes": 127327,
+      "Sha256": "4fbeb002061773c429f617d0dfcf6fa5693bbdefe232a8013cd04909105be2e6"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000019-852b31fa88cd9c21a22b13b2506d420eeb3c0a3326ecf12a7bacd350b9259b8f.json",
+      "Count": 28,
+      "Bytes": 128343,
+      "Sha256": "852b31fa88cd9c21a22b13b2506d420eeb3c0a3326ecf12a7bacd350b9259b8f"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000020-59e387bb50981326ac25bfbc717f561151cfa1c475013e625eb093fe8426b393.json",
+      "Count": 25,
+      "Bytes": 128815,
+      "Sha256": "59e387bb50981326ac25bfbc717f561151cfa1c475013e625eb093fe8426b393"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000021-31513033c9ff2eab428da71db036e9d799fa86b7d86f01cd5f3ca3cd4f0c2c09.json",
+      "Count": 26,
+      "Bytes": 127713,
+      "Sha256": "31513033c9ff2eab428da71db036e9d799fa86b7d86f01cd5f3ca3cd4f0c2c09"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000022-a89c9c810cbeb61fa0cdd4ff14f4d371912ebf778884078b8a55b83321ee7cfb.json",
+      "Count": 27,
+      "Bytes": 128437,
+      "Sha256": "a89c9c810cbeb61fa0cdd4ff14f4d371912ebf778884078b8a55b83321ee7cfb"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000023-64a3287c5816453fb4e074d73b08552cebedde08ae7216d02d681d75b51adde6.json",
+      "Count": 27,
+      "Bytes": 129626,
+      "Sha256": "64a3287c5816453fb4e074d73b08552cebedde08ae7216d02d681d75b51adde6"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000024-82ff64f0351d70c9c0e30b87b91bb3ca01d02d64929198a4f65b2070c7afc14c.json",
+      "Count": 22,
+      "Bytes": 127715,
+      "Sha256": "82ff64f0351d70c9c0e30b87b91bb3ca01d02d64929198a4f65b2070c7afc14c"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000025-45bb4bde5ecc8e1ad52fa909ca50f7be7c358898c8acc5c2ccab31487a3f199f.json",
+      "Count": 14,
+      "Bytes": 130782,
+      "Sha256": "45bb4bde5ecc8e1ad52fa909ca50f7be7c358898c8acc5c2ccab31487a3f199f"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000026-13dd94d57474863b1ea266fb4129647c8993aec03ac74d8300a22729be4f8c13.json",
+      "Count": 11,
+      "Bytes": 130755,
+      "Sha256": "13dd94d57474863b1ea266fb4129647c8993aec03ac74d8300a22729be4f8c13"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000027-a48dbceddee99b5a613454a404688b4b4729af95033afee8aced760273116e64.json",
+      "Count": 18,
+      "Bytes": 123892,
+      "Sha256": "a48dbceddee99b5a613454a404688b4b4729af95033afee8aced760273116e64"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000028-bd39e4f83cb59d0331fd5b819936477d078deae92f413aacdbacbf2c666115f5.json",
+      "Count": 20,
+      "Bytes": 124826,
+      "Sha256": "bd39e4f83cb59d0331fd5b819936477d078deae92f413aacdbacbf2c666115f5"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000029-37a3ed9340e973f950091c5f59ef8cf8d4fb1b8719030e42648a0e76f0675046.json",
+      "Count": 18,
+      "Bytes": 126453,
+      "Sha256": "37a3ed9340e973f950091c5f59ef8cf8d4fb1b8719030e42648a0e76f0675046"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000030-2e251dc99735b6bdd0228573dcdf670179abb42d6ec05a0141177e21820536f6.json",
+      "Count": 20,
+      "Bytes": 126473,
+      "Sha256": "2e251dc99735b6bdd0228573dcdf670179abb42d6ec05a0141177e21820536f6"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000031-ad554b99cf88d95fcdff36db93dee887fc2d5b360a04b46eec43be1a91aeffad.json",
+      "Count": 14,
+      "Bytes": 127769,
+      "Sha256": "ad554b99cf88d95fcdff36db93dee887fc2d5b360a04b46eec43be1a91aeffad"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000032-b36dfd85a278a3c1db5ed04496f2c78b02ea60c1f164711b9d764a499f26491e.json",
+      "Count": 9,
+      "Bytes": 122826,
+      "Sha256": "b36dfd85a278a3c1db5ed04496f2c78b02ea60c1f164711b9d764a499f26491e"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000033-97d34ecd4c8c590da4a748ed4a21c23d7e03e9ecd0e1874d17f3d53d29748ac7.json",
+      "Count": 9,
+      "Bytes": 127075,
+      "Sha256": "97d34ecd4c8c590da4a748ed4a21c23d7e03e9ecd0e1874d17f3d53d29748ac7"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000034-9e010c71fb52673b9233ad1579fcc41b2d237c384467bed9e60f21991c4421b2.json",
+      "Count": 16,
+      "Bytes": 127770,
+      "Sha256": "9e010c71fb52673b9233ad1579fcc41b2d237c384467bed9e60f21991c4421b2"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000035-b4f620d40d2d90d98c2e6524c7047c819158fa10ff1f93f800dd994a579477cf.json",
+      "Count": 9,
+      "Bytes": 119990,
+      "Sha256": "b4f620d40d2d90d98c2e6524c7047c819158fa10ff1f93f800dd994a579477cf"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000036-f845f635a9951066a888cd4b3e5ab41682cb18c4a9cfc753d6915eaab96d192a.json",
+      "Count": 9,
+      "Bytes": 130537,
+      "Sha256": "f845f635a9951066a888cd4b3e5ab41682cb18c4a9cfc753d6915eaab96d192a"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000037-0e9ffaedfed10ca0a8451dc83b43a6e011e02720c5c1fe6467eba8a9d0c4cd9d.json",
+      "Count": 7,
+      "Bytes": 113003,
+      "Sha256": "0e9ffaedfed10ca0a8451dc83b43a6e011e02720c5c1fe6467eba8a9d0c4cd9d"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000038-909c10086bcf2ae7f6cf56b8113c8ce2269963a04b2d294fef6263ead4b7e0c3.json",
+      "Count": 13,
+      "Bytes": 129667,
+      "Sha256": "909c10086bcf2ae7f6cf56b8113c8ce2269963a04b2d294fef6263ead4b7e0c3"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000039-607b27484c7320511189a75b303d467b993d097223c68366b9fcbd036b47c23a.json",
+      "Count": 17,
+      "Bytes": 130013,
+      "Sha256": "607b27484c7320511189a75b303d467b993d097223c68366b9fcbd036b47c23a"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000040-564da67b2e96193948d00791da16cfa298bfd5058f8484955fd0bf9cedf727c0.json",
+      "Count": 16,
+      "Bytes": 123519,
+      "Sha256": "564da67b2e96193948d00791da16cfa298bfd5058f8484955fd0bf9cedf727c0"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000041-c28c0a5fc8705e548510f57d110cbbed2f451ce5d7531a03d3912663473a5450.json",
+      "Count": 19,
+      "Bytes": 129432,
+      "Sha256": "c28c0a5fc8705e548510f57d110cbbed2f451ce5d7531a03d3912663473a5450"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000042-681ea7160d72938aedfbdd800073cf22d9970b73736690f4aa47d70ae503ca2b.json",
+      "Count": 17,
+      "Bytes": 128093,
+      "Sha256": "681ea7160d72938aedfbdd800073cf22d9970b73736690f4aa47d70ae503ca2b"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000043-3cb838537bc8e95e53083e2c969b2edddb96fed65adaff31a512f2ff013d48b6.json",
+      "Count": 16,
+      "Bytes": 130614,
+      "Sha256": "3cb838537bc8e95e53083e2c969b2edddb96fed65adaff31a512f2ff013d48b6"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000044-8cd43d983ce4e8c4b4bf024fc5a03ec0428ed1d0fa2b8d65541b0b13401e7fc7.json",
+      "Count": 17,
+      "Bytes": 119079,
+      "Sha256": "8cd43d983ce4e8c4b4bf024fc5a03ec0428ed1d0fa2b8d65541b0b13401e7fc7"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000045-59607d5b90d9ce552d5a8c0edda4111c413258eb09571f0eaed1b6bc5e53086a.json",
+      "Count": 8,
+      "Bytes": 126754,
+      "Sha256": "59607d5b90d9ce552d5a8c0edda4111c413258eb09571f0eaed1b6bc5e53086a"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000046-910cd31d9b5cdc80013e60b5a6d3b14227ee6a30df80bd046f13572bd2485b34.json",
+      "Count": 13,
+      "Bytes": 127277,
+      "Sha256": "910cd31d9b5cdc80013e60b5a6d3b14227ee6a30df80bd046f13572bd2485b34"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000047-91ff2c9dd4a666cb026727c10e3332ffc5c65814be48feb09d1e4d2d9a125e95.json",
+      "Count": 9,
+      "Bytes": 124447,
+      "Sha256": "91ff2c9dd4a666cb026727c10e3332ffc5c65814be48feb09d1e4d2d9a125e95"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000048-352f109f592c21bc376ecdc5f52978c187d81c125d6ea05d7d4f00aa606f24d0.json",
+      "Count": 6,
+      "Bytes": 126152,
+      "Sha256": "352f109f592c21bc376ecdc5f52978c187d81c125d6ea05d7d4f00aa606f24d0"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000049-9d4d0de0d695d211cfdcc370549058c7aa966a33589c092a4a2d243d2b6e938e.json",
+      "Count": 7,
+      "Bytes": 126598,
+      "Sha256": "9d4d0de0d695d211cfdcc370549058c7aa966a33589c092a4a2d243d2b6e938e"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000050-1b3e7a67e6164b664dcd461a7513b870cb4a42f6fb470e0a8980d82b59b3e956.json",
+      "Count": 7,
+      "Bytes": 131000,
+      "Sha256": "1b3e7a67e6164b664dcd461a7513b870cb4a42f6fb470e0a8980d82b59b3e956"
+    },
+    {
+      "Path": "combat-skill-release-acceptance.records/records-000051-6e4ce73cdb7e0f4aaf7b6ace9403f233ca81f859d8dda6d701065b8f937ff700.json",
+      "Count": 6,
+      "Bytes": 44895,
+      "Sha256": "6e4ce73cdb7e0f4aaf7b6ace9403f233ca81f859d8dda6d701065b8f937ff700"
+    }
+  ]
+}

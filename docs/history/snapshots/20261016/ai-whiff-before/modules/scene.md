@@ -1,0 +1,48 @@
+# Map场景、移动、AI与事件
+
+
+## 实时权威与推进
+
+Map唯一维护地图/实例、actor incarnation、位置/实时HP、施法/Buff/职业资源、AI/仇恨、AOI和地面物。现代Game不Tick第二份世界；公共场景算法在Core编译，状态只由实际Map实例持有。Gateway独占连接，Map输出经可信路由/共同前缀发布。
+
+场景独立时钟与有界调度推进，角色请求不反复推进整图；公开快照、效果观察、事件数组和恢复发布复用公共缓存/游标。Map计算/分配压力仍有集中测试问题，不把移走PG等待等同无CPU竞争或百人流畅。
+
+## 出生、巡逻与可见性
+
+当前已确认的引用、坐标与版本限制见[AI/场景静态字段](../protocols/scene-ai-static-fields.md)。
+
+场景格式版本、普通区域→NORMAL几何引用/类型/XY及位置标记XYZ已有当前原生消费者证据并同步规范库；普通区域引用不是事件ID。普通生物模板的等级、类型和静态标志具名并走公共读取，仍与实例等级、运行flags及未知位语义分开。[字段闭环](../history/research/impact/scene-field-consumers-registration-20261016.md)保留完整来源和待集中测试范围。
+
+定义来自当前场景、Biology、AI、模型边界和巡逻Catalog，保留client_key、源槽与来源。生成定义、运行actor和AOI视图三者分开；视野离开/重入不复活、不重置权威HP或生成计数。mode0..6按各自候选状态机选路/等待/终点，未知布局、条件、联动物件或事件保留诊断，不套普通循环。
+
+已确认的Biology→AI、场景布置→Biology/巡逻引用及XY、巡逻第一点XY、115列布局的位置选择模式已同步规范库语义列和Catalog；AI三组技能引用由当前客户端查询C_Spell的链路确认。其余巡逻模式枚举、AI选敌/阶段/概率/时间和生成数量/重生仍按各自候选证据处理。原序号、版本限制、实际迁移及待测范围见[字段登记](../history/research/impact/ai-scene-core-field-registration-20261016.md)。
+
+数量/重生/初始启用按当前映射与注明来源的V15候选执行；范围/碰撞/高度不足不能随机补点。运营活动开关与真实任务/阶段事件分开，不按NPC名字屏蔽，也不因静态表存在就执行全部脚本。
+
+阶段调度按已读清的参考规则检查2→1→0全部血量门槛，无匹配时不默认进入第一阶段；战斗概率回退复用一次随机值，定时技能共享待执行队列、各阶段独立计时。定义存在与当前施法能力分开，冷却中的队首不阻断后续技能。mode3数量大于可用点数时保留生成器，由空点限制实际出生，死亡释放点后按资料延迟补回。来源字典已保存25个核心槽位的布局/参考映射，当前业务状态仍为待验证；阶段/生成器见[研究与实现](../history/research/impact/ai-stage-spawn-runtime-20261016.md)。
+
+三组剩余12个参数已按参考消费者接入阶段喊话、阶段附加效果、战斗技能喊话与定时列表重填喊话。阶段效果通过场景公共效果队列提交，提交后共用属性/控制/Buff发布、到期与移除；已有同效果时跳过但不消耗阶段机会，提交成功后本次出生不重加。阶段副作用不要求存在可执行伤害技能。文本在Catalog冻结，缺失或替换语法不合格返回来源诊断；站桩怪物也用出生身份校验消息，不依赖巡逻状态。所有合格地图/临时普通怪共用同一入口；独立的玩家召唤物调度不能据此宣布已采用普通怪阶段状态机。当前确认/参考边界及待集中测试见[分组闭环](../history/research/impact/ai-group-runtime-20261016.md)。
+
+## 移动与表现
+
+当前C46982报告SourceXY及目标/控制数据，S65238确认已核源坐标；SourceXY不是已证明的服务端路径模拟。地图碰撞、速度、控制/距离和动作资格按真实能力校验。跳跃、相对高度、朝向与动态动作继续用当前codec和模型资料，不把旧固定参数当全部地形规则。
+
+受伤资格与AI/巡逻资格独立；没有可执行AI不代表不可被玩家攻击。伤害、死亡、尸体/注销、生成器释放与地面奖励分别使用公共生命周期；表现飘字不再次扣HP，AOI移除不制造死亡。
+
+## 任务/场景图与跨图
+
+Map生产自然场景事实及真实步骤，Game维护角色事件进度/资产业务，双方以固定来源FIFO、hash/防重、预约/决策/完成及退休credit接线。传送先退休旧场景责任，生成准确新票据及目的地，在到达确认后安装，不硬编码某个地图/任务放行。
+
+事件已排队、延时根已接受不表示所有分支/复杂图已完成。脚本变量、条件、联动物件、场景资格和持久进度按原类处理，未知宏不得删除条件后继续成功。
+
+
+## 依据与验收
+
+源码、定向验证、运行发布与客户端验收分别按[模块状态](../project/status.md)登记。下列原报告保留样本、地址、算法、日志、失败和批次范围；本页不替它们新增验收。
+
+- [five-service-map-business-migration-20261014](../history/implementation/services/five-service-map-business-migration-20261014.md)
+- [five-service-map-scheduling-20261015](../history/implementation/services/five-service-map-scheduling-20261015.md)
+- [five-service-map-scene-event-runtime-20261015](../history/implementation/services/five-service-map-scene-event-runtime-20261015.md)
+- [five-service-cross-map-event-integration-20261015](../history/implementation/services/five-service-cross-map-event-integration-20261015.md)
+- [scene-patrol-all-modes-adaptation-20261009](../history/implementation/scene/scene-patrol-all-modes-adaptation-20261009.md)
+- [impact-generator-adaptation-b21-20261009](../history/research/impact/impact-generator-adaptation-b21-20261009.md)

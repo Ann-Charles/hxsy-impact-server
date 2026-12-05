@@ -1,0 +1,25 @@
+{
+  "bindAddress": "127.0.0.1",
+  "port": 6623,
+  "authenticationKeyFile": "../.keys/gateway-game-service.local.key",
+  "allowedGateways": [
+    { "kind": "Gateway", "deploymentId": "00000000-0000-0000-0000-000000000000", "buildHash": "" }
+  ],
+  "loginHost": "127.0.0.1",
+  "loginPort": 6628,
+  "loginDeploymentId": "00000000-0000-0000-0000-000000000000",
+  "loginAuthenticationKeyFile": "../.keys/game-login-service.local.key",
+  "mapHost": "127.0.0.1",
+  "mapPort": 6624,
+  "mapDeploymentId": "00000000-0000-0000-0000-000000000000",
+  "archiveDeploymentId": "00000000-0000-0000-0000-000000000000",
+  "mapInstanceId": null,
+  "mapAuthenticationKeyFile": "../.keys/game-map-service.local.key",
+  "mapInboundPort": 6626,
+  "allowedMaps": [
+    { "kind": "Map", "deploymentId": "00000000-0000-0000-0000-000000000000", "buildHash": "" }
+  ],
+  "worldPort": 6547,
+  "zonePort": 6548,
+  "maximumConnections": 512
+}

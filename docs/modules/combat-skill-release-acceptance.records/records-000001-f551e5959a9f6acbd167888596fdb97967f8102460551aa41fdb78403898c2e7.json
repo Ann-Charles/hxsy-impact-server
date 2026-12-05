@@ -1,0 +1,2553 @@
+{
+  "SchemaVersion": 1,
+  "Records": [
+    {
+      "ClassMask": 16,
+      "Branch": 0,
+      "SkillId": 51901,
+      "Status": "已通过",
+      "Batch": "skill-release-dual-pistol-left-001",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体1次正结果/合计114471；完整效果另验",
+      "Issue": "",
+      "Counted": true,
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-left-001/input-2971-51901-0.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/release-acceptance.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-dual-pistol-left-001-independent-audit.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/input-2971-51901-0.json",
+          "Sha256": "0d021eb2cf4e505981328f3f552cf2ebd4e1741aa2abb2494617af5d7ac2c66e"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/frames.json",
+          "Sha256": "46b21fe81240efe8db139d14c8043b929fe18d9b321ce8379bd68c6f8975ae3f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/sources-2971.json",
+          "Sha256": "e4cc2d455cc3d53fff426c626c9211b50ceac7a4e2a4786ef392ba2396116dbb"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/release-acceptance.json",
+          "Sha256": "5125705f1c23878a18f11903a958841f124c671af9eb7cc03dcfd8c24bf130f9"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/release-2971.json",
+          "Sha256": "81b64ff6db2c38ca55c69eeba4c0076c0587cf7ed08f56de6643acf76567427b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/wrapper-batch.json",
+          "Sha256": "8c601f542737b7bd08d372f891c60c4101e51d65845434a9791f8bdc6859eac1"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/wrapper-map-whole-append.log",
+          "Sha256": "2802545f54f666481c269c3b11cddb047e673723e8fb44ae289d58176d2b9de6"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-left-001-independent-audit.json",
+          "Sha256": "afee4a7f3b84d2a3b8fca29cebc40bf27b55258bc7aa0a899f6d203b73869d5b"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-001-002-root-review-20261020.json",
+        "Sha256": "3a17168c9bd739a41817e1dec73e9e62fce4becf9f41b5ea20c959ae75db583b"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 0,
+      "SkillId": 51902,
+      "Status": "已通过",
+      "Batch": "skill-release-dual-pistol-left-001",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体5次正结果/合计142340；完整效果另验",
+      "Issue": "",
+      "Counted": true,
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-left-001/input-2971-51902-1.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/release-acceptance.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-dual-pistol-left-001-independent-audit.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/input-2971-51902-1.json",
+          "Sha256": "39e3ef2ce96daccdac33be002715c06f706c93f06c4f2742c3983696d5d31d50"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/frames.json",
+          "Sha256": "46b21fe81240efe8db139d14c8043b929fe18d9b321ce8379bd68c6f8975ae3f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/sources-2971.json",
+          "Sha256": "e4cc2d455cc3d53fff426c626c9211b50ceac7a4e2a4786ef392ba2396116dbb"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/release-acceptance.json",
+          "Sha256": "5125705f1c23878a18f11903a958841f124c671af9eb7cc03dcfd8c24bf130f9"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/release-2971.json",
+          "Sha256": "81b64ff6db2c38ca55c69eeba4c0076c0587cf7ed08f56de6643acf76567427b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/wrapper-batch.json",
+          "Sha256": "8c601f542737b7bd08d372f891c60c4101e51d65845434a9791f8bdc6859eac1"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/wrapper-map-whole-append.log",
+          "Sha256": "2802545f54f666481c269c3b11cddb047e673723e8fb44ae289d58176d2b9de6"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-left-001-independent-audit.json",
+          "Sha256": "afee4a7f3b84d2a3b8fca29cebc40bf27b55258bc7aa0a899f6d203b73869d5b"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-001-002-root-review-20261020.json",
+        "Sha256": "3a17168c9bd739a41817e1dec73e9e62fce4becf9f41b5ea20c959ae75db583b"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 0,
+      "SkillId": 51903,
+      "Status": "已通过",
+      "Batch": "skill-release-dual-pistol-left-001",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体8次正结果/合计182491；完整效果另验",
+      "Issue": "",
+      "Counted": true,
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-left-001/input-2971-51903-2.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/release-acceptance.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-dual-pistol-left-001-independent-audit.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/input-2971-51903-2.json",
+          "Sha256": "8e86a9bd3454c248b85f7656bd59c7b0801f5737788e2e1cf49ef3da767431ed"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/frames.json",
+          "Sha256": "46b21fe81240efe8db139d14c8043b929fe18d9b321ce8379bd68c6f8975ae3f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/sources-2971.json",
+          "Sha256": "e4cc2d455cc3d53fff426c626c9211b50ceac7a4e2a4786ef392ba2396116dbb"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/release-acceptance.json",
+          "Sha256": "5125705f1c23878a18f11903a958841f124c671af9eb7cc03dcfd8c24bf130f9"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/release-2971.json",
+          "Sha256": "81b64ff6db2c38ca55c69eeba4c0076c0587cf7ed08f56de6643acf76567427b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/wrapper-batch.json",
+          "Sha256": "8c601f542737b7bd08d372f891c60c4101e51d65845434a9791f8bdc6859eac1"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/wrapper-map-whole-append.log",
+          "Sha256": "2802545f54f666481c269c3b11cddb047e673723e8fb44ae289d58176d2b9de6"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-left-001-independent-audit.json",
+          "Sha256": "afee4a7f3b84d2a3b8fca29cebc40bf27b55258bc7aa0a899f6d203b73869d5b"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-001-002-root-review-20261020.json",
+        "Sha256": "3a17168c9bd739a41817e1dec73e9e62fce4becf9f41b5ea20c959ae75db583b"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 0,
+      "SkillId": 51904,
+      "Status": "已通过",
+      "Batch": "skill-release-dual-pistol-left-001",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "已见动作与陷阱后效；本体伤害、完整触发生灭另验",
+      "Issue": "",
+      "Counted": true,
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-left-001/input-2971-51904-3.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/release-acceptance.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-dual-pistol-left-001-independent-audit.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/input-2971-51904-3.json",
+          "Sha256": "264b342f19983853f9a146497efbe5eacbcde806cead1b024d02cdf919237ef8"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/frames.json",
+          "Sha256": "46b21fe81240efe8db139d14c8043b929fe18d9b321ce8379bd68c6f8975ae3f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/sources-2971.json",
+          "Sha256": "e4cc2d455cc3d53fff426c626c9211b50ceac7a4e2a4786ef392ba2396116dbb"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/release-acceptance.json",
+          "Sha256": "5125705f1c23878a18f11903a958841f124c671af9eb7cc03dcfd8c24bf130f9"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/release-2971.json",
+          "Sha256": "81b64ff6db2c38ca55c69eeba4c0076c0587cf7ed08f56de6643acf76567427b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/wrapper-batch.json",
+          "Sha256": "8c601f542737b7bd08d372f891c60c4101e51d65845434a9791f8bdc6859eac1"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/wrapper-map-whole-append.log",
+          "Sha256": "2802545f54f666481c269c3b11cddb047e673723e8fb44ae289d58176d2b9de6"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-left-001-independent-audit.json",
+          "Sha256": "afee4a7f3b84d2a3b8fca29cebc40bf27b55258bc7aa0a899f6d203b73869d5b"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-001-002-root-review-20261020.json",
+        "Sha256": "3a17168c9bd739a41817e1dec73e9e62fce4becf9f41b5ea20c959ae75db583b"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 0,
+      "SkillId": 51905,
+      "Status": "已通过",
+      "Batch": "skill-release-dual-pistol-left-001",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "已见动作与陷阱后效；本体伤害、完整触发生灭另验",
+      "Issue": "",
+      "Counted": true,
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-left-001/input-2971-51905-4.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/release-acceptance.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-dual-pistol-left-001-independent-audit.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/input-2971-51905-4.json",
+          "Sha256": "4097c0e7d6dd2ab84285c9aa45f6b722ce264ed978cc42a0eeb111924a26288f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/frames.json",
+          "Sha256": "46b21fe81240efe8db139d14c8043b929fe18d9b321ce8379bd68c6f8975ae3f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/sources-2971.json",
+          "Sha256": "e4cc2d455cc3d53fff426c626c9211b50ceac7a4e2a4786ef392ba2396116dbb"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/release-acceptance.json",
+          "Sha256": "5125705f1c23878a18f11903a958841f124c671af9eb7cc03dcfd8c24bf130f9"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/release-2971.json",
+          "Sha256": "81b64ff6db2c38ca55c69eeba4c0076c0587cf7ed08f56de6643acf76567427b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/wrapper-batch.json",
+          "Sha256": "8c601f542737b7bd08d372f891c60c4101e51d65845434a9791f8bdc6859eac1"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/wrapper-map-whole-append.log",
+          "Sha256": "2802545f54f666481c269c3b11cddb047e673723e8fb44ae289d58176d2b9de6"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-left-001-independent-audit.json",
+          "Sha256": "afee4a7f3b84d2a3b8fca29cebc40bf27b55258bc7aa0a899f6d203b73869d5b"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-001-002-root-review-20261020.json",
+        "Sha256": "3a17168c9bd739a41817e1dec73e9e62fce4becf9f41b5ea20c959ae75db583b"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 0,
+      "SkillId": 51906,
+      "Status": "已通过",
+      "Batch": "skill-release-dual-pistol-left-001",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体正伤7；魅惑AI/条件另验",
+      "Issue": "",
+      "Counted": true,
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-left-001/input-2971-51906-5.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/release-acceptance.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-dual-pistol-left-001-independent-audit.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/input-2971-51906-5.json",
+          "Sha256": "d566c878fa6b52dfb9d8d748c6a9dcfa92f3117008e123e78e2c53ef641abe67"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/frames.json",
+          "Sha256": "46b21fe81240efe8db139d14c8043b929fe18d9b321ce8379bd68c6f8975ae3f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/sources-2971.json",
+          "Sha256": "e4cc2d455cc3d53fff426c626c9211b50ceac7a4e2a4786ef392ba2396116dbb"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/release-acceptance.json",
+          "Sha256": "5125705f1c23878a18f11903a958841f124c671af9eb7cc03dcfd8c24bf130f9"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/release-2971.json",
+          "Sha256": "81b64ff6db2c38ca55c69eeba4c0076c0587cf7ed08f56de6643acf76567427b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/wrapper-batch.json",
+          "Sha256": "8c601f542737b7bd08d372f891c60c4101e51d65845434a9791f8bdc6859eac1"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/wrapper-map-whole-append.log",
+          "Sha256": "2802545f54f666481c269c3b11cddb047e673723e8fb44ae289d58176d2b9de6"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-left-001-independent-audit.json",
+          "Sha256": "afee4a7f3b84d2a3b8fca29cebc40bf27b55258bc7aa0a899f6d203b73869d5b"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-001-002-root-review-20261020.json",
+        "Sha256": "3a17168c9bd739a41817e1dec73e9e62fce4becf9f41b5ea20c959ae75db583b"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 0,
+      "SkillId": 51908,
+      "Status": "已通过",
+      "Batch": "skill-release-dual-pistol-left-001",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "已见自身状态；属性、队友与耗材效果另验",
+      "Issue": "",
+      "Counted": true,
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-left-001/input-2971-51908-6.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/release-acceptance.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-dual-pistol-left-001-independent-audit.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/input-2971-51908-6.json",
+          "Sha256": "29a5e68cbe57a60e0ce1784a8853c9f9e27438d874fa89c5f0e43a13073fc6a5"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/frames.json",
+          "Sha256": "46b21fe81240efe8db139d14c8043b929fe18d9b321ce8379bd68c6f8975ae3f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/sources-2971.json",
+          "Sha256": "e4cc2d455cc3d53fff426c626c9211b50ceac7a4e2a4786ef392ba2396116dbb"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/release-acceptance.json",
+          "Sha256": "5125705f1c23878a18f11903a958841f124c671af9eb7cc03dcfd8c24bf130f9"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/release-2971.json",
+          "Sha256": "81b64ff6db2c38ca55c69eeba4c0076c0587cf7ed08f56de6643acf76567427b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/wrapper-batch.json",
+          "Sha256": "8c601f542737b7bd08d372f891c60c4101e51d65845434a9791f8bdc6859eac1"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/wrapper-map-whole-append.log",
+          "Sha256": "2802545f54f666481c269c3b11cddb047e673723e8fb44ae289d58176d2b9de6"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-left-001-independent-audit.json",
+          "Sha256": "afee4a7f3b84d2a3b8fca29cebc40bf27b55258bc7aa0a899f6d203b73869d5b"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-001-002-root-review-20261020.json",
+        "Sha256": "3a17168c9bd739a41817e1dec73e9e62fce4becf9f41b5ea20c959ae75db583b"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 0,
+      "SkillId": 51909,
+      "Status": "已通过",
+      "Batch": "skill-release-dual-pistol-left-001",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体7次正结果/合计164273；完整效果另验",
+      "Issue": "",
+      "Counted": true,
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-left-001/input-2971-51909-7.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/release-acceptance.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-dual-pistol-left-001-independent-audit.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/input-2971-51909-7.json",
+          "Sha256": "25c4d52478a7e6c368ba11c45097c5dff45415d24b7e653e2c93d048c004787c"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/frames.json",
+          "Sha256": "46b21fe81240efe8db139d14c8043b929fe18d9b321ce8379bd68c6f8975ae3f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/sources-2971.json",
+          "Sha256": "e4cc2d455cc3d53fff426c626c9211b50ceac7a4e2a4786ef392ba2396116dbb"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/release-acceptance.json",
+          "Sha256": "5125705f1c23878a18f11903a958841f124c671af9eb7cc03dcfd8c24bf130f9"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/release-2971.json",
+          "Sha256": "81b64ff6db2c38ca55c69eeba4c0076c0587cf7ed08f56de6643acf76567427b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/wrapper-batch.json",
+          "Sha256": "8c601f542737b7bd08d372f891c60c4101e51d65845434a9791f8bdc6859eac1"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/wrapper-map-whole-append.log",
+          "Sha256": "2802545f54f666481c269c3b11cddb047e673723e8fb44ae289d58176d2b9de6"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-left-001-independent-audit.json",
+          "Sha256": "afee4a7f3b84d2a3b8fca29cebc40bf27b55258bc7aa0a899f6d203b73869d5b"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-001-002-root-review-20261020.json",
+        "Sha256": "3a17168c9bd739a41817e1dec73e9e62fce4becf9f41b5ea20c959ae75db583b"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 0,
+      "SkillId": 52822,
+      "Status": "已通过",
+      "Batch": "skill-release-dual-pistol-left-001",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体2次正结果/合计308416；完整效果另验",
+      "Issue": "",
+      "Counted": true,
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-left-001/input-2971-52822-8.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/release-acceptance.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-001/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-dual-pistol-left-001-independent-audit.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/input-2971-52822-8.json",
+          "Sha256": "e8752aa5c3b1b5fd39fa0402b575b428fbacb5c435b5781c09d0f8fbd0f28ae4"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/frames.json",
+          "Sha256": "46b21fe81240efe8db139d14c8043b929fe18d9b321ce8379bd68c6f8975ae3f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/sources-2971.json",
+          "Sha256": "e4cc2d455cc3d53fff426c626c9211b50ceac7a4e2a4786ef392ba2396116dbb"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/release-acceptance.json",
+          "Sha256": "5125705f1c23878a18f11903a958841f124c671af9eb7cc03dcfd8c24bf130f9"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/release-2971.json",
+          "Sha256": "81b64ff6db2c38ca55c69eeba4c0076c0587cf7ed08f56de6643acf76567427b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/wrapper-batch.json",
+          "Sha256": "8c601f542737b7bd08d372f891c60c4101e51d65845434a9791f8bdc6859eac1"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-001/wrapper-map-whole-append.log",
+          "Sha256": "2802545f54f666481c269c3b11cddb047e673723e8fb44ae289d58176d2b9de6"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-left-001-independent-audit.json",
+          "Sha256": "afee4a7f3b84d2a3b8fca29cebc40bf27b55258bc7aa0a899f6d203b73869d5b"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-001-002-root-review-20261020.json",
+        "Sha256": "3a17168c9bd739a41817e1dec73e9e62fce4becf9f41b5ea20c959ae75db583b"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 1,
+      "SkillId": 51901,
+      "Status": "已通过",
+      "Batch": "skill-release-dual-pistol-right-002",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体1次正结果/合计120995；完整效果另验",
+      "Issue": "",
+      "Counted": true,
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-right-002/input-2971-51901-0.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/release-acceptance.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-dual-pistol-right-002-independent-audit.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/input-2971-51901-0.json",
+          "Sha256": "378c054171c783d28ce97d4e9541c754da7019fe89ce596e3768bc6d3a4b5387"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/frames.json",
+          "Sha256": "2839aa5fd703fce355edd345821a98c450bec1964d2f1dc0c1d20ea423c813b0"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/sources-2971.json",
+          "Sha256": "ee2eda8f309777920b4eba8b6a5bb1d35685396f92e25100e273ed6d65d068a9"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/release-acceptance.json",
+          "Sha256": "ef6fd6b174212f5acfd97a8b67b43abe9d92aea71ec7d7ed6059029a8ef5842a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/release-2971.json",
+          "Sha256": "824cedc13270188850e7921a9f42afa8510c034486579fdb76da2b1fcd7bf16d"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/wrapper-batch.json",
+          "Sha256": "c3351d91c2b0c4b90e72fc2eff88727bc2f01daec82bb5405ea8666d29f9c635"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/wrapper-map-whole-append.log",
+          "Sha256": "d9b0069651b3736e7f9259ae9cf697aa5bf0f9a174ec05ce4dd075714a8dae86"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-right-002-independent-audit.json",
+          "Sha256": "89ced88348902eff68b2f840661fa78fb74931a00cf8811992195a1f8d2f346b"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-001-002-root-review-20261020.json",
+        "Sha256": "3a17168c9bd739a41817e1dec73e9e62fce4becf9f41b5ea20c959ae75db583b"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 1,
+      "SkillId": 51902,
+      "Status": "已通过",
+      "Batch": "skill-release-dual-pistol-right-002",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体5次正结果/合计134840；完整效果另验",
+      "Issue": "",
+      "Counted": true,
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-right-002/input-2971-51902-1.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/release-acceptance.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-dual-pistol-right-002-independent-audit.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/input-2971-51902-1.json",
+          "Sha256": "b0d45ab6dde9c637e2d0cbf400a1629ac6a6f6705c3e2c8f8a0979ee18398e29"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/frames.json",
+          "Sha256": "2839aa5fd703fce355edd345821a98c450bec1964d2f1dc0c1d20ea423c813b0"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/sources-2971.json",
+          "Sha256": "ee2eda8f309777920b4eba8b6a5bb1d35685396f92e25100e273ed6d65d068a9"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/release-acceptance.json",
+          "Sha256": "ef6fd6b174212f5acfd97a8b67b43abe9d92aea71ec7d7ed6059029a8ef5842a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/release-2971.json",
+          "Sha256": "824cedc13270188850e7921a9f42afa8510c034486579fdb76da2b1fcd7bf16d"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/wrapper-batch.json",
+          "Sha256": "c3351d91c2b0c4b90e72fc2eff88727bc2f01daec82bb5405ea8666d29f9c635"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/wrapper-map-whole-append.log",
+          "Sha256": "d9b0069651b3736e7f9259ae9cf697aa5bf0f9a174ec05ce4dd075714a8dae86"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-right-002-independent-audit.json",
+          "Sha256": "89ced88348902eff68b2f840661fa78fb74931a00cf8811992195a1f8d2f346b"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-001-002-root-review-20261020.json",
+        "Sha256": "3a17168c9bd739a41817e1dec73e9e62fce4becf9f41b5ea20c959ae75db583b"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 1,
+      "SkillId": 51903,
+      "Status": "已通过",
+      "Batch": "skill-release-dual-pistol-right-002",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体8次正结果/合计130131；完整效果另验",
+      "Issue": "",
+      "Counted": true,
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-right-002/input-2971-51903-2.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/release-acceptance.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-dual-pistol-right-002-independent-audit.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/input-2971-51903-2.json",
+          "Sha256": "d7aea2f8296fa670f3951fd4715587e47eec1f65d23c75b8c43846e3a911fb4a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/frames.json",
+          "Sha256": "2839aa5fd703fce355edd345821a98c450bec1964d2f1dc0c1d20ea423c813b0"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/sources-2971.json",
+          "Sha256": "ee2eda8f309777920b4eba8b6a5bb1d35685396f92e25100e273ed6d65d068a9"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/release-acceptance.json",
+          "Sha256": "ef6fd6b174212f5acfd97a8b67b43abe9d92aea71ec7d7ed6059029a8ef5842a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/release-2971.json",
+          "Sha256": "824cedc13270188850e7921a9f42afa8510c034486579fdb76da2b1fcd7bf16d"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/wrapper-batch.json",
+          "Sha256": "c3351d91c2b0c4b90e72fc2eff88727bc2f01daec82bb5405ea8666d29f9c635"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/wrapper-map-whole-append.log",
+          "Sha256": "d9b0069651b3736e7f9259ae9cf697aa5bf0f9a174ec05ce4dd075714a8dae86"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-right-002-independent-audit.json",
+          "Sha256": "89ced88348902eff68b2f840661fa78fb74931a00cf8811992195a1f8d2f346b"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-001-002-root-review-20261020.json",
+        "Sha256": "3a17168c9bd739a41817e1dec73e9e62fce4becf9f41b5ea20c959ae75db583b"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 1,
+      "SkillId": 51906,
+      "Status": "已通过",
+      "Batch": "skill-release-dual-pistol-right-002",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体正伤3；魅惑AI/条件另验",
+      "Issue": "",
+      "Counted": true,
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-right-002/input-2971-51906-3.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/release-acceptance.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-dual-pistol-right-002-independent-audit.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/input-2971-51906-3.json",
+          "Sha256": "8c4c1098a3fecca0d1e418da2c8f9c8e43e621ff18416089cd8e362fc7f5c41d"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/frames.json",
+          "Sha256": "2839aa5fd703fce355edd345821a98c450bec1964d2f1dc0c1d20ea423c813b0"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/sources-2971.json",
+          "Sha256": "ee2eda8f309777920b4eba8b6a5bb1d35685396f92e25100e273ed6d65d068a9"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/release-acceptance.json",
+          "Sha256": "ef6fd6b174212f5acfd97a8b67b43abe9d92aea71ec7d7ed6059029a8ef5842a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/release-2971.json",
+          "Sha256": "824cedc13270188850e7921a9f42afa8510c034486579fdb76da2b1fcd7bf16d"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/wrapper-batch.json",
+          "Sha256": "c3351d91c2b0c4b90e72fc2eff88727bc2f01daec82bb5405ea8666d29f9c635"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/wrapper-map-whole-append.log",
+          "Sha256": "d9b0069651b3736e7f9259ae9cf697aa5bf0f9a174ec05ce4dd075714a8dae86"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-right-002-independent-audit.json",
+          "Sha256": "89ced88348902eff68b2f840661fa78fb74931a00cf8811992195a1f8d2f346b"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-001-002-root-review-20261020.json",
+        "Sha256": "3a17168c9bd739a41817e1dec73e9e62fce4becf9f41b5ea20c959ae75db583b"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 1,
+      "SkillId": 51907,
+      "Status": "已通过",
+      "Batch": "skill-release-dual-pistol-right-002",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体2次正结果/合计162474；完整效果另验",
+      "Issue": "",
+      "Counted": true,
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-right-002/input-2971-51907-4.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/release-acceptance.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-dual-pistol-right-002-independent-audit.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/input-2971-51907-4.json",
+          "Sha256": "e56b9a51bc0beeda0b1794d1128c4c32a23bb12728b8b05564ee4245cd6272ff"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/frames.json",
+          "Sha256": "2839aa5fd703fce355edd345821a98c450bec1964d2f1dc0c1d20ea423c813b0"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/sources-2971.json",
+          "Sha256": "ee2eda8f309777920b4eba8b6a5bb1d35685396f92e25100e273ed6d65d068a9"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/release-acceptance.json",
+          "Sha256": "ef6fd6b174212f5acfd97a8b67b43abe9d92aea71ec7d7ed6059029a8ef5842a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/release-2971.json",
+          "Sha256": "824cedc13270188850e7921a9f42afa8510c034486579fdb76da2b1fcd7bf16d"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/wrapper-batch.json",
+          "Sha256": "c3351d91c2b0c4b90e72fc2eff88727bc2f01daec82bb5405ea8666d29f9c635"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/wrapper-map-whole-append.log",
+          "Sha256": "d9b0069651b3736e7f9259ae9cf697aa5bf0f9a174ec05ce4dd075714a8dae86"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-right-002-independent-audit.json",
+          "Sha256": "89ced88348902eff68b2f840661fa78fb74931a00cf8811992195a1f8d2f346b"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-001-002-root-review-20261020.json",
+        "Sha256": "3a17168c9bd739a41817e1dec73e9e62fce4becf9f41b5ea20c959ae75db583b"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 1,
+      "SkillId": 51908,
+      "Status": "已通过",
+      "Batch": "skill-release-dual-pistol-right-002",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "已见自身状态；属性、队友与耗材效果另验",
+      "Issue": "",
+      "Counted": true,
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-right-002/input-2971-51908-5.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/release-acceptance.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-dual-pistol-right-002-independent-audit.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/input-2971-51908-5.json",
+          "Sha256": "d2c15c15984e3da3ed6dcefa7a383fbba1c09eb44eb6fb6bc05942f72263c2b1"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/frames.json",
+          "Sha256": "2839aa5fd703fce355edd345821a98c450bec1964d2f1dc0c1d20ea423c813b0"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/sources-2971.json",
+          "Sha256": "ee2eda8f309777920b4eba8b6a5bb1d35685396f92e25100e273ed6d65d068a9"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/release-acceptance.json",
+          "Sha256": "ef6fd6b174212f5acfd97a8b67b43abe9d92aea71ec7d7ed6059029a8ef5842a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/release-2971.json",
+          "Sha256": "824cedc13270188850e7921a9f42afa8510c034486579fdb76da2b1fcd7bf16d"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/wrapper-batch.json",
+          "Sha256": "c3351d91c2b0c4b90e72fc2eff88727bc2f01daec82bb5405ea8666d29f9c635"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/wrapper-map-whole-append.log",
+          "Sha256": "d9b0069651b3736e7f9259ae9cf697aa5bf0f9a174ec05ce4dd075714a8dae86"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-right-002-independent-audit.json",
+          "Sha256": "89ced88348902eff68b2f840661fa78fb74931a00cf8811992195a1f8d2f346b"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-001-002-root-review-20261020.json",
+        "Sha256": "3a17168c9bd739a41817e1dec73e9e62fce4becf9f41b5ea20c959ae75db583b"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 1,
+      "SkillId": 51910,
+      "Status": "已通过",
+      "Batch": "skill-release-dual-pistol-right-002",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体1次正结果/合计197912；完整效果另验",
+      "Issue": "",
+      "Counted": true,
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-right-002/input-2971-51910-6.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/release-acceptance.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-dual-pistol-right-002-independent-audit.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/input-2971-51910-6.json",
+          "Sha256": "9ef9ff0c24d4ec4bc3ee1b8890dad1eae1628acaef224a51e8506ce4120d1e3c"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/frames.json",
+          "Sha256": "2839aa5fd703fce355edd345821a98c450bec1964d2f1dc0c1d20ea423c813b0"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/sources-2971.json",
+          "Sha256": "ee2eda8f309777920b4eba8b6a5bb1d35685396f92e25100e273ed6d65d068a9"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/release-acceptance.json",
+          "Sha256": "ef6fd6b174212f5acfd97a8b67b43abe9d92aea71ec7d7ed6059029a8ef5842a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/release-2971.json",
+          "Sha256": "824cedc13270188850e7921a9f42afa8510c034486579fdb76da2b1fcd7bf16d"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/wrapper-batch.json",
+          "Sha256": "c3351d91c2b0c4b90e72fc2eff88727bc2f01daec82bb5405ea8666d29f9c635"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/wrapper-map-whole-append.log",
+          "Sha256": "d9b0069651b3736e7f9259ae9cf697aa5bf0f9a174ec05ce4dd075714a8dae86"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-right-002-independent-audit.json",
+          "Sha256": "89ced88348902eff68b2f840661fa78fb74931a00cf8811992195a1f8d2f346b"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-001-002-root-review-20261020.json",
+        "Sha256": "3a17168c9bd739a41817e1dec73e9e62fce4becf9f41b5ea20c959ae75db583b"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 1,
+      "SkillId": 52825,
+      "Status": "失败",
+      "Batch": "skill-release-dual-pistol-right-002",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体1次正结果/合计203883；完整效果另验；陷阱命中退休失败",
+      "Issue": "右002：51211/原trap C000034E 的51212三次因独立寿命无SourceInstanceId被公共退休门拒绝；后续替换清理不能补验命中退休。",
+      "Counted": true,
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": false,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-right-002/input-2971-52825-7.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/release-acceptance.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-dual-pistol-right-002-independent-audit.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/input-2971-52825-7.json",
+          "Sha256": "bee7a9d6d6ccc09242c8b2f5306d3b367081feffbfbb5530bb109f5b4144a11b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/frames.json",
+          "Sha256": "2839aa5fd703fce355edd345821a98c450bec1964d2f1dc0c1d20ea423c813b0"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/sources-2971.json",
+          "Sha256": "ee2eda8f309777920b4eba8b6a5bb1d35685396f92e25100e273ed6d65d068a9"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/release-acceptance.json",
+          "Sha256": "ef6fd6b174212f5acfd97a8b67b43abe9d92aea71ec7d7ed6059029a8ef5842a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/release-2971.json",
+          "Sha256": "824cedc13270188850e7921a9f42afa8510c034486579fdb76da2b1fcd7bf16d"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/wrapper-batch.json",
+          "Sha256": "c3351d91c2b0c4b90e72fc2eff88727bc2f01daec82bb5405ea8666d29f9c635"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/wrapper-map-whole-append.log",
+          "Sha256": "d9b0069651b3736e7f9259ae9cf697aa5bf0f9a174ec05ce4dd075714a8dae86"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-right-002-independent-audit.json",
+          "Sha256": "89ced88348902eff68b2f840661fa78fb74931a00cf8811992195a1f8d2f346b"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-001-002-root-review-20261020.json",
+        "Sha256": "3a17168c9bd739a41817e1dec73e9e62fce4becf9f41b5ea20c959ae75db583b"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 1,
+      "SkillId": 52828,
+      "Status": "已通过",
+      "Batch": "skill-release-dual-pistol-right-002",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体1次正结果/合计184948；完整效果另验",
+      "Issue": "",
+      "Counted": true,
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-right-002/input-2971-52828-8.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/release-acceptance.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-002/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-dual-pistol-right-002-independent-audit.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/input-2971-52828-8.json",
+          "Sha256": "1109d00a749a1af452f03ccd586691a6ccac56a24900d9a58563295f33323b68"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/frames.json",
+          "Sha256": "2839aa5fd703fce355edd345821a98c450bec1964d2f1dc0c1d20ea423c813b0"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/sources-2971.json",
+          "Sha256": "ee2eda8f309777920b4eba8b6a5bb1d35685396f92e25100e273ed6d65d068a9"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/release-acceptance.json",
+          "Sha256": "ef6fd6b174212f5acfd97a8b67b43abe9d92aea71ec7d7ed6059029a8ef5842a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/release-2971.json",
+          "Sha256": "824cedc13270188850e7921a9f42afa8510c034486579fdb76da2b1fcd7bf16d"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/wrapper-batch.json",
+          "Sha256": "c3351d91c2b0c4b90e72fc2eff88727bc2f01daec82bb5405ea8666d29f9c635"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-002/wrapper-map-whole-append.log",
+          "Sha256": "d9b0069651b3736e7f9259ae9cf697aa5bf0f9a174ec05ce4dd075714a8dae86"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-right-002-independent-audit.json",
+          "Sha256": "89ced88348902eff68b2f840661fa78fb74931a00cf8811992195a1f8d2f346b"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-001-002-root-review-20261020.json",
+        "Sha256": "3a17168c9bd739a41817e1dec73e9e62fce4becf9f41b5ea20c959ae75db583b"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 1,
+      "SkillId": 52825,
+      "Status": "已通过",
+      "Batch": "skill-release-dual-pistol-right-frost-003",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "同调用独立陷阱命中退休；输入窗4tick/25164；完整自然到期待004复验",
+      "Issue": "原右002退休失败保留；本批公共出生来源修复后新原件复验，未回填旧批。",
+      "Counted": true,
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-right-frost-003/input-2971-52825-0.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-frost-003/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-frost-003/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-frost-003/release-acceptance.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-frost-003/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-frost-003/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-frost-003/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-dual-pistol-right-frost-003-independent-audit.json",
+        "work/tmp/skill-release-dual-pistol-right-frost-003-lifecycle-audit.json",
+        "work/tmp/owned-trap-independent-birth-source-freeze-20261020.json",
+        "work/tmp/skill-release-trap-fix003-root-source-review-20261020.json",
+        "work/tmp/skill-release-trap-fix003-product-build-proof-20261020.json",
+        "work/tmp/skill-release-trap-fix003-harness-build-proof-20261020.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-frost-003/input-2971-52825-0.json",
+          "Sha256": "ac966d09a78b14afb9a07d65676337d937b56811cba1c5bde1db9c0b874d6fee"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-frost-003/frames.json",
+          "Sha256": "5f635d3d7408acbec8ba3c826acf25e8b6452327069a701b29bb2edfed987c9d"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-frost-003/sources-2971.json",
+          "Sha256": "5f46c336a004d06d491642003391cd8654d440b3e357e49cca7f728cd8272222"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-frost-003/release-acceptance.json",
+          "Sha256": "73f0c05e0e5305813eca43b534afe978e398e45d74c84c8faa40b8bad42f08db"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-frost-003/release-2971.json",
+          "Sha256": "0f50dc5f53cdc48c9922c3dd91249e0adb7595c1cc19182c7b36a98ad6273943"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-frost-003/wrapper-batch.json",
+          "Sha256": "fc08dcf782b77a27f69e5ce8ddf500ff7f8d0fe532d9e96b2fb976ba1317874b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-frost-003/wrapper-map-whole-append.log",
+          "Sha256": "ed5c53d978be8f1ddc3f13dff2ac3477ddf0475783818a35cba4a3e735e3ebdd"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-right-frost-003-independent-audit.json",
+          "Sha256": "a049b4caacda352e78bfeb02999f37002030abcc99f61152aeafde44b2f27977"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-right-frost-003-lifecycle-audit.json",
+          "Sha256": "ea97ea03201e9308ad8167dc6a8185e41cd284820dd9fe8506dad90f4c7fb098"
+        },
+        {
+          "Path": "work/tmp/owned-trap-independent-birth-source-freeze-20261020.json",
+          "Sha256": "a4dc34f4a5047341550dab21fc6c95d4a3097bf09be055865b838c232970cdb5"
+        },
+        {
+          "Path": "work/tmp/skill-release-trap-fix003-root-source-review-20261020.json",
+          "Sha256": "313b404a4ff8066214651d66142c33ff830a931dcb1f95e3f35c8068a69c0d28"
+        },
+        {
+          "Path": "work/tmp/skill-release-trap-fix003-product-build-proof-20261020.json",
+          "Sha256": "16520cd9566902432474bfb1f3de357242b91e918d7dc095e3fc101ac8238588"
+        },
+        {
+          "Path": "work/tmp/skill-release-trap-fix003-harness-build-proof-20261020.json",
+          "Sha256": "099a376b910bd2aae1961287140456adc2c46ad362011ba31209e86d78eaabe1"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-trap-003-005-root-review-20261020.json",
+        "Sha256": "b6e6f87d2258891b44dc1ef5eab58d13fdc3b52388b9bb8a028a419bcbd66339"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 1,
+      "SkillId": 52825,
+      "Status": "已通过",
+      "Batch": "skill-release-dual-pistol-right-frost-004",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "独立寿命陷阱同源退休；6tick/37746、自然移除及约11.8秒尾窗通过；其它效果另验",
+      "Issue": "原右002退休失败保留；本批公共出生来源修复后新原件复验，未回填旧批。",
+      "Counted": true,
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-right-frost-004/input-2971-52825-0.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-frost-004/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-frost-004/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-frost-004/release-acceptance.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-frost-004/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-frost-004/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-frost-004/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-dual-pistol-right-frost-004-independent-audit.json",
+        "work/tmp/skill-release-dual-pistol-right-frost-004-lifecycle-audit.json",
+        "work/tmp/owned-trap-independent-birth-source-freeze-20261020.json",
+        "work/tmp/skill-release-trap-fix003-root-source-review-20261020.json",
+        "work/tmp/skill-release-trap-fix003-product-build-proof-20261020.json",
+        "work/tmp/skill-release-trap-fix003-harness-build-proof-20261020.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-frost-004/input-2971-52825-0.json",
+          "Sha256": "8d352b0860e64d687fc654e606181971ca8a30350903078ae826da93b5433445"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-frost-004/frames.json",
+          "Sha256": "44161e9005d95ea99516bdd1ceab4626e3694e0089e7dfce4249c194528ccb08"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-frost-004/sources-2971.json",
+          "Sha256": "5f46c336a004d06d491642003391cd8654d440b3e357e49cca7f728cd8272222"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-frost-004/release-acceptance.json",
+          "Sha256": "569e46379ef28fd699237e816136b7701dee263b3eb83024af3824d0477b9763"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-frost-004/release-2971.json",
+          "Sha256": "f636109dc47f9b9cbfcd33a5fae87573af5353eb8b1925b2fce9fb18c38d2ffb"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-frost-004/wrapper-batch.json",
+          "Sha256": "5ae340dd7acfe39b95011bff3fef01c8942f04e432abae31243202617c446289"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-frost-004/wrapper-map-whole-append.log",
+          "Sha256": "d173a3edf9c6c9f3005926f4f911eb16abc29046b27701de924559e166b64893"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-right-frost-004-independent-audit.json",
+          "Sha256": "f50c5216aa52ff5aae613b92de988d947c030c815910b5a27f0feb5ba8bd3ea6"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-right-frost-004-lifecycle-audit.json",
+          "Sha256": "8626259d21551b1c14d44bde6319b4889b75f22ad1b2d2896e90195d0e8be599"
+        },
+        {
+          "Path": "work/tmp/owned-trap-independent-birth-source-freeze-20261020.json",
+          "Sha256": "a4dc34f4a5047341550dab21fc6c95d4a3097bf09be055865b838c232970cdb5"
+        },
+        {
+          "Path": "work/tmp/skill-release-trap-fix003-root-source-review-20261020.json",
+          "Sha256": "313b404a4ff8066214651d66142c33ff830a931dcb1f95e3f35c8068a69c0d28"
+        },
+        {
+          "Path": "work/tmp/skill-release-trap-fix003-product-build-proof-20261020.json",
+          "Sha256": "16520cd9566902432474bfb1f3de357242b91e918d7dc095e3fc101ac8238588"
+        },
+        {
+          "Path": "work/tmp/skill-release-trap-fix003-harness-build-proof-20261020.json",
+          "Sha256": "099a376b910bd2aae1961287140456adc2c46ad362011ba31209e86d78eaabe1"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-trap-003-005-root-review-20261020.json",
+        "Sha256": "b6e6f87d2258891b44dc1ef5eab58d13fdc3b52388b9bb8a028a419bcbd66339"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 0,
+      "SkillId": 51904,
+      "Status": "已通过",
+      "Batch": "skill-release-dual-pistol-left-bound-trap-005",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "绑定父寿命陷阱同源退休；6tick/37746、自然移除及约11.8秒尾窗通过；其它效果另验",
+      "Issue": "",
+      "Counted": true,
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-left-bound-trap-005/input-2971-51904-0.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-bound-trap-005/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-bound-trap-005/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-bound-trap-005/release-acceptance.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-bound-trap-005/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-bound-trap-005/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-bound-trap-005/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-dual-pistol-left-bound-trap-005-independent-audit.json",
+        "work/tmp/skill-release-dual-pistol-left-bound-trap-005-lifecycle-audit.json",
+        "work/tmp/owned-trap-independent-birth-source-freeze-20261020.json",
+        "work/tmp/skill-release-trap-fix003-root-source-review-20261020.json",
+        "work/tmp/skill-release-trap-fix003-product-build-proof-20261020.json",
+        "work/tmp/skill-release-trap-fix003-harness-build-proof-20261020.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-bound-trap-005/input-2971-51904-0.json",
+          "Sha256": "4b28b6fd80b70c932bc8807b72bb1b4cc3723ebd0aeb5e4ea7d013772be6b3c7"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-bound-trap-005/frames.json",
+          "Sha256": "a7d5f63e784c9af1bf63ec87d243e87a67d086896b144300d31c2f2a9c02ad76"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-bound-trap-005/sources-2971.json",
+          "Sha256": "da700e30a3a68a9c34ff98054f488b67c0896c2e8f32cda2888774718a22d52a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-bound-trap-005/release-acceptance.json",
+          "Sha256": "f493f8610b26e3ca65f64d6da05d75c1f11bb545cbeb261752c1e49e369cad1d"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-bound-trap-005/release-2971.json",
+          "Sha256": "80dbca2c344c6698b761afe4abf62f01b15377ecb3f74dcd9716a68a214df930"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-bound-trap-005/wrapper-batch.json",
+          "Sha256": "31f907c51cac9bdfd6bbfdfaced48aa709c867f5747c11675cde8bfb0c111eb7"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-bound-trap-005/wrapper-map-whole-append.log",
+          "Sha256": "279feb0a84300aeea4c57adb6893dfd5ce66a1d5da3b09b568107038c8e22e98"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-left-bound-trap-005-independent-audit.json",
+          "Sha256": "5b12fc1a6cbd84404247b0b3e962d620a67541eeee1f4cb30cc5708db11c2e26"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-left-bound-trap-005-lifecycle-audit.json",
+          "Sha256": "a5bda491b99bc5f97ba27d9245e2e77c220aad2f3410508d726e3fde69defbc3"
+        },
+        {
+          "Path": "work/tmp/owned-trap-independent-birth-source-freeze-20261020.json",
+          "Sha256": "a4dc34f4a5047341550dab21fc6c95d4a3097bf09be055865b838c232970cdb5"
+        },
+        {
+          "Path": "work/tmp/skill-release-trap-fix003-root-source-review-20261020.json",
+          "Sha256": "313b404a4ff8066214651d66142c33ff830a931dcb1f95e3f35c8068a69c0d28"
+        },
+        {
+          "Path": "work/tmp/skill-release-trap-fix003-product-build-proof-20261020.json",
+          "Sha256": "16520cd9566902432474bfb1f3de357242b91e918d7dc095e3fc101ac8238588"
+        },
+        {
+          "Path": "work/tmp/skill-release-trap-fix003-harness-build-proof-20261020.json",
+          "Sha256": "099a376b910bd2aae1961287140456adc2c46ad362011ba31209e86d78eaabe1"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-trap-003-005-root-review-20261020.json",
+        "Sha256": "b6e6f87d2258891b44dc1ef5eab58d13fdc3b52388b9bb8a028a419bcbd66339"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 0,
+      "SkillId": 62005,
+      "Status": "已通过",
+      "Batch": "skill-release-dual-pistol-left-ground-007",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "native-ground-jump",
+      "EffectStatus": "真实原生起跳/动作/结果及当前飞行结束窗通过；没有落地ACK或图形表现证明",
+      "Counted": true,
+      "Issue": "专项入口独审；不以普通Spell回执数量判定。",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-left-ground-007/dedicated-input-2971-62005.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-ground-007/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-ground-007/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-ground-007/admission-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-ground-007/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-ground-007/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-ground-007/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-dual-pistol-left-ground-007-dedicated-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-ground-007/dedicated-input-2971-62005.json",
+          "Sha256": "07e4d6bae94772934f04ce3dd1e4838273ada727c81e0f1ca7eaeb260ba5f6e9"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-ground-007/frames.json",
+          "Sha256": "0e8b65ad3b7d4be86a124db3e5f52aa78478cdc1be6016772636c7d88f2e7281"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-ground-007/sources-2971.json",
+          "Sha256": "14f61d613422ecce465fc63e451045c273ad33cabde6eb539a763a184ba58004"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-ground-007/admission-2971.json",
+          "Sha256": "7d7fa908e6801b1c2f8c341aee677ff6d2794b7fa0c6fbd20df7b1b98045bd51"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-ground-007/release-2971.json",
+          "Sha256": "9d056abf2d6357834d7b0f3c4475263dfd269ba7d238f0b93824e7a1e3d1c15a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-ground-007/wrapper-batch.json",
+          "Sha256": "a5a30f3220e591de35be54b79e32dba406ae1c34020c747ce410ce03b1d280d0"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-ground-007/wrapper-map-whole-append.log",
+          "Sha256": "d3333b4b9bb43eb560e3653a30ab7523459569bb3abeac79147ceb0187cb2d0a"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-left-ground-007-dedicated-review.json",
+          "Sha256": "f59dd056e8755caa825a7a584f31836458f416c43d8cd3dc5c8609079f147b1f"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-left-ground-007-dedicated-review.json",
+        "Sha256": "f59dd056e8755caa825a7a584f31836458f416c43d8cd3dc5c8609079f147b1f"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 0,
+      "SkillId": 62006,
+      "Status": "已通过",
+      "Batch": "skill-release-dual-pistol-left-air-008",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "native-air-jump",
+      "EffectStatus": "真实原生起跳/动作/结果及当前飞行结束窗通过；没有落地ACK或图形表现证明",
+      "Counted": true,
+      "Issue": "专项入口独审；不以普通Spell回执数量判定。",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-left-air-008/dedicated-input-2971-62006.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-air-008/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-air-008/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-air-008/admission-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-air-008/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-air-008/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-air-008/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-dual-pistol-left-air-008-dedicated-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-air-008/dedicated-input-2971-62006.json",
+          "Sha256": "9a06e3de75dd8f366e67004114006df5a6d48dc8f00df16d524958f458935359"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-air-008/frames.json",
+          "Sha256": "bf8acbbe8e7175afbe9e22f9ba7a6ae8e3dc9246d1686ccf3deea455c83cba71"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-air-008/sources-2971.json",
+          "Sha256": "14f61d613422ecce465fc63e451045c273ad33cabde6eb539a763a184ba58004"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-air-008/admission-2971.json",
+          "Sha256": "6952c7e116d738fbbe6ba2a1a5a06650a60b23d419048a21a7ce011f18cda16c"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-air-008/release-2971.json",
+          "Sha256": "f0f0a9bdcb940b4e911a2e7e9937f0e7dcfffdb226bf299d5ba33954010b280f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-air-008/wrapper-batch.json",
+          "Sha256": "0e3c811b0b7e3b789c889e026b54546ce5f8dde476509f5e2b0fc51f9be673ec"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-air-008/wrapper-map-whole-append.log",
+          "Sha256": "d60e256d9247f3435adf18d81a5ddfc813f33e44dd2c9949b588dce3f17fe112"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-left-air-008-dedicated-review.json",
+          "Sha256": "472cc3a0b307fa47c4e3a6a8d0fd5239138f40f6b6feef5303632660b5c23d02"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-left-air-008-dedicated-review.json",
+        "Sha256": "472cc3a0b307fa47c4e3a6a8d0fd5239138f40f6b6feef5303632660b5c23d02"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 1,
+      "SkillId": 62005,
+      "Status": "已通过",
+      "Batch": "skill-release-dual-pistol-right-ground-010",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "native-ground-jump",
+      "EffectStatus": "真实原生起跳/动作/结果及当前飞行结束窗通过；没有落地ACK或图形表现证明",
+      "Counted": true,
+      "Issue": "专项入口独审；不以普通Spell回执数量判定。",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-right-ground-010/dedicated-input-2971-62005.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-ground-010/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-ground-010/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-ground-010/admission-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-ground-010/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-ground-010/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-ground-010/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-dual-pistol-right-ground-010-dedicated-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-ground-010/dedicated-input-2971-62005.json",
+          "Sha256": "893138e6399a4f1e76f25950d3d1c8d861a8189bb9272ac7c3143c78893e5ad4"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-ground-010/frames.json",
+          "Sha256": "851e21416658b0c13997f5013fb63a96763348c5cea5fd81a5e6214901d81f0d"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-ground-010/sources-2971.json",
+          "Sha256": "096e07d17c8057a2d48695c32100f6172d827aac11e171cc401f56cb0fdd2e55"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-ground-010/admission-2971.json",
+          "Sha256": "5dbfc2f52e128c372446291fefe3932e2028810a39563aa8005678daf44facc1"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-ground-010/release-2971.json",
+          "Sha256": "441937ef2298119dfe61e021b87d2629ac733c875af4d36cee784ab09c282106"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-ground-010/wrapper-batch.json",
+          "Sha256": "dcd5001c5f7fdb658163089831f7fed8244422d52b11b3f397258ee0a3b44665"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-ground-010/wrapper-map-whole-append.log",
+          "Sha256": "6dfb8d55d885d265b791a83445d4aebe88a1e5af1a632476f19f3fec0d16bf92"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-right-ground-010-dedicated-review.json",
+          "Sha256": "f6bb460436d42556cdbf2a1cf708d7c7293f3da20bc8558e5762264fff6de048"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-right-ground-010-dedicated-review.json",
+        "Sha256": "f6bb460436d42556cdbf2a1cf708d7c7293f3da20bc8558e5762264fff6de048"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 0,
+      "SkillId": 62029,
+      "Status": "已通过",
+      "Batch": "skill-release-dual-pistol-left-eidolon-011",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "native-eidolon-summon-recall",
+      "EffectStatus": "真实本人源神出场、状态回执、冷却后准确收回通过；源神战斗/成长效果另验",
+      "Counted": true,
+      "Issue": "专项入口独审；不以普通Spell回执数量判定。",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-left-eidolon-011/dedicated-input-2971-62029.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-eidolon-011/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-eidolon-011/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-eidolon-011/admission-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-eidolon-011/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-eidolon-011/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-left-eidolon-011/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-dual-pistol-left-eidolon-011-dedicated-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-eidolon-011/dedicated-input-2971-62029.json",
+          "Sha256": "6d15879e86408ade466a4317e9248423ae213805abd615654bc12cf5c0d38e93"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-eidolon-011/frames.json",
+          "Sha256": "f6684813ff468033fd5633db8496f50ebf7f7ebc7ab13e81eba918024568c1a7"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-eidolon-011/sources-2971.json",
+          "Sha256": "34e82a13d7432b5809b91c37b934a3b81292503166ec5811f42a91b16dd611dc"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-eidolon-011/admission-2971.json",
+          "Sha256": "eaa1b3351f3f712dfbb1c233e3be5062f825545aaab67f9b177ee90b76bb1d41"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-eidolon-011/release-2971.json",
+          "Sha256": "6acbe1944a30f47403df6db67de3344f31f377bf91d4364944200db1656e803c"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-eidolon-011/wrapper-batch.json",
+          "Sha256": "f94a359817c1703cbab6729a0d189e07fba7724c28ae43aac09c9d9f30e237f4"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-left-eidolon-011/wrapper-map-whole-append.log",
+          "Sha256": "05ac91453d71a81af603a307e80576312e48889c3dc54f89ff5982c6b6072eb3"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-left-eidolon-011-dedicated-review.json",
+          "Sha256": "374201b18307d0ad2e9f2fab3fc22abeb3af3c75712df733e3275072af7f7d06"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-left-eidolon-011-dedicated-review.json",
+        "Sha256": "374201b18307d0ad2e9f2fab3fc22abeb3af3c75712df733e3275072af7f7d06"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 1,
+      "SkillId": 62006,
+      "Status": "已通过",
+      "Batch": "skill-release-dual-pistol-right-air-012",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "native-air-jump",
+      "EffectStatus": "真实原生起跳/动作/结果及当前飞行结束窗通过；没有落地ACK或图形表现证明",
+      "Counted": true,
+      "Issue": "专项入口独审；不以普通Spell回执数量判定。",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-right-air-012/dedicated-input-2971-62006.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-air-012/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-air-012/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-air-012/admission-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-air-012/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-air-012/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-air-012/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-dual-pistol-right-air-012-dedicated-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-air-012/dedicated-input-2971-62006.json",
+          "Sha256": "d931e9c8560df168726ac7fc420f42f63c246511fc40e91b77fcdfb60f0f48e6"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-air-012/frames.json",
+          "Sha256": "1e62489325e1b765e787f95e089b7eb51d9f68ae14adf0fdf9d4649074273623"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-air-012/sources-2971.json",
+          "Sha256": "cf4fcf4829a24e620c954b9c3fbccfa6792e255dc7962dcd85adc23c7c714a96"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-air-012/admission-2971.json",
+          "Sha256": "89941377f49dcbd5b950c7c3fad09e6f74cc741920aeeb6c52c1160d3243ee02"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-air-012/release-2971.json",
+          "Sha256": "c48fdbef98ada422d2d8c670b397d9f2ac0058218fc8067946ea5867bfd4c4cf"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-air-012/wrapper-batch.json",
+          "Sha256": "d2a7fbccb330091b6d93ef06aee34b4b958175e762dab1661ab6cbee545a37a1"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-air-012/wrapper-map-whole-append.log",
+          "Sha256": "c14dac386d8e3e227de21ad46d27910798dda3d3d5ec80794642c7106477a197"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-right-air-012-dedicated-review.json",
+          "Sha256": "ac0d3160921ff04af9f69d3f822c4cd25216c4b7467dd2c1bbb0815ed0e9960f"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-right-air-012-dedicated-review.json",
+        "Sha256": "ac0d3160921ff04af9f69d3f822c4cd25216c4b7467dd2c1bbb0815ed0e9960f"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 1,
+      "SkillId": 62029,
+      "Status": "已通过",
+      "Batch": "skill-release-dual-pistol-right-eidolon-013",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "native-eidolon-summon-recall",
+      "EffectStatus": "真实本人源神出场、状态回执、冷却后准确收回通过；源神战斗/成长效果另验",
+      "Counted": true,
+      "Issue": "专项入口独审；不以普通Spell回执数量判定。",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-right-eidolon-013/dedicated-input-2971-62029.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-eidolon-013/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-eidolon-013/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-eidolon-013/admission-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-eidolon-013/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-eidolon-013/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-right-eidolon-013/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-dual-pistol-right-eidolon-013-dedicated-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-eidolon-013/dedicated-input-2971-62029.json",
+          "Sha256": "9828a1ca33590a630309a88e46e724fad0c765c9ce577dafacf554cd92abf0f3"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-eidolon-013/frames.json",
+          "Sha256": "a4db73d9233e2f7dcc41ad23186d24de2f17a62afa4e60abec7fd87c8e6241e2"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-eidolon-013/sources-2971.json",
+          "Sha256": "3998687409d60d7508bdd16cae1b9bc1e152be1ae4b7afac5236d1204be37fe1"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-eidolon-013/admission-2971.json",
+          "Sha256": "fb14c472cd46e6dba902e6ce61420afe60b374c75e2c782e5763e1d3efaa6508"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-eidolon-013/release-2971.json",
+          "Sha256": "e24907944b3775ac18ce18ae1c2eb378ee3b656744b7f514fb74de4e317b1e07"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-eidolon-013/wrapper-batch.json",
+          "Sha256": "afa259376862ce904e3aabda81d0389cce508317ca182c047dfd9b24af7da371"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-right-eidolon-013/wrapper-map-whole-append.log",
+          "Sha256": "a273c4e6d095969db718a31e69a84a27092ad3d6b8d6496567c86a565016a13e"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-right-eidolon-013-dedicated-review.json",
+          "Sha256": "59f45a2241acbf9a202772accfcd6e656697b34e83f426a5137f2270f31f100b"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-right-eidolon-013-dedicated-review.json",
+        "Sha256": "59f45a2241acbf9a202772accfcd6e656697b34e83f426a5137f2270f31f100b"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 1,
+      "SkillId": 51913,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-dual-pistol-road-fastdraw-014",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "source-triggered-skill",
+      "EffectStatus": "当前合法来源实际触发1次正结果/合计116353；概率、精确公式及全部条件另验",
+      "Issue": "自动子技，无手动子请求；不冒充子技能学习或正登记。",
+      "TriggerSource": {
+        "ParentSkillId": 51901,
+        "ChildSkillId": 51913,
+        "RootEffectId": 50401,
+        "CarrierEffectId": 51944,
+        "EffectPath": [
+          50401,
+          51944
+        ],
+        "RoadNode": 16
+      },
+      "Facts": {
+        "LegalSource": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "ParentPositiveNativeRegistration": true,
+        "CurrentTriggerGraphQualified": true,
+        "SourceActiveAtInvocation": true,
+        "ExactTriggeredSkillResult": true,
+        "NoDirectChildRequest": true,
+        "PositiveNativeRegistration": false
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-000-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-001-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-002-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-003-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-004-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-005-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-006-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-007-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-008-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-009-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-010-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-011-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/road-native-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/road-persisted-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/admission-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/wrapper-map-whole-append.log",
+        "work/tmp/dual-gun-condition-catalog-014.json",
+        "work/tmp/skill-release-dual-pistol-road-fastdraw-014-triggered-51913-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-000-51901.json",
+          "Sha256": "7550e47ef112e981888b52164b0339462e5eeda1715ef0a5b9ba9004e5b56ddd"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-001-51901.json",
+          "Sha256": "f1092d656ccbea885ff8407cdbdcab8f4f25f2d50b8fc3fa3c75a70d503098e3"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-002-51901.json",
+          "Sha256": "4941ba368aa133b40058f5bb73203786679a21efcdbf256a170d087b39246a2b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-003-51901.json",
+          "Sha256": "e055f21a6bfaedd6b5dcd55f430a6694c838bdba8273a058565cfd18dea9e3bf"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-004-51901.json",
+          "Sha256": "1c877395e16cd443f46f7e387e712305ad2c8ee2a91db2a5f3db8a40b166e8af"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-005-51901.json",
+          "Sha256": "7130c785d54007092a718a06f76172bed7352d627594f06c66790b894e2e2c87"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-006-51901.json",
+          "Sha256": "76fe8c52246b0a6c0721ed6a5e19c00f8aeb0a5a137436b9e727a22b5f0514dd"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-007-51901.json",
+          "Sha256": "66d917edb3140e1ede54b01ac66d0575c774e071f2a8c2e9c590d9935a7f1d63"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-008-51901.json",
+          "Sha256": "972307c8bceab0fea777caa86317ca5aaa840a108ee8eb68689dad7b4f39995d"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-009-51901.json",
+          "Sha256": "b6a525fe13aff9cb6577727035bac8688bf989eb1379b5fa56ffb8cdbe5197ac"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-010-51901.json",
+          "Sha256": "984d7c347f2477370aac16ddbca7f4bac3633176e85603f080a443f9f2df0a3c"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-011-51901.json",
+          "Sha256": "c540e4ff5175be1da28868c18df2652e97cb98a17aa4c3875471602f7d46980d"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/road-native-2971.json",
+          "Sha256": "61bdbcabf931e3276dfb13b4ab3a50136deb677093018f5fbeb7eb3355890bef"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/road-persisted-2971.json",
+          "Sha256": "4412c7473aaa8a48e421c2d92f550c892be177e3b53c6cbda5dfe64ac6aa15ad"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/frames.json",
+          "Sha256": "404ee5c58a8ca414f7648e82a47ddd247776f328236c8c1c07cc95063912ee59"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/sources-2971.json",
+          "Sha256": "b7355dbde1fb2d3734be58156d8c256e3486fa894694044a3b3b0852798554c2"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/admission-2971.json",
+          "Sha256": "96b5234b073fd03db999df5430e3a569db4bdde403f55548bd146d87ca8373e7"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/release-2971.json",
+          "Sha256": "462b965f6e320d1479ded27de8c547020ed06015c9e51ec2a6717933d40a1158"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/wrapper-batch.json",
+          "Sha256": "002dff62ceec4d15bba596f2be1d9f0271079f3da36c7db6e5bde0740c6c935c"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/wrapper-map-whole-append.log",
+          "Sha256": "797dc51a7f64110d58cf9df743f394e2cbfb37fde1c66ef40e1201833d539107"
+        },
+        {
+          "Path": "work/tmp/dual-gun-condition-catalog-014.json",
+          "Sha256": "1a1ea1426271fc88f88a1183769fd953d5b06918e2d0ea6f74a430dd6de3a639"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-road-fastdraw-014-triggered-51913-review.json",
+          "Sha256": "77749e5a73ca4d7610614fc2cacdef6553dd81ed52a3a8c9b199320bd1bd80ed"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-road-fastdraw-014-triggered-51913-review.json",
+        "Sha256": "77749e5a73ca4d7610614fc2cacdef6553dd81ed52a3a8c9b199320bd1bd80ed"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 1,
+      "SkillId": 51915,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-dual-pistol-road-fastdraw-014",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "source-triggered-skill",
+      "EffectStatus": "当前合法来源实际触发2次正结果/合计228602；概率、精确公式及全部条件另验",
+      "Issue": "自动子技，无手动子请求；不冒充子技能学习或正登记。",
+      "TriggerSource": {
+        "ParentSkillId": 51901,
+        "ChildSkillId": 51915,
+        "RootEffectId": 50401,
+        "CarrierEffectId": 51946,
+        "EffectPath": [
+          50401,
+          51946
+        ],
+        "RoadNode": 16
+      },
+      "Facts": {
+        "LegalSource": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "ParentPositiveNativeRegistration": true,
+        "CurrentTriggerGraphQualified": true,
+        "SourceActiveAtInvocation": true,
+        "ExactTriggeredSkillResult": true,
+        "NoDirectChildRequest": true,
+        "PositiveNativeRegistration": false
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-000-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-001-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-002-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-003-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-004-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-005-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-006-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-007-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-008-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-009-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-010-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-011-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/road-native-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/road-persisted-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/admission-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/wrapper-map-whole-append.log",
+        "work/tmp/dual-gun-condition-catalog-014.json",
+        "work/tmp/skill-release-dual-pistol-road-fastdraw-014-triggered-51915-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-000-51901.json",
+          "Sha256": "7550e47ef112e981888b52164b0339462e5eeda1715ef0a5b9ba9004e5b56ddd"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-001-51901.json",
+          "Sha256": "f1092d656ccbea885ff8407cdbdcab8f4f25f2d50b8fc3fa3c75a70d503098e3"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-002-51901.json",
+          "Sha256": "4941ba368aa133b40058f5bb73203786679a21efcdbf256a170d087b39246a2b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-003-51901.json",
+          "Sha256": "e055f21a6bfaedd6b5dcd55f430a6694c838bdba8273a058565cfd18dea9e3bf"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-004-51901.json",
+          "Sha256": "1c877395e16cd443f46f7e387e712305ad2c8ee2a91db2a5f3db8a40b166e8af"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-005-51901.json",
+          "Sha256": "7130c785d54007092a718a06f76172bed7352d627594f06c66790b894e2e2c87"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-006-51901.json",
+          "Sha256": "76fe8c52246b0a6c0721ed6a5e19c00f8aeb0a5a137436b9e727a22b5f0514dd"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-007-51901.json",
+          "Sha256": "66d917edb3140e1ede54b01ac66d0575c774e071f2a8c2e9c590d9935a7f1d63"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-008-51901.json",
+          "Sha256": "972307c8bceab0fea777caa86317ca5aaa840a108ee8eb68689dad7b4f39995d"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-009-51901.json",
+          "Sha256": "b6a525fe13aff9cb6577727035bac8688bf989eb1379b5fa56ffb8cdbe5197ac"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-010-51901.json",
+          "Sha256": "984d7c347f2477370aac16ddbca7f4bac3633176e85603f080a443f9f2df0a3c"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-011-51901.json",
+          "Sha256": "c540e4ff5175be1da28868c18df2652e97cb98a17aa4c3875471602f7d46980d"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/road-native-2971.json",
+          "Sha256": "61bdbcabf931e3276dfb13b4ab3a50136deb677093018f5fbeb7eb3355890bef"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/road-persisted-2971.json",
+          "Sha256": "4412c7473aaa8a48e421c2d92f550c892be177e3b53c6cbda5dfe64ac6aa15ad"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/frames.json",
+          "Sha256": "404ee5c58a8ca414f7648e82a47ddd247776f328236c8c1c07cc95063912ee59"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/sources-2971.json",
+          "Sha256": "b7355dbde1fb2d3734be58156d8c256e3486fa894694044a3b3b0852798554c2"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/admission-2971.json",
+          "Sha256": "96b5234b073fd03db999df5430e3a569db4bdde403f55548bd146d87ca8373e7"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/release-2971.json",
+          "Sha256": "462b965f6e320d1479ded27de8c547020ed06015c9e51ec2a6717933d40a1158"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/wrapper-batch.json",
+          "Sha256": "002dff62ceec4d15bba596f2be1d9f0271079f3da36c7db6e5bde0740c6c935c"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/wrapper-map-whole-append.log",
+          "Sha256": "797dc51a7f64110d58cf9df743f394e2cbfb37fde1c66ef40e1201833d539107"
+        },
+        {
+          "Path": "work/tmp/dual-gun-condition-catalog-014.json",
+          "Sha256": "1a1ea1426271fc88f88a1183769fd953d5b06918e2d0ea6f74a430dd6de3a639"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-road-fastdraw-014-triggered-51915-review.json",
+          "Sha256": "c47fffb18b35cc780fc800c3fb6e8b4e80f0dd340d49a7d4d4a02bc48fbb6421"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-road-fastdraw-014-triggered-51915-review.json",
+        "Sha256": "c47fffb18b35cc780fc800c3fb6e8b4e80f0dd340d49a7d4d4a02bc48fbb6421"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 1,
+      "SkillId": 51916,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-dual-pistol-road-fastdraw-014",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "source-triggered-skill",
+      "EffectStatus": "当前合法来源实际触发4次正结果/合计443407；概率、精确公式及全部条件另验",
+      "Issue": "自动子技，无手动子请求；不冒充子技能学习或正登记。",
+      "TriggerSource": {
+        "ParentSkillId": 51901,
+        "ChildSkillId": 51916,
+        "RootEffectId": 50401,
+        "CarrierEffectId": 51947,
+        "EffectPath": [
+          50401,
+          51947
+        ],
+        "RoadNode": 16
+      },
+      "Facts": {
+        "LegalSource": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "ParentPositiveNativeRegistration": true,
+        "CurrentTriggerGraphQualified": true,
+        "SourceActiveAtInvocation": true,
+        "ExactTriggeredSkillResult": true,
+        "NoDirectChildRequest": true,
+        "PositiveNativeRegistration": false
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-000-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-001-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-002-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-003-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-004-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-005-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-006-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-007-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-008-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-009-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-010-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-011-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/road-native-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/road-persisted-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/admission-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/wrapper-map-whole-append.log",
+        "work/tmp/dual-gun-condition-catalog-014.json",
+        "work/tmp/skill-release-dual-pistol-road-fastdraw-014-triggered-51916-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-000-51901.json",
+          "Sha256": "7550e47ef112e981888b52164b0339462e5eeda1715ef0a5b9ba9004e5b56ddd"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-001-51901.json",
+          "Sha256": "f1092d656ccbea885ff8407cdbdcab8f4f25f2d50b8fc3fa3c75a70d503098e3"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-002-51901.json",
+          "Sha256": "4941ba368aa133b40058f5bb73203786679a21efcdbf256a170d087b39246a2b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-003-51901.json",
+          "Sha256": "e055f21a6bfaedd6b5dcd55f430a6694c838bdba8273a058565cfd18dea9e3bf"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-004-51901.json",
+          "Sha256": "1c877395e16cd443f46f7e387e712305ad2c8ee2a91db2a5f3db8a40b166e8af"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-005-51901.json",
+          "Sha256": "7130c785d54007092a718a06f76172bed7352d627594f06c66790b894e2e2c87"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-006-51901.json",
+          "Sha256": "76fe8c52246b0a6c0721ed6a5e19c00f8aeb0a5a137436b9e727a22b5f0514dd"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-007-51901.json",
+          "Sha256": "66d917edb3140e1ede54b01ac66d0575c774e071f2a8c2e9c590d9935a7f1d63"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-008-51901.json",
+          "Sha256": "972307c8bceab0fea777caa86317ca5aaa840a108ee8eb68689dad7b4f39995d"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-009-51901.json",
+          "Sha256": "b6a525fe13aff9cb6577727035bac8688bf989eb1379b5fa56ffb8cdbe5197ac"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-010-51901.json",
+          "Sha256": "984d7c347f2477370aac16ddbca7f4bac3633176e85603f080a443f9f2df0a3c"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/ordered-input-2971-011-51901.json",
+          "Sha256": "c540e4ff5175be1da28868c18df2652e97cb98a17aa4c3875471602f7d46980d"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/road-native-2971.json",
+          "Sha256": "61bdbcabf931e3276dfb13b4ab3a50136deb677093018f5fbeb7eb3355890bef"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/road-persisted-2971.json",
+          "Sha256": "4412c7473aaa8a48e421c2d92f550c892be177e3b53c6cbda5dfe64ac6aa15ad"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/frames.json",
+          "Sha256": "404ee5c58a8ca414f7648e82a47ddd247776f328236c8c1c07cc95063912ee59"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/sources-2971.json",
+          "Sha256": "b7355dbde1fb2d3734be58156d8c256e3486fa894694044a3b3b0852798554c2"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/admission-2971.json",
+          "Sha256": "96b5234b073fd03db999df5430e3a569db4bdde403f55548bd146d87ca8373e7"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/release-2971.json",
+          "Sha256": "462b965f6e320d1479ded27de8c547020ed06015c9e51ec2a6717933d40a1158"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/wrapper-batch.json",
+          "Sha256": "002dff62ceec4d15bba596f2be1d9f0271079f3da36c7db6e5bde0740c6c935c"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-014/wrapper-map-whole-append.log",
+          "Sha256": "797dc51a7f64110d58cf9df743f394e2cbfb37fde1c66ef40e1201833d539107"
+        },
+        {
+          "Path": "work/tmp/dual-gun-condition-catalog-014.json",
+          "Sha256": "1a1ea1426271fc88f88a1183769fd953d5b06918e2d0ea6f74a430dd6de3a639"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-road-fastdraw-014-triggered-51916-review.json",
+          "Sha256": "bf5272702a4f46593c12cbe35c6e25500f82f902ee49788941fe120d994e1c40"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-road-fastdraw-014-triggered-51916-review.json",
+        "Sha256": "bf5272702a4f46593c12cbe35c6e25500f82f902ee49788941fe120d994e1c40"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 1,
+      "SkillId": 51914,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-dual-pistol-road-fastdraw-015",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "source-triggered-skill",
+      "EffectStatus": "当前合法来源实际触发2次正结果/合计217574；概率、精确公式及全部条件另验",
+      "Issue": "自动子技，无手动子请求；不冒充子技能学习或正登记。",
+      "TriggerSource": {
+        "ParentSkillId": 51901,
+        "ChildSkillId": 51914,
+        "RootEffectId": 50401,
+        "CarrierEffectId": 51945,
+        "EffectPath": [
+          50401,
+          51945
+        ],
+        "RoadNode": 16
+      },
+      "Facts": {
+        "LegalSource": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "ParentPositiveNativeRegistration": true,
+        "CurrentTriggerGraphQualified": true,
+        "SourceActiveAtInvocation": true,
+        "ExactTriggeredSkillResult": true,
+        "NoDirectChildRequest": true,
+        "PositiveNativeRegistration": false
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-015/ordered-input-2971-000-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-015/ordered-input-2971-001-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-015/ordered-input-2971-002-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-015/ordered-input-2971-003-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-015/ordered-input-2971-004-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-015/ordered-input-2971-005-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-015/ordered-input-2971-006-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-015/ordered-input-2971-007-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-015/ordered-input-2971-008-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-015/ordered-input-2971-009-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-015/ordered-input-2971-010-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-015/ordered-input-2971-011-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-015/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-015/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-015/admission-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-015/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-015/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-015/wrapper-map-whole-append.log",
+        "work/tmp/dual-gun-condition-catalog-014.json",
+        "work/tmp/skill-release-dual-pistol-road-fastdraw-015-triggered-51914-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-015/ordered-input-2971-000-51901.json",
+          "Sha256": "88127ab38489f8c9ad26cdbe369c105022b52d2b83774ff1d64a3134064def59"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-015/ordered-input-2971-001-51901.json",
+          "Sha256": "35d3f9f00e9bfab895259e0b1f55525a485cec6f6f7893835ddbaad5cff44a92"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-015/ordered-input-2971-002-51901.json",
+          "Sha256": "0496ba4867c37614ea69e778c8012ecff351ae427173a450c2ebf78905fa92c0"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-015/ordered-input-2971-003-51901.json",
+          "Sha256": "2abd480e0b725ad1a5ae41cff64469b4b10e30dc0ceb9dccb3a527b0cb4ff6fa"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-015/ordered-input-2971-004-51901.json",
+          "Sha256": "6c4fc4aa0dce36d3b5d54c69cd9454ddc5c2aaf5b2579bd4d826817a598f29d7"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-015/ordered-input-2971-005-51901.json",
+          "Sha256": "371a8ab2ec4a34b007e10c544ae34ec095020ad44e445c51c56f91ecc834db30"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-015/ordered-input-2971-006-51901.json",
+          "Sha256": "2ba268d174b564723a8b68b4586694a53f458018044778c02b79c95c892dd1f5"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-015/ordered-input-2971-007-51901.json",
+          "Sha256": "aab490aaa60aaaa0f6bac8ce3c1e5b759338f3d1846b51b3ed5559072e1981c4"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-015/ordered-input-2971-008-51901.json",
+          "Sha256": "b154d642db1052ca224415170287ef86001e5084427fffbfbf4b2d7883913faf"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-015/ordered-input-2971-009-51901.json",
+          "Sha256": "8e5591775ce3b190bc9929c7c231e0a0a5e6f1cb101773c31cd97cfdeedb4a25"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-015/ordered-input-2971-010-51901.json",
+          "Sha256": "60816851d58d2e7608842154e1c5a31d6bbc8862eef329b183cf535b93abd7b7"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-015/ordered-input-2971-011-51901.json",
+          "Sha256": "05e83a45b14262b8bcfdbb52e510de979b418058005b98c03050e0c1d1f66f94"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-015/frames.json",
+          "Sha256": "f833a24988ba1fc1a85812915762878acf5711f8f4154ebe2e95f6e4ae265af9"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-015/sources-2971.json",
+          "Sha256": "8741c33119a3bbe5231456b3ac6b3acab592b18b375e7850146450e083722b9c"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-015/admission-2971.json",
+          "Sha256": "02275aa1db0b0dbe554283a8da254a55c375296f11f9c2c6b78cab490fefd58f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-015/release-2971.json",
+          "Sha256": "d4743f43077e47169e8fc609ec7e4da4e66a43d94917a7b10ed724e532b72877"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-015/wrapper-batch.json",
+          "Sha256": "df242ac85c6d0a6cdd39eae2c0868c0cebeaf0100452143dc8dcc53a95dd193c"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-fastdraw-015/wrapper-map-whole-append.log",
+          "Sha256": "b49c8a908006b679603a29bf73f8b70a09d2310e31f3d1b5c1bf0d8a9bd1e977"
+        },
+        {
+          "Path": "work/tmp/dual-gun-condition-catalog-014.json",
+          "Sha256": "1a1ea1426271fc88f88a1183769fd953d5b06918e2d0ea6f74a430dd6de3a639"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-road-fastdraw-015-triggered-51914-review.json",
+          "Sha256": "83c1fba730fbc5df016e504d82eee0560f163ea6c803b408eeda69d2b531c071"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-road-fastdraw-015-triggered-51914-review.json",
+        "Sha256": "83c1fba730fbc5df016e504d82eee0560f163ea6c803b408eeda69d2b531c071"
+      }
+    }
+  ]
+}

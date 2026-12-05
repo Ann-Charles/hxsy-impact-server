@@ -1,0 +1,34 @@
+{
+  "listenAddress": "127.0.0.1",
+  "authenticationPort": 6545,
+  "loginPort": 6546,
+  "worldPort": 6547,
+  "zonePort": 6548,
+  "login": {
+    "host": "127.0.0.1",
+    "port": 6622,
+    "deploymentId": "00000000-0000-0000-0000-000000000000",
+    "authenticationKeyFile": "../.keys/gateway-login-service.local.key",
+    "instanceId": null
+  },
+  "compatibilityBackend": {
+    "host": "127.0.0.1",
+    "port": 6623,
+    "deploymentId": "00000000-0000-0000-0000-000000000000",
+    "authenticationKeyFile": "../.keys/gateway-game-service.local.key",
+    "instanceId": null
+  },
+  "map": {
+    "host": "127.0.0.1",
+    "port": 6627,
+    "deploymentId": "00000000-0000-0000-0000-000000000000",
+    "authenticationKeyFile": "../.keys/gateway-map-service.local.key",
+    "instanceId": null
+  },
+  "maximumConnections": 512,
+  "maximumHttpAuthenticationRequests": 8,
+  "rpcRequestTimeoutMilliseconds": 30000,
+  "maximumRpcFrameBytes": 4194304,
+  "maximumOutputGroupsPerConnection": 64,
+  "maximumOutputBytesPerConnection": 1048576
+}

@@ -1,0 +1,37 @@
+# 静态资料、模型与RMI登记
+
+
+## 唯一资料来源
+
+当前Impact18.0.1.58静态资料在`work/runtime/sqlite/impact_client_18_0_1_58.db`，只读Catalog核game.bin/packageindex身份并按原client_id/client_key查询。来源、原文、字段字典与语义列保存在同库；自增id只作库内关联，不发给客户端。
+
+确认字段时同步物理语义列、字典、导入/迁移、Catalog、必要消费者与待测场景；仅布局确认或未知字段继续保留原序号/待验证，不为命名猜测语义。缺失定义、重复键、未映射宏/布局变化返回可定位诊断，不生成硬编码、CSV/JSON并行运行来源。
+
+## 模型与协议证据
+
+AI与场景核心引用、坐标及布局适用范围见[静态字段格式](../protocols/scene-ai-static-fields.md)。
+
+普通生物模板等级/类型/静态标志、场景格式版本、普通区域到几何记录的引用、区域类型/XY及位置标记XYZ已按当前消费者确认并迁移具名。Catalog与普通区域查找共用原序号映射；位置标记不会因此自动成为出生点，未知几何和选择参数继续保留。原件及实际迁移范围见[字段消费者闭环](../history/research/impact/scene-field-consumers-registration-20261016.md)。
+
+AI三组的阶段/概率/时间、阶段与技能喊话、阶段附加效果，以及普通生成数量/延迟/寿命/启用共25个槽位的参考映射已写入同库字段字典，保持`unverified`及原序号；新导入复现同样证据。阶段附加效果按C_Enchant读取，不把同号C_Spell当作效果施放；喊话按C_Dialogue原client_id读取。当前客户端诊断确认的三组挥空技能引用已具名并接Catalog，触发未闭合处明确诊断。阶段/队列见[前批记录](../history/research/impact/ai-stage-spawn-runtime-20261016.md)，新增12槽的来源、迁移摘要和通用消费者见[分组闭环](../history/research/impact/ai-group-runtime-20261016.md)。本批未新增当前业务已确认列，C_Ai仍为9个confirmed、1个source_key、38个unverified，不能将参考已读清计入当前确认数量。
+
+KFM原始payload、NIF路径、模型动作/sequence、Motion和来源哈希在规范库及原归档保留。动作ID不等于sequence index，静态登记不证明客户端live加载或所有姿势存在。当前布局/ID由Impact证据确认，V15/AC仅按各自业务/架构参考边界使用。
+
+RMI按通道/ordinal/wire身份登记，注册、注解、codec、成功业务与实机是独立轴。语义JSON及workbench仍在docs/protocols，历史CSV/manifest按原输入冻结，不能用注解覆盖率推算整体玩法完成。当前查询/维护入口见[RMI规则](../protocols/rmi-catalog.md)。工作台按当前Impact请求调用者、窗口/控件绑定与通知消费者维护模块归属，保留未闭合字段和业务边界，见[逐项归类依据](../history/research/impact/rmi-classification-20261016-b4.md)；本轮只改元数据，不改成功/实机标记。
+
+## 查询与工具
+
+资料结构/SQL例子见[字段查询](../project/client-data-query-schema.md)与[资料库规则](../project/client-reference-database.md)。资源缺口先查source_tables/source_layouts/field_dictionary/source_payloads，确需逆向才按[LAN MCP](../project/ida-mcp-endpoints.md)预检同端点、模块及完整哈希。历史127.0.0.1端点只属于原记录，不作为新查询默认值。
+
+AI三组技能引用、Biology的AI引用、场景布置与巡逻核心字段已按当前Impact消费者证据登记语义列、字典及导入/迁移，并同步Catalog消费。入口为`client:scene-ai:fields`；原始序号、样本及迁移核对见[字段登记证据](../history/research/impact/ai-scene-core-field-registration-20261016.md)。技能引用确认不扩成阶段/概率/冷却算法确认，混合巡逻布局不能共用V5后续点的列步长。
+
+
+## 依据与验收
+
+源码、定向验证、运行发布与客户端验收分别按[模块状态](../project/status.md)登记。下列原报告保留样本、地址、算法、日志、失败和批次范围；本页不替它们新增验收。
+
+- [client-reference-full-import](../history/research/impact/client-reference-full-import.md)
+- [client-model-action-sql-20261010](../history/research/impact/client-model-action-sql-20261010.md)
+- [skill-fields-remaining27-20261014](../history/implementation/combat/skill-fields-remaining27-20261014.md)
+- [rmi-migration-progress-20261013](../history/research/impact/rmi-migration-progress-20261013.md)
+- [azerothcore-architecture-study-20261014](../history/research/azerothcore/azerothcore-architecture-study-20261014.md)

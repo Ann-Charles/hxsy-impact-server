@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Description>Map-owned scene authority, catalog-driven real-time execution, AOI and fixed natural-event sources.</Description>
+    <RootNamespace>Impact.Map</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../Shared/Impact.Gameplay.Core/Impact.Gameplay.Core.csproj" />
+    <ProjectReference Include="../../Shared/Impact.Service.Contracts/Impact.Service.Contracts.csproj" />
+    <ProjectReference Include="../../Shared/Impact.Service.Hosting/Impact.Service.Hosting.csproj" />
+    <ProjectReference Include="../../Shared/Impact.Client.Protocol/Impact.Client.Protocol.csproj" />
+    <ProjectReference Include="../../Shared/Impact.Service.Transport/Impact.Service.Transport.csproj" />
+    <ProjectReference Include="../../Shared/Impact.Persistence.Contracts/Impact.Persistence.Contracts.csproj" />
+    <ProjectReference Include="../../Shared/Impact.World.Operations/Impact.World.Operations.csproj" />
+  </ItemGroup>
+</Project>

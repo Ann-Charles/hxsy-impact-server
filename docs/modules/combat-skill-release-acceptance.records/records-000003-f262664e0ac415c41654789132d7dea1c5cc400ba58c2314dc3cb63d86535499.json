@@ -1,0 +1,2731 @@
+{
+  "SchemaVersion": 1,
+  "Records": [
+    {
+      "ClassMask": 32,
+      "Branch": 1,
+      "SkillId": 52882,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-cannon-right-019",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "已确认释放及本次动作/合法状态；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-cannon-right-019/input-2972-52882-8.json",
+        "work/logs/20261020/skill-release-cannon-right-019/frames.json",
+        "work/logs/20261020/skill-release-cannon-right-019/sources-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-019/admission-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-019/release-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-019/wrapper-batch.json",
+        "work/logs/20261020/skill-release-cannon-right-019/wrapper-map-whole-append.log",
+        "work/tmp/cannon-actionless-catalog-018.json",
+        "work/tmp/skill-release-cannon-right-019-52882-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/input-2972-52882-8.json",
+          "Sha256": "67101127b90a227e13ddc00e5c8c238e7c11c3d0377d2b10b16ed4b90ee66d0f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/frames.json",
+          "Sha256": "f8744c7766b42e7c9d83605c1084ee64f8ba15a6257eddad7cac4581da2369e2"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/sources-2972.json",
+          "Sha256": "0e5d7a494e255fc55dacb83f5cdcd3b7b12c2f09dfbf3ac799d9de824bc76c8f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/admission-2972.json",
+          "Sha256": "626b8a5b260f24cf06e6aa15b3f86b014236c3b10f05352cd9cb3e0358195bfb"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/release-2972.json",
+          "Sha256": "5ed57fe6aec254016c980a6f1d07caa6b31b43f5e051e9ec63f302fa8069b198"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/wrapper-batch.json",
+          "Sha256": "59fcdeb35e877a3b9aa9b38e4e16b67a9c022da12940789dc261b3b225067f00"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/wrapper-map-whole-append.log",
+          "Sha256": "306740caadabf109cbd66b7b537c36c0a09f62ac9587e927362e075559fd4ede"
+        },
+        {
+          "Path": "work/tmp/cannon-actionless-catalog-018.json",
+          "Sha256": "482dbfa6601d1efe997a1c47b6cecb4953f58e20ca1af1d43e37ff1fc41d528b"
+        },
+        {
+          "Path": "work/tmp/skill-release-cannon-right-019-52882-review.json",
+          "Sha256": "431f9cb32cbe398ea22ccf5e35a2bf9caa66bf9f662152e8b44bf44286cbc474"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-cannon-right-019-52882-review.json",
+        "Sha256": "431f9cb32cbe398ea22ccf5e35a2bf9caa66bf9f662152e8b44bf44286cbc474"
+      }
+    },
+    {
+      "ClassMask": 32,
+      "Branch": 1,
+      "SkillId": 62005,
+      "Status": "已通过",
+      "Batch": "skill-release-cannon-right-ground-020",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "native-ground-jump",
+      "EffectStatus": "真实原生起跳/动作/结果及当前飞行结束窗通过；没有落地ACK或图形表现证明",
+      "Counted": true,
+      "Issue": "专项入口独审；不以普通Spell回执数量判定。",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-cannon-right-ground-020/dedicated-input-2972-62005.json",
+        "work/logs/20261020/skill-release-cannon-right-ground-020/frames.json",
+        "work/logs/20261020/skill-release-cannon-right-ground-020/sources-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-ground-020/admission-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-ground-020/release-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-ground-020/wrapper-batch.json",
+        "work/logs/20261020/skill-release-cannon-right-ground-020/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-cannon-right-ground-020-dedicated-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-ground-020/dedicated-input-2972-62005.json",
+          "Sha256": "8c35e64883c86b4610ecaf8da21d0426f4cabc18d8fbe1955ddd07a18da02492"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-ground-020/frames.json",
+          "Sha256": "b836f48cb2aa43a09e76e67ad36e2ea75f20fbe11bedd18ebe20825e7a116af5"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-ground-020/sources-2972.json",
+          "Sha256": "cb8820a4e334d30e67a073fc3373e22fe31750ea1dce87fe0123e8413e42ab18"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-ground-020/admission-2972.json",
+          "Sha256": "ea482242366d6028ae5f7097b1b718e98f11a07fe9c8d7f9dbd89d97d205ed81"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-ground-020/release-2972.json",
+          "Sha256": "ba0fa62c3f6bb5d5f10824526585b2a0db2e4108f9afb40042a84dc33d1c3a61"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-ground-020/wrapper-batch.json",
+          "Sha256": "98af2e83c66eaa285b233bb1fd035e8ba21d6fa704d9763fb7bc44b0c7c2af9c"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-ground-020/wrapper-map-whole-append.log",
+          "Sha256": "ca62c37e94d4ff68fd7386749c3a87b6c456004aa61c3d91550436b25ac6beea"
+        },
+        {
+          "Path": "work/tmp/skill-release-cannon-right-ground-020-dedicated-review.json",
+          "Sha256": "5fc1b391bd2e73bd2e95fbcf027da4c6a071d92ff1b2d4042ffddb45a052184c"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-cannon-right-ground-020-dedicated-review.json",
+        "Sha256": "5fc1b391bd2e73bd2e95fbcf027da4c6a071d92ff1b2d4042ffddb45a052184c"
+      }
+    },
+    {
+      "ClassMask": 32,
+      "Branch": 1,
+      "SkillId": 62006,
+      "Status": "已通过",
+      "Batch": "skill-release-cannon-right-air-021",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "native-air-jump",
+      "EffectStatus": "真实原生起跳/动作/结果及当前飞行结束窗通过；没有落地ACK或图形表现证明",
+      "Counted": true,
+      "Issue": "专项入口独审；不以普通Spell回执数量判定。",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-cannon-right-air-021/dedicated-input-2972-62006.json",
+        "work/logs/20261020/skill-release-cannon-right-air-021/frames.json",
+        "work/logs/20261020/skill-release-cannon-right-air-021/sources-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-air-021/admission-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-air-021/release-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-air-021/wrapper-batch.json",
+        "work/logs/20261020/skill-release-cannon-right-air-021/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-cannon-right-air-021-dedicated-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-air-021/dedicated-input-2972-62006.json",
+          "Sha256": "c62d6b1eddc0f12ee7ac6eb375d2caeb164f155f9405738e40ec91309dfec874"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-air-021/frames.json",
+          "Sha256": "3aa6da8d9d1c981b8c659fbb6ce2bd4f461faf64e8ebd34cf3880c2dd0878681"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-air-021/sources-2972.json",
+          "Sha256": "cb8820a4e334d30e67a073fc3373e22fe31750ea1dce87fe0123e8413e42ab18"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-air-021/admission-2972.json",
+          "Sha256": "cdbb1f63ba1b2a324b41bce66c6d23e5bddf6979ed60bdd5b1b90c3e2869d34c"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-air-021/release-2972.json",
+          "Sha256": "b4d7396bd4277e95f4f0a3a8a2a2271f06ec65c93db8570829f50a9dc1bcf70f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-air-021/wrapper-batch.json",
+          "Sha256": "8306167aeb19d56d251db1bfc067b3e0f971af6ceb7776cff25326f755f33808"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-air-021/wrapper-map-whole-append.log",
+          "Sha256": "3117cfa8712e43b35853f098241351edb350085798e26e9401ad7a3c89a1b0cd"
+        },
+        {
+          "Path": "work/tmp/skill-release-cannon-right-air-021-dedicated-review.json",
+          "Sha256": "57c08ddffee336bd1491d7f2c7b8cd9b14a390b5220ba8cd52e5e34a10664f97"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-cannon-right-air-021-dedicated-review.json",
+        "Sha256": "57c08ddffee336bd1491d7f2c7b8cd9b14a390b5220ba8cd52e5e34a10664f97"
+      }
+    },
+    {
+      "ClassMask": 32,
+      "Branch": 1,
+      "SkillId": 62029,
+      "Status": "已通过",
+      "Batch": "skill-release-cannon-right-eidolon-022",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "native-eidolon-summon-recall",
+      "EffectStatus": "真实本人源神出场、状态回执、冷却后准确收回通过；源神战斗/成长效果另验",
+      "Counted": true,
+      "Issue": "专项入口独审；不以普通Spell回执数量判定。",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-cannon-right-eidolon-022/dedicated-input-2972-62029.json",
+        "work/logs/20261020/skill-release-cannon-right-eidolon-022/frames.json",
+        "work/logs/20261020/skill-release-cannon-right-eidolon-022/sources-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-eidolon-022/admission-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-eidolon-022/release-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-eidolon-022/wrapper-batch.json",
+        "work/logs/20261020/skill-release-cannon-right-eidolon-022/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-cannon-right-eidolon-022-dedicated-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-eidolon-022/dedicated-input-2972-62029.json",
+          "Sha256": "932a8c53956ec9696a5aa2cbd669e0e23f347cb6f0e8628c14c8b4ec5ef0cd8a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-eidolon-022/frames.json",
+          "Sha256": "30b750c5256b5e5bc7ff0177255560753c5debb2071abd7da76465a44207936d"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-eidolon-022/sources-2972.json",
+          "Sha256": "cb8820a4e334d30e67a073fc3373e22fe31750ea1dce87fe0123e8413e42ab18"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-eidolon-022/admission-2972.json",
+          "Sha256": "ef86eaa621a64d85e37662dc3ca393bef36a6ddbb1f64df107689dfed669bc60"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-eidolon-022/release-2972.json",
+          "Sha256": "07c9c75dc8af5cf2905ab8dc443dd87b068a11b7f97178ab66aa29f69cc62811"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-eidolon-022/wrapper-batch.json",
+          "Sha256": "95b5e10726e6ba97a9809cbf67a1af4f800d2c5bb2c09ab26cc709e18e99dec6"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-eidolon-022/wrapper-map-whole-append.log",
+          "Sha256": "312fcd33f3f815e34a5c92c542853f6f4b2bff54ba8c04eab0868cb9f93d6d03"
+        },
+        {
+          "Path": "work/tmp/skill-release-cannon-right-eidolon-022-dedicated-review.json",
+          "Sha256": "cce339038224928db9139047eb891945f0a23095562d9d7706e04ef73cd0c7f6"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-cannon-right-eidolon-022-dedicated-review.json",
+        "Sha256": "cce339038224928db9139047eb891945f0a23095562d9d7706e04ef73cd0c7f6"
+      }
+    },
+    {
+      "ClassMask": 32,
+      "Branch": 0,
+      "SkillId": 62005,
+      "Status": "已通过",
+      "Batch": "skill-release-cannon-left-ground-023",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "native-ground-jump",
+      "EffectStatus": "真实原生起跳/动作/结果及当前飞行结束窗通过；没有落地ACK或图形表现证明",
+      "Counted": true,
+      "Issue": "专项入口独审；不以普通Spell回执数量判定。",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-cannon-left-ground-023/dedicated-input-2972-62005.json",
+        "work/logs/20261020/skill-release-cannon-left-ground-023/frames.json",
+        "work/logs/20261020/skill-release-cannon-left-ground-023/sources-2972.json",
+        "work/logs/20261020/skill-release-cannon-left-ground-023/admission-2972.json",
+        "work/logs/20261020/skill-release-cannon-left-ground-023/release-2972.json",
+        "work/logs/20261020/skill-release-cannon-left-ground-023/wrapper-batch.json",
+        "work/logs/20261020/skill-release-cannon-left-ground-023/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-cannon-left-ground-023-dedicated-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-ground-023/dedicated-input-2972-62005.json",
+          "Sha256": "a9abc8b4370da19c60682201f2c4b41383711310e056a419ba4d972f745b60a0"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-ground-023/frames.json",
+          "Sha256": "a056157744eb41fad731a29232a0d998dcf7c773b7ac9f73f4f0a2104b139a34"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-ground-023/sources-2972.json",
+          "Sha256": "d2b8e987c700a06aee97ba46075489e042670a72391cd1338fe2b0b7ba36bd0b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-ground-023/admission-2972.json",
+          "Sha256": "d977694697115aa1958566085f860797071a96f354423b07c1a293cc11c2cc7d"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-ground-023/release-2972.json",
+          "Sha256": "6733cc0a55d7b16b249d3f5e8021a9317641fddbb94b3b9bcf493859a6130130"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-ground-023/wrapper-batch.json",
+          "Sha256": "ad0d7581cd8f0a18ca7270a172baa260097b26d553c1f7125c6c18d2d5528fad"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-ground-023/wrapper-map-whole-append.log",
+          "Sha256": "60892ba98584621f68d5dbeab19f6544cbc08a0c0f429886736839d2e8b853fb"
+        },
+        {
+          "Path": "work/tmp/skill-release-cannon-left-ground-023-dedicated-review.json",
+          "Sha256": "d60cab645ed161a78e725a3d623bb1b43467789c2072c220a58df5ce79163656"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-cannon-left-ground-023-dedicated-review.json",
+        "Sha256": "d60cab645ed161a78e725a3d623bb1b43467789c2072c220a58df5ce79163656"
+      }
+    },
+    {
+      "ClassMask": 32,
+      "Branch": 0,
+      "SkillId": 62006,
+      "Status": "已通过",
+      "Batch": "skill-release-cannon-left-air-024",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "native-air-jump",
+      "EffectStatus": "真实原生起跳/动作/结果及当前飞行结束窗通过；没有落地ACK或图形表现证明",
+      "Counted": true,
+      "Issue": "专项入口独审；不以普通Spell回执数量判定。",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-cannon-left-air-024/dedicated-input-2972-62006.json",
+        "work/logs/20261020/skill-release-cannon-left-air-024/frames.json",
+        "work/logs/20261020/skill-release-cannon-left-air-024/sources-2972.json",
+        "work/logs/20261020/skill-release-cannon-left-air-024/admission-2972.json",
+        "work/logs/20261020/skill-release-cannon-left-air-024/release-2972.json",
+        "work/logs/20261020/skill-release-cannon-left-air-024/wrapper-batch.json",
+        "work/logs/20261020/skill-release-cannon-left-air-024/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-cannon-left-air-024-dedicated-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-air-024/dedicated-input-2972-62006.json",
+          "Sha256": "d572c94fedda389233e3930523943437d24b55ef98cdce09b1b9f43d7d797a57"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-air-024/frames.json",
+          "Sha256": "31ebf5c45cb1dd6f44e72b3c78e667079a5ea9d0039d3bd026661b5889d22921"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-air-024/sources-2972.json",
+          "Sha256": "2b77aeba30ee4c79d27c3866dec8b57471d8557788fd90bb0f1f91abac2a6562"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-air-024/admission-2972.json",
+          "Sha256": "8f8bd48df9f80448d649740e71a12e32e26b91b4f0a67db20f26f235102d3975"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-air-024/release-2972.json",
+          "Sha256": "4f1b56ce99b25ab56b1f2e4dabb1d518787008d03f18e9b3d3e25e3a6d7f980c"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-air-024/wrapper-batch.json",
+          "Sha256": "aaa1ce62c5ab50e46b75d88d3324ea6a0656df37263168dcfc7b8444198ab3a3"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-air-024/wrapper-map-whole-append.log",
+          "Sha256": "d77649b7ea43909c6aaffb9bc093ea59f4bc35f56d232698163d930ca09834ca"
+        },
+        {
+          "Path": "work/tmp/skill-release-cannon-left-air-024-dedicated-review.json",
+          "Sha256": "784879b895f7f2672456cfcbaa5d8e1c41108086e7a17633f3fa04098d9401a3"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-cannon-left-air-024-dedicated-review.json",
+        "Sha256": "784879b895f7f2672456cfcbaa5d8e1c41108086e7a17633f3fa04098d9401a3"
+      }
+    },
+    {
+      "ClassMask": 32,
+      "Branch": 0,
+      "SkillId": 62029,
+      "Status": "已通过",
+      "Batch": "skill-release-cannon-left-eidolon-025",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "native-eidolon-summon-recall",
+      "EffectStatus": "真实本人源神出场、状态回执、冷却后准确收回通过；源神战斗/成长效果另验",
+      "Counted": true,
+      "Issue": "专项入口独审；不以普通Spell回执数量判定。",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-cannon-left-eidolon-025/dedicated-input-2972-62029.json",
+        "work/logs/20261020/skill-release-cannon-left-eidolon-025/frames.json",
+        "work/logs/20261020/skill-release-cannon-left-eidolon-025/sources-2972.json",
+        "work/logs/20261020/skill-release-cannon-left-eidolon-025/admission-2972.json",
+        "work/logs/20261020/skill-release-cannon-left-eidolon-025/release-2972.json",
+        "work/logs/20261020/skill-release-cannon-left-eidolon-025/wrapper-batch.json",
+        "work/logs/20261020/skill-release-cannon-left-eidolon-025/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-cannon-left-eidolon-025-dedicated-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-eidolon-025/dedicated-input-2972-62029.json",
+          "Sha256": "9f12aae5713a32d084ef18f8b743a5045daac274bac99a47935381eab5b7fbc8"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-eidolon-025/frames.json",
+          "Sha256": "69401ac50283de951e26e7188452db42167c37b2ec242f517cef318646d039f4"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-eidolon-025/sources-2972.json",
+          "Sha256": "2b77aeba30ee4c79d27c3866dec8b57471d8557788fd90bb0f1f91abac2a6562"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-eidolon-025/admission-2972.json",
+          "Sha256": "05fead644a9813254c29603641c2fe01c8865f7c442c9860b5f0723459ceae79"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-eidolon-025/release-2972.json",
+          "Sha256": "8e0e5f4001af2bf706c9cbdd5fbd00a1c8d86738d8569903f89c9f393ce5cea0"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-eidolon-025/wrapper-batch.json",
+          "Sha256": "3044503c71f2fd9ab47d3e5d66036b90502c06af131e91afba6d50e86c446919"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-eidolon-025/wrapper-map-whole-append.log",
+          "Sha256": "f60097b8379e7574aa611ed496fea898ec59829bedb68ea3d52f573e580406f5"
+        },
+        {
+          "Path": "work/tmp/skill-release-cannon-left-eidolon-025-dedicated-review.json",
+          "Sha256": "c14148bdd05d2e8f3a40af526e751a8ce1f77ddcc87e5b133388bf968a0d3ad3"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-cannon-left-eidolon-025-dedicated-review.json",
+        "Sha256": "c14148bdd05d2e8f3a40af526e751a8ce1f77ddcc87e5b133388bf968a0d3ad3"
+      }
+    },
+    {
+      "ClassMask": 32,
+      "Branch": 1,
+      "SkillId": 51205,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-cannon-right-conditional-026",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "conditional-granted-input",
+      "EffectStatus": "本体4次正结果/合计105415；完整效果另验",
+      "Issue": "真实召唤来源效果51398授予后，实际正登记1再手动施放；未强授。",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "CurrentGrantEffectQualified": true,
+        "ActualOwnedSourceAtInvocation": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-cannon-right-conditional-026/ordered-input-2972-001-51205.json",
+        "work/logs/20261020/skill-release-cannon-right-conditional-026/frames.json",
+        "work/logs/20261020/skill-release-cannon-right-conditional-026/sources-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-conditional-026/admission-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-conditional-026/release-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-conditional-026/wrapper-batch.json",
+        "work/logs/20261020/skill-release-cannon-right-conditional-026/wrapper-map-whole-append.log",
+        "work/tmp/cannon-actionless-catalog-018.json",
+        "work/tmp/skill-release-cannon-right-conditional-026-52110-review.json",
+        "work/logs/20261020/skill-release-cannon-right-conditional-026/ordered-input-2972-000-52110.json",
+        "work/tmp/skill-release-cannon-right-conditional-026-51205-review.json"
+      ],
+      "GrantSource": {
+        "ParentSkillId": 52110,
+        "ChildSkillId": 51205,
+        "GrantEffectId": 51398,
+        "NativeSourceKey": 3071,
+        "OwnedActors": [
+          3221226349
+        ],
+        "RegisteredRank": 1
+      },
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-conditional-026/ordered-input-2972-001-51205.json",
+          "Sha256": "3d88c0bfbf7d7a1f4bdf57d0cf4bc65c70e055ca0c359154cfc568675485ab0a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-conditional-026/frames.json",
+          "Sha256": "599e5b8c81a8d99bd5d392714ca56defd201ee87cabe2041259c680fd6525526"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-conditional-026/sources-2972.json",
+          "Sha256": "b891da67a461508fc8f39d3cebbebba8aecde8a0b4ec12a9a0e079389401aab3"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-conditional-026/admission-2972.json",
+          "Sha256": "06a5f25dbbd3c50d8e855e75a6fbab072a42102a38d5193445c042ff1beb7c2c"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-conditional-026/release-2972.json",
+          "Sha256": "6edb4fd9a24fb340c4b584d3e52c6be65e5abe51fab516bf10101b051708ff51"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-conditional-026/wrapper-batch.json",
+          "Sha256": "20035465a8b98f2ee44aedc38aeaa707d69b70c06669b5b21ddc9db13b658ec9"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-conditional-026/wrapper-map-whole-append.log",
+          "Sha256": "24a5895c7c9946f0eb4305b60d9cdd0575fcfce3b9e5884f390fafa2dae811e5"
+        },
+        {
+          "Path": "work/tmp/cannon-actionless-catalog-018.json",
+          "Sha256": "482dbfa6601d1efe997a1c47b6cecb4953f58e20ca1af1d43e37ff1fc41d528b"
+        },
+        {
+          "Path": "work/tmp/skill-release-cannon-right-conditional-026-52110-review.json",
+          "Sha256": "4ee3e7897a0a8cd8a98a9c444bf7e302cea09e8e533fdef3a0b6ee822be9cad5"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-conditional-026/ordered-input-2972-000-52110.json",
+          "Sha256": "09477c02fcf37f87c1a07aca91c9671d22775bdbc3681f838128928f0e24c29d"
+        },
+        {
+          "Path": "work/tmp/skill-release-cannon-right-conditional-026-51205-review.json",
+          "Sha256": "7e07c60177fddd27c0b0c6203d19d48608916f32f3bcbd1fdda6ffed5ad8be1e"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-cannon-right-conditional-026-51205-review.json",
+        "Sha256": "7e07c60177fddd27c0b0c6203d19d48608916f32f3bcbd1fdda6ffed5ad8be1e"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 0,
+      "SkillId": 62009,
+      "Status": "专项验证",
+      "Counted": false,
+      "Batch": "skill-release-pursuit-source-local020",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "专项原生入口",
+      "EffectStatus": "本批只核当前客户端条件与分支；未实际施放，不计通过",
+      "Issue": "当前已核选中目标真实浮空门；已知C41097构造分支仅至62008。62009实际请求/动作与1997(-1)公共能力仍未闭合，不能套用跳跃；本地MCP已恢复。",
+      "Facts": {
+        "CurrentSourceFlowOnly": true,
+        "NoNativeRequest": true
+      },
+      "Evidence": [
+        "work/tmp/dual-gun-condition-catalog-014.json",
+        "work/exports/dual-gun-pursuit-20261020-local020/identity.json",
+        "work/exports/dual-gun-pursuit-20261020-local020/input-and-float-consumers.json",
+        "work/exports/dual-gun-pursuit-20261020-local020/62009-direct-consumer.json",
+        "work/exports/dual-gun-pursuit-20261020-local020/target-float-gate-and-input-refs.json",
+        "work/exports/dual-gun-pursuit-20261020-local020/input-command-dispatch.json",
+        "work/tmp/dual-gun-pursuit-ida020-remote-preflight.log",
+        "work/tmp/dual-gun-pursuit-ida020-local-preflight.log",
+        "docs/history/research/impact/pursuit-entry-current-client-20261020.md"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/tmp/dual-gun-condition-catalog-014.json",
+          "Sha256": "1a1ea1426271fc88f88a1183769fd953d5b06918e2d0ea6f74a430dd6de3a639"
+        },
+        {
+          "Path": "work/exports/dual-gun-pursuit-20261020-local020/identity.json",
+          "Sha256": "634cd2981cccd403c4fd758346f700fae237f26a61d9bf102581e7090fcab9e3"
+        },
+        {
+          "Path": "work/exports/dual-gun-pursuit-20261020-local020/input-and-float-consumers.json",
+          "Sha256": "fe47cff13c0dca29cdd3bf59c26dbfdb54e11d94df8d6fb538c868643540f779"
+        },
+        {
+          "Path": "work/exports/dual-gun-pursuit-20261020-local020/62009-direct-consumer.json",
+          "Sha256": "7c8db2b0f527a20f5856efd290d229d201ea8e22434837af6788b9e6f5f1d425"
+        },
+        {
+          "Path": "work/exports/dual-gun-pursuit-20261020-local020/target-float-gate-and-input-refs.json",
+          "Sha256": "158634391b96c6bf66a9552aa48fe830f0c11e13164fbbf9f9d12533bc7c419d"
+        },
+        {
+          "Path": "work/exports/dual-gun-pursuit-20261020-local020/input-command-dispatch.json",
+          "Sha256": "6121ba3d7f4fcc59bbba57a1ca4e338d536444b04079bcfa9ec5bea0ea0c22d9"
+        },
+        {
+          "Path": "work/tmp/dual-gun-pursuit-ida020-remote-preflight.log",
+          "Sha256": "18f7eccea5b2c415a2c647458f2bd6e07609e6edbb209b4bfbb6112b1f6bbe6c"
+        },
+        {
+          "Path": "work/tmp/dual-gun-pursuit-ida020-local-preflight.log",
+          "Sha256": "95e1831ef481b592a39221af5be446e3126de8ae5b558c6ef5f963024c95692b"
+        },
+        {
+          "Path": "docs/history/research/impact/pursuit-entry-current-client-20261020.md",
+          "Sha256": "8bca0bc97fbdf10b9f8121356e038c03bb1e612035b54bb3c0425d25822cc108"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-pursuit-source-local020-review.json",
+        "Sha256": "ed1990fb8a84163a7f233b2c38274d0bbfedd08cb9c55bf2aea14d33e534de71"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 1,
+      "SkillId": 62009,
+      "Status": "专项验证",
+      "Counted": false,
+      "Batch": "skill-release-pursuit-source-local020",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "专项原生入口",
+      "EffectStatus": "本批只核当前客户端条件与分支；未实际施放，不计通过",
+      "Issue": "当前已核选中目标真实浮空门；已知C41097构造分支仅至62008。62009实际请求/动作与1997(-1)公共能力仍未闭合，不能套用跳跃；本地MCP已恢复。",
+      "Facts": {
+        "CurrentSourceFlowOnly": true,
+        "NoNativeRequest": true
+      },
+      "Evidence": [
+        "work/tmp/dual-gun-condition-catalog-014.json",
+        "work/exports/dual-gun-pursuit-20261020-local020/identity.json",
+        "work/exports/dual-gun-pursuit-20261020-local020/input-and-float-consumers.json",
+        "work/exports/dual-gun-pursuit-20261020-local020/62009-direct-consumer.json",
+        "work/exports/dual-gun-pursuit-20261020-local020/target-float-gate-and-input-refs.json",
+        "work/exports/dual-gun-pursuit-20261020-local020/input-command-dispatch.json",
+        "work/tmp/dual-gun-pursuit-ida020-remote-preflight.log",
+        "work/tmp/dual-gun-pursuit-ida020-local-preflight.log",
+        "docs/history/research/impact/pursuit-entry-current-client-20261020.md"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/tmp/dual-gun-condition-catalog-014.json",
+          "Sha256": "1a1ea1426271fc88f88a1183769fd953d5b06918e2d0ea6f74a430dd6de3a639"
+        },
+        {
+          "Path": "work/exports/dual-gun-pursuit-20261020-local020/identity.json",
+          "Sha256": "634cd2981cccd403c4fd758346f700fae237f26a61d9bf102581e7090fcab9e3"
+        },
+        {
+          "Path": "work/exports/dual-gun-pursuit-20261020-local020/input-and-float-consumers.json",
+          "Sha256": "fe47cff13c0dca29cdd3bf59c26dbfdb54e11d94df8d6fb538c868643540f779"
+        },
+        {
+          "Path": "work/exports/dual-gun-pursuit-20261020-local020/62009-direct-consumer.json",
+          "Sha256": "7c8db2b0f527a20f5856efd290d229d201ea8e22434837af6788b9e6f5f1d425"
+        },
+        {
+          "Path": "work/exports/dual-gun-pursuit-20261020-local020/target-float-gate-and-input-refs.json",
+          "Sha256": "158634391b96c6bf66a9552aa48fe830f0c11e13164fbbf9f9d12533bc7c419d"
+        },
+        {
+          "Path": "work/exports/dual-gun-pursuit-20261020-local020/input-command-dispatch.json",
+          "Sha256": "6121ba3d7f4fcc59bbba57a1ca4e338d536444b04079bcfa9ec5bea0ea0c22d9"
+        },
+        {
+          "Path": "work/tmp/dual-gun-pursuit-ida020-remote-preflight.log",
+          "Sha256": "18f7eccea5b2c415a2c647458f2bd6e07609e6edbb209b4bfbb6112b1f6bbe6c"
+        },
+        {
+          "Path": "work/tmp/dual-gun-pursuit-ida020-local-preflight.log",
+          "Sha256": "95e1831ef481b592a39221af5be446e3126de8ae5b558c6ef5f963024c95692b"
+        },
+        {
+          "Path": "docs/history/research/impact/pursuit-entry-current-client-20261020.md",
+          "Sha256": "8bca0bc97fbdf10b9f8121356e038c03bb1e612035b54bb3c0425d25822cc108"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-pursuit-source-local020-review.json",
+        "Sha256": "ed1990fb8a84163a7f233b2c38274d0bbfedd08cb9c55bf2aea14d33e534de71"
+      }
+    },
+    {
+      "ClassMask": 32,
+      "Branch": 0,
+      "SkillId": 62009,
+      "Status": "专项验证",
+      "Counted": false,
+      "Batch": "skill-release-pursuit-source-local020",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "专项原生入口",
+      "EffectStatus": "本批只核当前客户端条件与分支；未实际施放，不计通过",
+      "Issue": "当前已核选中目标真实浮空门；已知C41097构造分支仅至62008。62009实际请求/动作与1997(-1)公共能力仍未闭合，不能套用跳跃；本地MCP已恢复。",
+      "Facts": {
+        "CurrentSourceFlowOnly": true,
+        "NoNativeRequest": true
+      },
+      "Evidence": [
+        "work/tmp/dual-gun-condition-catalog-014.json",
+        "work/exports/dual-gun-pursuit-20261020-local020/identity.json",
+        "work/exports/dual-gun-pursuit-20261020-local020/input-and-float-consumers.json",
+        "work/exports/dual-gun-pursuit-20261020-local020/62009-direct-consumer.json",
+        "work/exports/dual-gun-pursuit-20261020-local020/target-float-gate-and-input-refs.json",
+        "work/exports/dual-gun-pursuit-20261020-local020/input-command-dispatch.json",
+        "work/tmp/dual-gun-pursuit-ida020-remote-preflight.log",
+        "work/tmp/dual-gun-pursuit-ida020-local-preflight.log",
+        "docs/history/research/impact/pursuit-entry-current-client-20261020.md"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/tmp/dual-gun-condition-catalog-014.json",
+          "Sha256": "1a1ea1426271fc88f88a1183769fd953d5b06918e2d0ea6f74a430dd6de3a639"
+        },
+        {
+          "Path": "work/exports/dual-gun-pursuit-20261020-local020/identity.json",
+          "Sha256": "634cd2981cccd403c4fd758346f700fae237f26a61d9bf102581e7090fcab9e3"
+        },
+        {
+          "Path": "work/exports/dual-gun-pursuit-20261020-local020/input-and-float-consumers.json",
+          "Sha256": "fe47cff13c0dca29cdd3bf59c26dbfdb54e11d94df8d6fb538c868643540f779"
+        },
+        {
+          "Path": "work/exports/dual-gun-pursuit-20261020-local020/62009-direct-consumer.json",
+          "Sha256": "7c8db2b0f527a20f5856efd290d229d201ea8e22434837af6788b9e6f5f1d425"
+        },
+        {
+          "Path": "work/exports/dual-gun-pursuit-20261020-local020/target-float-gate-and-input-refs.json",
+          "Sha256": "158634391b96c6bf66a9552aa48fe830f0c11e13164fbbf9f9d12533bc7c419d"
+        },
+        {
+          "Path": "work/exports/dual-gun-pursuit-20261020-local020/input-command-dispatch.json",
+          "Sha256": "6121ba3d7f4fcc59bbba57a1ca4e338d536444b04079bcfa9ec5bea0ea0c22d9"
+        },
+        {
+          "Path": "work/tmp/dual-gun-pursuit-ida020-remote-preflight.log",
+          "Sha256": "18f7eccea5b2c415a2c647458f2bd6e07609e6edbb209b4bfbb6112b1f6bbe6c"
+        },
+        {
+          "Path": "work/tmp/dual-gun-pursuit-ida020-local-preflight.log",
+          "Sha256": "95e1831ef481b592a39221af5be446e3126de8ae5b558c6ef5f963024c95692b"
+        },
+        {
+          "Path": "docs/history/research/impact/pursuit-entry-current-client-20261020.md",
+          "Sha256": "8bca0bc97fbdf10b9f8121356e038c03bb1e612035b54bb3c0425d25822cc108"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-pursuit-source-local020-review.json",
+        "Sha256": "ed1990fb8a84163a7f233b2c38274d0bbfedd08cb9c55bf2aea14d33e534de71"
+      }
+    },
+    {
+      "ClassMask": 32,
+      "Branch": 1,
+      "SkillId": 62009,
+      "Status": "专项验证",
+      "Counted": false,
+      "Batch": "skill-release-pursuit-source-local020",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "专项原生入口",
+      "EffectStatus": "本批只核当前客户端条件与分支；未实际施放，不计通过",
+      "Issue": "当前已核选中目标真实浮空门；已知C41097构造分支仅至62008。62009实际请求/动作与1997(-1)公共能力仍未闭合，不能套用跳跃；本地MCP已恢复。",
+      "Facts": {
+        "CurrentSourceFlowOnly": true,
+        "NoNativeRequest": true
+      },
+      "Evidence": [
+        "work/tmp/dual-gun-condition-catalog-014.json",
+        "work/exports/dual-gun-pursuit-20261020-local020/identity.json",
+        "work/exports/dual-gun-pursuit-20261020-local020/input-and-float-consumers.json",
+        "work/exports/dual-gun-pursuit-20261020-local020/62009-direct-consumer.json",
+        "work/exports/dual-gun-pursuit-20261020-local020/target-float-gate-and-input-refs.json",
+        "work/exports/dual-gun-pursuit-20261020-local020/input-command-dispatch.json",
+        "work/tmp/dual-gun-pursuit-ida020-remote-preflight.log",
+        "work/tmp/dual-gun-pursuit-ida020-local-preflight.log",
+        "docs/history/research/impact/pursuit-entry-current-client-20261020.md"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/tmp/dual-gun-condition-catalog-014.json",
+          "Sha256": "1a1ea1426271fc88f88a1183769fd953d5b06918e2d0ea6f74a430dd6de3a639"
+        },
+        {
+          "Path": "work/exports/dual-gun-pursuit-20261020-local020/identity.json",
+          "Sha256": "634cd2981cccd403c4fd758346f700fae237f26a61d9bf102581e7090fcab9e3"
+        },
+        {
+          "Path": "work/exports/dual-gun-pursuit-20261020-local020/input-and-float-consumers.json",
+          "Sha256": "fe47cff13c0dca29cdd3bf59c26dbfdb54e11d94df8d6fb538c868643540f779"
+        },
+        {
+          "Path": "work/exports/dual-gun-pursuit-20261020-local020/62009-direct-consumer.json",
+          "Sha256": "7c8db2b0f527a20f5856efd290d229d201ea8e22434837af6788b9e6f5f1d425"
+        },
+        {
+          "Path": "work/exports/dual-gun-pursuit-20261020-local020/target-float-gate-and-input-refs.json",
+          "Sha256": "158634391b96c6bf66a9552aa48fe830f0c11e13164fbbf9f9d12533bc7c419d"
+        },
+        {
+          "Path": "work/exports/dual-gun-pursuit-20261020-local020/input-command-dispatch.json",
+          "Sha256": "6121ba3d7f4fcc59bbba57a1ca4e338d536444b04079bcfa9ec5bea0ea0c22d9"
+        },
+        {
+          "Path": "work/tmp/dual-gun-pursuit-ida020-remote-preflight.log",
+          "Sha256": "18f7eccea5b2c415a2c647458f2bd6e07609e6edbb209b4bfbb6112b1f6bbe6c"
+        },
+        {
+          "Path": "work/tmp/dual-gun-pursuit-ida020-local-preflight.log",
+          "Sha256": "95e1831ef481b592a39221af5be446e3126de8ae5b558c6ef5f963024c95692b"
+        },
+        {
+          "Path": "docs/history/research/impact/pursuit-entry-current-client-20261020.md",
+          "Sha256": "8bca0bc97fbdf10b9f8121356e038c03bb1e612035b54bb3c0425d25822cc108"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-pursuit-source-local020-review.json",
+        "Sha256": "ed1990fb8a84163a7f233b2c38274d0bbfedd08cb9c55bf2aea14d33e534de71"
+      }
+    },
+    {
+      "ClassMask": 256,
+      "Branch": 0,
+      "SkillId": 52201,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-fist-left-027",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体5次正结果/合计106041；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-fist-left-027/input-2973-52201-0.json",
+        "work/logs/20261020/skill-release-fist-left-027/frames.json",
+        "work/logs/20261020/skill-release-fist-left-027/sources-2973.json",
+        "work/logs/20261020/skill-release-fist-left-027/admission-2973.json",
+        "work/logs/20261020/skill-release-fist-left-027/release-2973.json",
+        "work/logs/20261020/skill-release-fist-left-027/wrapper-batch.json",
+        "work/logs/20261020/skill-release-fist-left-027/wrapper-map-whole-append.log",
+        "work/tmp/fist-actionless-catalog-030.json",
+        "work/logs/20261020/skill-release-fist-left-027/input-2973-52836-7.json",
+        "work/tmp/skill-release-fist-left-027-52201-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/input-2973-52201-0.json",
+          "Sha256": "4a35350809484df6003c5367cd17d135ec23f33a6b4757bee89f0afc5d8f4539"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/frames.json",
+          "Sha256": "3e0d0744964ac7931be0e088a29f392f5cd51833ec8d32fb9f26b02bdb188c69"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/sources-2973.json",
+          "Sha256": "56ec0f1ef04647ad5cfaf26b4e720cf664d1a2ff29381634e0355f2b48e2bfdf"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/admission-2973.json",
+          "Sha256": "a5e1a5553a3df792ac248a6e2f9f20c01fda82802d71b195c3bdf8b5b74b39e4"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/release-2973.json",
+          "Sha256": "3ca46a96e6e627a7dc6646b913a119d8a93f59a623cccbd46ce11c2f7c25a101"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/wrapper-batch.json",
+          "Sha256": "2b6ea40aca4eb901c180760d232851d03612e783f4ac9006222e15fd36c2b0f3"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/wrapper-map-whole-append.log",
+          "Sha256": "23cf0809567a99f1981686623e647efda08b552ed129bda114cafd148ffd0465"
+        },
+        {
+          "Path": "work/tmp/fist-actionless-catalog-030.json",
+          "Sha256": "bb704cef3d1fbbba7ba6b22f8950f9e43fb809a31a0903f5ae3533865a5860ae"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/input-2973-52836-7.json",
+          "Sha256": "bc50167f86ae5183d8014f37fe4f0fd685d2f0014c4d3489a88a179a6a08f73c"
+        },
+        {
+          "Path": "work/tmp/skill-release-fist-left-027-52201-review.json",
+          "Sha256": "0516d71696bad162cb8dacf1739ada505ad76e144f3378b8c7661abdba50247f"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-fist-left-027-52201-review.json",
+        "Sha256": "0516d71696bad162cb8dacf1739ada505ad76e144f3378b8c7661abdba50247f"
+      }
+    },
+    {
+      "ClassMask": 256,
+      "Branch": 0,
+      "SkillId": 52202,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-fist-left-027",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体3次正结果/合计246762；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-fist-left-027/input-2973-52202-1.json",
+        "work/logs/20261020/skill-release-fist-left-027/frames.json",
+        "work/logs/20261020/skill-release-fist-left-027/sources-2973.json",
+        "work/logs/20261020/skill-release-fist-left-027/admission-2973.json",
+        "work/logs/20261020/skill-release-fist-left-027/release-2973.json",
+        "work/logs/20261020/skill-release-fist-left-027/wrapper-batch.json",
+        "work/logs/20261020/skill-release-fist-left-027/wrapper-map-whole-append.log",
+        "work/tmp/fist-actionless-catalog-030.json",
+        "work/logs/20261020/skill-release-fist-left-027/input-2973-52836-7.json",
+        "work/tmp/skill-release-fist-left-027-52202-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/input-2973-52202-1.json",
+          "Sha256": "c992f9b8ce6ea6374a9c82b645ed1d023f77b05799b116895169f3c63a78ac77"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/frames.json",
+          "Sha256": "3e0d0744964ac7931be0e088a29f392f5cd51833ec8d32fb9f26b02bdb188c69"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/sources-2973.json",
+          "Sha256": "56ec0f1ef04647ad5cfaf26b4e720cf664d1a2ff29381634e0355f2b48e2bfdf"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/admission-2973.json",
+          "Sha256": "a5e1a5553a3df792ac248a6e2f9f20c01fda82802d71b195c3bdf8b5b74b39e4"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/release-2973.json",
+          "Sha256": "3ca46a96e6e627a7dc6646b913a119d8a93f59a623cccbd46ce11c2f7c25a101"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/wrapper-batch.json",
+          "Sha256": "2b6ea40aca4eb901c180760d232851d03612e783f4ac9006222e15fd36c2b0f3"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/wrapper-map-whole-append.log",
+          "Sha256": "23cf0809567a99f1981686623e647efda08b552ed129bda114cafd148ffd0465"
+        },
+        {
+          "Path": "work/tmp/fist-actionless-catalog-030.json",
+          "Sha256": "bb704cef3d1fbbba7ba6b22f8950f9e43fb809a31a0903f5ae3533865a5860ae"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/input-2973-52836-7.json",
+          "Sha256": "bc50167f86ae5183d8014f37fe4f0fd685d2f0014c4d3489a88a179a6a08f73c"
+        },
+        {
+          "Path": "work/tmp/skill-release-fist-left-027-52202-review.json",
+          "Sha256": "55f4569d4649f53507d2f23f6d7e88fa3036fa5f865c490490ff592d20f63482"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-fist-left-027-52202-review.json",
+        "Sha256": "55f4569d4649f53507d2f23f6d7e88fa3036fa5f865c490490ff592d20f63482"
+      }
+    },
+    {
+      "ClassMask": 256,
+      "Branch": 0,
+      "SkillId": 52203,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-fist-left-027",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "已确认释放及本次动作/合法状态；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-fist-left-027/input-2973-52203-2.json",
+        "work/logs/20261020/skill-release-fist-left-027/frames.json",
+        "work/logs/20261020/skill-release-fist-left-027/sources-2973.json",
+        "work/logs/20261020/skill-release-fist-left-027/admission-2973.json",
+        "work/logs/20261020/skill-release-fist-left-027/release-2973.json",
+        "work/logs/20261020/skill-release-fist-left-027/wrapper-batch.json",
+        "work/logs/20261020/skill-release-fist-left-027/wrapper-map-whole-append.log",
+        "work/tmp/fist-actionless-catalog-030.json",
+        "work/logs/20261020/skill-release-fist-left-027/input-2973-52836-7.json",
+        "work/tmp/skill-release-fist-left-027-52203-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/input-2973-52203-2.json",
+          "Sha256": "e04075606953f5856fee87010a74ca2c0ec14710f4c0a5ce19cbbdf8788305c8"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/frames.json",
+          "Sha256": "3e0d0744964ac7931be0e088a29f392f5cd51833ec8d32fb9f26b02bdb188c69"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/sources-2973.json",
+          "Sha256": "56ec0f1ef04647ad5cfaf26b4e720cf664d1a2ff29381634e0355f2b48e2bfdf"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/admission-2973.json",
+          "Sha256": "a5e1a5553a3df792ac248a6e2f9f20c01fda82802d71b195c3bdf8b5b74b39e4"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/release-2973.json",
+          "Sha256": "3ca46a96e6e627a7dc6646b913a119d8a93f59a623cccbd46ce11c2f7c25a101"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/wrapper-batch.json",
+          "Sha256": "2b6ea40aca4eb901c180760d232851d03612e783f4ac9006222e15fd36c2b0f3"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/wrapper-map-whole-append.log",
+          "Sha256": "23cf0809567a99f1981686623e647efda08b552ed129bda114cafd148ffd0465"
+        },
+        {
+          "Path": "work/tmp/fist-actionless-catalog-030.json",
+          "Sha256": "bb704cef3d1fbbba7ba6b22f8950f9e43fb809a31a0903f5ae3533865a5860ae"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/input-2973-52836-7.json",
+          "Sha256": "bc50167f86ae5183d8014f37fe4f0fd685d2f0014c4d3489a88a179a6a08f73c"
+        },
+        {
+          "Path": "work/tmp/skill-release-fist-left-027-52203-review.json",
+          "Sha256": "53189be0eda00af63a5fc647704921a84d3853fafa9f1fbf2935fdb9ed785289"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-fist-left-027-52203-review.json",
+        "Sha256": "53189be0eda00af63a5fc647704921a84d3853fafa9f1fbf2935fdb9ed785289"
+      }
+    },
+    {
+      "ClassMask": 256,
+      "Branch": 0,
+      "SkillId": 52204,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-fist-left-027",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体1次正结果/合计210279；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-fist-left-027/input-2973-52204-3.json",
+        "work/logs/20261020/skill-release-fist-left-027/frames.json",
+        "work/logs/20261020/skill-release-fist-left-027/sources-2973.json",
+        "work/logs/20261020/skill-release-fist-left-027/admission-2973.json",
+        "work/logs/20261020/skill-release-fist-left-027/release-2973.json",
+        "work/logs/20261020/skill-release-fist-left-027/wrapper-batch.json",
+        "work/logs/20261020/skill-release-fist-left-027/wrapper-map-whole-append.log",
+        "work/tmp/fist-actionless-catalog-030.json",
+        "work/logs/20261020/skill-release-fist-left-027/input-2973-52836-7.json",
+        "work/tmp/skill-release-fist-left-027-52204-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/input-2973-52204-3.json",
+          "Sha256": "4b34549a486f3e21bbbf4e513ba0c5901d9faa758e8c68ba0db0ada580b14309"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/frames.json",
+          "Sha256": "3e0d0744964ac7931be0e088a29f392f5cd51833ec8d32fb9f26b02bdb188c69"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/sources-2973.json",
+          "Sha256": "56ec0f1ef04647ad5cfaf26b4e720cf664d1a2ff29381634e0355f2b48e2bfdf"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/admission-2973.json",
+          "Sha256": "a5e1a5553a3df792ac248a6e2f9f20c01fda82802d71b195c3bdf8b5b74b39e4"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/release-2973.json",
+          "Sha256": "3ca46a96e6e627a7dc6646b913a119d8a93f59a623cccbd46ce11c2f7c25a101"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/wrapper-batch.json",
+          "Sha256": "2b6ea40aca4eb901c180760d232851d03612e783f4ac9006222e15fd36c2b0f3"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/wrapper-map-whole-append.log",
+          "Sha256": "23cf0809567a99f1981686623e647efda08b552ed129bda114cafd148ffd0465"
+        },
+        {
+          "Path": "work/tmp/fist-actionless-catalog-030.json",
+          "Sha256": "bb704cef3d1fbbba7ba6b22f8950f9e43fb809a31a0903f5ae3533865a5860ae"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/input-2973-52836-7.json",
+          "Sha256": "bc50167f86ae5183d8014f37fe4f0fd685d2f0014c4d3489a88a179a6a08f73c"
+        },
+        {
+          "Path": "work/tmp/skill-release-fist-left-027-52204-review.json",
+          "Sha256": "1d2e8c901c4e8b26c611904b5ce818a11bcc9decbef351315d203710ecc49e8b"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-fist-left-027-52204-review.json",
+        "Sha256": "1d2e8c901c4e8b26c611904b5ce818a11bcc9decbef351315d203710ecc49e8b"
+      }
+    },
+    {
+      "ClassMask": 256,
+      "Branch": 0,
+      "SkillId": 52206,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-fist-left-027",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体5次正结果/合计151170；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-fist-left-027/input-2973-52206-4.json",
+        "work/logs/20261020/skill-release-fist-left-027/frames.json",
+        "work/logs/20261020/skill-release-fist-left-027/sources-2973.json",
+        "work/logs/20261020/skill-release-fist-left-027/admission-2973.json",
+        "work/logs/20261020/skill-release-fist-left-027/release-2973.json",
+        "work/logs/20261020/skill-release-fist-left-027/wrapper-batch.json",
+        "work/logs/20261020/skill-release-fist-left-027/wrapper-map-whole-append.log",
+        "work/tmp/fist-actionless-catalog-030.json",
+        "work/logs/20261020/skill-release-fist-left-027/input-2973-52836-7.json",
+        "work/tmp/skill-release-fist-left-027-52206-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/input-2973-52206-4.json",
+          "Sha256": "c74c5b404faab073120ed5a42120359d3a7c5b203af01856008ffb5597dc3242"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/frames.json",
+          "Sha256": "3e0d0744964ac7931be0e088a29f392f5cd51833ec8d32fb9f26b02bdb188c69"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/sources-2973.json",
+          "Sha256": "56ec0f1ef04647ad5cfaf26b4e720cf664d1a2ff29381634e0355f2b48e2bfdf"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/admission-2973.json",
+          "Sha256": "a5e1a5553a3df792ac248a6e2f9f20c01fda82802d71b195c3bdf8b5b74b39e4"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/release-2973.json",
+          "Sha256": "3ca46a96e6e627a7dc6646b913a119d8a93f59a623cccbd46ce11c2f7c25a101"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/wrapper-batch.json",
+          "Sha256": "2b6ea40aca4eb901c180760d232851d03612e783f4ac9006222e15fd36c2b0f3"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/wrapper-map-whole-append.log",
+          "Sha256": "23cf0809567a99f1981686623e647efda08b552ed129bda114cafd148ffd0465"
+        },
+        {
+          "Path": "work/tmp/fist-actionless-catalog-030.json",
+          "Sha256": "bb704cef3d1fbbba7ba6b22f8950f9e43fb809a31a0903f5ae3533865a5860ae"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/input-2973-52836-7.json",
+          "Sha256": "bc50167f86ae5183d8014f37fe4f0fd685d2f0014c4d3489a88a179a6a08f73c"
+        },
+        {
+          "Path": "work/tmp/skill-release-fist-left-027-52206-review.json",
+          "Sha256": "0024631b0bf37523e33ee57cd3a2eb372ee5c69a5609f6c7fdae52f4b00f0f9f"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-fist-left-027-52206-review.json",
+        "Sha256": "0024631b0bf37523e33ee57cd3a2eb372ee5c69a5609f6c7fdae52f4b00f0f9f"
+      }
+    },
+    {
+      "ClassMask": 256,
+      "Branch": 0,
+      "SkillId": 52207,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-fist-left-027",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体4次正结果/合计120084；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-fist-left-027/input-2973-52207-5.json",
+        "work/logs/20261020/skill-release-fist-left-027/frames.json",
+        "work/logs/20261020/skill-release-fist-left-027/sources-2973.json",
+        "work/logs/20261020/skill-release-fist-left-027/admission-2973.json",
+        "work/logs/20261020/skill-release-fist-left-027/release-2973.json",
+        "work/logs/20261020/skill-release-fist-left-027/wrapper-batch.json",
+        "work/logs/20261020/skill-release-fist-left-027/wrapper-map-whole-append.log",
+        "work/tmp/fist-actionless-catalog-030.json",
+        "work/logs/20261020/skill-release-fist-left-027/input-2973-52836-7.json",
+        "work/tmp/skill-release-fist-left-027-52207-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/input-2973-52207-5.json",
+          "Sha256": "fcacc9a0badf75a4110b73ad7f38045c39823a50c416650050d256a257b26cd1"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/frames.json",
+          "Sha256": "3e0d0744964ac7931be0e088a29f392f5cd51833ec8d32fb9f26b02bdb188c69"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/sources-2973.json",
+          "Sha256": "56ec0f1ef04647ad5cfaf26b4e720cf664d1a2ff29381634e0355f2b48e2bfdf"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/admission-2973.json",
+          "Sha256": "a5e1a5553a3df792ac248a6e2f9f20c01fda82802d71b195c3bdf8b5b74b39e4"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/release-2973.json",
+          "Sha256": "3ca46a96e6e627a7dc6646b913a119d8a93f59a623cccbd46ce11c2f7c25a101"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/wrapper-batch.json",
+          "Sha256": "2b6ea40aca4eb901c180760d232851d03612e783f4ac9006222e15fd36c2b0f3"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/wrapper-map-whole-append.log",
+          "Sha256": "23cf0809567a99f1981686623e647efda08b552ed129bda114cafd148ffd0465"
+        },
+        {
+          "Path": "work/tmp/fist-actionless-catalog-030.json",
+          "Sha256": "bb704cef3d1fbbba7ba6b22f8950f9e43fb809a31a0903f5ae3533865a5860ae"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/input-2973-52836-7.json",
+          "Sha256": "bc50167f86ae5183d8014f37fe4f0fd685d2f0014c4d3489a88a179a6a08f73c"
+        },
+        {
+          "Path": "work/tmp/skill-release-fist-left-027-52207-review.json",
+          "Sha256": "74854df67762138b9820fa9ecd72f7006d74543a17ce549b12ecdf4b090f3a42"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-fist-left-027-52207-review.json",
+        "Sha256": "74854df67762138b9820fa9ecd72f7006d74543a17ce549b12ecdf4b090f3a42"
+      }
+    },
+    {
+      "ClassMask": 256,
+      "Branch": 0,
+      "SkillId": 52208,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-fist-left-027",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "已确认释放及本次动作/合法状态；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-fist-left-027/input-2973-52208-6.json",
+        "work/logs/20261020/skill-release-fist-left-027/frames.json",
+        "work/logs/20261020/skill-release-fist-left-027/sources-2973.json",
+        "work/logs/20261020/skill-release-fist-left-027/admission-2973.json",
+        "work/logs/20261020/skill-release-fist-left-027/release-2973.json",
+        "work/logs/20261020/skill-release-fist-left-027/wrapper-batch.json",
+        "work/logs/20261020/skill-release-fist-left-027/wrapper-map-whole-append.log",
+        "work/tmp/fist-actionless-catalog-030.json",
+        "work/logs/20261020/skill-release-fist-left-027/input-2973-52836-7.json",
+        "work/tmp/skill-release-fist-left-027-52208-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/input-2973-52208-6.json",
+          "Sha256": "f340ce78ddf6006db9087da10643a997792a65ea343d1abeb65cea901d936b83"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/frames.json",
+          "Sha256": "3e0d0744964ac7931be0e088a29f392f5cd51833ec8d32fb9f26b02bdb188c69"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/sources-2973.json",
+          "Sha256": "56ec0f1ef04647ad5cfaf26b4e720cf664d1a2ff29381634e0355f2b48e2bfdf"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/admission-2973.json",
+          "Sha256": "a5e1a5553a3df792ac248a6e2f9f20c01fda82802d71b195c3bdf8b5b74b39e4"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/release-2973.json",
+          "Sha256": "3ca46a96e6e627a7dc6646b913a119d8a93f59a623cccbd46ce11c2f7c25a101"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/wrapper-batch.json",
+          "Sha256": "2b6ea40aca4eb901c180760d232851d03612e783f4ac9006222e15fd36c2b0f3"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/wrapper-map-whole-append.log",
+          "Sha256": "23cf0809567a99f1981686623e647efda08b552ed129bda114cafd148ffd0465"
+        },
+        {
+          "Path": "work/tmp/fist-actionless-catalog-030.json",
+          "Sha256": "bb704cef3d1fbbba7ba6b22f8950f9e43fb809a31a0903f5ae3533865a5860ae"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/input-2973-52836-7.json",
+          "Sha256": "bc50167f86ae5183d8014f37fe4f0fd685d2f0014c4d3489a88a179a6a08f73c"
+        },
+        {
+          "Path": "work/tmp/skill-release-fist-left-027-52208-review.json",
+          "Sha256": "593510f71dbe90531bd8ed591fe1d680dab88b01a930f84bd88f06276f2d4250"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-fist-left-027-52208-review.json",
+        "Sha256": "593510f71dbe90531bd8ed591fe1d680dab88b01a930f84bd88f06276f2d4250"
+      }
+    },
+    {
+      "ClassMask": 256,
+      "Branch": 0,
+      "SkillId": 52836,
+      "Status": "失败",
+      "Counted": true,
+      "Batch": "skill-release-fist-left-027",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "实际接纳及动作后约391ms中止；0本体结果，完整释放窗未通过。",
+      "Issue": "公共1999追加自体根资格门拒绝有限标记/条件/End图；原失败保留，修复后另批复验。",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": false,
+        "NoUnexpectedFailureOrCancellation": false,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-fist-left-027/input-2973-52836-7.json",
+        "work/logs/20261020/skill-release-fist-left-027/frames.json",
+        "work/logs/20261020/skill-release-fist-left-027/sources-2973.json",
+        "work/logs/20261020/skill-release-fist-left-027/admission-2973.json",
+        "work/logs/20261020/skill-release-fist-left-027/release-2973.json",
+        "work/logs/20261020/skill-release-fist-left-027/wrapper-batch.json",
+        "work/logs/20261020/skill-release-fist-left-027/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-fist-left-027-52836-failure-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/input-2973-52836-7.json",
+          "Sha256": "bc50167f86ae5183d8014f37fe4f0fd685d2f0014c4d3489a88a179a6a08f73c"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/frames.json",
+          "Sha256": "3e0d0744964ac7931be0e088a29f392f5cd51833ec8d32fb9f26b02bdb188c69"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/sources-2973.json",
+          "Sha256": "56ec0f1ef04647ad5cfaf26b4e720cf664d1a2ff29381634e0355f2b48e2bfdf"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/admission-2973.json",
+          "Sha256": "a5e1a5553a3df792ac248a6e2f9f20c01fda82802d71b195c3bdf8b5b74b39e4"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/release-2973.json",
+          "Sha256": "3ca46a96e6e627a7dc6646b913a119d8a93f59a623cccbd46ce11c2f7c25a101"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/wrapper-batch.json",
+          "Sha256": "2b6ea40aca4eb901c180760d232851d03612e783f4ac9006222e15fd36c2b0f3"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-027/wrapper-map-whole-append.log",
+          "Sha256": "23cf0809567a99f1981686623e647efda08b552ed129bda114cafd148ffd0465"
+        },
+        {
+          "Path": "work/tmp/skill-release-fist-left-027-52836-failure-review.json",
+          "Sha256": "99ada25dd48dfacbb85a7865c2041eebb4f7635801652f60e15d3c3ec4f2237f"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-fist-left-027-52836-failure-review.json",
+        "Sha256": "99ada25dd48dfacbb85a7865c2041eebb4f7635801652f60e15d3c3ec4f2237f"
+      }
+    },
+    {
+      "ClassMask": 256,
+      "Branch": 0,
+      "SkillId": 52209,
+      "Status": "待复验",
+      "Counted": true,
+      "Batch": "skill-release-fist-left-keeping-028",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "keeping-and-native-stop",
+      "EffectStatus": "24次本体正结果/334566；已见真实停止和reason10，最终End终止门未证明。",
+      "Issue": "旧工具候选被独立End审阅否决：当前公共保持链末次命中即完成，缺完整Motion End等待及实际终帧发送证据；修复后另批复验。",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": false,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-fist-left-keeping-028/input-2973-52209-0.json",
+        "work/logs/20261020/skill-release-fist-left-keeping-028/frames.json",
+        "work/logs/20261020/skill-release-fist-left-keeping-028/sources-2973.json",
+        "work/logs/20261020/skill-release-fist-left-keeping-028/admission-2973.json",
+        "work/logs/20261020/skill-release-fist-left-keeping-028/release-2973.json",
+        "work/logs/20261020/skill-release-fist-left-keeping-028/wrapper-batch.json",
+        "work/logs/20261020/skill-release-fist-left-keeping-028/wrapper-map-whole-append.log",
+        "work/tmp/fist-actionless-catalog-030.json",
+        "work/tmp/skill-release-fist-left-keeping-028-52209-review.json",
+        "work/tmp/skill-release-fist-left-keeping-028-52209-end-pending-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-keeping-028/input-2973-52209-0.json",
+          "Sha256": "2cd91a7506f96e538d7439a2719101fae10081eb45a2a6237924bc45a67d9321"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-keeping-028/frames.json",
+          "Sha256": "0180700dee5017a5e270511fdddfe2628b440a22b8ac8aa552dd7bdce46162c2"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-keeping-028/sources-2973.json",
+          "Sha256": "56ec0f1ef04647ad5cfaf26b4e720cf664d1a2ff29381634e0355f2b48e2bfdf"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-keeping-028/admission-2973.json",
+          "Sha256": "190834ad7274395574a1caa480634afccb2205d885c216b3b0290049b77eedec"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-keeping-028/release-2973.json",
+          "Sha256": "4a2fd26f513455049488008abe97a393ac4221e5d2cbd55affc1edd0ed14d666"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-keeping-028/wrapper-batch.json",
+          "Sha256": "1c684cd52d424fbd60c43d4cad6c9da0545ec6d7e9408daa21eb64c6f05675f4"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-keeping-028/wrapper-map-whole-append.log",
+          "Sha256": "4c50334aec3289b3429296d7f654bf3c65e865b15d9ac62340160fa47be2bc09"
+        },
+        {
+          "Path": "work/tmp/fist-actionless-catalog-030.json",
+          "Sha256": "bb704cef3d1fbbba7ba6b22f8950f9e43fb809a31a0903f5ae3533865a5860ae"
+        },
+        {
+          "Path": "work/tmp/skill-release-fist-left-keeping-028-52209-review.json",
+          "Sha256": "542cc7f8eb792968ae9fae80d9fb4ffbd532107d37453b00efabfab61afe9d24"
+        },
+        {
+          "Path": "work/tmp/skill-release-fist-left-keeping-028-52209-end-pending-review.json",
+          "Sha256": "6c5a061812ebfbf90fd5d889743d0628c161979f1cc51c6121197c97fdf27659"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-fist-left-keeping-028-52209-end-pending-review.json",
+        "Sha256": "6c5a061812ebfbf90fd5d889743d0628c161979f1cc51c6121197c97fdf27659"
+      }
+    },
+    {
+      "ClassMask": 256,
+      "Branch": 0,
+      "SkillId": 52209,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-fist-left-keeping-repair-030",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "keeping-and-native-stop",
+      "EffectStatus": "本体24次正结果/合计329645；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-fist-left-keeping-repair-030/input-2973-52209-0.json",
+        "work/logs/20261020/skill-release-fist-left-keeping-repair-030/frames.json",
+        "work/logs/20261020/skill-release-fist-left-keeping-repair-030/sources-2973.json",
+        "work/logs/20261020/skill-release-fist-left-keeping-repair-030/admission-2973.json",
+        "work/logs/20261020/skill-release-fist-left-keeping-repair-030/release-2973.json",
+        "work/logs/20261020/skill-release-fist-left-keeping-repair-030/wrapper-batch.json",
+        "work/logs/20261020/skill-release-fist-left-keeping-repair-030/wrapper-map-whole-append.log",
+        "work/logs/20261020/skill-release-fist-left-keeping-repair-030/wrapper-map-whole-append.stderr.log",
+        "work/tmp/fist-actionless-catalog-030.json",
+        "work/tmp/skill-release-fist-left-keeping-repair-030-52209-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-keeping-repair-030/input-2973-52209-0.json",
+          "Sha256": "a88fafbec0a06ac6c3e3a0d6d6460bd804aaf3168ad46ca55f66a5e70ffedb72"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-keeping-repair-030/frames.json",
+          "Sha256": "5245afc1829572b96878deb8fa8ad7a7aa76c4eded8580204c1d32c2bdb234e0"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-keeping-repair-030/sources-2973.json",
+          "Sha256": "56ec0f1ef04647ad5cfaf26b4e720cf664d1a2ff29381634e0355f2b48e2bfdf"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-keeping-repair-030/admission-2973.json",
+          "Sha256": "46938ecdfe0e8fb92c52cdc1234cf8f47328c2916e3b912e1fa009f30ed50466"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-keeping-repair-030/release-2973.json",
+          "Sha256": "98a23d9d6da5dac3327addbafd6ca1265ca1584b9b307482e89a6351c328d4a8"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-keeping-repair-030/wrapper-batch.json",
+          "Sha256": "19bc946c21c03a2cdc6d486bcfa6c1c0426c3b96a3a28b3d8cb1c7ff16ba5820"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-keeping-repair-030/wrapper-map-whole-append.log",
+          "Sha256": "9659fabaa26d97124ccb62210d1551ef8a49ba4b3d43f066fabdd80b8b00837f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-keeping-repair-030/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/fist-actionless-catalog-030.json",
+          "Sha256": "bb704cef3d1fbbba7ba6b22f8950f9e43fb809a31a0903f5ae3533865a5860ae"
+        },
+        {
+          "Path": "work/tmp/skill-release-fist-left-keeping-repair-030-52209-review.json",
+          "Sha256": "0d540edf48498e2b51fabfbd5412b52911c1a73c43edbaf361a0109a04ee67b1"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-fist-left-keeping-repair-030-52209-review.json",
+        "Sha256": "0d540edf48498e2b51fabfbd5412b52911c1a73c43edbaf361a0109a04ee67b1"
+      }
+    },
+    {
+      "ClassMask": 256,
+      "Branch": 0,
+      "SkillId": 52836,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-fist-left-repair-029",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体5次正结果/合计374948；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-fist-left-repair-029/ordered-input-2973-002-52836.json",
+        "work/logs/20261020/skill-release-fist-left-repair-029/frames.json",
+        "work/logs/20261020/skill-release-fist-left-repair-029/sources-2973.json",
+        "work/logs/20261020/skill-release-fist-left-repair-029/admission-2973.json",
+        "work/logs/20261020/skill-release-fist-left-repair-029/release-2973.json",
+        "work/logs/20261020/skill-release-fist-left-repair-029/wrapper-batch.json",
+        "work/logs/20261020/skill-release-fist-left-repair-029/wrapper-map-whole-append.log",
+        "work/logs/20261020/skill-release-fist-left-repair-029/wrapper-map-whole-append.stderr.log",
+        "work/tmp/fist-actionless-catalog-030.json",
+        "work/tmp/skill-release-fist-left-repair-029-52836-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-repair-029/ordered-input-2973-002-52836.json",
+          "Sha256": "0ce44cc0111822858080dd0105e2c6ff33487ff84897ed9e2f4462e7410ab96e"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-repair-029/frames.json",
+          "Sha256": "6edc7af5035154e36fc02d57b4a7b5b6c36cd1f0dd45eca2b328e325b589e78d"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-repair-029/sources-2973.json",
+          "Sha256": "56ec0f1ef04647ad5cfaf26b4e720cf664d1a2ff29381634e0355f2b48e2bfdf"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-repair-029/admission-2973.json",
+          "Sha256": "d551afc9b377470a812f2fb5bde3534c046ba5bde34bf961adae55faba9816c4"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-repair-029/release-2973.json",
+          "Sha256": "6683b73079ecedfa9c20063b40d00a884c955a658dda68a3275817443eb6356d"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-repair-029/wrapper-batch.json",
+          "Sha256": "121e00985b96999d337984de305474865e991643b9e3869cfeb2937e55980251"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-repair-029/wrapper-map-whole-append.log",
+          "Sha256": "c12eff428e946e100ad2ae193cd5e1ee057817b523df8f03ff53b16a5225a16f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-repair-029/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/fist-actionless-catalog-030.json",
+          "Sha256": "bb704cef3d1fbbba7ba6b22f8950f9e43fb809a31a0903f5ae3533865a5860ae"
+        },
+        {
+          "Path": "work/tmp/skill-release-fist-left-repair-029-52836-review.json",
+          "Sha256": "974409db14d1e5082394df402fd3815a60b80dae3050c2d1b770fa80ae6059ce"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-fist-left-repair-029-52836-review.json",
+        "Sha256": "974409db14d1e5082394df402fd3815a60b80dae3050c2d1b770fa80ae6059ce"
+      }
+    },
+    {
+      "ClassMask": 256,
+      "Branch": 1,
+      "SkillId": 52201,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-fist-right-031",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体5次正结果/合计94665；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-fist-right-031/input-2973-52201-0.json",
+        "work/logs/20261020/skill-release-fist-right-031/frames.json",
+        "work/logs/20261020/skill-release-fist-right-031/sources-2973.json",
+        "work/logs/20261020/skill-release-fist-right-031/admission-2973.json",
+        "work/logs/20261020/skill-release-fist-right-031/release-2973.json",
+        "work/logs/20261020/skill-release-fist-right-031/wrapper-batch.json",
+        "work/logs/20261020/skill-release-fist-right-031/wrapper-map-whole-append.log",
+        "work/logs/20261020/skill-release-fist-right-031/wrapper-map-whole-append.stderr.log",
+        "work/tmp/fist-actionless-catalog-030.json",
+        "work/tmp/skill-release-fist-right-031-52201-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/input-2973-52201-0.json",
+          "Sha256": "bcdea108cacfe48fe1926acd0abe043f46e2f6b5c0dfb33079e4feda2416fb1c"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/frames.json",
+          "Sha256": "6850ab6f1997e0ccf9b1d33658de3a1da0a0a7492cd8870c4bf9d48a86b1eb53"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/sources-2973.json",
+          "Sha256": "075fad92b7f3358dcc90b17ce407cf63e08fe38653c4a10bcb4b71a3471bc308"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/admission-2973.json",
+          "Sha256": "44d25bde81249085633f1ce6e9d840e482bc561cf01fafd5cf2cddf5d8700a8f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/release-2973.json",
+          "Sha256": "be10e84a595c74ea439d468eabaaffa457ae3204e73e51275f3517d3705b7ed6"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/wrapper-batch.json",
+          "Sha256": "88648b6bcc074c5c939db81f1cbb76a8527307d000b5b00f7c58763b052f3c4b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/wrapper-map-whole-append.log",
+          "Sha256": "0292df9682d511c4494e9cbe0bbb508a4bae1329a2fd8334bc8055aa6b0824b5"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/fist-actionless-catalog-030.json",
+          "Sha256": "bb704cef3d1fbbba7ba6b22f8950f9e43fb809a31a0903f5ae3533865a5860ae"
+        },
+        {
+          "Path": "work/tmp/skill-release-fist-right-031-52201-review.json",
+          "Sha256": "6ba2ff8c446289fa1e055007ac4e524fa190ddd060f42af7248cbd835c7a797b"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-fist-right-031-52201-review.json",
+        "Sha256": "6ba2ff8c446289fa1e055007ac4e524fa190ddd060f42af7248cbd835c7a797b"
+      }
+    },
+    {
+      "ClassMask": 256,
+      "Branch": 1,
+      "SkillId": 52202,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-fist-right-031",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体3次正结果/合计210033；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-fist-right-031/input-2973-52202-1.json",
+        "work/logs/20261020/skill-release-fist-right-031/frames.json",
+        "work/logs/20261020/skill-release-fist-right-031/sources-2973.json",
+        "work/logs/20261020/skill-release-fist-right-031/admission-2973.json",
+        "work/logs/20261020/skill-release-fist-right-031/release-2973.json",
+        "work/logs/20261020/skill-release-fist-right-031/wrapper-batch.json",
+        "work/logs/20261020/skill-release-fist-right-031/wrapper-map-whole-append.log",
+        "work/logs/20261020/skill-release-fist-right-031/wrapper-map-whole-append.stderr.log",
+        "work/tmp/fist-actionless-catalog-030.json",
+        "work/tmp/skill-release-fist-right-031-52202-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/input-2973-52202-1.json",
+          "Sha256": "d04bb31c60493a2fb1983b518fe97011aff0bc8d7759b289e529db67c932a16d"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/frames.json",
+          "Sha256": "6850ab6f1997e0ccf9b1d33658de3a1da0a0a7492cd8870c4bf9d48a86b1eb53"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/sources-2973.json",
+          "Sha256": "075fad92b7f3358dcc90b17ce407cf63e08fe38653c4a10bcb4b71a3471bc308"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/admission-2973.json",
+          "Sha256": "44d25bde81249085633f1ce6e9d840e482bc561cf01fafd5cf2cddf5d8700a8f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/release-2973.json",
+          "Sha256": "be10e84a595c74ea439d468eabaaffa457ae3204e73e51275f3517d3705b7ed6"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/wrapper-batch.json",
+          "Sha256": "88648b6bcc074c5c939db81f1cbb76a8527307d000b5b00f7c58763b052f3c4b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/wrapper-map-whole-append.log",
+          "Sha256": "0292df9682d511c4494e9cbe0bbb508a4bae1329a2fd8334bc8055aa6b0824b5"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/fist-actionless-catalog-030.json",
+          "Sha256": "bb704cef3d1fbbba7ba6b22f8950f9e43fb809a31a0903f5ae3533865a5860ae"
+        },
+        {
+          "Path": "work/tmp/skill-release-fist-right-031-52202-review.json",
+          "Sha256": "83d34abc9811fd7bb2ee0a345d75a1d43e3ce6b78aa3255a550cd6382811dc3a"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-fist-right-031-52202-review.json",
+        "Sha256": "83d34abc9811fd7bb2ee0a345d75a1d43e3ce6b78aa3255a550cd6382811dc3a"
+      }
+    },
+    {
+      "ClassMask": 256,
+      "Branch": 1,
+      "SkillId": 52203,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-fist-right-031",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "已确认释放及本次动作/合法状态；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-fist-right-031/input-2973-52203-2.json",
+        "work/logs/20261020/skill-release-fist-right-031/frames.json",
+        "work/logs/20261020/skill-release-fist-right-031/sources-2973.json",
+        "work/logs/20261020/skill-release-fist-right-031/admission-2973.json",
+        "work/logs/20261020/skill-release-fist-right-031/release-2973.json",
+        "work/logs/20261020/skill-release-fist-right-031/wrapper-batch.json",
+        "work/logs/20261020/skill-release-fist-right-031/wrapper-map-whole-append.log",
+        "work/logs/20261020/skill-release-fist-right-031/wrapper-map-whole-append.stderr.log",
+        "work/tmp/fist-actionless-catalog-030.json",
+        "work/tmp/skill-release-fist-right-031-52203-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/input-2973-52203-2.json",
+          "Sha256": "26fb44cb22b88aa654a493a86419ac1052151fa06940e23ac0fdb167e5561b93"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/frames.json",
+          "Sha256": "6850ab6f1997e0ccf9b1d33658de3a1da0a0a7492cd8870c4bf9d48a86b1eb53"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/sources-2973.json",
+          "Sha256": "075fad92b7f3358dcc90b17ce407cf63e08fe38653c4a10bcb4b71a3471bc308"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/admission-2973.json",
+          "Sha256": "44d25bde81249085633f1ce6e9d840e482bc561cf01fafd5cf2cddf5d8700a8f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/release-2973.json",
+          "Sha256": "be10e84a595c74ea439d468eabaaffa457ae3204e73e51275f3517d3705b7ed6"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/wrapper-batch.json",
+          "Sha256": "88648b6bcc074c5c939db81f1cbb76a8527307d000b5b00f7c58763b052f3c4b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/wrapper-map-whole-append.log",
+          "Sha256": "0292df9682d511c4494e9cbe0bbb508a4bae1329a2fd8334bc8055aa6b0824b5"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/fist-actionless-catalog-030.json",
+          "Sha256": "bb704cef3d1fbbba7ba6b22f8950f9e43fb809a31a0903f5ae3533865a5860ae"
+        },
+        {
+          "Path": "work/tmp/skill-release-fist-right-031-52203-review.json",
+          "Sha256": "d5993efb76b74cd51dee1776e0b8e27b71e559a40fbda99b200d413e689b7607"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-fist-right-031-52203-review.json",
+        "Sha256": "d5993efb76b74cd51dee1776e0b8e27b71e559a40fbda99b200d413e689b7607"
+      }
+    },
+    {
+      "ClassMask": 256,
+      "Branch": 1,
+      "SkillId": 52205,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-fist-right-031",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体5次正结果/合计153844；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-fist-right-031/input-2973-52205-3.json",
+        "work/logs/20261020/skill-release-fist-right-031/frames.json",
+        "work/logs/20261020/skill-release-fist-right-031/sources-2973.json",
+        "work/logs/20261020/skill-release-fist-right-031/admission-2973.json",
+        "work/logs/20261020/skill-release-fist-right-031/release-2973.json",
+        "work/logs/20261020/skill-release-fist-right-031/wrapper-batch.json",
+        "work/logs/20261020/skill-release-fist-right-031/wrapper-map-whole-append.log",
+        "work/logs/20261020/skill-release-fist-right-031/wrapper-map-whole-append.stderr.log",
+        "work/tmp/fist-actionless-catalog-030.json",
+        "work/tmp/skill-release-fist-right-031-52205-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/input-2973-52205-3.json",
+          "Sha256": "b256719c0d773c26d611a62b4acfaee8f0e5738061205c6f680719abd4236d8a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/frames.json",
+          "Sha256": "6850ab6f1997e0ccf9b1d33658de3a1da0a0a7492cd8870c4bf9d48a86b1eb53"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/sources-2973.json",
+          "Sha256": "075fad92b7f3358dcc90b17ce407cf63e08fe38653c4a10bcb4b71a3471bc308"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/admission-2973.json",
+          "Sha256": "44d25bde81249085633f1ce6e9d840e482bc561cf01fafd5cf2cddf5d8700a8f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/release-2973.json",
+          "Sha256": "be10e84a595c74ea439d468eabaaffa457ae3204e73e51275f3517d3705b7ed6"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/wrapper-batch.json",
+          "Sha256": "88648b6bcc074c5c939db81f1cbb76a8527307d000b5b00f7c58763b052f3c4b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/wrapper-map-whole-append.log",
+          "Sha256": "0292df9682d511c4494e9cbe0bbb508a4bae1329a2fd8334bc8055aa6b0824b5"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/fist-actionless-catalog-030.json",
+          "Sha256": "bb704cef3d1fbbba7ba6b22f8950f9e43fb809a31a0903f5ae3533865a5860ae"
+        },
+        {
+          "Path": "work/tmp/skill-release-fist-right-031-52205-review.json",
+          "Sha256": "04e9288e06457bbd29ddd3e18baf0e98486f315cd82dd8fafe6c6832529878ba"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-fist-right-031-52205-review.json",
+        "Sha256": "04e9288e06457bbd29ddd3e18baf0e98486f315cd82dd8fafe6c6832529878ba"
+      }
+    },
+    {
+      "ClassMask": 256,
+      "Branch": 1,
+      "SkillId": 52206,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-fist-right-031",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体5次正结果/合计89372；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-fist-right-031/input-2973-52206-4.json",
+        "work/logs/20261020/skill-release-fist-right-031/frames.json",
+        "work/logs/20261020/skill-release-fist-right-031/sources-2973.json",
+        "work/logs/20261020/skill-release-fist-right-031/admission-2973.json",
+        "work/logs/20261020/skill-release-fist-right-031/release-2973.json",
+        "work/logs/20261020/skill-release-fist-right-031/wrapper-batch.json",
+        "work/logs/20261020/skill-release-fist-right-031/wrapper-map-whole-append.log",
+        "work/logs/20261020/skill-release-fist-right-031/wrapper-map-whole-append.stderr.log",
+        "work/tmp/fist-actionless-catalog-030.json",
+        "work/tmp/skill-release-fist-right-031-52206-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/input-2973-52206-4.json",
+          "Sha256": "d2382712f7bf6bd1517c94e8c49c5ee0f579f96dc90ca8955000010a261a36de"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/frames.json",
+          "Sha256": "6850ab6f1997e0ccf9b1d33658de3a1da0a0a7492cd8870c4bf9d48a86b1eb53"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/sources-2973.json",
+          "Sha256": "075fad92b7f3358dcc90b17ce407cf63e08fe38653c4a10bcb4b71a3471bc308"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/admission-2973.json",
+          "Sha256": "44d25bde81249085633f1ce6e9d840e482bc561cf01fafd5cf2cddf5d8700a8f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/release-2973.json",
+          "Sha256": "be10e84a595c74ea439d468eabaaffa457ae3204e73e51275f3517d3705b7ed6"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/wrapper-batch.json",
+          "Sha256": "88648b6bcc074c5c939db81f1cbb76a8527307d000b5b00f7c58763b052f3c4b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/wrapper-map-whole-append.log",
+          "Sha256": "0292df9682d511c4494e9cbe0bbb508a4bae1329a2fd8334bc8055aa6b0824b5"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/fist-actionless-catalog-030.json",
+          "Sha256": "bb704cef3d1fbbba7ba6b22f8950f9e43fb809a31a0903f5ae3533865a5860ae"
+        },
+        {
+          "Path": "work/tmp/skill-release-fist-right-031-52206-review.json",
+          "Sha256": "f71457d6dc6151088ad7f9d73e61110874b3179bcdd136e9cf35110749d95d17"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-fist-right-031-52206-review.json",
+        "Sha256": "f71457d6dc6151088ad7f9d73e61110874b3179bcdd136e9cf35110749d95d17"
+      }
+    },
+    {
+      "ClassMask": 256,
+      "Branch": 1,
+      "SkillId": 52207,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-fist-right-031",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体4次正结果/合计80491；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-fist-right-031/input-2973-52207-5.json",
+        "work/logs/20261020/skill-release-fist-right-031/frames.json",
+        "work/logs/20261020/skill-release-fist-right-031/sources-2973.json",
+        "work/logs/20261020/skill-release-fist-right-031/admission-2973.json",
+        "work/logs/20261020/skill-release-fist-right-031/release-2973.json",
+        "work/logs/20261020/skill-release-fist-right-031/wrapper-batch.json",
+        "work/logs/20261020/skill-release-fist-right-031/wrapper-map-whole-append.log",
+        "work/logs/20261020/skill-release-fist-right-031/wrapper-map-whole-append.stderr.log",
+        "work/tmp/fist-actionless-catalog-030.json",
+        "work/tmp/skill-release-fist-right-031-52207-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/input-2973-52207-5.json",
+          "Sha256": "39f641ef1c5e3203a63514e3700b77cee9df5eb70e6a42787be56bfed4eaca74"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/frames.json",
+          "Sha256": "6850ab6f1997e0ccf9b1d33658de3a1da0a0a7492cd8870c4bf9d48a86b1eb53"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/sources-2973.json",
+          "Sha256": "075fad92b7f3358dcc90b17ce407cf63e08fe38653c4a10bcb4b71a3471bc308"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/admission-2973.json",
+          "Sha256": "44d25bde81249085633f1ce6e9d840e482bc561cf01fafd5cf2cddf5d8700a8f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/release-2973.json",
+          "Sha256": "be10e84a595c74ea439d468eabaaffa457ae3204e73e51275f3517d3705b7ed6"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/wrapper-batch.json",
+          "Sha256": "88648b6bcc074c5c939db81f1cbb76a8527307d000b5b00f7c58763b052f3c4b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/wrapper-map-whole-append.log",
+          "Sha256": "0292df9682d511c4494e9cbe0bbb508a4bae1329a2fd8334bc8055aa6b0824b5"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/fist-actionless-catalog-030.json",
+          "Sha256": "bb704cef3d1fbbba7ba6b22f8950f9e43fb809a31a0903f5ae3533865a5860ae"
+        },
+        {
+          "Path": "work/tmp/skill-release-fist-right-031-52207-review.json",
+          "Sha256": "610d2cac22d12059fd244162b44b1582ac2a1ad9c7de0bd895c549a2e562b5fd"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-fist-right-031-52207-review.json",
+        "Sha256": "610d2cac22d12059fd244162b44b1582ac2a1ad9c7de0bd895c549a2e562b5fd"
+      }
+    },
+    {
+      "ClassMask": 256,
+      "Branch": 1,
+      "SkillId": 52208,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-fist-right-031",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "已确认释放及本次动作/合法状态；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-fist-right-031/input-2973-52208-6.json",
+        "work/logs/20261020/skill-release-fist-right-031/frames.json",
+        "work/logs/20261020/skill-release-fist-right-031/sources-2973.json",
+        "work/logs/20261020/skill-release-fist-right-031/admission-2973.json",
+        "work/logs/20261020/skill-release-fist-right-031/release-2973.json",
+        "work/logs/20261020/skill-release-fist-right-031/wrapper-batch.json",
+        "work/logs/20261020/skill-release-fist-right-031/wrapper-map-whole-append.log",
+        "work/logs/20261020/skill-release-fist-right-031/wrapper-map-whole-append.stderr.log",
+        "work/tmp/fist-actionless-catalog-030.json",
+        "work/tmp/skill-release-fist-right-031-52208-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/input-2973-52208-6.json",
+          "Sha256": "76e6ffaf98566cd4a7b9f8ea6fd3afe9899687c68f52afa1975861a8cfc496d7"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/frames.json",
+          "Sha256": "6850ab6f1997e0ccf9b1d33658de3a1da0a0a7492cd8870c4bf9d48a86b1eb53"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/sources-2973.json",
+          "Sha256": "075fad92b7f3358dcc90b17ce407cf63e08fe38653c4a10bcb4b71a3471bc308"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/admission-2973.json",
+          "Sha256": "44d25bde81249085633f1ce6e9d840e482bc561cf01fafd5cf2cddf5d8700a8f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/release-2973.json",
+          "Sha256": "be10e84a595c74ea439d468eabaaffa457ae3204e73e51275f3517d3705b7ed6"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/wrapper-batch.json",
+          "Sha256": "88648b6bcc074c5c939db81f1cbb76a8527307d000b5b00f7c58763b052f3c4b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/wrapper-map-whole-append.log",
+          "Sha256": "0292df9682d511c4494e9cbe0bbb508a4bae1329a2fd8334bc8055aa6b0824b5"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/fist-actionless-catalog-030.json",
+          "Sha256": "bb704cef3d1fbbba7ba6b22f8950f9e43fb809a31a0903f5ae3533865a5860ae"
+        },
+        {
+          "Path": "work/tmp/skill-release-fist-right-031-52208-review.json",
+          "Sha256": "8c30c6d40939d7fa3f7b945953129708da8236972218e7382e9b9c5a4867d430"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-fist-right-031-52208-review.json",
+        "Sha256": "8c30c6d40939d7fa3f7b945953129708da8236972218e7382e9b9c5a4867d430"
+      }
+    },
+    {
+      "ClassMask": 256,
+      "Branch": 1,
+      "SkillId": 52210,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-fist-right-031",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "已确认释放及本次动作/合法状态；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-fist-right-031/input-2973-52210-7.json",
+        "work/logs/20261020/skill-release-fist-right-031/frames.json",
+        "work/logs/20261020/skill-release-fist-right-031/sources-2973.json",
+        "work/logs/20261020/skill-release-fist-right-031/admission-2973.json",
+        "work/logs/20261020/skill-release-fist-right-031/release-2973.json",
+        "work/logs/20261020/skill-release-fist-right-031/wrapper-batch.json",
+        "work/logs/20261020/skill-release-fist-right-031/wrapper-map-whole-append.log",
+        "work/logs/20261020/skill-release-fist-right-031/wrapper-map-whole-append.stderr.log",
+        "work/tmp/fist-actionless-catalog-030.json",
+        "work/tmp/skill-release-fist-right-031-52210-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/input-2973-52210-7.json",
+          "Sha256": "91f9a9ebc02b6a69255d6fb87805cacd506628f60398f5119bc0f3951257ec2f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/frames.json",
+          "Sha256": "6850ab6f1997e0ccf9b1d33658de3a1da0a0a7492cd8870c4bf9d48a86b1eb53"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/sources-2973.json",
+          "Sha256": "075fad92b7f3358dcc90b17ce407cf63e08fe38653c4a10bcb4b71a3471bc308"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/admission-2973.json",
+          "Sha256": "44d25bde81249085633f1ce6e9d840e482bc561cf01fafd5cf2cddf5d8700a8f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/release-2973.json",
+          "Sha256": "be10e84a595c74ea439d468eabaaffa457ae3204e73e51275f3517d3705b7ed6"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/wrapper-batch.json",
+          "Sha256": "88648b6bcc074c5c939db81f1cbb76a8527307d000b5b00f7c58763b052f3c4b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/wrapper-map-whole-append.log",
+          "Sha256": "0292df9682d511c4494e9cbe0bbb508a4bae1329a2fd8334bc8055aa6b0824b5"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/fist-actionless-catalog-030.json",
+          "Sha256": "bb704cef3d1fbbba7ba6b22f8950f9e43fb809a31a0903f5ae3533865a5860ae"
+        },
+        {
+          "Path": "work/tmp/skill-release-fist-right-031-52210-review.json",
+          "Sha256": "6c34d85c806537290a41e3be087291b5c555d92ece9b2082aa381198d4ed159a"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-fist-right-031-52210-review.json",
+        "Sha256": "6c34d85c806537290a41e3be087291b5c555d92ece9b2082aa381198d4ed159a"
+      }
+    },
+    {
+      "ClassMask": 256,
+      "Branch": 1,
+      "SkillId": 52856,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-fist-right-031",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体1次正结果/合计111074；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-fist-right-031/input-2973-52856-8.json",
+        "work/logs/20261020/skill-release-fist-right-031/frames.json",
+        "work/logs/20261020/skill-release-fist-right-031/sources-2973.json",
+        "work/logs/20261020/skill-release-fist-right-031/admission-2973.json",
+        "work/logs/20261020/skill-release-fist-right-031/release-2973.json",
+        "work/logs/20261020/skill-release-fist-right-031/wrapper-batch.json",
+        "work/logs/20261020/skill-release-fist-right-031/wrapper-map-whole-append.log",
+        "work/logs/20261020/skill-release-fist-right-031/wrapper-map-whole-append.stderr.log",
+        "work/tmp/fist-actionless-catalog-030.json",
+        "work/tmp/skill-release-fist-right-031-52856-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/input-2973-52856-8.json",
+          "Sha256": "292f3ebf2978385e70f056fadcbe67531aa9f3ef398700a6966795a1975a2d9f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/frames.json",
+          "Sha256": "6850ab6f1997e0ccf9b1d33658de3a1da0a0a7492cd8870c4bf9d48a86b1eb53"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/sources-2973.json",
+          "Sha256": "075fad92b7f3358dcc90b17ce407cf63e08fe38653c4a10bcb4b71a3471bc308"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/admission-2973.json",
+          "Sha256": "44d25bde81249085633f1ce6e9d840e482bc561cf01fafd5cf2cddf5d8700a8f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/release-2973.json",
+          "Sha256": "be10e84a595c74ea439d468eabaaffa457ae3204e73e51275f3517d3705b7ed6"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/wrapper-batch.json",
+          "Sha256": "88648b6bcc074c5c939db81f1cbb76a8527307d000b5b00f7c58763b052f3c4b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/wrapper-map-whole-append.log",
+          "Sha256": "0292df9682d511c4494e9cbe0bbb508a4bae1329a2fd8334bc8055aa6b0824b5"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-031/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/fist-actionless-catalog-030.json",
+          "Sha256": "bb704cef3d1fbbba7ba6b22f8950f9e43fb809a31a0903f5ae3533865a5860ae"
+        },
+        {
+          "Path": "work/tmp/skill-release-fist-right-031-52856-review.json",
+          "Sha256": "6933f4bc6b3d1e54453e17475bf3f50b8af38b1de7c03e8e15a87fdab00c19bc"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-fist-right-031-52856-review.json",
+        "Sha256": "6933f4bc6b3d1e54453e17475bf3f50b8af38b1de7c03e8e15a87fdab00c19bc"
+      }
+    },
+    {
+      "ClassMask": 256,
+      "Branch": 1,
+      "SkillId": 62005,
+      "Status": "已通过",
+      "Batch": "skill-release-fist-right-ground-032",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "native-ground-jump",
+      "EffectStatus": "真实原生起跳/动作/结果及当前飞行结束窗通过；没有落地ACK或图形表现证明",
+      "Counted": true,
+      "Issue": "专项入口独审；不以普通Spell回执数量判定。",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-fist-right-ground-032/dedicated-input-2973-62005.json",
+        "work/logs/20261020/skill-release-fist-right-ground-032/frames.json",
+        "work/logs/20261020/skill-release-fist-right-ground-032/sources-2973.json",
+        "work/logs/20261020/skill-release-fist-right-ground-032/admission-2973.json",
+        "work/logs/20261020/skill-release-fist-right-ground-032/release-2973.json",
+        "work/logs/20261020/skill-release-fist-right-ground-032/wrapper-batch.json",
+        "work/logs/20261020/skill-release-fist-right-ground-032/wrapper-map-whole-append.log",
+        "work/logs/20261020/skill-release-fist-right-ground-032/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-release-fist-right-ground-032-dedicated-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-ground-032/dedicated-input-2973-62005.json",
+          "Sha256": "7a65e9297f318b6bbc7e61996d2ef652f21267df1963b884a992a3b437a03d0c"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-ground-032/frames.json",
+          "Sha256": "b6d36025a388d764240dfa728e91fbd71536055f33b5c69d9110c5480b8267c5"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-ground-032/sources-2973.json",
+          "Sha256": "8f85779a1a47ba85cc0c7bd28288d89702bc5588d378058fbe60c7196da64079"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-ground-032/admission-2973.json",
+          "Sha256": "6a66917b6ed9303ffbfba219f673a4adac6d43832bca59ad49f19e93f553cf06"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-ground-032/release-2973.json",
+          "Sha256": "6ddef9f0aad40e4d17a0c515c1d282c3091ffaae966fa6bbad85bc2056797e81"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-ground-032/wrapper-batch.json",
+          "Sha256": "70b7925816d0ebe15b5a6929c0308729b404171a7717044ab4c25c7fbb6418d1"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-ground-032/wrapper-map-whole-append.log",
+          "Sha256": "d744710ea2d2a76deaa5e265713f791a30da4b5c69c5714178cb3cf1380159dc"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-ground-032/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-release-fist-right-ground-032-dedicated-review.json",
+          "Sha256": "3aa74b9b40ad92f99a3ad396616adf82e8615fe452b7dc19d9fbca1fc0411387"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-fist-right-ground-032-dedicated-review.json",
+        "Sha256": "3aa74b9b40ad92f99a3ad396616adf82e8615fe452b7dc19d9fbca1fc0411387"
+      }
+    },
+    {
+      "ClassMask": 256,
+      "Branch": 1,
+      "SkillId": 62006,
+      "Status": "已通过",
+      "Batch": "skill-release-fist-right-air-033",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "native-air-jump",
+      "EffectStatus": "真实原生起跳/动作/结果及当前飞行结束窗通过；没有落地ACK或图形表现证明",
+      "Counted": true,
+      "Issue": "专项入口独审；不以普通Spell回执数量判定。",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-fist-right-air-033/dedicated-input-2973-62006.json",
+        "work/logs/20261020/skill-release-fist-right-air-033/frames.json",
+        "work/logs/20261020/skill-release-fist-right-air-033/sources-2973.json",
+        "work/logs/20261020/skill-release-fist-right-air-033/admission-2973.json",
+        "work/logs/20261020/skill-release-fist-right-air-033/release-2973.json",
+        "work/logs/20261020/skill-release-fist-right-air-033/wrapper-batch.json",
+        "work/logs/20261020/skill-release-fist-right-air-033/wrapper-map-whole-append.log",
+        "work/logs/20261020/skill-release-fist-right-air-033/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-release-fist-right-air-033-dedicated-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-air-033/dedicated-input-2973-62006.json",
+          "Sha256": "33f023fb9dfd4b91fd3111b3f42673529c5f87f30f939798000a58f8097738cb"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-air-033/frames.json",
+          "Sha256": "9a05a1d22e7a0b60e07b7bc44501c1f090005519de8f3679a77a30d7a727495d"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-air-033/sources-2973.json",
+          "Sha256": "8f85779a1a47ba85cc0c7bd28288d89702bc5588d378058fbe60c7196da64079"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-air-033/admission-2973.json",
+          "Sha256": "dd4aedec48b7c986ef28a55d7a308bc1cc611498519797fe35dc9c0ecf586108"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-air-033/release-2973.json",
+          "Sha256": "dd0df104ce66c8fe6d2e99fcbf2b5d966d7e8fc0e4a16b47cfecfcc34f809a27"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-air-033/wrapper-batch.json",
+          "Sha256": "3c149bd3ae2b94ee3ffd7ba1a6423e59782c826c977d03094315fcd589a8b3aa"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-air-033/wrapper-map-whole-append.log",
+          "Sha256": "9e376d6929fb8f6dd6e124efea73debe7070c10841e31b77f2656519ebf567b9"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-air-033/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-release-fist-right-air-033-dedicated-review.json",
+          "Sha256": "db23510ebe08a6ecdffee24b219b652bc9a1999b6ceecf813f62186616c4337c"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-fist-right-air-033-dedicated-review.json",
+        "Sha256": "db23510ebe08a6ecdffee24b219b652bc9a1999b6ceecf813f62186616c4337c"
+      }
+    },
+    {
+      "ClassMask": 256,
+      "Branch": 1,
+      "SkillId": 62029,
+      "Status": "已通过",
+      "Batch": "skill-release-fist-right-eidolon-034",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "native-eidolon-summon-recall",
+      "EffectStatus": "真实本人源神出场、状态回执、冷却后准确收回通过；源神战斗/成长效果另验",
+      "Counted": true,
+      "Issue": "专项入口独审；不以普通Spell回执数量判定。",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-fist-right-eidolon-034/dedicated-input-2973-62029.json",
+        "work/logs/20261020/skill-release-fist-right-eidolon-034/frames.json",
+        "work/logs/20261020/skill-release-fist-right-eidolon-034/sources-2973.json",
+        "work/logs/20261020/skill-release-fist-right-eidolon-034/admission-2973.json",
+        "work/logs/20261020/skill-release-fist-right-eidolon-034/release-2973.json",
+        "work/logs/20261020/skill-release-fist-right-eidolon-034/wrapper-batch.json",
+        "work/logs/20261020/skill-release-fist-right-eidolon-034/wrapper-map-whole-append.log",
+        "work/logs/20261020/skill-release-fist-right-eidolon-034/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-release-fist-right-eidolon-034-dedicated-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-eidolon-034/dedicated-input-2973-62029.json",
+          "Sha256": "90071f1ec3244e0c306ed7038fc594e69ee5fb65d10b9c838673610de9f3f493"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-eidolon-034/frames.json",
+          "Sha256": "b561d89f7a8c5bcc9b5241229c9b0693435370589dd314eaec738f1d2fdc41c9"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-eidolon-034/sources-2973.json",
+          "Sha256": "8f85779a1a47ba85cc0c7bd28288d89702bc5588d378058fbe60c7196da64079"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-eidolon-034/admission-2973.json",
+          "Sha256": "49db50b72777e4c44733f0c2e6665607293482482d56ef86360c0ebd220a6be7"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-eidolon-034/release-2973.json",
+          "Sha256": "7b196d03f7cbefe0c73635424f3b7e5c9c6a6dac679ccd23bdbd5189244b7c5f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-eidolon-034/wrapper-batch.json",
+          "Sha256": "27bebbaff47209020fcaa6814a177cf925756e98db8aa638d889e0616027353b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-eidolon-034/wrapper-map-whole-append.log",
+          "Sha256": "6e42d0b4324eec744fd0f496d90c15e9e5bed95ac1e81e16debd41142087e292"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-right-eidolon-034/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-release-fist-right-eidolon-034-dedicated-review.json",
+          "Sha256": "fbdf720fdec8845ff98ff3d9355fdf48945df45cee79f3055af5ff3a92e9b5ed"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-fist-right-eidolon-034-dedicated-review.json",
+        "Sha256": "fbdf720fdec8845ff98ff3d9355fdf48945df45cee79f3055af5ff3a92e9b5ed"
+      }
+    },
+    {
+      "ClassMask": 256,
+      "Branch": 0,
+      "SkillId": 62005,
+      "Status": "已通过",
+      "Batch": "skill-release-fist-left-ground-035",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "native-ground-jump",
+      "EffectStatus": "真实原生起跳/动作/结果及当前飞行结束窗通过；没有落地ACK或图形表现证明",
+      "Counted": true,
+      "Issue": "专项入口独审；不以普通Spell回执数量判定。",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-fist-left-ground-035/dedicated-input-2973-62005.json",
+        "work/logs/20261020/skill-release-fist-left-ground-035/frames.json",
+        "work/logs/20261020/skill-release-fist-left-ground-035/sources-2973.json",
+        "work/logs/20261020/skill-release-fist-left-ground-035/admission-2973.json",
+        "work/logs/20261020/skill-release-fist-left-ground-035/release-2973.json",
+        "work/logs/20261020/skill-release-fist-left-ground-035/wrapper-batch.json",
+        "work/logs/20261020/skill-release-fist-left-ground-035/wrapper-map-whole-append.log",
+        "work/logs/20261020/skill-release-fist-left-ground-035/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-release-fist-left-ground-035-dedicated-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-ground-035/dedicated-input-2973-62005.json",
+          "Sha256": "c895c1e2bde82a2104bbb394cbc49068db5c44905b4597b39f5a5044a22cab1e"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-ground-035/frames.json",
+          "Sha256": "de8a100594395db66d10e4f19696b994af8c0287da48f56da236c898e2c9a994"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-ground-035/sources-2973.json",
+          "Sha256": "2302c69d7e4989a91947406affb1056871fae8da42ee0d5f4516a21a15319a8a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-ground-035/admission-2973.json",
+          "Sha256": "bbf9fed8b4c996f83d5ac89fea1434e9b66c07c8c9cec028d0fd2e84e8b787cd"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-ground-035/release-2973.json",
+          "Sha256": "2193cf587bf4ca05771d12f4d5c950d2d66c4ce31bf266ba891d511a60ca0fc0"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-ground-035/wrapper-batch.json",
+          "Sha256": "d992fa68b322938b7c6c11e3f621fa7a34a90b13794fba40d3ed8a619b2bc8f2"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-ground-035/wrapper-map-whole-append.log",
+          "Sha256": "faacd4fbeb9860f93471a963d96bfe14424c9874e0ca1a990bcbd08fc0d3a311"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-fist-left-ground-035/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-release-fist-left-ground-035-dedicated-review.json",
+          "Sha256": "f6e992a0ee137f7ccde130446189ee26ca28715b5bbae174fc494c6467f3e337"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-fist-left-ground-035-dedicated-review.json",
+        "Sha256": "f6e992a0ee137f7ccde130446189ee26ca28715b5bbae174fc494c6467f3e337"
+      }
+    }
+  ]
+}

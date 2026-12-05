@@ -1,0 +1,124 @@
+# 技能、战斗与Buff公共执行
+
+后续研究和接入遵守[V15参考停用约定](../project/server-reference-policy.md#v15参考停用-2026-10-17)。本页保留既有实现的历史来源；仅有V15依据的数值与流程仍为待复核候选。
+
+
+副本护血7022现按[实际运行时归属](../history/implementation/quests/quest-boss-scale-guard-20261018.md)参与源/目标技能资格，不改变技能等级/根时长；角色持113181不再因通用宏分类缺口拒绝全部技能。HealthFloorInstances随原效果实例安装/克隆/清理，RuntimeHealthFloorEffects随真实状态发布；无归属的外部护血声明仍拒绝，实际伤害锁血/End链保持。生产构建/reuse完成，无新夹具/功能测试；正常排空失败后用户选择保留现状，未上线，真实持久角色技能/伤害与跨服务标记待验。
+
+## 职责与公共流程
+
+Game拥有已学技能、装备/永久属性、资产/材料资格；Map拥有在线施法/CD、目标/距离、HP、临时Buff/职业资源和实时结算。普通无资产技能只在Map短提交；耗材、换装或任务道具联动走Game/Map固定提案与共同完成。Archive只保存固定结果，不计算随机伤害。
+
+[魔枪真实003资源与期限修复](../history/implementation/combat/lance-resource-clock-admission-20261018.md)保留已接纳却未消费的原始事实：selector27错误用直接Once分支减层，已改同proposal准确实例消耗；纯到期删除在完整无后继能力下独立推进，有周期/End等继续严格发现，失败增加owner/instance/预约/图去重诊断。原52925过期后属性资格失败的具体现场根因尚待新诊断，最小内存算法链未复现。隔离构建/reuse通过不表示真实扣除、期限恢复或全部魔枪技能已经通过。
+
+`server:four-profession:wire` 当前以四个不同账号的真实持久角色运行右60组队协议测试，`HXSY_PARTY_SETUP_ONLY=1` 可仅准备；凭据忽略路径、复跑补给及Confirmed释放后保留数据的约定见[账号模块](accounts.md)。[真实集中结果](../history/validation/four-profession-party-protocol-20261017.md#真实限缩诊断001与完整右60批次004通过)已确认限缩诊断001的33次输入、完整右60批次004的53次输入通过；004覆盖31个不同轮转键、全轮32个不同输入键，45次接纳、8次预期拒绝及四人并发/负例/复活/队外排除/重入、四角色真实Confirmed释放。事后五服务Ready/auth、47项依赖哈希、四端口和未决0通过，真实账号、库存及进度保留。
+
+组队宠物关系包装按[原施法来源修复](../history/implementation/combat/scythe-party-summon-relay-source-20261018.md)保留真实根的ActorId/incarnation：完整纯定时7001/mode8包装经交换返回原施法者时仍归原施法者，避免最后一位队友覆盖周期宠物选择及治疗来源。早期001三宠实际恢复却被观察器误判、002选择重复请求超时及003展示身份冲突失败均保留。当前完整004已在52511独立保护原三宠后真实重召，队友S36124确认新三宠当前缺血和type204，再由2960施放52513分别恢复19993、19837、18193；施法者来源视图S53742/S219逐宠等额，两侧连续代及HP账严格通过，S219本身仍为source0。004完整矩阵通过不等于003具体Buff冲突已修复：[展示故障退休修复](../history/implementation/services/observer-fault-retirement-20261018.md)及诊断已发布，严格碰撞门保留，准确冲突根因仍未知；原异常Saved=false不改写。
+
+[活宠退选/重入补充001](../history/validation/four-profession-party-protocol-20261017.md#活宠退选重入补充001完整通过)也已完整29输入PASS（21接纳/8拒绝、6轮转不同键/8全输入不同键），无父Miss重试/失败/取消、保留2结果Miss。三队友各见三旧宠移除和三新宠出生，共9 Remove/9 birth；2960正常epoch7→Confirmed7→新epoch8，首组三宠3221226341/342/343与后续治疗三宠3221226344/345/346严格分开。后组三宠52513正恢复18785/21102/20837，最终四角色Confirmed epoch12/7/8/10，账号数据保留；事后同五实例、47依赖/四端口与Pending/Unresolved0通过。下一步仅计划同四真实身份的五轮持续三宠与52504有界增强观测定位003，不记为已开始或通过，也不重复已过矩阵。后续不再新增或运行夹具，图形客户端及未列组合仍有独立边界。
+
+装备、专精与冒险之路的公共事件来源跨Game/Map仅传来源/事件头和当前原始定义指纹，Map核对后重绑本地canonical编译Program；抽象执行命令与委托保留进程内。未重绑的传输来源不可执行。[跨服事件与清理安全门修复](../history/implementation/combat/event-source-wire-rebind-20261017.md)的生产/测试增量构建、2文件reuse、25项准入纯值往返/重绑/篡改拒绝及Road公共HP最小场景已通过，首次测试编译错误保留；PG安全门已实际验证拒绝active owner清理、保持原epoch/owner/保存基线，原Archive正常Release后才准确清理。新构建五服务已发布并核对健康/依赖哈希/端口；真实左60斧与Road50727镰刀均成功跨服准入，52875及准确52876子伤、52511/52512/52513严格通过并实际释放清理。旧2940被原夹具误删后未能正常排空，授权异常恢复的原identity和 `SafelyStopped=false / Saved=false` 保留，不视为原角色保存成功。四人进阶组队及最终批次状态另按中央报告收口。后续按[2026-10-18持久测试约定](../project/server-reference-policy.md#开发期推进与集中测试)复用真实身份、保留数据，既有夹具记录只作历史追溯。
+
+自体2215除纯属性外，按[纯事件来源能力](../history/implementation/combat/self-spell-hit-event-source-20261017.md)支持无普通执行阶段的Kind1事件根：与真实parent同proposal按原顺序安装，未来命中沿公共事件、1999、冷却与到期执行；0x200只沿既有防重复生命周期候选资格化，未知头仍诊断。50750→51804/51845→51812的生产/测试增量构建、6文件reuse、独立事件focused及Whip/分类focused均已通过，覆盖准确四根同提案、真实51812 HP、频率/到期/不递归、回滚与撤源边界；11042只通过相同事件头的隔离资格，其普通2182/2214诊断和首次误断言失败保留。新构建已统一部署并核对；152057原生批次已确认本人51804/120512/51127/51845四根同SourceKey458及同活期fresh51802→准确51812正伤与负HP。该链是真实正例，整轮随后在51811停止，仅17次未完成前缀；不能改写为完整四职业进阶组队通过。
+
+Map对每个实际接纳的职业统一登记主/副职业身份，普通职业与专用资源职业共用同一入口。该身份供1999等公共执行器选择玩家结算路径，不能因职业没有专用资源而漏登。真实Map初始化/退休最小复现已通过；原51506接纳但没有周期伤害的运行失败及身份修复依据见[斧镰公共链修复](../history/implementation/combat/axe-scythe-protocol-repair-20261017.md#更新后旋风零伤害与完整转移链)，更新后原生施法仍单独验收。
+
+施法按当前类型、flags、宏图、职业资源和能力形成完整预检/执行计划，保留准备、出招、命中、周期、到期、移除等真实阶段。未知宏、条件/参数、目标/动作或资源不足须定位诊断，不能跳过某个效果伪成功或加技能ID白名单。
+
+死亡撤销Buff与其End子图必须显式使用同一当前场景时间，再按该时间准备原生通知，不能沿用效果运行时旧观察时间。[47941测试及恢复记录](../history/validation/whip-native-47941-20261017.md)复现了51354撤销后52912过期发布导致场景线程停止，时钟修复已在用户授权异常恢复后完整部署，五服务恢复健康；该恢复不代表先前其它职业的未测项已通过。
+
+## 数值与贡献
+
+魔枪释放在真实右60诊断002暴露7003缺consumer与52972自子周期资格取消后，按[公共子链与纯MaxHP持久门修复](../history/implementation/combat/lance-release-public-commands-20261018.md)接入完整向量/目标的7003有限父时长候选，复用公共子应用、到期和End；没有技能ID放行。纯目标MaxHP且无攻击/吸血依赖的周期自效果不再因附带SpellSource一概拒绝保存，其他上下文门保留；Buff通知拒绝保留原Runtime原因。隔离Map必要构建0/0、6文件reuse通过，未运行角色或部署；7003父子图/时长、52972真实HP/护盾/后续事件仍待集中真实复测，不能把源码接通写成验收完成。
+
+剑盾mask2、小竖琴mask128的[当前来源与公共能力审计](../history/implementation/combat/sword-shield-harp-public-capabilities-20261018.md)已区分基础/专精grant与swap、道路中心/强化和真实执行缺口。2122按当前30个单轴原槽及负仇恨百分比说明接入已有`combat.threat-rate`与来源生命周期；未改公共仇恨公式或按技能ID放行，源码静态复用检查通过，尚未构建/部署/真实战斗验证。剑盾2094等仍可令整中心pending；小竖琴selector6必须落实音律加减层及非空宏图，target4友方与centered element7顶层治疗仍缺公共HP路径，不能用空hook、只有护盾或接纳回包宣称完整。两职业左右专精、来源撤销及装备/组队结果待统一真实持久角色验证，后续不使用夹具或自动删除数据。
+
+Game由等级/点数、装备/强化/品质/套装、被动等来源生成永久视图；Map按当前Buff/控制/护盾与目标状态构造不可变攻防帧。公共伤害请求统一处理命中/暴击、元素/技能组、增减伤、护盾及HP实际变化，不在多个消费者重复随机、扣盾或扣血。临时/条件贡献按来源版本撤销，旧保存ACK不能覆盖当前状态。
+
+被动属性资格只接受`CanCalculateCombat`不可变帧中实际Passive贡献的`EffectId + SourceSlot + MacroKind`逐槽证明。属性工厂已消费的准确槽从资格投影移除，其余宏仍经公共命令编译与资格；只有marker、缺帧或槽/宏不匹配均不能放行。实际生命周期命令不因被动marker被跳过，也不在资格检查中重放被动或重复加技能等级。[双刀51807来源闭环](../history/validation/dual-blade-selector-matrix-20261017.md#51807真实触发来源资格与探针修复)的缺帧/marker-only拒绝已由纯场景验证；后续[部署后原生正例](../history/validation/dual-blade-child-root-miss-20261017.md#部署后原生51807与双刀尾段结果)同时取得本体伤害、本人恢复、准确51813子HP与气息消费。1999子攻击真实Miss/致死导致的正常无目标root只省略该root，保留父事务；只有冻结真Miss可发布零HP S45144，原flags0按当前Impact缓存转换得到Miss，普通未知零值仍拒绝。强制Miss/致死控制与本轮原生正命中分别登记。
+
+当前字段布局与公式输入来自Impact；既有实现中源于V15的常数、精度、上下限、时间单位及特殊条件保留候选标记，不再据此扩展算法。C_Spell字段确认数、宏入口数和职业定义数不等于全部技能可用率；未确认字段继续按字典和原文诊断。
+
+## 动作、时序与原生发布
+
+有限命令事件投影复用[公共展示资格与准确End证据](../history/implementation/combat/lance-kill-end-projection-native-cut8-20261018.md)：无自身属性/控制/HP/周期等状态、仅有限自向子效果End的完整投影不重复占用原carrier的native槽，真实实例/clock/End保留。当前7002仍属End，接纳当次无ExecutedSpells不能单独判失败；实际执行须由原投影GUID/期限关联后续提交及原生结果。C7的52931碰撞与超时原件保留；C8仅源码与隔离Map编译/reuse通过，实际返蓝与无断链待新真实批次，不提前宣布完成。
+
+[条件纯一次HP投影](../history/implementation/combat/conditional-once-hp-event-presentation-cut13-20261018.md)已随[第十三发布](../history/deployments/ten-profession-native013-20261018.md)正常更新：完整有限、无持有状态的Once-HP包装可以有已编译纯条件；既有FormulaHP和严格typed MaxHP即时恢复免额外native Buff槽，ordinary carrier、真实runtime实例/条件/概率/CD/HP保持。未知、属性、控制、周期等仍保留显示与碰撞护栏。必要构建及纯值展示单repro通过，沿用C12来源/吸收两个机制检查；[C12反射独审](../history/validation/shield-reflection-cut12-002-independent-audit-20261018.md)确有准确51370反伤335和BossHP，但同native槽碰撞使整项失败，缺原Remove/到期后对照，精确倍率与条件治疗亦未隔离。C13真实专项在入场HP门停止、没有Boss或反射输入；C14重验仍待另记，不以单repro、发布健康或335一项宣布完整通过。
+
+[入场HP一致投影](../history/validation/shield-reflection-cut13-001-admission-health-audit-20261018.md)已随[第十四发布](../history/deployments/ten-profession-native014-20261018.md)正常更新：最终永久属性捕获后统一有界入场profile，S4038、ready和Map seed共用同一初始HP；原durable profile仍输入既有health checkpoint，保留正常退休保存差异，不额外写PG或修改在线临时MaxHP。0及低HP不增加，原dead-login复活资格不变。C13唯一初始S4038的66842/66331且无HP增量原失败保留，C12临时Max74908下的66842仍合法；本次必要构建/reuse及47依赖健康核对只证明发布，C14首帧一致与正常释放须由实际原件验收。
+
+动作使用当前模型KFM登记与Motion真实切片，不把sequence index当动作ID。显式动作可独立资格化，动态默认家族、无hit/end与回退各有边界。C31053普攻与C59811目标技能不同，客户端输入不含可信伤害。S219、S8941、S45144与S53742各有消费语义，不拿飘字代替权威HP。
+
+准备/保持/蓄力、松开/中断、范围/弹跳和多段均复用能力与阶段状态。太刀我流停顿仍有样本研究边界；手里剑、圣剑、御神鞭、星天球等既有修复不推定所有组合已验收。命运选定断线修复统一空施法间隔、selector34准备和资格拒绝，已发布构建的真实连续施法仍待复测。[星天球47941协议矩阵](../history/validation/starball-native-skill-probe-20261017.md)已按技能实测：53301–53309、53316(branch0)、53334(branch1)通过且伤害逐点等于目标HP，53335由53334触发执行；基础selector35解放已按类别注册、53317原66..68附加根已接，但解放rider 11133仍被拒，12解放/53318–53323/23075尚未在最终构建验收。原66..68仍非confirmed语义，附加根仅限单属性自根或星曜解放条件自rider类别，linked/biology路线继续拒绝。
+
+已接纳的有序技能切片遇真实效果参与者预约时保留原cast/cut等待，直接参与者可在随机前识别，子图间接依赖沿准确proposal阻塞门延后；同cut有界回放原随机决策并按最新HP/效果图重新资格化，成功后释放记录。暂时预约不发取消、不重复费用，真实stale及来源/目标/控制/过期门保留。152957四人并发失败、机制修复与聚焦入口见[有序切片预约等待](../history/implementation/combat/ordered-skill-reservation-defer-20261017.md)。修正keeping夹具后的五组最小复现、测试项目增量构建及6文件reuse已通过，原失败记录保留；现已随宠物来源修复完成生产构建和五服务正常发布、认证健康/依赖哈希/端口核对，真实持久四账号准备通过，完整原生并发仍待验收。
+
+有时限保持的selector0/key0由同一规范行的bit36与单个正时限共同资格化，作为持续时间传给Timing，职业资源增量为0；不能因变量非空误判为未知职业资源。[施放门](../history/implementation/combat/whip-keeping-admission-fix-20261017.md)、[首命中与收尾](../history/implementation/combat/whip-keeping-lifecycle-fix-20261017.md)和[血能生产链](../history/implementation/combat/whip-caster-resource-fix-20261017.md)先后修复了资格/有序执行上下文及1084→3032纯资源自身子链阶段，后续真实Map已观察到血能正常增加和上限；这些记录不能替代完整玩法验收。用户最新实机指出快鞭乱舞重复读条、空范围取消和单目标问题，[范围持续修正](../history/implementation/combat/whip-keeping-area-correction-20261017.md)已替换此前单目标耗尽即结束的候选：有界target4/shape16且程度为空的整类能力按当前定义距离/组12映射圆形范围，命中键重选所有合格目标、同轮缓存各目标伤害，追击锚点只负责一次施法者位移。原生bit36循环只起手一次，续轮和重复保持输入不再重发读条；空范围/选中目标消失继续原绝对期限，新进入者可参与后续键。松开/控制/死亡/不同技能/退场与到期仍走公共收尾，费用、冷却与血能不重复接纳。最新实机发现起手后立即取消，[首段资源锚点修复](../history/implementation/combat/whip-keeping-first-impact-anchor-fix-20261017.md)纠正资源回执后混用原选中敌人与施法者范围锚点的公共身份校验。原八个最小场景补入真实Map同类首命中资源回调后，修改前复现同因取消、修改后全部通过；必要增量编译/单文件reuse及五服务完整依赖/认证健康核对通过。原输入敌人身份和资源一次接纳保留。最新[正常结束提示修复](../history/implementation/combat/whip-keeping-quiet-end-20261017.md)区分bit36正常Completed与真实Cancelled：前者复用当前S63186/reason10活动保持清理且不产生取消文本，后者保留reason0。范围八例与生命周期五例故障最小复现、必要编译/五文件reuse及完整五服务发布核对通过；本聊天用户已确认当前快鞭乱舞能持续释放且动作无卡顿，限本次测试角色；[与我流的对照](../history/implementation/combat/whip-tachi-continuity-comparison-20261017.md)核对了bit36保持入口与只起手一次、我流逐轮完整起手的差异。最新[47941真实协议验证](../history/validation/whip-native-47941-20261017.md)确认三木桩持续群伤、121005叠层、每次施法血能一次增量、reason10自然收尾及重复施放；客户端自然结束/松开后的红字和特效仍须画面验收，其它体型及组合待集中测试。
+
+[破风横扫父伤害与顺序修正](../history/implementation/combat/whip-wave-parent-damage-order-20261017.md)取代旧纯发生器候选。按kind18及关联无动作直线投射物资格，将当前动作前段辅助键映射为一次发波阶段，父正式EffectKey保留完整本体伤害预算；同一计划先完成一次首命中资源接纳、同时发各独立子cast/S47988，再在后段横扫键走公共有序效果、护盾/HP/奖励链。子波仍按自己的长度/宽/速度推进，父完整原生动作只起手一次；没有技能ID成功分支。当前四体型2194原0.26秒前键/约1.18秒正式hit，经既有十分秒候选调度为0.2秒/1.1秒。基础/变体、单波/多波与四体型16个故障最小场景通过；乱舞投影后拒绝下一技能也经公共规范宏匹配修复，相关八个最小场景通过，未重放位移或放开未知宏；最终必要生产编译、五文件reuse及完整五服务依赖/健康核对通过。最新47941真实协议中，左专精正常授予后乱舞→横扫两轮均未误挡，每轮三波/九子伤/三本体及121010增加，波发射早于本体HP命中；客户端动作起点、变体父空时长与子同根持续时间、移动/碰撞/PvP及其它关联组合仍待验证；[旧发波实现](../history/implementation/combat/whip-wave-launch-correction-20261017.md)和原失败保留追溯。
+
+法书基础幽能链已接源码：selector2读当前行增量，达到50生成，阈值有当前TextIndex5812说明；溢出归零、三项满队淘汰最早项源自历史V15参考，仍为待复核候选。selector3由准确队尾临时授予隐藏技能，继承已登记解放控制等级进入公共Formula，成功OnCast只消费一项。资源属于Map现有incarnation效果Owner，队列revision防止过期请求消费新队尾，状态经独立S37227公共观察出口发布。1021吸魂复用实际命中回执和公共HP提案，只恢复施法者HP。基础候选要求恰好五个互异技能；当前极意五行同组同根，生成条件/权重未确认，按资料组记录明确缺口，不按记录数赋权。主手与已有极意状态仅确认属于增益条件。公共技能映射对非零原66拒绝漏掉附加根的部分执行，原66..68受体/阶段仍缺证据。临时等级、溢出及抽样为候选，功能/主副武/中断/跨图重登与实机待集中测试，未部署。当前协议见[法书幽能与队列](../protocols/book-void.18.0.1.58.md)，最新证据与受影响范围见[极意条件与权重续查](../history/implementation/combat/book-void-mastery-generation-20261016.md)。
+
+1021怪物方向的[实际命中与共同HP修复](../history/implementation/combat/monster-siphon-actual-hit-direction-cut11-20261018.md)已随[第十二发布](../history/deployments/ten-profession-native012-20261018.md)正常更新：怪物命中从同一预备HP提案捕获实际切片损失，完整普通生物→存活内存玩家可在原共同批次中恢复施法者，原玩家→生物方向保留；未知资料、owned/PVP及非内存受害者不因扩方向而放行。准确原victim/场景cast/slice只作回执，真实恢复提交后写typed定位行，不额外扣目标HP或补协议。[观察门](../history/implementation/combat/boss-siphon-native-observer-cut11-20261018.md)要求当前完整图发现、真实正命中/受害者本人负HP及准确提交预算/正恢复，匿名Boss正HP不独占归因。必要生产/tests构建与纯机制单repro已通过，C11本身未发布；真实59119吸收仍待后续实际批次，不能由静态Gaps0、旧阶段动作或纯内存结果验收。
+
+生物效果来源资格按[期限安装账修复](../history/implementation/combat/biology-source-expiry-ownership-cut12-20261018.md)区分实际安装来源和当前有效数值。完整known堆叠、source/incarnation、ClockFault及核心门保持；未到期basic实例须有同owner/incarnation、Combat producer、instanceGuid的真实行及当前有效frame，已到期而未Cleanup的正式实例只以准确安装行证明来源，不恢复过期数值或提前推进其它owner。ReadSnapshot选择预编译时间帧，不Sweep安装账；无sink、异instance/代次/producer和diagnostic-only来源继续拒绝。共同周期HP拒绝带准确source及资格阶段，普通生物正HP提交诊断包含origin/HP前后/AI return/StepId，供区分真实恢复、归巢和显示校正。[C12发布](../history/deployments/ten-profession-native012-20261018.md)的期限前后及负例纯值回归通过；C10 B2死亡前owner2960故障原件保留，具体50435临界关联仍为推断，真实同序列重放和零故障稳定性待验。
+
+## 公用空中技能
+
+已习得kind13/mask0、targetMode1、无伤害且根命令为单一滑翔或急降的能力，复用普通技能Formula/模型时间线、场景预约与提交、效果图和冷却出口；没有技能ID成功分支。翔天术/急降现已由原C41097自身施法入口接入，动作来自当前KFM/Motion；1809冲刺经过公共碰撞，1997/1996、2051移动贡献、1081疲惫子效果与2204冷却修饰沿现有公共效果生命周期执行。
+
+滑翔先验证现存普通空中运动和新鲜高度报告，在真正接纳后把报告与当前租约、准确flight及本次施法绑定。当前651的hit约466ms，公共候选按tenths调度，不能在效果点重新要求250ms内报告。急降复用已有Jumping/Gliding，不要求新报告；重复滑翔、普通跳跃覆盖滑翔/急降、受控/失效来源均拒绝。自然估计落地、控制/死亡与退场清理共用来源移除，公用空中动作不触发武器攻击事件。
+
+S47983按发送时刻投影当前高度/参数，活动快照补给已可呈现的实体，序号游标与状态标识避免每次观察重启物理。普通玩家完整外观/AOI仍是独立能力，未由空中快照补成完整多人实体呈现。当前水平碰撞与起跳支撑面估计继续作为边界，未恢复真实三维坡面/屋顶/水域落点；当前低等级时序准入不擅自扩成100级及以上冷却公式。源码、当前样本核对及待集中测试见[执行链闭环](../history/implementation/combat/player-glide-dive-execution-20261016.md)，未部署或实机验收。
+
+## Buff、死亡与取消
+
+Buff实例绑定来源、目标incarnation、周期/到期与贡献版本，移除/离场撤销准确来源。效果执行范围、观察缓存、恢复/过期发布和清场退休共用出口，不能留孤立计时器或因施法者离场无条件抹掉所有目标效果。AC生命周期对照中尚未实施的策略不写作本项目已实现。
+
+永久被动同时含2301/2304授予与1823清理时，技能授予/替换继续归Game资产owner；Map通过显式`PassiveSourceLifecycle`投影执行真实移除。当前支持kind1、无周期/事件且仅含这两类能力的完整来源，复用既有被动根准入、来源实例与召唤依赖退休；相同来源不重放Once，撤销只退休该被动来源，重新接入才再次清理。普通整效的未映射2301诊断仍保留，不能把来源marker当作命令已执行。[镰刀专精来源清理](../history/implementation/combat/scythe-expert-source-removal-20261017.md)已在两个真实召唤owner间验证旧根/本人三宠清除、其他owner保留、重复/撤销/重入及新授予技能的公共施法；源准入时清理属于显式本地生命周期候选。
+
+纯正向3032短包装若只有一份Once及相同周期副本、实际有限寿命不超过一个周期，资源按Once提交一次，最后周期不重复授予；原Buff/Clock/到期清理保留。长寿命正向生产、爆发负向周期费用和带其它能力的效果继续原公共执行。[血魂退款修复](../history/implementation/combat/whip-protocol-observation-repair-20261017.md#53000退款短包装重复提交修复)已用当前1–5魂退款节点及500ms/1000ms迟到帧验证退款总量、到期与不重放；正常授予53000后，2–5魂均取得准确Buff、真实正HP/S219恢复及资源提交的严格原生回执，其中2–4魂本次退款为N、5魂归零。当前原值、候选算法与官服算法边界保留，未列出的概率结果不由这些单次正例推定通过。
+
+[死亡Buff清理时间基准](../history/implementation/combat/death-buff-cleanup-scene-clock-20261017.md)已修正：死亡移除提案显式使用当前场景`elapsed`，使End子效果创建与通知准备同帧，避免沿用Runtime旧时间触发过期新增异常并停止场景线程。施法者/死亡目标、0/0.1/1秒子效果六个专项机制场景通过，有限时长守卫和准确拥有者退休保留；独立必要编译及生产文件reuse通过。已有授权恢复记录包含该修正，本轮只读核对五服务Ready，没有重复启停/部署；完整技能、现场准确子实例和原生实机范围仍独立待验。
+
+死亡、技能终态、控制/移动打断与恢复分别在Map处理，相关资产提交由Game共同确认。当前只把实际支持子集的原生表现标清，附近复活不能代表所有复活方式完成。异常双方故障与真实UI按具体构建验收。
+
+自身targetMode1的准确2215来源可通过[纯属性附加公共入口](../history/implementation/combat/self-spell-hit-attribute-source-20261017.md)加入原根同一提案：原定义先按能力分类，事件、执行marker、资源时钟及其它能力不先送纯属性编译；仅对真正纯属性候选施加编译、冲突时长、来源帧与参考等级门，未知/缺失纯属性仍定位拒绝。本次输入根须确实Added/Refreshed且准确实例在staged终态存活，Added按Before、Refreshed按After解析，0/1血抑制、切换关闭和同批移除均不重挂附加。144535双刀51804被事件51845误拒绝的分类回归已修复；新focused确认真实右60完整来源、51804/120512/51127本人根图/type11804及51806本体一次提交，原Whip来源正反、0/1、toggle、End、普通发生器/爆发等时钟全部通过。64定义/八自体检查只证helper隔离，包含互斥未授予键，不代表同时授予或64次玩法验收。首个CS0411测试编译失败及夹具缺Map移动基线失败均保留，夹具现从真实profile按正常Map入口提供速度。新构建已部署核对，152057真实51804四根/51845来源及fresh51802→51812正例闭合，17次前缀不代表整轮完成；原Whip144214的121034新增/清理证据独立保留。
+
+此前已部署的Whip修复经[144214原生补跑](../history/implementation/combat/self-spell-hit-attribute-source-20261017.md#修复后原生新增与清理)确认本人121034准确新增及同SourceKey449移除、End121103清理，两个主请求零拒绝/失败/取消，保持仅一动作和一次正常reason10。血能开启窗5→3、间隔自然扣到2、保持再2→0；五次52987准备经[公共冷却接收时钟修复](../history/validation/four-profession-native-cooldown-20261017.md)后均正常接纳并真实释放清理。该旧批通过与132745缺失、原Cooldown拒绝及144535未完成前缀分别保留，不代称本次进阶批次完成。图形属性/图标、官服算法及未列组合仍须各自证据。
+
+## 性能与验证
+
+双手斧[公共修复](../history/implementation/combat/axe-scythe-protocol-repair-20261017.md)按原值区分无动作自身效果与直接攻击，保留旋风原element及周期子根；1999复用伤害、附加根和shape14地带执行器，2001按当前原值/说明映射HP上限平值，2002保持百分比。2001复用完整属性计划、同实例刷新和到期HP封顶，不隐含治疗；shape14周期/寿命仍为明确本地候选。实际场景已覆盖近远/新生目标、周期伤害、附加根、正常到期停伤及来源退出不转移给替换lease。准确self-cut保护保留自身NoMagic之后的公共施法门，嘲讽的准确caster/AI/期限仍由原生命周期拥有。[此前原生探测](../history/validation/axe-live-dummy-protocol-20261017.md)及后续接纳零周期伤害的失败原文保留；源码/离线机制修复不替代更新后native矩阵。52876连续次数、严重迟到后的周期预算延长及图形客户端仍有独立边界。
+
+[四职业组队47941集中验证](../history/validation/four-profession-party-protocol-20261017.md)统一记录四人同场轮转、并行请求、死亡/复活、非法目标、离队新增益排除和退选重进的实际运行范围。GM队伍设置复用Game/Map共同完成及既有公共成员判定，仅在进程内有效，不表示玩家邀请或持久化队伍协议。御神鞭52551–52559基础技能、普通与正常豪饮授予后的2–5魂，以及两专精当前1/30/60档位合法技能/未授予拒绝边界已有[严格原生证据](../history/implementation/combat/whip-protocol-observation-repair-20261017.md#本轮最终原生范围)：左1/60、右30/60完整行通过，左30仅补唯一52982的最小三请求，右1由合法前缀与通用备料修复后的尾部共同覆盖，原整轮失败保留。[血能突破50486整节点](../history/implementation/combat/whip-protocol-observation-repair-20261017.md#血能突破正常授予五变种)经正常原生学习后，52987–52991五个准确本体正例及五个撤旧键明确拒绝也已严格通过并释放清理；这是永久道路替换，不依赖Form8临时登记。拒绝窗中的旧DOT按来源/技能另计，不能据共享负HP误报本技成功。攻击要求准确本体、全部必需子结果和对应HP，辅助要求准确来源Buff；[消费图观察器](../history/validation/whip-native-miss-observer-20261017.md)沿当前真实子根及Once/End图限制单次合法准备，禁止借Prior拼齐结果，最终统一构建与checker通过。上述不扩大为图形客户端UI/特效、官服算法、同角色两分支切换或未列出的概率/异常组合验收。
+
+双刀的[公共链核对](../history/implementation/combat/dual-blade-public-chain-20261016.md)和[额外技能/层数续查](../history/implementation/combat/dual-blade-linked-back-stack-20261016.md)已接完整原始状态类型、施法者条件、周期组修正/闪躲上限、瞬影杀额外技能背后位移与产气共同提案、散华雪Reset旧ID层数条件和公共背击候选。当前参数与说明冲突分开记录。
+
+[本次公共链续接](../history/implementation/combat/dual-blade-public-boundary-completion-20261016.md)按统一C/S边界采用bit45强制背击映射，既有倍率/取整源于历史V15参考，待当前依据复核，不再强追客户端裁定消费者。已确认的[原生背击表现](../history/research/impact/dual-blade-back-client-boundaries-20261016.md)保留：公共结果出口现在消费已结算BackAttack并发送0x400，保留普通橙色/暴击黄色优先、首段/后续Field57及已有伤害分片。迅影印记11109耗材复用Game/Map共同完成；队伍增益互斥、来源撤销与副武重置复用[公共职业效果生命周期](../history/implementation/combat/scythe-team-buff-lifecycle-20261016.md)，不再列作源码缺口。
+
+[主武中心授予续查](../history/implementation/combat/dual-blade-center-grants-20261016.md)已从C_AdventureRoad原始key5/原7确认中心五项50368、50737、62343、51852、51854；修复普通被动2215投影缺失导致整节点挂起，AdventureRoad/WeaponExpert共用原解码与来源账本。头目攻防、印记替换51853、两技能组附加120517及51854→51855攻击叠层现已接公共链，不再列作缺生产/授予来源。当前附加参数7/7的既有概率/倍率解释源于历史V15参考，待复核，与说明5%保留差异；51853取闪躲3%/移动3%，51855按当前指定组5%/层、穿透100、五层/5秒/1.3秒冷却。来源撤销停止后续事件，已生成临时效果沿原寿命；没有按ID硬挂。该批Game/Map增量编译及三文件复用检查通过；数值、复杂时序与实机仍有独立边界，后续完整被动资格与真实触发闭环见上文。
+
+[严格协议矩阵](../history/validation/dual-blade-selector-matrix-20261017.md#十一技能的最终原生覆盖)已覆盖双刀51801–51811：2907–2912提供51801–51806有效前缀，修复部署后的2919–2923五项补跑exit0并释放清理。攻击均有准确本体伤害与目标HP，辅助有当前有效根；51803另发布120538，51807本人恢复1490及准确51813子伤，51810真实120521前置、120523和51814子伤闭合。51810/51811均经原生分支选择与正值登记，选择前未授予及换另一支撤销后均明确拒绝无伤。早期[原生探测](../history/validation/dual-blade-native-skill-probe-20261017.md)及2913真实取消仍保留失败；十一项是跨批次有效结果组合，未把原失败整run改称exit0。原生本轮子链为正命中，强制Miss/致死来自纯场景；复杂数值、全部组合与图形客户端动画/图标/飘字仍有独立边界。
+
+镰刀沿[公共技能链](../history/implementation/combat/scythe-skill-integration-20261016.md)支持主武根替换/继承、DOT、冰冻、次数盾、shape14、关系模式7/8、召唤物治疗、即时HP、受击次数与指定亡灵攻击；[六选三与死亡保护](../history/implementation/combat/scythe-selection-death-protection-20261016.md)复用当前选择资料、准确召唤来源、HP消费/恢复和统一保护生命周期。[队伍增益与副武清理](../history/implementation/combat/scythe-team-buff-lifecycle-20261016.md)继续按准确施法来源与旧受益者共同提交。当前3201嘲讽已有真实AI生命周期；公共资格识别同槽已编译嘲讽，只证明其不改变技能等级/持续时间，不重放命令。[52507有宠/无宠对照](../history/validation/axe-scythe-strict-probes-20261017.md#52507接纳无本体伤害的公共资格修复)已验证目标挂真实51339时仍有本体三段HP提交，宠物伤害不能冒充本体成功。无动作target4的[指定召唤攻击入口](../history/implementation/combat/scythe-target-command-entry-20261017.md)只按完整已编译纯命令能力接入即时公共提交，保留普通CD、准确owner/目标资格与明确失败Start，不造action0或本体伤害。真实三宠18米A/B离线对照及空宠、其他owner与失效目标/来源反例通过；随后独立native已确认空宠/非法目标明确拒绝、正常Start与冷却发布且无action0/本体伪伤害。本人实际52501攻击存活A后，三只准确owner宠仍各自以当前target4直接技能打B，最后才移除A确认普通选择；本次fixture已释放清理。原失败保留，完整观测窗HP不归因为命令本体，图形客户端与官服算法仍待各自证据。
+
+镰刀专精混合授予/1823的公共修复见上文来源生命周期；左右分支的新技能与替换集已有当前Catalog和离线场景证据，真实native授予与完整施法仍按严格矩阵验收。[早期47941探测](../history/validation/scythe-native-dummy-probe-20261017.md)中的选择器诊断、S002异常和owner未释放记录保留为历史失败，不再作为3201消费者仍缺失的现行描述。出生字段/模板等级、来源离场策略、全部队伍受益与图形表现仍保留各自候选或待验边界。
+
+百人混合战斗已执行限定主窗与精确资产/退休断言，但混合负载仍扩大无关角色延迟，公共计算/分配压力未解决。无关购买/保存不得阻挡实时战斗；真实耗材或版本依赖继续保序。后续验证以用户安排的战斗/移动混合场景为准，不以购买p95或编译宣告流畅。
+
+
+## 依据与验收
+
+源码、定向验证、运行发布与客户端验收分别按[模块状态](../project/status.md)登记。下列原报告保留样本、地址、算法、日志、失败和批次范围；本页不替它们新增验收。
+
+- [unified-attribute-producers-20261011](../history/implementation/combat/unified-attribute-producers-20261011.md)
+- [法书幽能与虚空队列公共链](../history/implementation/combat/book-void-public-chain-20261016.md)
+- [虚空的极意生成条件、权重与公共资格边界](../history/implementation/combat/book-void-mastery-generation-20261016.md)
+- [unified-damage-modifier-completion-20261011](../history/implementation/combat/unified-damage-modifier-completion-20261011.md)
+- [combat-priority-fixes-20261013](../history/implementation/combat/combat-priority-fixes-20261013.md)
+- [five-service-skill-reserved-qualification-20261015](../history/implementation/services/five-service-skill-reserved-qualification-20261015.md)
+- [five-service-mixed-combat-concentrated-test-20261015](../history/validation/five-service-mixed-combat-concentrated-test-20261015.md)
+- [starball-cast-disconnect-20261016](../history/implementation/combat/starball-cast-disconnect-20261016.md)
+- [whip-skill-integration-20261014](../history/implementation/combat/whip-skill-integration-20261014.md)
+- [azerothcore-buff-lifecycle-comparison-20261014](../history/research/azerothcore/azerothcore-buff-lifecycle-comparison-20261014.md)

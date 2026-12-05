@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net8.0": {
+      "impact.persistence.contracts": {
+        "type": "Project",
+        "dependencies": {
+          "Impact.Service.Contracts": "[1.0.0, )"
+        }
+      },
+      "impact.service.contracts": {
+        "type": "Project"
+      },
+      "impact.service.hosting": {
+        "type": "Project",
+        "dependencies": {
+          "Impact.Service.Contracts": "[1.0.0, )",
+          "Impact.Service.Transport": "[1.0.0, )"
+        }
+      },
+      "impact.service.manager": {
+        "type": "Project",
+        "dependencies": {
+          "Impact.Service.Hosting": "[1.0.0, )"
+        }
+      },
+      "impact.service.transport": {
+        "type": "Project",
+        "dependencies": {
+          "Impact.Persistence.Contracts": "[1.0.0, )"
+        }
+      }
+    }
+  }
+}

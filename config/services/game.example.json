@@ -1,0 +1,15 @@
+{
+  "workspace": "../../../..",
+  "kind": "Game",
+  "deploymentId": "00000000-0000-0000-0000-000000000000",
+  "managementAddress": "127.0.0.1",
+  "managementPort": 6603,
+  "managementPrincipalId": "00000000-0000-0000-0000-000000000000",
+  "managementAuthenticationKeyFile": "../.keys/game-management.local.key",
+  "startupTimeoutMilliseconds": 60000,
+  "drainTimeoutMilliseconds": 120000,
+  "quiesceTimeoutMilliseconds": 10000,
+  "maximumControlConnections": 8,
+  "maximumControlFrameBytes": 65536,
+  "applicationConfigurationFile": "application.local.json"
+}

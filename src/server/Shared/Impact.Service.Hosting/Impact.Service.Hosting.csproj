@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Description>Common authenticated service-host configuration and honest lifecycle without business runtime or database dependencies.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Impact.Service.Contracts/Impact.Service.Contracts.csproj" />
+    <ProjectReference Include="../Impact.Service.Transport/Impact.Service.Transport.csproj" />
+  </ItemGroup>
+</Project>

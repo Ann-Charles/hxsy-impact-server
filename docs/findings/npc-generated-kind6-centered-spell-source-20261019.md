@@ -1,0 +1,41 @@
+# NPC生成1999圆形技能公共源码节点（2026-10-19）
+
+本批接续[45926只读整类审计](npc-generated-kind6-effect-clock-45926-20261019.md)，是node047冻结运行之后的后续源码。只实现一个完整、明确有界的NPC生成技能类别；没有构建、测试、原生输入、业务PG、部署或服务操作。node023/040的原三owner时钟故障及其原件保留，没有清fault、删除生物或回填成通过。实际新节点出生、周期和HP/结果仍待后续真实批次。
+
+九个server文件清单为`work/tmp/remaining-npc-generated-spell-public-files.json`；完整SHA、与047冻结清单的关系及保护文件为`work/tmp/remaining-npc-generated-spell-source-stable.json`。新文件为CandidateGeneratedBiologySpell、Runtime.GeneratedBiologySpells、SharedSceneGeneratedBiologySpells、ClientGeneratedBiologySpellCatalog；现有文件只在ClientCombatEffectCatalog/1999 factory、Runtime dispatch、AttackContext内部元数据和CommitPeriodicHealth发布区增量接线。
+
+## 源与类别
+
+保留只读审计所核的当前game/index、C_Spell87列、C_Enchant63列身份与原值。当前客户端C表不是准确S端定义，圈心/选敌、生成时机及战斗公式使用现公共机制和显式本地候选；没有新增V15对照、IDA或客户端消费者追查。
+
+ClientGeneratedBiologySpellCatalog只由1999 factory选择当前kind6且mask0的定义；独立于原kind6/selector10职业资源终端。原ClientTargetedSkillCatalog.GetTriggered仍只接原kind0/2/18，玩家学习/输入路径没有加入kind6。即使玩家来源持有一个能编译的NPC生成命令，执行阶段也必须通过真实NPC源门，不能借这个内部定义取得玩家施法权利。
+
+首类要求kind6、selector0、mask0、flags全零、target0、shape0、正有限extent、正常物理/元素0–6伤害、非负攻击系数且有实际伤害项、正动作及完整Spell/Formula身份。必需形态/物品、held/projectile/repeat、linked53、secondary66–68、special80–83和未映射额外控制字段必须为空/零。1999六参完整，额外native flag非零继续诊断。AttrPlusRate=0时保留原AttrPlus的休眠原值，不能为了本例把原61=100抹零或当额外伤害。
+
+所有目标根在收件人选择前读取完整Program，要求同当前Enchant来源、kind1/2、非event、无period、无隐藏事件、已编译无gap，仅为公共纯目标条件/属性/控制状态图。child/Once/End、周期、盾后续/死亡保护、场景动作、职业资源、技能授予/替换等复杂图均继续可定位诊断，不因当前没有目标而掩盖。此类别是有界能力，不声称所有341处1999→kind6引用已经支持。10881只有3103(112835)的完整目标条件，仍由原ApplyRoot执行；没有提前把该条件变成基础伤害或选敌门。
+
+有目标根时，原概率须为1–100，原持续时间须为0–32767个十分之一秒；0原值按现有完整公共链保留，不补默认持续时间。CandidateSpellRootDuration在资格完整的零修正下保留0，ApplyInExecution登记deadline=now并保留到后续dispatch，Clock以预算0到期；CombatEffectBuffNotifications明确将deadline==preparedAt的新增状态输出为移除，不构造0 TTL新增。这里允许的是无可见寿命的完整纯目标状态图，不增加Start/Once/End指令权限，不把0当永久或直接命令。负持续时间和未知生命周期仍不属于本类别；当前45926原持续时间1200不依赖0分支。以上是当前公共源码候选的闭合，尚未新增真实0时长NPC批次。
+
+## 真实NPC、目标与动作来源
+
+Runtime新typed命令核实际父实例Caster/Level、来源SHA、精确1999宏slot及原六参，再从当前caster incarnation读取普通非owned biology源；要求真实存活、非退场/移动无敌、没有Summon/OwnerActorId、当前biology战斗资料与源账本完整。实际C_Biology在Catalog还须interaction5，未把玩家或owned宠物身份代入。
+
+动作复用现ClientMonsterSkillCatalog.GetOwnedAction的生物动作读取能力。尽管方法名含Owned，其函数只读取传入当前biology、GetForBiology映射、当前模型动作/hit/end与reaction，不读取角色职业、武器、学习或owner投影。本批只读再次核15535的BiologyList原m102044→m102.kfm，实际KFM含action1020，Motion m102/1020含hit0.461068、end1.266670及reaction0；没有发明动作或用玩家模型替代。这里用动作元数据发布生成结果，1999仍沿原效果执行时刻，不伪造普通AI选技、前摇、冷却或延迟施法。
+
+普通出生资料另按实际Map装配链核对：MapApplication将ClientMonsterSkillCatalog.GetSceneProfile传入LocalSceneRegistry，当前15535的interaction5进入Get/Create；Create即使Actions为空或存在Gaps也返回profile，不按主动AI技能数量置null。SceneDefinitionFactory.CreateSharedScene调用该委托，CreateBiologyPlacement直接保留MonsterSkills=skillProfile；SharedSceneGenerators仅以`with { Position = ... }`派生生成位置，再将同一placement送入AddBiology，没有抹掉该字段。因此S003的626/627/628三处15535静态placement具有这条普通profile传递路径；新增source门没有把“缺少普通主动动作”误当成“没有资料profile”。旧三owner与具体placement的一一对应仍未由本批新运行证明。
+
+收件人沿普通怪物技能的PlayerBusinessInterestEligible门和PlayerAiRadius，按当前NPC位置/源extent构成圆形，选择真实已入场、存活、未退场、非移动无敌的敌方玩家incarnation并按actor排序。参与者由原TryPrepareSpellParticipants在时钟Fork之前发现，已包含biology源的当前玩家；新代码没有把原自体target当敌人，也不取默认玩家或所有同场角色。
+
+无收件人时，完整定义/根图/NPC源/公式中性资格仍先核完，再合法结束这次空申请，由原周期Clock.Complete重排。不会制造S8941、HP、Buff或新的castID来冒充攻击；存在未知图时仍拒绝并保留原时钟故障政策，不新建清fault旁路。
+
+## 一个提案与原出口
+
+每名实际玩家从同一个detached Work读取源/目标属性，复用BiologySkillDamageRequest及当前公共计算器，RNG属于原Work；随后调用原ResolveHealthChange/AddResolvedHealth。盾计数、转移、生命下限/死亡保护与HP切片均仍在原提案内，精确Miss/真实失血和目标效果按原次序处理，完整根不在第二个独立提交中追加。源神/玩家权威、正常内存HP/共同提交及存档回执门没有放宽。
+
+AttackContext仅新增internal生成cast元数据。CommitPeriodicHealth在准确HP提交后，将该类切片放入原MonsterSkillEvents，按一次真实生成调用共享castID、保留准确C_Spell/来源/目标/动作reaction与结果。它不进入owner-only playerEffectDamageEvents，不把Spell45926伪装成Enchant的S45144。既有ZoneSceneRuntime的MonsterSkillEvents出口发送S8941；玩家HP由同一原场景own-HP差值出口一次发布。没有编辑ZoneSceneRuntime或newborn两个文件，也未删除源已出生、目标已初始化、准确incarnation、历史cursor/裁剪/迟到不重播门。
+
+## 静态与后续边界
+
+九个修改源码的server reuse轻检通过，编码/冲突/空白轻检完成；没有运行编译器或测试，不能称构建或实机通过。当前type6/selector10旧资源终端仍由原mask/selector精确能力消费；源/目标kind6的未知形状、flags、额外参数、复杂根及模型缺口继续诊断。
+
+下一节点应从自然出生的新NPC incarnation观察至少两个周期，先核无目标时继续推进且无新增fault，再通过正常活动/真实玩家位置和marker入口捕获范围内/外、带/不带marker、Miss/命中、实际盾及HP、10881注册/合法拒绝、准确S8941及一次HP差值。没有marker时目标根可合法拒绝，不能抹掉已发生的基础伤害；空申请不是伤害成功。旧faulted三owner不由本修复手动恢复，使用下一部署自然出生验证。独立职业输入、C/D/E准备及Boss全场景稳定性仍各自保留验收边界。

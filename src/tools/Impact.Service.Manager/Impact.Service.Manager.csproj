@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <Description>Local explicit service configuration, build, deployment and authenticated lifecycle management without gameplay or database dependencies.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../server/Shared/Impact.Service.Hosting/Impact.Service.Hosting.csproj" />
+    <InternalsVisibleTo Include="Impact.Service.Manager.Tests" />
+  </ItemGroup>
+</Project>

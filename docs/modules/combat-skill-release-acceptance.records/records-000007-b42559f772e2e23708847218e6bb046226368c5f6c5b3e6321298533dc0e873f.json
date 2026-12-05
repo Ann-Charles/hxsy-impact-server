@@ -1,0 +1,493 @@
+{
+  "SchemaVersion": 1,
+  "Records": [
+    {
+      "ClassMask": 2048,
+      "Branch": 0,
+      "SkillId": 52509,
+      "Status": "已通过",
+      "Counted": true,
+      "InputKind": "ordinary",
+      "ReviewKind": "typed-pure-target-command",
+      "Batch": "skill-release-scythe-left-summon-command-082",
+      "VerifiedAt": "2026-10-20",
+      "EffectStatus": "真实目标命令提交 cast8，准确目标/存活宠物3只及本次主人来源闭合；无伪造action0/Buff/伤害。",
+      "Issue": "纯命令按当前完整1072 typed家族独审，原普通ReleaseUnproven保留；宠物自主技能和完整召唤寿命另验。",
+      "Facts": {
+        "LegalSource": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "PositiveNativeRegistration": true,
+        "CurrentTargetCommandQualified": true,
+        "ActualTargetCommandCommitted": true,
+        "SourceActiveAtInvocation": true,
+        "ExactCurrentOwnedRecipients": true,
+        "WholeSummonStreamBijection": true
+      },
+      "RegistrationQualification": {
+        "SchemaVersion": 1,
+        "Source": {
+          "InputInventory": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "InputInventorySha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359",
+          "CatalogEvidence": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "CatalogEvidenceSha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a",
+          "CatalogProof": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "CatalogProofSha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf",
+          "CoreSha256": "0f08a51a03658cd8f2db7cf0ea4aea028ab3cf9ceee2a2e10c55e16716a54a67",
+          "GameSha256": "21b311448cd9daa31ac7dccf3c31446b053709ea0b178e523f02d568080897d2",
+          "PackageIndexSha256": "f6ca849d0efe10b99191cbc3f2f9f9b5eda0c4d9db233ece7275035798600997",
+          "Boundary": "Immutable static current21/42 selected-Route interval nominations; actual saved Profile selects one range. No native registration, account/rank change, typed trigger qualification or passed mark. Static Core is not the native runtime build pin."
+        },
+        "ClassMask": 2048,
+        "Branch": 0,
+        "ActualCharacterLevel": 85,
+        "ActualExpertLevel": 1,
+        "SkillId": 52509,
+        "RangeId": "2048:0:1-29",
+        "FromLevel": 1,
+        "ToLevel": 29,
+        "SourceKind": "actual-selected-expert-interval",
+        "ConditionalGrantStillRequiresIndependentProof": false,
+        "SelectedRange": {
+          "RangeId": "2048:0:1-29",
+          "OwnerClassMask": 2048,
+          "Profession": "镰刀",
+          "Branch": 0,
+          "FromLevel": 1,
+          "ToLevel": 29,
+          "ProbeCharacterLevel": 85,
+          "ProbeOppositeBranchLevel": 1,
+          "CommonAllocationEmpty": true,
+          "ProbeOnly": true,
+          "BothEndpointsProjected": true,
+          "Qualified": true,
+          "Diagnostic": null,
+          "DefinitionRoots": [
+            {
+              "DefinitionId": 23,
+              "EffectIds": [
+                50894,
+                50895,
+                50898
+              ]
+            }
+          ],
+          "RootSelectionFingerprintSha256": "7ee8511ea55976a6a1c97d22af8942f3ca68430c483a5c67542acd52ab7823a2",
+          "GrantedSkills": [
+            52510,
+            52845
+          ],
+          "Swaps": [
+            {
+              "From": 52507,
+              "To": 52845
+            }
+          ],
+          "EffectiveRegistrationCandidates": [
+            52501,
+            52502,
+            52503,
+            52504,
+            52505,
+            52506,
+            52508,
+            52509,
+            52510,
+            52845,
+            62005,
+            62006,
+            62009,
+            62029
+          ]
+        },
+        "Boundary": "Saved actual Profile and exact source grant/swap consistency only; native positive rank/input/End/effect and conditional source still independently required."
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-scythe-left-summon-command-082/admission-2960.json",
+        "work/logs/20261020/skill-release-scythe-left-summon-command-082/complete.json",
+        "work/logs/20261020/skill-release-scythe-left-summon-command-082/frames.json",
+        "work/logs/20261020/skill-release-scythe-left-summon-command-082/input-matrix-2960.json",
+        "work/logs/20261020/skill-release-scythe-left-summon-command-082/matrix.json",
+        "work/logs/20261020/skill-release-scythe-left-summon-command-082/ordered-input-2960-000-52503.json",
+        "work/logs/20261020/skill-release-scythe-left-summon-command-082/ordered-input-2960-001-52509.json",
+        "work/logs/20261020/skill-release-scythe-left-summon-command-082/ordered-input-plan-2960.json",
+        "work/logs/20261020/skill-release-scythe-left-summon-command-082/receipts.json",
+        "work/logs/20261020/skill-release-scythe-left-summon-command-082/release-2960.json",
+        "work/logs/20261020/skill-release-scythe-left-summon-command-082/release-acceptance.json",
+        "work/logs/20261020/skill-release-scythe-left-summon-command-082/scythe-command-candidate-2960-52509.json",
+        "work/logs/20261020/skill-release-scythe-left-summon-command-082/scythe-selection-2960.json",
+        "work/logs/20261020/skill-release-scythe-left-summon-command-082/scythe-summon-birth-2960-52503.json",
+        "work/logs/20261020/skill-release-scythe-left-summon-command-082/scythe-summon-observation-2960.json",
+        "work/logs/20261020/skill-release-scythe-left-summon-command-082/setup.json",
+        "work/logs/20261020/skill-release-scythe-left-summon-command-082/sources-2960.json",
+        "work/logs/20261020/skill-release-scythe-left-summon-command-082/targets-2960.json",
+        "work/logs/20261020/skill-release-scythe-left-summon-command-082/wrapper-batch.json",
+        "work/logs/20261020/skill-release-scythe-left-summon-command-082/wrapper-map-whole-append.log",
+        "work/logs/20261020/skill-release-scythe-left-summon-command-082/wrapper-map-whole-append.stderr.log",
+        "work/tmp/scythe-target-command-082-complete-catalog-20261020.json",
+        "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+        "work/tmp/targeted-command-catalog-binaries/6d4da8447f18d24668c5793add2bc8a67dddfd14d4205c0e5ae45e407b5f7aff/Impact.Gameplay.Core.dll",
+        "work/tmp/skill-release-ground-field-fix017-published-20261020-fleet.json",
+        "work/tmp/skill-release-ground-field-fix020-harness-build-proof-20261020.json",
+        "work/tmp/skill-release-ground-field-fix020-harness-source-files-20261020.json",
+        "work/tmp/skill-release-ground-field-fix017-product-build-proof-20261020.json",
+        "work/tmp/skill-release-ground-field-fix017-product-source-files-20261020.json",
+        "work/tmp/skill-release-ground-field-fix017-product-artifacts-20261020.json",
+        "work/tmp/targeted-command-catalog-binaries/493b2a07dd43784af86e4d11bd97a6642b691d6e3ec79843ea726615fc8ef6bb/Impact.Map.dll",
+        "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+        "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+        "work/tmp/skill-acceptance-inventory-20261020.json",
+        "work/tmp/skill-acceptance-linked-catalog-002-20261020.json",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/export_targeted_command_acceptance_catalog.ps1",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/review_dedicated_skill_release.py",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/review_native_skill_release.py",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/review_targeted_command_skill_release.py",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/skill_release_tiers.py",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/MapRuntime.Gameplay.cs",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/ActorStatePackets.cs",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/SummonFormRequests.cs",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/CandidateCombatEffectProgram.cs",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/CandidateCombatEffectRuntime.cs",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/CandidateCombatEffectRuntime.OwnedSummonBirthSources.cs",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/CandidateSkillTargetCommands.cs",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/CurrentTargetedSkillDefinition.cs",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/PlayerAttributeFactory.cs",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/PlayerAttributeMacroFactory.cs",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/PlayerPassiveAttributeChannels.cs",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/SharedSceneOwnedSummons.cs",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/SharedScenePlayerTargetSkill.cs",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/SharedSceneWorldEffects.cs",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/ClientAdventureRoadCatalog.cs",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/ClientAdventureRoadEffectCatalog.cs",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/ClientEffectPetSupportHandlers.cs",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/ClientPlayerSkillTimingCatalog.cs",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/ClientSummonSelectionCatalog.cs",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/ClientTargetedSkillCatalog.cs",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/ClientWeaponExpertEffectCatalog.cs",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/MeleeAttributeResultPackets.cs",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/SceneEntityPackets.cs",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/SkillCooldownPackets.cs",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/TargetedSkillEventPackets.cs",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/ZoneCharacterPackets.cs",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/ZoneSceneRuntime.SkillCooldowns.cs",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/PlayerSkillExecutionAdapter.TargetCommands.cs",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/FiveServiceLiveProtocolTests.RemainingInputs.cs",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/FiveServiceLiveProtocolTests.RemainingReleaseAcceptance.cs",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/FiveServiceLiveProtocolTests.RemainingScytheSummons.cs",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/FiveServiceLiveProtocolTests.SixProfessionBatch.cs",
+        "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/manifest.json",
+        "work/tmp/skill-release-scythe-left-summon-command-082-52509-recipient-set-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-scythe-left-summon-command-082/admission-2960.json",
+          "Sha256": "33c82dca792723c0a981d5485c29c85e9095fc1e66d8c517f3c56a2fdc813f27"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-scythe-left-summon-command-082/complete.json",
+          "Sha256": "a08812a6949d81f558b9e8eaea0878aa62a9c10e8a083ae042efa85e513c83b5"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-scythe-left-summon-command-082/frames.json",
+          "Sha256": "4a6b40195c9afaca4e0ca7be54a9941ce1c2d9637a312866dd023e0064a94dcb"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-scythe-left-summon-command-082/input-matrix-2960.json",
+          "Sha256": "de89fb6312f4c8da19194a77247230c1c7a312586d8977566cf4b8beafecabaf"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-scythe-left-summon-command-082/matrix.json",
+          "Sha256": "65a50e72bb43fd2594b8ac3756e5a158e2be0c965d3f223db6d2efa2a06a4c6c"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-scythe-left-summon-command-082/ordered-input-2960-000-52503.json",
+          "Sha256": "ed00c626506e95d11b14f1caf097aee2f7f5854860438db12ec7d463aee79fae"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-scythe-left-summon-command-082/ordered-input-2960-001-52509.json",
+          "Sha256": "beff908f5223cb4a41dc36420081e0153425152eaa94b5d6319ee5966fc91144"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-scythe-left-summon-command-082/ordered-input-plan-2960.json",
+          "Sha256": "15ff0db3966bffb9f1246fcbfc5a025397c8a62d5da10ab436be41121010ccc4"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-scythe-left-summon-command-082/receipts.json",
+          "Sha256": "3183b7c620cf7d16e3f6a66e1716feb2f6939a8df45a45b7acf3b4ef99c2470f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-scythe-left-summon-command-082/release-2960.json",
+          "Sha256": "5af59c8cfb211e9db64de230443e7670e9b6c9b46443c5fa0f36bf26674f34f2"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-scythe-left-summon-command-082/release-acceptance.json",
+          "Sha256": "5a2c7025ce12fe6fea42c12231fa3844c046de6d741f76daf5e87f19f65f4d66"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-scythe-left-summon-command-082/scythe-command-candidate-2960-52509.json",
+          "Sha256": "a1de801544b16c9af2171fb2ddc9d68c1069dc5d5a9e7e054c6b060b545663e6"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-scythe-left-summon-command-082/scythe-selection-2960.json",
+          "Sha256": "9c1a4a59ca09aea9cd13219a0fcdf47dbb2ce466278da58fd0ae079fa090cc5b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-scythe-left-summon-command-082/scythe-summon-birth-2960-52503.json",
+          "Sha256": "2eff6abc20180cfd8f12377a7d605756d20f185e9404bc40b2c08eca0d233316"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-scythe-left-summon-command-082/scythe-summon-observation-2960.json",
+          "Sha256": "794e221a0e0ab786fc490d838389e112fee1fde3e3bf74bc75b293b2ef4c5883"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-scythe-left-summon-command-082/setup.json",
+          "Sha256": "b29fe74552bcdde7f60ff44a58018e8d6250e3ffc5263fd376c443c0528466f8"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-scythe-left-summon-command-082/sources-2960.json",
+          "Sha256": "8d5750d7944c56892b55e10cad6c4c6381e8f6840b3dba35c32dc67c26e6f2d1"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-scythe-left-summon-command-082/targets-2960.json",
+          "Sha256": "f335b515649203a500d109ffaa66862e75c31b0736b33b8db8833176dbf07a67"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-scythe-left-summon-command-082/wrapper-batch.json",
+          "Sha256": "8ce19a5311584dc084687e701f2741af921efb9446d7f6d48d9e3e9fab185211"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-scythe-left-summon-command-082/wrapper-map-whole-append.log",
+          "Sha256": "79e4e7cd03207eba9511cb88d2620132facb7f8461ace6af184d93f87611133b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-scythe-left-summon-command-082/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/scythe-target-command-082-complete-catalog-20261020.json",
+          "Sha256": "2c3d73a11e20a54ae5eb160408b821823cafda75455c2707f6a683a9d3215678"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-tier-20261020.json",
+          "Sha256": "121b710e8eb845cb98c7c09ba00c073616a5f0bf5f25a8d6b93f13d8b55db846"
+        },
+        {
+          "Path": "work/tmp/targeted-command-catalog-binaries/6d4da8447f18d24668c5793add2bc8a67dddfd14d4205c0e5ae45e407b5f7aff/Impact.Gameplay.Core.dll",
+          "Sha256": "6d4da8447f18d24668c5793add2bc8a67dddfd14d4205c0e5ae45e407b5f7aff"
+        },
+        {
+          "Path": "work/tmp/skill-release-ground-field-fix017-published-20261020-fleet.json",
+          "Sha256": "b1532dc1a52608a400c47ac735a6f4e12cb9e61dfde8cf3e73bad45d005ae969"
+        },
+        {
+          "Path": "work/tmp/skill-release-ground-field-fix020-harness-build-proof-20261020.json",
+          "Sha256": "bbe92768c6d17f8749a71efefc0b35f5803f2a24ecfdb88032c3a4be07cf19e5"
+        },
+        {
+          "Path": "work/tmp/skill-release-ground-field-fix020-harness-source-files-20261020.json",
+          "Sha256": "1a2745b08ddcedb95290e4f2b4230a5b9161fe5a07501a522c2e2f8bde1f1944"
+        },
+        {
+          "Path": "work/tmp/skill-release-ground-field-fix017-product-build-proof-20261020.json",
+          "Sha256": "32bd00a8f665176b86f79544f0ae52e42ec120d9e364b2feb8f5a9a4853bad1b"
+        },
+        {
+          "Path": "work/tmp/skill-release-ground-field-fix017-product-source-files-20261020.json",
+          "Sha256": "e433e9991455e38f49baa78b7d98570dac63757f05f866fc9c33643bb6805b49"
+        },
+        {
+          "Path": "work/tmp/skill-release-ground-field-fix017-product-artifacts-20261020.json",
+          "Sha256": "20bd9dfd1077c9c2270dd1b2d630cf375fd4140720cad42d748ebfa4281e76a8"
+        },
+        {
+          "Path": "work/tmp/targeted-command-catalog-binaries/493b2a07dd43784af86e4d11bd97a6642b691d6e3ec79843ea726615fc8ef6bb/Impact.Map.dll",
+          "Sha256": "493b2a07dd43784af86e4d11bd97a6642b691d6e3ec79843ea726615fc8ef6bb"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-linked-20261020.json",
+          "Sha256": "546246bae1b3d6528b2a81344a042cc99ace36e2cdae5e69cc1720a47ac84359"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-20261020.json",
+          "Sha256": "114130789466c4d667b0ea1a08975bb4ebb8843eca7ab05346d1ee043a1f3c4a"
+        },
+        {
+          "Path": "work/tmp/weapon-expert-input-contexts-all21-002-proof-20261020.json",
+          "Sha256": "d6d1ec70016633ba5e6b8948e835674cc6aa4bf336b192660131de2e5e72b0bf"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-inventory-20261020.json",
+          "Sha256": "87f82a921de5715b49bcd9bd50d84890ee564f359c00c7c631ea49be808d9fa9"
+        },
+        {
+          "Path": "work/tmp/skill-acceptance-linked-catalog-002-20261020.json",
+          "Sha256": "b8b0ae5c8cbdf842b26aaf38a6434d043f2e1799e74bb2e202286c938b349b22"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/export_targeted_command_acceptance_catalog.ps1",
+          "Sha256": "1ada8e188f07add9e4167fcdea92a98b8e14449eb602f8d891bffa215acc4bfa"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/review_dedicated_skill_release.py",
+          "Sha256": "15c36bf717b5ccd52aac89638901936d33449ce3adacbeb337d0c68857b8237b"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/review_native_skill_release.py",
+          "Sha256": "9d04f8f25e50ae2919f63a66d55941b4987628d98d44df6452a2858d4419951c"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/review_targeted_command_skill_release.py",
+          "Sha256": "9ac6bfed94d64b4ce64634843a36ffbd2ae7617f60132c04e030986ee2ca87da"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/skill_release_tiers.py",
+          "Sha256": "da74091dae3e4046e8f96566253947b6fe987935b3548089b89afd7a1065a280"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/MapRuntime.Gameplay.cs",
+          "Sha256": "46b7901987643ebb56130a025b3689c3cbebdd1ac9545b67f724fe1f73b1c067"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/ActorStatePackets.cs",
+          "Sha256": "727261d63b6cde2ac7cb3aa1fd57583f3f2132abf354a50fe67c180276ba0a11"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/SummonFormRequests.cs",
+          "Sha256": "9a7cd58c4b3f303f76415e249f280ce12cc0fcdd04f23a6932ccbf391a1d391d"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/CandidateCombatEffectProgram.cs",
+          "Sha256": "185c3c8e3572ad5890e0577eeaf365e42837ae634fad8fdff35d834198a0b481"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/CandidateCombatEffectRuntime.cs",
+          "Sha256": "fa8fded29fb754a527630679db56c1163ae8d962b4341ca8214cf2c9daf3fa85"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/CandidateCombatEffectRuntime.OwnedSummonBirthSources.cs",
+          "Sha256": "c0e88e4e7dc456c266f9bc77960153a028746fa4683e7d61a15006e4ba71951b"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/CandidateSkillTargetCommands.cs",
+          "Sha256": "8795d3bf978ab84554fa8d8c7fc09827cced3579c14553c788fc2983fdc31b0f"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/CurrentTargetedSkillDefinition.cs",
+          "Sha256": "c90ceb4dcfa6adb7646ffa02aaaaddeaad38ed06d3211550964b210f180b2fe0"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/PlayerAttributeFactory.cs",
+          "Sha256": "8d960309e8f8be2afda29afcb9f65293300513364ffad652a550343ba7fb5839"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/PlayerAttributeMacroFactory.cs",
+          "Sha256": "e75e1cc874458a8fd10bb7ef26d869b143c714e32baef4f10732ee54609e35da"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/PlayerPassiveAttributeChannels.cs",
+          "Sha256": "44fcd6e445daea668c91610c4287c8be1418e2aee8a0ac969719c2ad50c87a88"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/SharedSceneOwnedSummons.cs",
+          "Sha256": "b066f29681f4abdd7b0085018102a47f75b5c53dcbd81a6534a80d12bde8ecdf"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/SharedScenePlayerTargetSkill.cs",
+          "Sha256": "723bba35a7c310217fc6fd9cf31800c307c4c488672c6437d4b385053f4702e1"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/SharedSceneWorldEffects.cs",
+          "Sha256": "33eeb1faf4ab7324cadf6f37f27f5fca490898c19a26bc9af924ca9f67f35da1"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/ClientAdventureRoadCatalog.cs",
+          "Sha256": "b60250f071b3fce8b788f18775f7887c9c350b1fece1f0973c83e099ff9149ae"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/ClientAdventureRoadEffectCatalog.cs",
+          "Sha256": "524e949686f2466f549b81466457ba10b33c62c9a51c910535bdfd54e83eea5e"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/ClientEffectPetSupportHandlers.cs",
+          "Sha256": "b04fc6e9497755b0a0b9dbbfb43c5f02698f22fa4341eadb21e9b54a0374e66f"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/ClientPlayerSkillTimingCatalog.cs",
+          "Sha256": "e481b01ab9e71b0669aa346ef6cd9f55ea9e33ce0bf8537c7fb8ac0070788c12"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/ClientSummonSelectionCatalog.cs",
+          "Sha256": "b907472f50369eaeff7b83922f4920c010359d0e01c4f80c56d3fce0db5152f4"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/ClientTargetedSkillCatalog.cs",
+          "Sha256": "7e511d36a21afab5950735fbef09b7bfe7248c9b3b751212f655aaf161acac8b"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/ClientWeaponExpertEffectCatalog.cs",
+          "Sha256": "b942e55000416994c6aa18704c16bae493fad2dcfbfb88071142972061791116"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/MeleeAttributeResultPackets.cs",
+          "Sha256": "6a2d9a6acc86f4c5eb31067e573fb25091d58d4024f68e873350fd0f00264f8b"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/SceneEntityPackets.cs",
+          "Sha256": "88a3146a2ff525f09ce12cbd27aedf2f8f91f4becccc18d8a6874d38b386dcf8"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/SkillCooldownPackets.cs",
+          "Sha256": "404a9b58d6b979bac7093f4e81ed6a928315abb57de465caacb873e5476b5070"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/TargetedSkillEventPackets.cs",
+          "Sha256": "0cccceb0a69e158c609eb2b08e0c806d21220af987ec685c03932c0004c4d2ba"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/ZoneCharacterPackets.cs",
+          "Sha256": "7800d7bd2e85f88d7f0ce5a931eae3ac40dee3ee4d47f738561b75d628b03fc8"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/ZoneSceneRuntime.SkillCooldowns.cs",
+          "Sha256": "2be69f708dd04fd27e17a2ba7b4ea351cd64784db97dd45ae09d216ef82049c1"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/PlayerSkillExecutionAdapter.TargetCommands.cs",
+          "Sha256": "e86030b580fd7a587fce2748ecf489f2c2c7f1a2846e6c7f70443ec5fa31477d"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/FiveServiceLiveProtocolTests.RemainingInputs.cs",
+          "Sha256": "0935e049ab1d2ba2809bbc502d3b0490c93638ac48bd2400437480a1a2fc2bbe"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/FiveServiceLiveProtocolTests.RemainingReleaseAcceptance.cs",
+          "Sha256": "bf6bd837fc1f96db43bbd353dcc9d02f27e8b80369b3f81ee6d1fa276d831de7"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/FiveServiceLiveProtocolTests.RemainingScytheSummons.cs",
+          "Sha256": "fd2f38e64ff38f7c8b4f026421cad86a713d9fc88d191da4accc08c17540226c"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/FiveServiceLiveProtocolTests.SixProfessionBatch.cs",
+          "Sha256": "65756e5e3a63f9c0fb2fc30e84c73cda5490a8d60adf3b1f392fa0c4d5cce06c"
+        },
+        {
+          "Path": "work/tmp/targeted-command-review-tools/3a960e2b998ee160bc6c39b7b49b75eedf596664f30ae939e977c0b3ff3a42b0/manifest.json",
+          "Sha256": "43d76154c85206ecc0bb69b37157a123cb233fa44df6c7f770645634591bb594"
+        },
+        {
+          "Path": "work/tmp/skill-release-scythe-left-summon-command-082-52509-recipient-set-review.json",
+          "Sha256": "00a4eb9e92432ebf7be0b5509cad9439c66572da6e0dca68cfd65b2800162afc"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-scythe-left-summon-command-082-52509-recipient-set-review.json",
+        "Sha256": "00a4eb9e92432ebf7be0b5509cad9439c66572da6e0dca68cfd65b2800162afc"
+      }
+    }
+  ]
+}

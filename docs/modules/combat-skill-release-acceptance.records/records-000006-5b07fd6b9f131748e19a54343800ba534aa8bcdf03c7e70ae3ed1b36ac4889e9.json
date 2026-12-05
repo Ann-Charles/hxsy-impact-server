@@ -1,0 +1,79 @@
+{
+  "SchemaVersion": 1,
+  "Records": [
+    {
+      "ClassMask": 2048,
+      "Branch": 1,
+      "SkillId": 52507,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-scythe-right-ordinary-068",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体3次正结果/合计93698；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-scythe-right-ordinary-068/ordered-input-2960-003-52507.json",
+        "work/logs/20261020/skill-release-scythe-right-ordinary-068/frames.json",
+        "work/logs/20261020/skill-release-scythe-right-ordinary-068/sources-2960.json",
+        "work/logs/20261020/skill-release-scythe-right-ordinary-068/admission-2960.json",
+        "work/logs/20261020/skill-release-scythe-right-ordinary-068/release-2960.json",
+        "work/logs/20261020/skill-release-scythe-right-ordinary-068/wrapper-batch.json",
+        "work/logs/20261020/skill-release-scythe-right-ordinary-068/wrapper-map-whole-append.log",
+        "work/logs/20261020/skill-release-scythe-right-ordinary-068/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-release-scythe-right-ordinary-068-52507-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-scythe-right-ordinary-068/ordered-input-2960-003-52507.json",
+          "Sha256": "d9e2fe026f3185ddb1167e57fafef7925b2f3262ad6fae9f6433ef87e2a78fca"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-scythe-right-ordinary-068/frames.json",
+          "Sha256": "f7ec2875dd59a0a2c9c73c3ea51f2723b8b54718714b619f4253132b14d83ffc"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-scythe-right-ordinary-068/sources-2960.json",
+          "Sha256": "6cc19b263bd0b9451061063a3bb0d252c4973d8d2f4749f89024ef2dc5d6a0bc"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-scythe-right-ordinary-068/admission-2960.json",
+          "Sha256": "50d22272f7d4570dad715ee8cc43cc6122577d5e3abfbdfd9d759aaf6e7888d9"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-scythe-right-ordinary-068/release-2960.json",
+          "Sha256": "1384f83771d5edfda16217ad2e3e278ba1ec2e16bacaa9531b34a84d8dc0047d"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-scythe-right-ordinary-068/wrapper-batch.json",
+          "Sha256": "36cd1dad954ee9fd7553471941076a121dc3c3e144e70c88662da89c5165d77f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-scythe-right-ordinary-068/wrapper-map-whole-append.log",
+          "Sha256": "c123fd1221e87ec5bfae9e44dc281a68129cba0f2abf7933adb3b7054451d37e"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-scythe-right-ordinary-068/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-release-scythe-right-ordinary-068-52507-review.json",
+          "Sha256": "ea563fa5ffe066905facdccfd26856399cbbe8a8052cdf454e7789e56a46b45a"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-scythe-right-ordinary-068-52507-review.json",
+        "Sha256": "ea563fa5ffe066905facdccfd26856399cbbe8a8052cdf454e7789e56a46b45a"
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <Description>Independent Game lifecycle host; character authority is enabled only by a migrated application.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../Shared/Impact.Service.Hosting/Impact.Service.Hosting.csproj" />
+    <ProjectReference Include="../../Services/Impact.Game/Impact.Game.csproj" />
+  </ItemGroup>
+</Project>

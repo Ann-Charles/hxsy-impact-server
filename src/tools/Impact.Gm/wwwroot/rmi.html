@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="源神启动 RMI 移植工作台，查看完整登记、服务端接入范围与业务调用链。">
+  <title>RMI 移植工作台 · 源神启动</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="rmi.css">
+  <script src="rmi.js" type="module"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到 RMI 列表</a>
+  <aside class="sidebar" id="sidebar" aria-label="RMI 模块导航">
+    <a class="brand" href="/" aria-label="返回 GM 工作台"><span class="brand-mark" aria-hidden="true">✦</span><span><strong>源神启动</strong><small>IMPACT / GM CONSOLE</small></span></a>
+    <a class="back-link" href="/"><span aria-hidden="true">←</span> 返回 GM 工作台</a>
+    <div class="nav-heading"><span>业务模块</span><span class="mono">MODULES</span></div>
+    <nav id="module-navigation" aria-label="筛选业务模块"><div class="sidebar-loading">读取模块目录…</div></nav>
+    <div class="sidebar-bottom"><span class="sidebar-status"><i aria-hidden="true"></i>本地只读工作台</span><p>V15 业务优先移植<br>当前协议独立适配</p><span class="mono" id="sidebar-version">IMPACT / —</span></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar">
+      <div class="breadcrumb"><button class="icon-button menu-button" id="menu-toggle" aria-label="展开模块导航" aria-controls="sidebar" aria-expanded="false">☰</button><a href="/">GM 工作台</a><span aria-hidden="true">/</span><strong>RMI 移植工作台</strong></div>
+      <div class="topbar-actions"><span class="data-status" id="data-status"><i aria-hidden="true"></i>读取本地台账</span><button class="button small secondary" id="refresh-button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2 6M20 4v7h-7"/></svg>刷新</button></div>
+    </header>
+    <section class="intro" aria-labelledby="page-title">
+      <div class="intro-copy"><div class="eyebrow">RMI / MIGRATION REGISTER</div><h1 id="page-title">RMI 移植台账</h1><p>从请求到客户端表现，查看服务端接入范围与链路缺口。</p></div>
+      <span class="version-tag mono" id="version-tag">IMPACT —</span>
+    </section>
+    <section class="metrics" aria-label="全量 RMI 接入统计" id="metrics" aria-busy="true">
+      <div class="metric"><span>当前 RMI 登记</span><strong class="mono" id="metric-total">—</strong><small id="metric-directions">正在读取全量目录</small></div>
+      <button class="metric progress-metric" type="button" data-progress="pending"><span>已接入待实机</span><strong class="mono" id="metric-pending">—</strong><small>业务子集已接，尚无实机通过记录</small></button>
+      <button class="metric metric-primary progress-metric" type="button" data-progress="validated"><span>实机通过</span><strong class="mono" id="metric-validated">—</strong><small>仅计详情明确验收的功能子集</small></button>
+      <button class="metric progress-metric metric-remaining" type="button" data-progress="remaining"><span>未接入</span><strong class="mono" id="metric-remaining">—</strong><small>含仅解析、拒绝、仅编码和待识别</small></button>
+    </section>
+    <div class="scope-note"><span class="scope-mark" aria-hidden="true">i</span><p id="scope-notice">已接入、仅解析、显式拒绝与仅编码分别统计。完整移植和实机验收以详情范围为准。</p><span class="mono" id="chain-count">— CHAINS</span></div>
+    <section class="module-progress" aria-labelledby="module-progress-title">
+      <div class="register-heading"><div><span class="eyebrow">BUSINESS / REMAINING WORK</span><h2 id="module-progress-title">剩余工作按业务模块</h2></div><span class="result-count mono" id="progress-updated">读取当前记录…</span></div>
+      <p class="module-progress-note" id="progress-definition">三类数量互斥，相加等于1140。点击数字筛选消息；未识别业务单列，不按名称或V15顺序猜测归属。</p>
+      <div class="module-progress-scroll"><table class="module-progress-table"><caption class="sr-only">各模块已接入待实机、实机通过及未接入数量</caption><thead><tr><th scope="col">业务模块</th><th scope="col">总数</th><th scope="col">已接入待实机</th><th scope="col">实机通过</th><th scope="col">未接入</th></tr></thead><tbody id="module-progress-rows"><tr><td colspan="5">正在汇总业务模块…</td></tr></tbody></table></div>
+      <div class="module-progress-footer"><span id="unidentified-note">正在核对待识别项…</span><span id="progress-secondary">正在读取注解…</span></div>
+    </section>
+    <main id="main" tabindex="-1" class="desk">
+      <section class="register" aria-labelledby="register-title">
+        <div class="register-heading"><div><span class="eyebrow">MESSAGE REGISTER</span><h2 id="register-title">全部消息</h2></div><span id="result-count" class="result-count mono" aria-live="polite">— ITEMS</span></div>
+        <form class="filters" id="filter-form" role="search" aria-label="筛选 RMI">
+          <label class="search-field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></svg><input id="keyword" name="keyword" type="search" placeholder="ID、中文名、业务或源码关键词" aria-label="ID、中文名、业务或源码关键词" maxlength="160" autocomplete="off"><kbd aria-hidden="true">/</kbd></label>
+          <div class="filter-row">
+            <label>通道<select id="channel-filter" name="channel"><option value="">全部通道</option><option value="Login">Login</option><option value="World">World</option><option value="Zone">Zone</option></select></label>
+            <label>方向<select id="direction-filter" name="direction"><option value="">全部方向</option><option value="C2S">客户端 → 服务端</option><option value="S2C">服务端 → 客户端</option></select></label>
+            <label>移植进度<select id="progress-filter" name="progress"><option value="">全部进度</option><option value="pending">已接入待实机</option><option value="validated">实机通过（子集）</option><option value="remaining">未接入</option></select></label>
+            <label>接入状态<select id="stage-filter" name="stage"><option value="">全部状态</option><option value="connected">已接入业务子集</option><option value="parsedOnly">仅解析</option><option value="rejectOnly">显式拒绝</option><option value="codecOnly">仅编码</option><option value="unimplemented">未实现</option><option value="unknown">待确认</option></select></label>
+            <label>V15 对应<select id="v15-filter" name="v15"><option value="">全部对应</option><option value="confirmed">业务对应已确认</option><option value="candidate">业务候选</option><option value="sequence">顺序 / 结构候选</option><option value="unknown">待确认</option></select></label>
+            <button class="reset-button" type="reset" id="reset-button" title="清除全部筛选">重置</button>
+          </div>
+        </form>
+        <div class="active-filters" id="active-filters" hidden></div>
+        <div class="table-region" id="table-region" aria-busy="true">
+          <table class="rmi-table"><caption class="sr-only">RMI 消息目录。使用方向键移动，回车打开详情。</caption><thead><tr><th scope="col" class="identity-column" aria-sort="ascending"><button class="sort-button" id="sort-id" aria-label="RMI 按注册序号升序，点击改为降序">RMI <span aria-hidden="true">↑</span></button></th><th scope="col">消息 / 业务</th><th scope="col" class="stage-column">服务端</th><th scope="col" class="v15-column">V15 对应</th><th scope="col" class="row-arrow"><span class="sr-only">详情</span></th></tr></thead><tbody id="rmi-rows"><tr><td colspan="5"><div class="table-state"><span class="loader" aria-hidden="true"></span><strong>正在连接本地台账</strong><p>读取完整登记与源码接入观察</p></div></td></tr></tbody></table>
+        </div>
+        <div class="pagination"><span class="mono" id="page-range">—</span><div><label class="page-size-label"><span class="sr-only">每页数量</span><select id="page-size"><option value="25">25 / 页</option><option value="50">50 / 页</option><option value="100">100 / 页</option></select></label><button class="button icon-button secondary" id="previous-page" aria-label="上一页" disabled>←</button><span class="mono page-position" id="page-position">— / —</span><button class="button icon-button secondary" id="next-page" aria-label="下一页" disabled>→</button></div></div>
+        <div class="register-footnote"><span><kbd>↑</kbd><kbd>↓</kbd> 选择消息 <kbd>Enter</kbd> 查看链路</span><span>只读 · 以当前台账为准</span></div>
+      </section>
+      <aside class="detail-pane" id="detail-pane" aria-label="RMI 链路详情"><div id="detail-content"><div class="detail-empty"><span class="chain-glyph" aria-hidden="true">○ ─ ○ ─ ○</span><div class="eyebrow">FOLLOW THE MESSAGE</div><h2>选择一条 RMI</h2><p>查看业务处理、资料事务与客户端表现<br>已有证据与未闭合环节。</p></div></div></aside>
+    </main>
+    <footer><span>源神启动 · Aura Kingdom Impact</span><span class="mono" id="snapshot-caption">LOCAL / READ ONLY</span></footer>
+  </div>
+  <button class="nav-scrim" id="nav-scrim" aria-label="关闭模块导航" hidden></button>
+  <dialog id="detail-dialog" class="detail-dialog" aria-label="RMI 详情"><div id="mobile-detail-host"></div></dialog>
+  <dialog id="source-dialog" class="source-dialog" aria-labelledby="source-title"><div class="source-heading"><div><span class="eyebrow">SOURCE / READ ONLY</span><h2 id="source-title">源码证据</h2></div><button class="icon-button close-button" id="source-close" aria-label="关闭源码">×</button></div><div class="source-toolbar"><span class="mono" id="source-path"></span><span id="source-meta">正在读取</span></div><div class="source-body" id="source-body"></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <div class="sr-only" id="announcer" role="status" aria-live="polite"></div>
+  <noscript><div class="noscript">请启用 JavaScript，以读取本地 RMI 台账与链路详情。</div></noscript>
+</body>
+</html>

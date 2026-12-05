@@ -1,0 +1,27 @@
+# 永久自体临时替换的专精marker依赖撤销（2026-10-19）
+
+本批为prod040之后的后续源码，修复[039定位的跨专精替换冲突](shuriken-held-stale-swap-039-20261019.md)。旧右分支永久自体swap在恢复/切左后仍活，新的左分支swap给同一基础技能不同目标，公共冲突门正确拒绝新提案。本次按当前资料识别纯marker依赖类别，撤掉失效的准确来源，不放宽不同目标冲突、不硬删52996、不改PG、不清其它Buff或快捷栏。没有构建、测试、原生输入或部署，039及此前批次不回填为通过。
+
+## 当前分类与接线
+
+只读ClientTemporarySwapMarkerCatalog从现有ClientWeaponExpertCatalog动态汇总全部职业、路线、common及档位的非零效果根。当前381个不同根；C_WeaponExpert18列、C_Enchant63列及完整SHA/资源hash随只读资格一起绑定到公共runtime。它是当前Catalog派生集合，不是新增静态运行副本或手写ID白名单。不同来源身份配置明确诊断。
+
+Runtime新partial只接受以下完整类别：kind1、非event、无period、准确自体永久实例；完整当前63列/来源SHA的程序仅含2304与3103/3104，必须存在实际编译的swap和条件；条件只引用该专精marker集合，原六参形状完整，只有ID且无额外stack/type/caster/owner控制，映射后的区间为1..1。普通条件Buff、有限实例、事件、复杂子图或其他命令没有获得持续检查资格。当前完整原值扫描恰好选中52995/52996；这是分类结果，不是实现中的ID例外。
+
+PlayerSkillExecutionAdapter.TryPrepareRuntime仅配置这一只读资格，不改变业务owner或当前效果。SharedScenePassiveEffectSources沿现有当前角色/属性、存活与预约门，在PassiveRootsMatch短路之前同步实际已提交PassiveMarkers并准备此类别的撤销。恢复后的完整永久来源推进及profile/expert变化后的推进共用该路径；活跃来源的普通随机施法不再是唯一发现旧swap的入口。未完成属性图或仍受预约保护的owner继续保留原门，等待正常推进，不以未知状态当marker缺失。
+
+## 准确实例、持久成员与原出口
+
+失效时先Fork创建detached Work，再逐Guid调用原Effects.RemoveInstance和原Cleanup，生成正常CandidateEffectBatchProposal。没有直接改已发布owner、Runtime字典或PG。该纯类别不含End子图，NoBuff也不参与旧来源的移除资格，不能因NoBuff而遗留旧登记。
+
+原Cleanup已经同时撤销TemporarySkillSwaps与PersistentInstances、时钟及该实例贡献；公共proposal commit仍调用StampPersistentRevisions。由此PersistentSnapshot不再包含已撤的恢复来源，正常Map退休准确捕获及Game/Archive保存应删除旧持久成员。正常持久化/Confirmed及重登不复活属于后续真实验收，不能用这一源码推导代替。
+
+本批明确标记SkillSourceChanges，继续走既有Map恢复业务、GameMapBridge临时学习集合与公共S26144/S61419更新；hotbar由原资产快照提供，没有清空或改写。符合条件的其他来源仍保留，多个相同映射仍按原机制合并，不同目标冲突仍诊断。网络发送失败不会重做已提交提案。
+
+## 文件与边界
+
+六个server文件清单为 `work/tmp/remaining-temporary-swap-marker-public-files.json`；稳定SHA及与原040清单的对比另存 `work/tmp/remaining-temporary-swap-marker-source-stable.json`。新文件为CandidateExpertMarkerDefinitions、Runtime.TemporarySwapMarkers及ClientTemporarySwapMarkerCatalog；现有文件仅CurrentSkillEffectCatalog的lazy属性、Adapter.TryPrepareRuntime配置区、SharedScenePassiveEffectSources推进区有增量。
+
+没有编辑Runtime.cs的Owner/Fork/Cleanup或其−3生命周期、Factory/属性核心、newborn两个冻结文件、tests/Program/Task。六个修改源码的公共复用轻检通过，编码/冲突/空白与文档引用轻检完成；没有构建或测试。收口时保留Adapter由其他功能区合入的friendlyTarget/selfRoots参数，记录合并后的完整SHA；Runtime.cs当前与040有他源差异，不声称整个工作区仍与040冻结相同，newborn两个文件则仍与040一致。
+
+后续使用保留真实角色检验右→左、左→右、持久恢复后的来源撤销、仍满足时保留、同映射多实例及最后来源退出；原生准备/keyup后实际出伤、准确临时学习撤换、原hotbar、NoBuff期间撤销、PersistentSnapshot/正常Confirmed与再次重登均需准确原件。普通3103 admission-only Buff、复杂未知图和不同目标冲突门不得被本能力放宽。

@@ -1,0 +1,2443 @@
+{
+  "SchemaVersion": 1,
+  "Records": [
+    {
+      "ClassMask": 16,
+      "Branch": 1,
+      "SkillId": 51912,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-dual-pistol-road-gunmaster-right-016",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "source-triggered-skill",
+      "EffectStatus": "当前合法来源实际触发94次正结果/合计11869621；概率、精确公式及全部条件另验",
+      "Issue": "自动子技，无手动子请求；不冒充子技能学习或正登记。",
+      "TriggerSource": {
+        "ParentSkillId": 51901,
+        "ChildSkillId": 51912,
+        "RootEffectId": 50400,
+        "CarrierEffectId": 120877,
+        "EffectPath": [
+          50400,
+          120867,
+          120868,
+          120870,
+          120872,
+          120875,
+          120877
+        ],
+        "RoadNode": 34
+      },
+      "Facts": {
+        "LegalSource": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "ParentPositiveNativeRegistration": true,
+        "CurrentTriggerGraphQualified": true,
+        "SourceActiveAtInvocation": true,
+        "ExactTriggeredSkillResult": true,
+        "NoDirectChildRequest": true,
+        "PositiveNativeRegistration": false
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-000-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-001-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-002-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-003-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-004-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-005-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-006-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-007-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-008-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-009-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-010-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-011-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-012-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-013-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-014-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-015-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-016-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-017-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-018-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-019-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-020-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-021-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-022-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-023-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/road-native-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/road-persisted-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/admission-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/wrapper-map-whole-append.log",
+        "work/tmp/dual-gun-condition-catalog-014.json",
+        "work/tmp/skill-release-dual-pistol-road-gunmaster-right-016-triggered-51912-review.json",
+        "work/tmp/dual-gun-counter-catalog-016.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-000-51901.json",
+          "Sha256": "4257531f7e4989f3b00abcffc3ae426f3fba21e952584b32f4cdf945e02b317e"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-001-51901.json",
+          "Sha256": "33b9d445585a1e786f45cf4617947bd233cbf8ad7447ab0eaa986a995c7d54d6"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-002-51901.json",
+          "Sha256": "7f3ced4b3c102ea7ea8d907e5bbaa1bf680e3fa490d5b1561faf8a4875501408"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-003-51901.json",
+          "Sha256": "cd7e048ecac302199f83e64eb431b8257c91a53fcadbc35f8d5a5ba3f87f9c4f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-004-51901.json",
+          "Sha256": "17e2904ac55208dd5caf6f181e7ad278c7c5d794711e920ce5dd7f2192e2945f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-005-51901.json",
+          "Sha256": "3997103e7581cf7a675ea4ced2a603dc7d8e80de5bf6eb5a20231b4ec7d3fef9"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-006-51901.json",
+          "Sha256": "540349b053b63dd50cbeeb147a1c0d0dc7ff347b0e69e65b849a1a5c8fa5956f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-007-51901.json",
+          "Sha256": "aea46d28c54fe5540977d5e3df461dfdc929d0676b679b5c5c81c74b7935ab50"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-008-51901.json",
+          "Sha256": "0ea529ecba7160e890e2db467f0560464c32289c0f92ebc5c8d391fd5c02796c"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-009-51901.json",
+          "Sha256": "1d21cc7d2fb1bf4df4272cd2d4cc08fd51229d1b13551b583b7ddcde15863790"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-010-51901.json",
+          "Sha256": "b8a542078766b7959d595a98df021ef997610ef2a777ef53b911044f4ff71f32"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-011-51901.json",
+          "Sha256": "9098923a3fcade34c217e1d68abd9ffedcccb6f3c5f926d28fafd7c61c562a08"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-012-51901.json",
+          "Sha256": "c350ce0b18a74c8e47bc68b25bef45ebfb254fd560849d6843b107dd2ddadd3d"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-013-51901.json",
+          "Sha256": "dadc0f803016aaace105e83039a99b50808c895356049682d56455cb1d8b4be5"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-014-51901.json",
+          "Sha256": "a64eceea0575ecf3f9e2eccee2c72d6acdcaeb6da6cd1e2d276262dbe177d86b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-015-51901.json",
+          "Sha256": "d131ebf3cf3f796ea31a4a17b654f8f08c7b19fb32ba338605d21e7077ec77df"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-016-51901.json",
+          "Sha256": "ffb31a837b2ba6923bacbea25abc3a97040bc497253d7f6687bb5eb8760979a7"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-017-51901.json",
+          "Sha256": "86d79124b72f51ca67242e98abc267bd47427f57591988de3317f3dfccc66559"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-018-51901.json",
+          "Sha256": "90c5d9e78e5270a23ed2481845eb27c6917c64fc120136fe0f179743be0c3771"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-019-51901.json",
+          "Sha256": "69fa2c871c7092ee4892f8bca66dad7fcb19c1e1f3698f001318881fd81b37ad"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-020-51901.json",
+          "Sha256": "4990b0ee32cac6af2421d0d32c7e4c14a522727dbb08a018cd5a59aa984387cf"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-021-51901.json",
+          "Sha256": "1a6cc1923e73bfcf31da8700fb24dae63a21def4e3893797729621b0761d741c"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-022-51901.json",
+          "Sha256": "eecb04940d547bb8608ed1d93f12d328e0289a2f1056166ee32a5a61f08f593f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/ordered-input-2971-023-51901.json",
+          "Sha256": "5429b48769ac5dffc7da9af51b1ada994d9b12a16379e2858001f8eb023eaab9"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/road-native-2971.json",
+          "Sha256": "92066e8fd800ebc830f8b8fc63bff92b15dd28b5daca7d7f46906a8b9afab6b6"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/road-persisted-2971.json",
+          "Sha256": "3d42c3887bb08e9652be6ddb60c92c1c5f056a200f88659c584c2d38adef4e7f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/frames.json",
+          "Sha256": "d66e244f56c8cae942e527aff332ab1a69d8fa8d0179be124548f08fd421864c"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/sources-2971.json",
+          "Sha256": "6b131805f3120783df6d3e4a5ef7a6e9f33138bb3dbc4622d3e7508081bedb3e"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/admission-2971.json",
+          "Sha256": "5f430077a30684d40e69676bf977419e7a7e127cd5207809d058ec413524aadc"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/release-2971.json",
+          "Sha256": "a73a42ba3b949a410a3cac9f6cb1abf9f947cacf41daa7e2b555927bd18f34f4"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/wrapper-batch.json",
+          "Sha256": "2f1433378bd6e98c024d59aed1ac41433c598073f06545c44005cf168a963cb7"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-right-016/wrapper-map-whole-append.log",
+          "Sha256": "e94634e8b5a9567edbcdcaf4177ed0f60ccb39c3c5c901aace7522743b1f1563"
+        },
+        {
+          "Path": "work/tmp/dual-gun-condition-catalog-014.json",
+          "Sha256": "1a1ea1426271fc88f88a1183769fd953d5b06918e2d0ea6f74a430dd6de3a639"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-road-gunmaster-right-016-triggered-51912-review.json",
+          "Sha256": "9b1021bae6b601989288bcd280819d101504916a83ca547e7b518bcaa8478530"
+        },
+        {
+          "Path": "work/tmp/dual-gun-counter-catalog-016.json",
+          "Sha256": "67383c235c9cc6dfe2166ff9b02bcdf4bf318247df451a6b1fe496dda7f73a10"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-road-gunmaster-right-016-triggered-51912-review.json",
+        "Sha256": "9b1021bae6b601989288bcd280819d101504916a83ca547e7b518bcaa8478530"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 0,
+      "SkillId": 51911,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-dual-pistol-road-gunmaster-left-017",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "source-triggered-skill",
+      "EffectStatus": "当前合法来源实际触发85次正结果/合计12053215；概率、精确公式及全部条件另验",
+      "Issue": "自动子技，无手动子请求；不冒充子技能学习或正登记。",
+      "TriggerSource": {
+        "ParentSkillId": 51901,
+        "ChildSkillId": 51911,
+        "RootEffectId": 50400,
+        "CarrierEffectId": 120876,
+        "EffectPath": [
+          50400,
+          120867,
+          120868,
+          120869,
+          120871,
+          120873,
+          120876
+        ],
+        "RoadNode": 34
+      },
+      "Facts": {
+        "LegalSource": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "ParentPositiveNativeRegistration": true,
+        "CurrentTriggerGraphQualified": true,
+        "SourceActiveAtInvocation": true,
+        "ExactTriggeredSkillResult": true,
+        "NoDirectChildRequest": true,
+        "PositiveNativeRegistration": false
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-000-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-001-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-002-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-003-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-004-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-005-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-006-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-007-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-008-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-009-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-010-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-011-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-012-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-013-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-014-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-015-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-016-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-017-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-018-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-019-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-020-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-021-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-022-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-023-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/admission-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/wrapper-map-whole-append.log",
+        "work/tmp/dual-gun-condition-catalog-014.json",
+        "work/tmp/skill-release-dual-pistol-road-gunmaster-left-017-triggered-51911-review.json",
+        "work/tmp/dual-gun-counter-catalog-016.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-000-51901.json",
+          "Sha256": "3fc6311ccd884bf42ad7c911805eb49fbf60eeef3d44d479d98d3f9f372a0116"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-001-51901.json",
+          "Sha256": "264c48a566f6d4809a60a7fe09c707cc9bf7321d23f19e01ea45e6eb4d149041"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-002-51901.json",
+          "Sha256": "f387802fa4ec4606a3af9926717b0936c5b070bf9ac7b663f02cc387d8a864d6"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-003-51901.json",
+          "Sha256": "d2e90519303a742c3f596ed990013b092c41e7b904fcb39385a0691044dbd507"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-004-51901.json",
+          "Sha256": "89861aeb732ef06245eeb9baa3d3f923ae3545279ec84806e8206faf7ee3746b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-005-51901.json",
+          "Sha256": "c8afa8ab7d7458e3f3d2f743d1bacae7400867a9691aa60bcb5665b8297989c5"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-006-51901.json",
+          "Sha256": "21eb558ec03a37482f669d9c5cf4341e653743d2da05f930099292d253c72f7a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-007-51901.json",
+          "Sha256": "24f7e5f3481a6baa7b9707a7cdbb50754f4f10f1dc578215c25d95aab6df2402"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-008-51901.json",
+          "Sha256": "ef9d2d473e496d6e380641eaecf655e6d9c2ff858aaa6a7087bb9c7ba830420c"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-009-51901.json",
+          "Sha256": "d92dfae574564777fdcb16eaf1170deb1151a6d274727a23bd778cfbe9e04ce0"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-010-51901.json",
+          "Sha256": "5ea15970eec091ac5c3b99415989611b4358ecaadda71ff9535467ca55dcdef8"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-011-51901.json",
+          "Sha256": "bc358717c3c602e4e553ee2f03e872d95e7ef8c57771512705fbc98fbd6db340"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-012-51901.json",
+          "Sha256": "e25beeb4a3b8e58ad3b78c198949fa4907412e999932389043b6c146cff5812a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-013-51901.json",
+          "Sha256": "20ad17c03013fb24a4bb0ca313fc135d3b477b31641641a9cdac0b3c41c68034"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-014-51901.json",
+          "Sha256": "61cc29486e23a8a5ea2226f51f4a318a0c762b3b9a9efa1863912d8f35f93363"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-015-51901.json",
+          "Sha256": "bc2ac91f231dd4cb6e20c882e4acd211237935b8e2d5b156cf2351fa8d4d8e82"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-016-51901.json",
+          "Sha256": "74c399b11b970cbd817268ce03ac0baec50610300b73b63067c69e28e2aa9d39"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-017-51901.json",
+          "Sha256": "9d207ce8e720645379bb6cc5702a9cbdacc0a3ee06420c660b01b41061ff5a76"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-018-51901.json",
+          "Sha256": "e6cba49bed283bba73a654ec83ec5f140500c52ccba07ac6cbcb0281ac3e166b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-019-51901.json",
+          "Sha256": "bf5b644fcdb1a32333e5b2f4bcc0fa93c6f8890163bbe496d20f1cee05a9bbf9"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-020-51901.json",
+          "Sha256": "8628a726f1c61c65e90caf1dd8c9a17c63e13c07665ba5c3b1069c858eff5ee5"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-021-51901.json",
+          "Sha256": "284eb54d9ab0d44cc031c6a0ad1674025d9cf091ca1f8b4c3b3d9cedb204c0ac"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-022-51901.json",
+          "Sha256": "dfd4e3173a9eaf210cefa04ebfa0f99570cad72867fb1e70bdaeaee73447e7be"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-023-51901.json",
+          "Sha256": "90b823e51d0e2edc54e6dc1adc827b36c2c9f56f7176f629c5b8e7a3f3005555"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/frames.json",
+          "Sha256": "2f4e8c10eb9493452e8e490d9900dac533520bd0773cb1c70de49c01518ac460"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/sources-2971.json",
+          "Sha256": "624dd1f5aba49a727577773fb04c1361567a7a87a1fa9a5826c8c811d60ded3b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/admission-2971.json",
+          "Sha256": "0d6a5df9bf0018fbcfef11d33352fe4ae86297e12fd643fa2eb4b0c43e4ace42"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/release-2971.json",
+          "Sha256": "60f7c92c56ba146618146bbd37328580239bdb2a91bbf84c4ac69cadb26a9bba"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/wrapper-batch.json",
+          "Sha256": "575de3a55d852ed007b1bddeac7a4e4fd7aa03d2237ece639c64cd050778225a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/wrapper-map-whole-append.log",
+          "Sha256": "05762a2880284d0b99bb3df6b50b903978eff426ee07eea1ca42abaaaf69ecb5"
+        },
+        {
+          "Path": "work/tmp/dual-gun-condition-catalog-014.json",
+          "Sha256": "1a1ea1426271fc88f88a1183769fd953d5b06918e2d0ea6f74a430dd6de3a639"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-road-gunmaster-left-017-triggered-51911-review.json",
+          "Sha256": "d43bfaa79102310218b73f7fb0a85f39d1d7bce0d2e62e219a561bc7f5c93610"
+        },
+        {
+          "Path": "work/tmp/dual-gun-counter-catalog-016.json",
+          "Sha256": "67383c235c9cc6dfe2166ff9b02bcdf4bf318247df451a6b1fe496dda7f73a10"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-road-gunmaster-left-017-triggered-51911-review.json",
+        "Sha256": "d43bfaa79102310218b73f7fb0a85f39d1d7bce0d2e62e219a561bc7f5c93610"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 0,
+      "SkillId": 51913,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-dual-pistol-road-gunmaster-left-017",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "source-triggered-skill",
+      "EffectStatus": "当前合法来源实际触发22次正结果/合计3050647；概率、精确公式及全部条件另验",
+      "Issue": "自动子技，无手动子请求；不冒充子技能学习或正登记。",
+      "TriggerSource": {
+        "ParentSkillId": 51901,
+        "ChildSkillId": 51913,
+        "RootEffectId": 50401,
+        "CarrierEffectId": 51944,
+        "EffectPath": [
+          50401,
+          51944
+        ],
+        "RoadNode": 16
+      },
+      "Facts": {
+        "LegalSource": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "ParentPositiveNativeRegistration": true,
+        "CurrentTriggerGraphQualified": true,
+        "SourceActiveAtInvocation": true,
+        "ExactTriggeredSkillResult": true,
+        "NoDirectChildRequest": true,
+        "PositiveNativeRegistration": false
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-000-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-001-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-002-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-003-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-004-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-005-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-006-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-007-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-008-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-009-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-010-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-011-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-012-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-013-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-014-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-015-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-016-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-017-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-018-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-019-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-020-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-021-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-022-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-023-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/admission-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/wrapper-map-whole-append.log",
+        "work/tmp/dual-gun-condition-catalog-014.json",
+        "work/tmp/skill-release-dual-pistol-road-gunmaster-left-017-triggered-51913-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-000-51901.json",
+          "Sha256": "3fc6311ccd884bf42ad7c911805eb49fbf60eeef3d44d479d98d3f9f372a0116"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-001-51901.json",
+          "Sha256": "264c48a566f6d4809a60a7fe09c707cc9bf7321d23f19e01ea45e6eb4d149041"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-002-51901.json",
+          "Sha256": "f387802fa4ec4606a3af9926717b0936c5b070bf9ac7b663f02cc387d8a864d6"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-003-51901.json",
+          "Sha256": "d2e90519303a742c3f596ed990013b092c41e7b904fcb39385a0691044dbd507"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-004-51901.json",
+          "Sha256": "89861aeb732ef06245eeb9baa3d3f923ae3545279ec84806e8206faf7ee3746b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-005-51901.json",
+          "Sha256": "c8afa8ab7d7458e3f3d2f743d1bacae7400867a9691aa60bcb5665b8297989c5"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-006-51901.json",
+          "Sha256": "21eb558ec03a37482f669d9c5cf4341e653743d2da05f930099292d253c72f7a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-007-51901.json",
+          "Sha256": "24f7e5f3481a6baa7b9707a7cdbb50754f4f10f1dc578215c25d95aab6df2402"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-008-51901.json",
+          "Sha256": "ef9d2d473e496d6e380641eaecf655e6d9c2ff858aaa6a7087bb9c7ba830420c"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-009-51901.json",
+          "Sha256": "d92dfae574564777fdcb16eaf1170deb1151a6d274727a23bd778cfbe9e04ce0"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-010-51901.json",
+          "Sha256": "5ea15970eec091ac5c3b99415989611b4358ecaadda71ff9535467ca55dcdef8"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-011-51901.json",
+          "Sha256": "bc358717c3c602e4e553ee2f03e872d95e7ef8c57771512705fbc98fbd6db340"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-012-51901.json",
+          "Sha256": "e25beeb4a3b8e58ad3b78c198949fa4907412e999932389043b6c146cff5812a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-013-51901.json",
+          "Sha256": "20ad17c03013fb24a4bb0ca313fc135d3b477b31641641a9cdac0b3c41c68034"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-014-51901.json",
+          "Sha256": "61cc29486e23a8a5ea2226f51f4a318a0c762b3b9a9efa1863912d8f35f93363"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-015-51901.json",
+          "Sha256": "bc2ac91f231dd4cb6e20c882e4acd211237935b8e2d5b156cf2351fa8d4d8e82"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-016-51901.json",
+          "Sha256": "74c399b11b970cbd817268ce03ac0baec50610300b73b63067c69e28e2aa9d39"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-017-51901.json",
+          "Sha256": "9d207ce8e720645379bb6cc5702a9cbdacc0a3ee06420c660b01b41061ff5a76"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-018-51901.json",
+          "Sha256": "e6cba49bed283bba73a654ec83ec5f140500c52ccba07ac6cbcb0281ac3e166b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-019-51901.json",
+          "Sha256": "bf5b644fcdb1a32333e5b2f4bcc0fa93c6f8890163bbe496d20f1cee05a9bbf9"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-020-51901.json",
+          "Sha256": "8628a726f1c61c65e90caf1dd8c9a17c63e13c07665ba5c3b1069c858eff5ee5"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-021-51901.json",
+          "Sha256": "284eb54d9ab0d44cc031c6a0ad1674025d9cf091ca1f8b4c3b3d9cedb204c0ac"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-022-51901.json",
+          "Sha256": "dfd4e3173a9eaf210cefa04ebfa0f99570cad72867fb1e70bdaeaee73447e7be"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-023-51901.json",
+          "Sha256": "90b823e51d0e2edc54e6dc1adc827b36c2c9f56f7176f629c5b8e7a3f3005555"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/frames.json",
+          "Sha256": "2f4e8c10eb9493452e8e490d9900dac533520bd0773cb1c70de49c01518ac460"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/sources-2971.json",
+          "Sha256": "624dd1f5aba49a727577773fb04c1361567a7a87a1fa9a5826c8c811d60ded3b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/admission-2971.json",
+          "Sha256": "0d6a5df9bf0018fbcfef11d33352fe4ae86297e12fd643fa2eb4b0c43e4ace42"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/release-2971.json",
+          "Sha256": "60f7c92c56ba146618146bbd37328580239bdb2a91bbf84c4ac69cadb26a9bba"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/wrapper-batch.json",
+          "Sha256": "575de3a55d852ed007b1bddeac7a4e4fd7aa03d2237ece639c64cd050778225a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/wrapper-map-whole-append.log",
+          "Sha256": "05762a2880284d0b99bb3df6b50b903978eff426ee07eea1ca42abaaaf69ecb5"
+        },
+        {
+          "Path": "work/tmp/dual-gun-condition-catalog-014.json",
+          "Sha256": "1a1ea1426271fc88f88a1183769fd953d5b06918e2d0ea6f74a430dd6de3a639"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-road-gunmaster-left-017-triggered-51913-review.json",
+          "Sha256": "95a466c5793c03233aeff18d417248529ac352369847656cd1fbd5d7ffe032a8"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-road-gunmaster-left-017-triggered-51913-review.json",
+        "Sha256": "95a466c5793c03233aeff18d417248529ac352369847656cd1fbd5d7ffe032a8"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 0,
+      "SkillId": 51914,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-dual-pistol-road-gunmaster-left-017",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "source-triggered-skill",
+      "EffectStatus": "当前合法来源实际触发19次正结果/合计2667989；概率、精确公式及全部条件另验",
+      "Issue": "自动子技，无手动子请求；不冒充子技能学习或正登记。",
+      "TriggerSource": {
+        "ParentSkillId": 51901,
+        "ChildSkillId": 51914,
+        "RootEffectId": 50401,
+        "CarrierEffectId": 51945,
+        "EffectPath": [
+          50401,
+          51945
+        ],
+        "RoadNode": 16
+      },
+      "Facts": {
+        "LegalSource": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "ParentPositiveNativeRegistration": true,
+        "CurrentTriggerGraphQualified": true,
+        "SourceActiveAtInvocation": true,
+        "ExactTriggeredSkillResult": true,
+        "NoDirectChildRequest": true,
+        "PositiveNativeRegistration": false
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-000-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-001-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-002-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-003-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-004-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-005-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-006-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-007-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-008-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-009-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-010-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-011-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-012-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-013-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-014-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-015-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-016-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-017-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-018-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-019-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-020-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-021-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-022-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-023-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/admission-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/wrapper-map-whole-append.log",
+        "work/tmp/dual-gun-condition-catalog-014.json",
+        "work/tmp/skill-release-dual-pistol-road-gunmaster-left-017-triggered-51914-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-000-51901.json",
+          "Sha256": "3fc6311ccd884bf42ad7c911805eb49fbf60eeef3d44d479d98d3f9f372a0116"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-001-51901.json",
+          "Sha256": "264c48a566f6d4809a60a7fe09c707cc9bf7321d23f19e01ea45e6eb4d149041"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-002-51901.json",
+          "Sha256": "f387802fa4ec4606a3af9926717b0936c5b070bf9ac7b663f02cc387d8a864d6"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-003-51901.json",
+          "Sha256": "d2e90519303a742c3f596ed990013b092c41e7b904fcb39385a0691044dbd507"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-004-51901.json",
+          "Sha256": "89861aeb732ef06245eeb9baa3d3f923ae3545279ec84806e8206faf7ee3746b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-005-51901.json",
+          "Sha256": "c8afa8ab7d7458e3f3d2f743d1bacae7400867a9691aa60bcb5665b8297989c5"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-006-51901.json",
+          "Sha256": "21eb558ec03a37482f669d9c5cf4341e653743d2da05f930099292d253c72f7a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-007-51901.json",
+          "Sha256": "24f7e5f3481a6baa7b9707a7cdbb50754f4f10f1dc578215c25d95aab6df2402"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-008-51901.json",
+          "Sha256": "ef9d2d473e496d6e380641eaecf655e6d9c2ff858aaa6a7087bb9c7ba830420c"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-009-51901.json",
+          "Sha256": "d92dfae574564777fdcb16eaf1170deb1151a6d274727a23bd778cfbe9e04ce0"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-010-51901.json",
+          "Sha256": "5ea15970eec091ac5c3b99415989611b4358ecaadda71ff9535467ca55dcdef8"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-011-51901.json",
+          "Sha256": "bc358717c3c602e4e553ee2f03e872d95e7ef8c57771512705fbc98fbd6db340"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-012-51901.json",
+          "Sha256": "e25beeb4a3b8e58ad3b78c198949fa4907412e999932389043b6c146cff5812a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-013-51901.json",
+          "Sha256": "20ad17c03013fb24a4bb0ca313fc135d3b477b31641641a9cdac0b3c41c68034"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-014-51901.json",
+          "Sha256": "61cc29486e23a8a5ea2226f51f4a318a0c762b3b9a9efa1863912d8f35f93363"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-015-51901.json",
+          "Sha256": "bc2ac91f231dd4cb6e20c882e4acd211237935b8e2d5b156cf2351fa8d4d8e82"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-016-51901.json",
+          "Sha256": "74c399b11b970cbd817268ce03ac0baec50610300b73b63067c69e28e2aa9d39"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-017-51901.json",
+          "Sha256": "9d207ce8e720645379bb6cc5702a9cbdacc0a3ee06420c660b01b41061ff5a76"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-018-51901.json",
+          "Sha256": "e6cba49bed283bba73a654ec83ec5f140500c52ccba07ac6cbcb0281ac3e166b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-019-51901.json",
+          "Sha256": "bf5b644fcdb1a32333e5b2f4bcc0fa93c6f8890163bbe496d20f1cee05a9bbf9"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-020-51901.json",
+          "Sha256": "8628a726f1c61c65e90caf1dd8c9a17c63e13c07665ba5c3b1069c858eff5ee5"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-021-51901.json",
+          "Sha256": "284eb54d9ab0d44cc031c6a0ad1674025d9cf091ca1f8b4c3b3d9cedb204c0ac"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-022-51901.json",
+          "Sha256": "dfd4e3173a9eaf210cefa04ebfa0f99570cad72867fb1e70bdaeaee73447e7be"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-023-51901.json",
+          "Sha256": "90b823e51d0e2edc54e6dc1adc827b36c2c9f56f7176f629c5b8e7a3f3005555"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/frames.json",
+          "Sha256": "2f4e8c10eb9493452e8e490d9900dac533520bd0773cb1c70de49c01518ac460"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/sources-2971.json",
+          "Sha256": "624dd1f5aba49a727577773fb04c1361567a7a87a1fa9a5826c8c811d60ded3b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/admission-2971.json",
+          "Sha256": "0d6a5df9bf0018fbcfef11d33352fe4ae86297e12fd643fa2eb4b0c43e4ace42"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/release-2971.json",
+          "Sha256": "60f7c92c56ba146618146bbd37328580239bdb2a91bbf84c4ac69cadb26a9bba"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/wrapper-batch.json",
+          "Sha256": "575de3a55d852ed007b1bddeac7a4e4fd7aa03d2237ece639c64cd050778225a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/wrapper-map-whole-append.log",
+          "Sha256": "05762a2880284d0b99bb3df6b50b903978eff426ee07eea1ca42abaaaf69ecb5"
+        },
+        {
+          "Path": "work/tmp/dual-gun-condition-catalog-014.json",
+          "Sha256": "1a1ea1426271fc88f88a1183769fd953d5b06918e2d0ea6f74a430dd6de3a639"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-road-gunmaster-left-017-triggered-51914-review.json",
+          "Sha256": "d6f6dc9b034b723446e083d6e9fec4e3ed5fbd89419efe45e1c6f33c61e70ec4"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-road-gunmaster-left-017-triggered-51914-review.json",
+        "Sha256": "d6f6dc9b034b723446e083d6e9fec4e3ed5fbd89419efe45e1c6f33c61e70ec4"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 0,
+      "SkillId": 51915,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-dual-pistol-road-gunmaster-left-017",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "source-triggered-skill",
+      "EffectStatus": "当前合法来源实际触发11次正结果/合计1541241；概率、精确公式及全部条件另验",
+      "Issue": "自动子技，无手动子请求；不冒充子技能学习或正登记。",
+      "TriggerSource": {
+        "ParentSkillId": 51901,
+        "ChildSkillId": 51915,
+        "RootEffectId": 50401,
+        "CarrierEffectId": 51946,
+        "EffectPath": [
+          50401,
+          51946
+        ],
+        "RoadNode": 16
+      },
+      "Facts": {
+        "LegalSource": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "ParentPositiveNativeRegistration": true,
+        "CurrentTriggerGraphQualified": true,
+        "SourceActiveAtInvocation": true,
+        "ExactTriggeredSkillResult": true,
+        "NoDirectChildRequest": true,
+        "PositiveNativeRegistration": false
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-000-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-001-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-002-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-003-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-004-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-005-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-006-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-007-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-008-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-009-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-010-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-011-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-012-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-013-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-014-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-015-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-016-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-017-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-018-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-019-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-020-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-021-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-022-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-023-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/admission-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/wrapper-map-whole-append.log",
+        "work/tmp/dual-gun-condition-catalog-014.json",
+        "work/tmp/skill-release-dual-pistol-road-gunmaster-left-017-triggered-51915-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-000-51901.json",
+          "Sha256": "3fc6311ccd884bf42ad7c911805eb49fbf60eeef3d44d479d98d3f9f372a0116"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-001-51901.json",
+          "Sha256": "264c48a566f6d4809a60a7fe09c707cc9bf7321d23f19e01ea45e6eb4d149041"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-002-51901.json",
+          "Sha256": "f387802fa4ec4606a3af9926717b0936c5b070bf9ac7b663f02cc387d8a864d6"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-003-51901.json",
+          "Sha256": "d2e90519303a742c3f596ed990013b092c41e7b904fcb39385a0691044dbd507"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-004-51901.json",
+          "Sha256": "89861aeb732ef06245eeb9baa3d3f923ae3545279ec84806e8206faf7ee3746b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-005-51901.json",
+          "Sha256": "c8afa8ab7d7458e3f3d2f743d1bacae7400867a9691aa60bcb5665b8297989c5"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-006-51901.json",
+          "Sha256": "21eb558ec03a37482f669d9c5cf4341e653743d2da05f930099292d253c72f7a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-007-51901.json",
+          "Sha256": "24f7e5f3481a6baa7b9707a7cdbb50754f4f10f1dc578215c25d95aab6df2402"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-008-51901.json",
+          "Sha256": "ef9d2d473e496d6e380641eaecf655e6d9c2ff858aaa6a7087bb9c7ba830420c"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-009-51901.json",
+          "Sha256": "d92dfae574564777fdcb16eaf1170deb1151a6d274727a23bd778cfbe9e04ce0"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-010-51901.json",
+          "Sha256": "5ea15970eec091ac5c3b99415989611b4358ecaadda71ff9535467ca55dcdef8"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-011-51901.json",
+          "Sha256": "bc358717c3c602e4e553ee2f03e872d95e7ef8c57771512705fbc98fbd6db340"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-012-51901.json",
+          "Sha256": "e25beeb4a3b8e58ad3b78c198949fa4907412e999932389043b6c146cff5812a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-013-51901.json",
+          "Sha256": "20ad17c03013fb24a4bb0ca313fc135d3b477b31641641a9cdac0b3c41c68034"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-014-51901.json",
+          "Sha256": "61cc29486e23a8a5ea2226f51f4a318a0c762b3b9a9efa1863912d8f35f93363"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-015-51901.json",
+          "Sha256": "bc2ac91f231dd4cb6e20c882e4acd211237935b8e2d5b156cf2351fa8d4d8e82"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-016-51901.json",
+          "Sha256": "74c399b11b970cbd817268ce03ac0baec50610300b73b63067c69e28e2aa9d39"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-017-51901.json",
+          "Sha256": "9d207ce8e720645379bb6cc5702a9cbdacc0a3ee06420c660b01b41061ff5a76"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-018-51901.json",
+          "Sha256": "e6cba49bed283bba73a654ec83ec5f140500c52ccba07ac6cbcb0281ac3e166b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-019-51901.json",
+          "Sha256": "bf5b644fcdb1a32333e5b2f4bcc0fa93c6f8890163bbe496d20f1cee05a9bbf9"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-020-51901.json",
+          "Sha256": "8628a726f1c61c65e90caf1dd8c9a17c63e13c07665ba5c3b1069c858eff5ee5"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-021-51901.json",
+          "Sha256": "284eb54d9ab0d44cc031c6a0ad1674025d9cf091ca1f8b4c3b3d9cedb204c0ac"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-022-51901.json",
+          "Sha256": "dfd4e3173a9eaf210cefa04ebfa0f99570cad72867fb1e70bdaeaee73447e7be"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-023-51901.json",
+          "Sha256": "90b823e51d0e2edc54e6dc1adc827b36c2c9f56f7176f629c5b8e7a3f3005555"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/frames.json",
+          "Sha256": "2f4e8c10eb9493452e8e490d9900dac533520bd0773cb1c70de49c01518ac460"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/sources-2971.json",
+          "Sha256": "624dd1f5aba49a727577773fb04c1361567a7a87a1fa9a5826c8c811d60ded3b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/admission-2971.json",
+          "Sha256": "0d6a5df9bf0018fbcfef11d33352fe4ae86297e12fd643fa2eb4b0c43e4ace42"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/release-2971.json",
+          "Sha256": "60f7c92c56ba146618146bbd37328580239bdb2a91bbf84c4ac69cadb26a9bba"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/wrapper-batch.json",
+          "Sha256": "575de3a55d852ed007b1bddeac7a4e4fd7aa03d2237ece639c64cd050778225a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/wrapper-map-whole-append.log",
+          "Sha256": "05762a2880284d0b99bb3df6b50b903978eff426ee07eea1ca42abaaaf69ecb5"
+        },
+        {
+          "Path": "work/tmp/dual-gun-condition-catalog-014.json",
+          "Sha256": "1a1ea1426271fc88f88a1183769fd953d5b06918e2d0ea6f74a430dd6de3a639"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-road-gunmaster-left-017-triggered-51915-review.json",
+          "Sha256": "8732ccb82d98f4cc9c794d8b2c29793daeb2c23809a19fadd55610cebdf7ff8e"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-road-gunmaster-left-017-triggered-51915-review.json",
+        "Sha256": "8732ccb82d98f4cc9c794d8b2c29793daeb2c23809a19fadd55610cebdf7ff8e"
+      }
+    },
+    {
+      "ClassMask": 16,
+      "Branch": 0,
+      "SkillId": 51916,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-dual-pistol-road-gunmaster-left-017",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "source-triggered-skill",
+      "EffectStatus": "当前合法来源实际触发14次正结果/合计1976034；概率、精确公式及全部条件另验",
+      "Issue": "自动子技，无手动子请求；不冒充子技能学习或正登记。",
+      "TriggerSource": {
+        "ParentSkillId": 51901,
+        "ChildSkillId": 51916,
+        "RootEffectId": 50401,
+        "CarrierEffectId": 51947,
+        "EffectPath": [
+          50401,
+          51947
+        ],
+        "RoadNode": 16
+      },
+      "Facts": {
+        "LegalSource": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true,
+        "ParentPositiveNativeRegistration": true,
+        "CurrentTriggerGraphQualified": true,
+        "SourceActiveAtInvocation": true,
+        "ExactTriggeredSkillResult": true,
+        "NoDirectChildRequest": true,
+        "PositiveNativeRegistration": false
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-000-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-001-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-002-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-003-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-004-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-005-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-006-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-007-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-008-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-009-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-010-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-011-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-012-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-013-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-014-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-015-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-016-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-017-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-018-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-019-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-020-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-021-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-022-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-023-51901.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/frames.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/sources-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/admission-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/release-2971.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/wrapper-batch.json",
+        "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/wrapper-map-whole-append.log",
+        "work/tmp/dual-gun-condition-catalog-014.json",
+        "work/tmp/skill-release-dual-pistol-road-gunmaster-left-017-triggered-51916-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-000-51901.json",
+          "Sha256": "3fc6311ccd884bf42ad7c911805eb49fbf60eeef3d44d479d98d3f9f372a0116"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-001-51901.json",
+          "Sha256": "264c48a566f6d4809a60a7fe09c707cc9bf7321d23f19e01ea45e6eb4d149041"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-002-51901.json",
+          "Sha256": "f387802fa4ec4606a3af9926717b0936c5b070bf9ac7b663f02cc387d8a864d6"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-003-51901.json",
+          "Sha256": "d2e90519303a742c3f596ed990013b092c41e7b904fcb39385a0691044dbd507"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-004-51901.json",
+          "Sha256": "89861aeb732ef06245eeb9baa3d3f923ae3545279ec84806e8206faf7ee3746b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-005-51901.json",
+          "Sha256": "c8afa8ab7d7458e3f3d2f743d1bacae7400867a9691aa60bcb5665b8297989c5"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-006-51901.json",
+          "Sha256": "21eb558ec03a37482f669d9c5cf4341e653743d2da05f930099292d253c72f7a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-007-51901.json",
+          "Sha256": "24f7e5f3481a6baa7b9707a7cdbb50754f4f10f1dc578215c25d95aab6df2402"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-008-51901.json",
+          "Sha256": "ef9d2d473e496d6e380641eaecf655e6d9c2ff858aaa6a7087bb9c7ba830420c"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-009-51901.json",
+          "Sha256": "d92dfae574564777fdcb16eaf1170deb1151a6d274727a23bd778cfbe9e04ce0"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-010-51901.json",
+          "Sha256": "5ea15970eec091ac5c3b99415989611b4358ecaadda71ff9535467ca55dcdef8"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-011-51901.json",
+          "Sha256": "bc358717c3c602e4e553ee2f03e872d95e7ef8c57771512705fbc98fbd6db340"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-012-51901.json",
+          "Sha256": "e25beeb4a3b8e58ad3b78c198949fa4907412e999932389043b6c146cff5812a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-013-51901.json",
+          "Sha256": "20ad17c03013fb24a4bb0ca313fc135d3b477b31641641a9cdac0b3c41c68034"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-014-51901.json",
+          "Sha256": "61cc29486e23a8a5ea2226f51f4a318a0c762b3b9a9efa1863912d8f35f93363"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-015-51901.json",
+          "Sha256": "bc2ac91f231dd4cb6e20c882e4acd211237935b8e2d5b156cf2351fa8d4d8e82"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-016-51901.json",
+          "Sha256": "74c399b11b970cbd817268ce03ac0baec50610300b73b63067c69e28e2aa9d39"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-017-51901.json",
+          "Sha256": "9d207ce8e720645379bb6cc5702a9cbdacc0a3ee06420c660b01b41061ff5a76"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-018-51901.json",
+          "Sha256": "e6cba49bed283bba73a654ec83ec5f140500c52ccba07ac6cbcb0281ac3e166b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-019-51901.json",
+          "Sha256": "bf5b644fcdb1a32333e5b2f4bcc0fa93c6f8890163bbe496d20f1cee05a9bbf9"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-020-51901.json",
+          "Sha256": "8628a726f1c61c65e90caf1dd8c9a17c63e13c07665ba5c3b1069c858eff5ee5"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-021-51901.json",
+          "Sha256": "284eb54d9ab0d44cc031c6a0ad1674025d9cf091ca1f8b4c3b3d9cedb204c0ac"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-022-51901.json",
+          "Sha256": "dfd4e3173a9eaf210cefa04ebfa0f99570cad72867fb1e70bdaeaee73447e7be"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/ordered-input-2971-023-51901.json",
+          "Sha256": "90b823e51d0e2edc54e6dc1adc827b36c2c9f56f7176f629c5b8e7a3f3005555"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/frames.json",
+          "Sha256": "2f4e8c10eb9493452e8e490d9900dac533520bd0773cb1c70de49c01518ac460"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/sources-2971.json",
+          "Sha256": "624dd1f5aba49a727577773fb04c1361567a7a87a1fa9a5826c8c811d60ded3b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/admission-2971.json",
+          "Sha256": "0d6a5df9bf0018fbcfef11d33352fe4ae86297e12fd643fa2eb4b0c43e4ace42"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/release-2971.json",
+          "Sha256": "60f7c92c56ba146618146bbd37328580239bdb2a91bbf84c4ac69cadb26a9bba"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/wrapper-batch.json",
+          "Sha256": "575de3a55d852ed007b1bddeac7a4e4fd7aa03d2237ece639c64cd050778225a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-dual-pistol-road-gunmaster-left-017/wrapper-map-whole-append.log",
+          "Sha256": "05762a2880284d0b99bb3df6b50b903978eff426ee07eea1ca42abaaaf69ecb5"
+        },
+        {
+          "Path": "work/tmp/dual-gun-condition-catalog-014.json",
+          "Sha256": "1a1ea1426271fc88f88a1183769fd953d5b06918e2d0ea6f74a430dd6de3a639"
+        },
+        {
+          "Path": "work/tmp/skill-release-dual-pistol-road-gunmaster-left-017-triggered-51916-review.json",
+          "Sha256": "979ccad4b8fc7301f295e9786b7c1a21e058e3adbe6288cb3fa93fbc01c65da6"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-dual-pistol-road-gunmaster-left-017-triggered-51916-review.json",
+        "Sha256": "979ccad4b8fc7301f295e9786b7c1a21e058e3adbe6288cb3fa93fbc01c65da6"
+      }
+    },
+    {
+      "ClassMask": 32,
+      "Branch": 0,
+      "SkillId": 52101,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-cannon-left-018",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体2次正结果/合计151974；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-cannon-left-018/input-2972-52101-0.json",
+        "work/logs/20261020/skill-release-cannon-left-018/frames.json",
+        "work/logs/20261020/skill-release-cannon-left-018/sources-2972.json",
+        "work/logs/20261020/skill-release-cannon-left-018/admission-2972.json",
+        "work/logs/20261020/skill-release-cannon-left-018/release-2972.json",
+        "work/logs/20261020/skill-release-cannon-left-018/wrapper-batch.json",
+        "work/logs/20261020/skill-release-cannon-left-018/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-cannon-left-018-52101-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/input-2972-52101-0.json",
+          "Sha256": "ac601af1c9b3c6a67a522f9871b566a34f14b52cd90f0a399daf30ffca75a983"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/frames.json",
+          "Sha256": "5580da75edcc6edec5c0de6ea69e8e8520de15e4dbae6e5416e50b16aaf66210"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/sources-2972.json",
+          "Sha256": "7ac98d334375d4a24a79dcc625137fd48f8885911f8790faec51c314140f4cb0"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/admission-2972.json",
+          "Sha256": "27de57b70f635fcad098c54c4672d823ed9d7875f934ddd3931f1583cc2c291a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/release-2972.json",
+          "Sha256": "a714531718a3996782bd99274af4e1141a5aca0d3f15d48cc14f7ce818d6d625"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/wrapper-batch.json",
+          "Sha256": "8818543d34cbeea3bde21ac800572e811a2ccbec78687c98f91df4fddf18a545"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/wrapper-map-whole-append.log",
+          "Sha256": "21f725661362c1d6382cddca1e605dbc60bb3b8d751b06eed6e56bb775284669"
+        },
+        {
+          "Path": "work/tmp/skill-release-cannon-left-018-52101-review.json",
+          "Sha256": "4026a1b742812062cf3b6176a08f6c6c8c0002a20eb02b7bca37b16bb88770f1"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-cannon-left-018-52101-review.json",
+        "Sha256": "4026a1b742812062cf3b6176a08f6c6c8c0002a20eb02b7bca37b16bb88770f1"
+      }
+    },
+    {
+      "ClassMask": 32,
+      "Branch": 0,
+      "SkillId": 52103,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-cannon-left-018",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体4次正结果/合计304917；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-cannon-left-018/input-2972-52103-1.json",
+        "work/logs/20261020/skill-release-cannon-left-018/frames.json",
+        "work/logs/20261020/skill-release-cannon-left-018/sources-2972.json",
+        "work/logs/20261020/skill-release-cannon-left-018/admission-2972.json",
+        "work/logs/20261020/skill-release-cannon-left-018/release-2972.json",
+        "work/logs/20261020/skill-release-cannon-left-018/wrapper-batch.json",
+        "work/logs/20261020/skill-release-cannon-left-018/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-cannon-left-018-52103-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/input-2972-52103-1.json",
+          "Sha256": "af194783f4277247e79b8341b62aa6476d9235025ada343afdfd7b2868ef40c9"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/frames.json",
+          "Sha256": "5580da75edcc6edec5c0de6ea69e8e8520de15e4dbae6e5416e50b16aaf66210"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/sources-2972.json",
+          "Sha256": "7ac98d334375d4a24a79dcc625137fd48f8885911f8790faec51c314140f4cb0"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/admission-2972.json",
+          "Sha256": "27de57b70f635fcad098c54c4672d823ed9d7875f934ddd3931f1583cc2c291a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/release-2972.json",
+          "Sha256": "a714531718a3996782bd99274af4e1141a5aca0d3f15d48cc14f7ce818d6d625"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/wrapper-batch.json",
+          "Sha256": "8818543d34cbeea3bde21ac800572e811a2ccbec78687c98f91df4fddf18a545"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/wrapper-map-whole-append.log",
+          "Sha256": "21f725661362c1d6382cddca1e605dbc60bb3b8d751b06eed6e56bb775284669"
+        },
+        {
+          "Path": "work/tmp/skill-release-cannon-left-018-52103-review.json",
+          "Sha256": "2c852025093ebe81dd0025b7951044bf33ed9ed373629f682c5ad90b3b75e54f"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-cannon-left-018-52103-review.json",
+        "Sha256": "2c852025093ebe81dd0025b7951044bf33ed9ed373629f682c5ad90b3b75e54f"
+      }
+    },
+    {
+      "ClassMask": 32,
+      "Branch": 0,
+      "SkillId": 52104,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-cannon-left-018",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体4次正结果/合计367633；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-cannon-left-018/input-2972-52104-2.json",
+        "work/logs/20261020/skill-release-cannon-left-018/frames.json",
+        "work/logs/20261020/skill-release-cannon-left-018/sources-2972.json",
+        "work/logs/20261020/skill-release-cannon-left-018/admission-2972.json",
+        "work/logs/20261020/skill-release-cannon-left-018/release-2972.json",
+        "work/logs/20261020/skill-release-cannon-left-018/wrapper-batch.json",
+        "work/logs/20261020/skill-release-cannon-left-018/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-cannon-left-018-52104-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/input-2972-52104-2.json",
+          "Sha256": "259fad916dfdb3a30062a5d278dc728212cdb2e03204310b2c194a5735d7555d"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/frames.json",
+          "Sha256": "5580da75edcc6edec5c0de6ea69e8e8520de15e4dbae6e5416e50b16aaf66210"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/sources-2972.json",
+          "Sha256": "7ac98d334375d4a24a79dcc625137fd48f8885911f8790faec51c314140f4cb0"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/admission-2972.json",
+          "Sha256": "27de57b70f635fcad098c54c4672d823ed9d7875f934ddd3931f1583cc2c291a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/release-2972.json",
+          "Sha256": "a714531718a3996782bd99274af4e1141a5aca0d3f15d48cc14f7ce818d6d625"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/wrapper-batch.json",
+          "Sha256": "8818543d34cbeea3bde21ac800572e811a2ccbec78687c98f91df4fddf18a545"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/wrapper-map-whole-append.log",
+          "Sha256": "21f725661362c1d6382cddca1e605dbc60bb3b8d751b06eed6e56bb775284669"
+        },
+        {
+          "Path": "work/tmp/skill-release-cannon-left-018-52104-review.json",
+          "Sha256": "60a2637deec0f86f09807968cd07b73f66f8ca5e98c51780cf9040377f3bcc74"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-cannon-left-018-52104-review.json",
+        "Sha256": "60a2637deec0f86f09807968cd07b73f66f8ca5e98c51780cf9040377f3bcc74"
+      }
+    },
+    {
+      "ClassMask": 32,
+      "Branch": 0,
+      "SkillId": 52105,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-cannon-left-018",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体4次正结果/合计364564；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-cannon-left-018/input-2972-52105-3.json",
+        "work/logs/20261020/skill-release-cannon-left-018/frames.json",
+        "work/logs/20261020/skill-release-cannon-left-018/sources-2972.json",
+        "work/logs/20261020/skill-release-cannon-left-018/admission-2972.json",
+        "work/logs/20261020/skill-release-cannon-left-018/release-2972.json",
+        "work/logs/20261020/skill-release-cannon-left-018/wrapper-batch.json",
+        "work/logs/20261020/skill-release-cannon-left-018/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-cannon-left-018-52105-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/input-2972-52105-3.json",
+          "Sha256": "bd227ae2af607f2f8943c5bb77b27beecddcdc9a189ab09aa0da708d99ef9fd4"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/frames.json",
+          "Sha256": "5580da75edcc6edec5c0de6ea69e8e8520de15e4dbae6e5416e50b16aaf66210"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/sources-2972.json",
+          "Sha256": "7ac98d334375d4a24a79dcc625137fd48f8885911f8790faec51c314140f4cb0"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/admission-2972.json",
+          "Sha256": "27de57b70f635fcad098c54c4672d823ed9d7875f934ddd3931f1583cc2c291a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/release-2972.json",
+          "Sha256": "a714531718a3996782bd99274af4e1141a5aca0d3f15d48cc14f7ce818d6d625"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/wrapper-batch.json",
+          "Sha256": "8818543d34cbeea3bde21ac800572e811a2ccbec78687c98f91df4fddf18a545"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/wrapper-map-whole-append.log",
+          "Sha256": "21f725661362c1d6382cddca1e605dbc60bb3b8d751b06eed6e56bb775284669"
+        },
+        {
+          "Path": "work/tmp/skill-release-cannon-left-018-52105-review.json",
+          "Sha256": "835d0dedd41cffd44f3028571e56a8628cbaf8cac6c00d3d84fb5c02863cb8c0"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-cannon-left-018-52105-review.json",
+        "Sha256": "835d0dedd41cffd44f3028571e56a8628cbaf8cac6c00d3d84fb5c02863cb8c0"
+      }
+    },
+    {
+      "ClassMask": 32,
+      "Branch": 0,
+      "SkillId": 52106,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-cannon-left-018",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体5次正结果/合计402654；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-cannon-left-018/input-2972-52106-4.json",
+        "work/logs/20261020/skill-release-cannon-left-018/frames.json",
+        "work/logs/20261020/skill-release-cannon-left-018/sources-2972.json",
+        "work/logs/20261020/skill-release-cannon-left-018/admission-2972.json",
+        "work/logs/20261020/skill-release-cannon-left-018/release-2972.json",
+        "work/logs/20261020/skill-release-cannon-left-018/wrapper-batch.json",
+        "work/logs/20261020/skill-release-cannon-left-018/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-cannon-left-018-52106-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/input-2972-52106-4.json",
+          "Sha256": "3cde24f55d5ffe4e2cb96f1ca4f38d9d30f80b436cc4afa5b9133d8c2b4b449b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/frames.json",
+          "Sha256": "5580da75edcc6edec5c0de6ea69e8e8520de15e4dbae6e5416e50b16aaf66210"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/sources-2972.json",
+          "Sha256": "7ac98d334375d4a24a79dcc625137fd48f8885911f8790faec51c314140f4cb0"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/admission-2972.json",
+          "Sha256": "27de57b70f635fcad098c54c4672d823ed9d7875f934ddd3931f1583cc2c291a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/release-2972.json",
+          "Sha256": "a714531718a3996782bd99274af4e1141a5aca0d3f15d48cc14f7ce818d6d625"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/wrapper-batch.json",
+          "Sha256": "8818543d34cbeea3bde21ac800572e811a2ccbec78687c98f91df4fddf18a545"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/wrapper-map-whole-append.log",
+          "Sha256": "21f725661362c1d6382cddca1e605dbc60bb3b8d751b06eed6e56bb775284669"
+        },
+        {
+          "Path": "work/tmp/skill-release-cannon-left-018-52106-review.json",
+          "Sha256": "b2325f66f49d9d08e80a65bab837e78299b7507e9ed941b593d2fd99a1bb0441"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-cannon-left-018-52106-review.json",
+        "Sha256": "b2325f66f49d9d08e80a65bab837e78299b7507e9ed941b593d2fd99a1bb0441"
+      }
+    },
+    {
+      "ClassMask": 32,
+      "Branch": 0,
+      "SkillId": 52107,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-cannon-left-018",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "held-full-key-up",
+      "EffectStatus": "已确认释放及本次动作/合法状态；完整效果另验",
+      "Issue": "原工具本体root门未捕获；由当前确定性self-child图与准确新原生状态独立证明释放。",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-cannon-left-018/input-2972-52107-5.json",
+        "work/logs/20261020/skill-release-cannon-left-018/frames.json",
+        "work/logs/20261020/skill-release-cannon-left-018/sources-2972.json",
+        "work/logs/20261020/skill-release-cannon-left-018/admission-2972.json",
+        "work/logs/20261020/skill-release-cannon-left-018/release-2972.json",
+        "work/logs/20261020/skill-release-cannon-left-018/wrapper-batch.json",
+        "work/logs/20261020/skill-release-cannon-left-018/wrapper-map-whole-append.log",
+        "work/tmp/cannon-actionless-catalog-018.json",
+        "work/tmp/skill-release-cannon-left-018-52107-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/input-2972-52107-5.json",
+          "Sha256": "9e80a7981c73e05849727f1f2e58942c35ac6cd6ff16cb63cb1630d337ee9575"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/frames.json",
+          "Sha256": "5580da75edcc6edec5c0de6ea69e8e8520de15e4dbae6e5416e50b16aaf66210"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/sources-2972.json",
+          "Sha256": "7ac98d334375d4a24a79dcc625137fd48f8885911f8790faec51c314140f4cb0"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/admission-2972.json",
+          "Sha256": "27de57b70f635fcad098c54c4672d823ed9d7875f934ddd3931f1583cc2c291a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/release-2972.json",
+          "Sha256": "a714531718a3996782bd99274af4e1141a5aca0d3f15d48cc14f7ce818d6d625"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/wrapper-batch.json",
+          "Sha256": "8818543d34cbeea3bde21ac800572e811a2ccbec78687c98f91df4fddf18a545"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/wrapper-map-whole-append.log",
+          "Sha256": "21f725661362c1d6382cddca1e605dbc60bb3b8d751b06eed6e56bb775284669"
+        },
+        {
+          "Path": "work/tmp/cannon-actionless-catalog-018.json",
+          "Sha256": "482dbfa6601d1efe997a1c47b6cecb4953f58e20ca1af1d43e37ff1fc41d528b"
+        },
+        {
+          "Path": "work/tmp/skill-release-cannon-left-018-52107-review.json",
+          "Sha256": "8c7726cdf7ec19152d3353e1c78218f9fcb69f1f28f20219954c26e150c6f5f2"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-cannon-left-018-52107-review.json",
+        "Sha256": "8c7726cdf7ec19152d3353e1c78218f9fcb69f1f28f20219954c26e150c6f5f2"
+      }
+    },
+    {
+      "ClassMask": 32,
+      "Branch": 0,
+      "SkillId": 52108,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-cannon-left-018",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "已确认释放及本次动作/合法状态；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-cannon-left-018/input-2972-52108-6.json",
+        "work/logs/20261020/skill-release-cannon-left-018/frames.json",
+        "work/logs/20261020/skill-release-cannon-left-018/sources-2972.json",
+        "work/logs/20261020/skill-release-cannon-left-018/admission-2972.json",
+        "work/logs/20261020/skill-release-cannon-left-018/release-2972.json",
+        "work/logs/20261020/skill-release-cannon-left-018/wrapper-batch.json",
+        "work/logs/20261020/skill-release-cannon-left-018/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-cannon-left-018-52108-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/input-2972-52108-6.json",
+          "Sha256": "535519dd3de8ec79405b11a4fbbbf59332a659f42c6e71e190d4518d073d7da8"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/frames.json",
+          "Sha256": "5580da75edcc6edec5c0de6ea69e8e8520de15e4dbae6e5416e50b16aaf66210"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/sources-2972.json",
+          "Sha256": "7ac98d334375d4a24a79dcc625137fd48f8885911f8790faec51c314140f4cb0"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/admission-2972.json",
+          "Sha256": "27de57b70f635fcad098c54c4672d823ed9d7875f934ddd3931f1583cc2c291a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/release-2972.json",
+          "Sha256": "a714531718a3996782bd99274af4e1141a5aca0d3f15d48cc14f7ce818d6d625"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/wrapper-batch.json",
+          "Sha256": "8818543d34cbeea3bde21ac800572e811a2ccbec78687c98f91df4fddf18a545"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/wrapper-map-whole-append.log",
+          "Sha256": "21f725661362c1d6382cddca1e605dbc60bb3b8d751b06eed6e56bb775284669"
+        },
+        {
+          "Path": "work/tmp/skill-release-cannon-left-018-52108-review.json",
+          "Sha256": "7fc3c2d9f985f1d1e81963ebcac515be16cb0bc159fd3df5012a27fbc77ea3a6"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-cannon-left-018-52108-review.json",
+        "Sha256": "7fc3c2d9f985f1d1e81963ebcac515be16cb0bc159fd3df5012a27fbc77ea3a6"
+      }
+    },
+    {
+      "ClassMask": 32,
+      "Branch": 0,
+      "SkillId": 52109,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-cannon-left-018",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "held-full-key-up",
+      "EffectStatus": "本体3次正结果/合计361200；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-cannon-left-018/input-2972-52109-7.json",
+        "work/logs/20261020/skill-release-cannon-left-018/frames.json",
+        "work/logs/20261020/skill-release-cannon-left-018/sources-2972.json",
+        "work/logs/20261020/skill-release-cannon-left-018/admission-2972.json",
+        "work/logs/20261020/skill-release-cannon-left-018/release-2972.json",
+        "work/logs/20261020/skill-release-cannon-left-018/wrapper-batch.json",
+        "work/logs/20261020/skill-release-cannon-left-018/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-cannon-left-018-52109-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/input-2972-52109-7.json",
+          "Sha256": "2ec4070b740d1bc53e08061aa92611bdf9ad0bd818eb88c6e25d0c4c249dafc6"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/frames.json",
+          "Sha256": "5580da75edcc6edec5c0de6ea69e8e8520de15e4dbae6e5416e50b16aaf66210"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/sources-2972.json",
+          "Sha256": "7ac98d334375d4a24a79dcc625137fd48f8885911f8790faec51c314140f4cb0"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/admission-2972.json",
+          "Sha256": "27de57b70f635fcad098c54c4672d823ed9d7875f934ddd3931f1583cc2c291a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/release-2972.json",
+          "Sha256": "a714531718a3996782bd99274af4e1141a5aca0d3f15d48cc14f7ce818d6d625"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/wrapper-batch.json",
+          "Sha256": "8818543d34cbeea3bde21ac800572e811a2ccbec78687c98f91df4fddf18a545"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/wrapper-map-whole-append.log",
+          "Sha256": "21f725661362c1d6382cddca1e605dbc60bb3b8d751b06eed6e56bb775284669"
+        },
+        {
+          "Path": "work/tmp/skill-release-cannon-left-018-52109-review.json",
+          "Sha256": "0beadc9d838dfe0a8acd20d2dc5927ab250d763974b7b204238e5b32f7b01ccb"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-cannon-left-018-52109-review.json",
+        "Sha256": "0beadc9d838dfe0a8acd20d2dc5927ab250d763974b7b204238e5b32f7b01ccb"
+      }
+    },
+    {
+      "ClassMask": 32,
+      "Branch": 0,
+      "SkillId": 52113,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-cannon-left-018",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体5次正结果/合计496635；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-cannon-left-018/input-2972-52113-8.json",
+        "work/logs/20261020/skill-release-cannon-left-018/frames.json",
+        "work/logs/20261020/skill-release-cannon-left-018/sources-2972.json",
+        "work/logs/20261020/skill-release-cannon-left-018/admission-2972.json",
+        "work/logs/20261020/skill-release-cannon-left-018/release-2972.json",
+        "work/logs/20261020/skill-release-cannon-left-018/wrapper-batch.json",
+        "work/logs/20261020/skill-release-cannon-left-018/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-cannon-left-018-52113-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/input-2972-52113-8.json",
+          "Sha256": "9a6da19a40cb0b148f65fc954921c161c4aaa2996455168f5ce54d55fc069842"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/frames.json",
+          "Sha256": "5580da75edcc6edec5c0de6ea69e8e8520de15e4dbae6e5416e50b16aaf66210"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/sources-2972.json",
+          "Sha256": "7ac98d334375d4a24a79dcc625137fd48f8885911f8790faec51c314140f4cb0"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/admission-2972.json",
+          "Sha256": "27de57b70f635fcad098c54c4672d823ed9d7875f934ddd3931f1583cc2c291a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/release-2972.json",
+          "Sha256": "a714531718a3996782bd99274af4e1141a5aca0d3f15d48cc14f7ce818d6d625"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/wrapper-batch.json",
+          "Sha256": "8818543d34cbeea3bde21ac800572e811a2ccbec78687c98f91df4fddf18a545"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-left-018/wrapper-map-whole-append.log",
+          "Sha256": "21f725661362c1d6382cddca1e605dbc60bb3b8d751b06eed6e56bb775284669"
+        },
+        {
+          "Path": "work/tmp/skill-release-cannon-left-018-52113-review.json",
+          "Sha256": "882fb7edb1f76e088897a9db8185781fe118b5fbd8b43bc05261f9931a0c177c"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-cannon-left-018-52113-review.json",
+        "Sha256": "882fb7edb1f76e088897a9db8185781fe118b5fbd8b43bc05261f9931a0c177c"
+      }
+    },
+    {
+      "ClassMask": 32,
+      "Branch": 1,
+      "SkillId": 52101,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-cannon-right-019",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体2次正结果/合计157289；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-cannon-right-019/input-2972-52101-0.json",
+        "work/logs/20261020/skill-release-cannon-right-019/frames.json",
+        "work/logs/20261020/skill-release-cannon-right-019/sources-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-019/admission-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-019/release-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-019/wrapper-batch.json",
+        "work/logs/20261020/skill-release-cannon-right-019/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-cannon-right-019-52101-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/input-2972-52101-0.json",
+          "Sha256": "d4d88d90b0b82a1467def6506f30e3f50ba0ce16f0d1b14222e26fed56313f77"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/frames.json",
+          "Sha256": "f8744c7766b42e7c9d83605c1084ee64f8ba15a6257eddad7cac4581da2369e2"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/sources-2972.json",
+          "Sha256": "0e5d7a494e255fc55dacb83f5cdcd3b7b12c2f09dfbf3ac799d9de824bc76c8f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/admission-2972.json",
+          "Sha256": "626b8a5b260f24cf06e6aa15b3f86b014236c3b10f05352cd9cb3e0358195bfb"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/release-2972.json",
+          "Sha256": "5ed57fe6aec254016c980a6f1d07caa6b31b43f5e051e9ec63f302fa8069b198"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/wrapper-batch.json",
+          "Sha256": "59fcdeb35e877a3b9aa9b38e4e16b67a9c022da12940789dc261b3b225067f00"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/wrapper-map-whole-append.log",
+          "Sha256": "306740caadabf109cbd66b7b537c36c0a09f62ac9587e927362e075559fd4ede"
+        },
+        {
+          "Path": "work/tmp/skill-release-cannon-right-019-52101-review.json",
+          "Sha256": "982f16ab90ee3ebe73fbf1e11ca2c437fa21743b69c703f0ccd94d3ed43b8bd9"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-cannon-right-019-52101-review.json",
+        "Sha256": "982f16ab90ee3ebe73fbf1e11ca2c437fa21743b69c703f0ccd94d3ed43b8bd9"
+      }
+    },
+    {
+      "ClassMask": 32,
+      "Branch": 1,
+      "SkillId": 52102,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-cannon-right-019",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体5次正结果/合计198425；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-cannon-right-019/input-2972-52102-1.json",
+        "work/logs/20261020/skill-release-cannon-right-019/frames.json",
+        "work/logs/20261020/skill-release-cannon-right-019/sources-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-019/admission-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-019/release-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-019/wrapper-batch.json",
+        "work/logs/20261020/skill-release-cannon-right-019/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-cannon-right-019-52102-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/input-2972-52102-1.json",
+          "Sha256": "b42b8968dd43b18fa4dde28d43d5f234624e5af399edf9899ca2096f5c5add31"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/frames.json",
+          "Sha256": "f8744c7766b42e7c9d83605c1084ee64f8ba15a6257eddad7cac4581da2369e2"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/sources-2972.json",
+          "Sha256": "0e5d7a494e255fc55dacb83f5cdcd3b7b12c2f09dfbf3ac799d9de824bc76c8f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/admission-2972.json",
+          "Sha256": "626b8a5b260f24cf06e6aa15b3f86b014236c3b10f05352cd9cb3e0358195bfb"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/release-2972.json",
+          "Sha256": "5ed57fe6aec254016c980a6f1d07caa6b31b43f5e051e9ec63f302fa8069b198"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/wrapper-batch.json",
+          "Sha256": "59fcdeb35e877a3b9aa9b38e4e16b67a9c022da12940789dc261b3b225067f00"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/wrapper-map-whole-append.log",
+          "Sha256": "306740caadabf109cbd66b7b537c36c0a09f62ac9587e927362e075559fd4ede"
+        },
+        {
+          "Path": "work/tmp/skill-release-cannon-right-019-52102-review.json",
+          "Sha256": "8f81ebb8a7630daf3a928d0a234b7305c0983b722fed4fa5632c27e124338e78"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-cannon-right-019-52102-review.json",
+        "Sha256": "8f81ebb8a7630daf3a928d0a234b7305c0983b722fed4fa5632c27e124338e78"
+      }
+    },
+    {
+      "ClassMask": 32,
+      "Branch": 1,
+      "SkillId": 52103,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-cannon-right-019",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体4次正结果/合计195190；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-cannon-right-019/input-2972-52103-2.json",
+        "work/logs/20261020/skill-release-cannon-right-019/frames.json",
+        "work/logs/20261020/skill-release-cannon-right-019/sources-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-019/admission-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-019/release-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-019/wrapper-batch.json",
+        "work/logs/20261020/skill-release-cannon-right-019/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-cannon-right-019-52103-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/input-2972-52103-2.json",
+          "Sha256": "c655a55918d618a85b6e0959aee9f5b92ceaffdcaf9ee784d2112e5f96940c64"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/frames.json",
+          "Sha256": "f8744c7766b42e7c9d83605c1084ee64f8ba15a6257eddad7cac4581da2369e2"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/sources-2972.json",
+          "Sha256": "0e5d7a494e255fc55dacb83f5cdcd3b7b12c2f09dfbf3ac799d9de824bc76c8f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/admission-2972.json",
+          "Sha256": "626b8a5b260f24cf06e6aa15b3f86b014236c3b10f05352cd9cb3e0358195bfb"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/release-2972.json",
+          "Sha256": "5ed57fe6aec254016c980a6f1d07caa6b31b43f5e051e9ec63f302fa8069b198"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/wrapper-batch.json",
+          "Sha256": "59fcdeb35e877a3b9aa9b38e4e16b67a9c022da12940789dc261b3b225067f00"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/wrapper-map-whole-append.log",
+          "Sha256": "306740caadabf109cbd66b7b537c36c0a09f62ac9587e927362e075559fd4ede"
+        },
+        {
+          "Path": "work/tmp/skill-release-cannon-right-019-52103-review.json",
+          "Sha256": "3319a9fbb9623ed4851b835e179873577a6b119b6ac913a679c35a972d3e6867"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-cannon-right-019-52103-review.json",
+        "Sha256": "3319a9fbb9623ed4851b835e179873577a6b119b6ac913a679c35a972d3e6867"
+      }
+    },
+    {
+      "ClassMask": 32,
+      "Branch": 1,
+      "SkillId": 52104,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-cannon-right-019",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体4次正结果/合计212765；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-cannon-right-019/input-2972-52104-3.json",
+        "work/logs/20261020/skill-release-cannon-right-019/frames.json",
+        "work/logs/20261020/skill-release-cannon-right-019/sources-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-019/admission-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-019/release-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-019/wrapper-batch.json",
+        "work/logs/20261020/skill-release-cannon-right-019/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-cannon-right-019-52104-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/input-2972-52104-3.json",
+          "Sha256": "4ea4992b6c6cda1bb2b560b54a6ba0e3e0c969e36cbfe63c93447da673ca3a62"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/frames.json",
+          "Sha256": "f8744c7766b42e7c9d83605c1084ee64f8ba15a6257eddad7cac4581da2369e2"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/sources-2972.json",
+          "Sha256": "0e5d7a494e255fc55dacb83f5cdcd3b7b12c2f09dfbf3ac799d9de824bc76c8f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/admission-2972.json",
+          "Sha256": "626b8a5b260f24cf06e6aa15b3f86b014236c3b10f05352cd9cb3e0358195bfb"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/release-2972.json",
+          "Sha256": "5ed57fe6aec254016c980a6f1d07caa6b31b43f5e051e9ec63f302fa8069b198"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/wrapper-batch.json",
+          "Sha256": "59fcdeb35e877a3b9aa9b38e4e16b67a9c022da12940789dc261b3b225067f00"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/wrapper-map-whole-append.log",
+          "Sha256": "306740caadabf109cbd66b7b537c36c0a09f62ac9587e927362e075559fd4ede"
+        },
+        {
+          "Path": "work/tmp/skill-release-cannon-right-019-52104-review.json",
+          "Sha256": "5bc3531b4a0399025cda15a266138d4a2ea5ded98cede2b5582dc1048c10ae59"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-cannon-right-019-52104-review.json",
+        "Sha256": "5bc3531b4a0399025cda15a266138d4a2ea5ded98cede2b5582dc1048c10ae59"
+      }
+    },
+    {
+      "ClassMask": 32,
+      "Branch": 1,
+      "SkillId": 52106,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-cannon-right-019",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体5次正结果/合计215904；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-cannon-right-019/input-2972-52106-4.json",
+        "work/logs/20261020/skill-release-cannon-right-019/frames.json",
+        "work/logs/20261020/skill-release-cannon-right-019/sources-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-019/admission-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-019/release-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-019/wrapper-batch.json",
+        "work/logs/20261020/skill-release-cannon-right-019/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-cannon-right-019-52106-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/input-2972-52106-4.json",
+          "Sha256": "89f09c61a941a24c1f63ec55e5b8dc0fd87c6823ba453af603cfe73acfc62557"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/frames.json",
+          "Sha256": "f8744c7766b42e7c9d83605c1084ee64f8ba15a6257eddad7cac4581da2369e2"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/sources-2972.json",
+          "Sha256": "0e5d7a494e255fc55dacb83f5cdcd3b7b12c2f09dfbf3ac799d9de824bc76c8f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/admission-2972.json",
+          "Sha256": "626b8a5b260f24cf06e6aa15b3f86b014236c3b10f05352cd9cb3e0358195bfb"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/release-2972.json",
+          "Sha256": "5ed57fe6aec254016c980a6f1d07caa6b31b43f5e051e9ec63f302fa8069b198"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/wrapper-batch.json",
+          "Sha256": "59fcdeb35e877a3b9aa9b38e4e16b67a9c022da12940789dc261b3b225067f00"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/wrapper-map-whole-append.log",
+          "Sha256": "306740caadabf109cbd66b7b537c36c0a09f62ac9587e927362e075559fd4ede"
+        },
+        {
+          "Path": "work/tmp/skill-release-cannon-right-019-52106-review.json",
+          "Sha256": "8b5bac4b241bd81c82f2bdcb1e8ff89a8aa5c814618654f6bc624140296963af"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-cannon-right-019-52106-review.json",
+        "Sha256": "8b5bac4b241bd81c82f2bdcb1e8ff89a8aa5c814618654f6bc624140296963af"
+      }
+    },
+    {
+      "ClassMask": 32,
+      "Branch": 1,
+      "SkillId": 52108,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-cannon-right-019",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "已确认释放及本次动作/合法状态；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-cannon-right-019/input-2972-52108-5.json",
+        "work/logs/20261020/skill-release-cannon-right-019/frames.json",
+        "work/logs/20261020/skill-release-cannon-right-019/sources-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-019/admission-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-019/release-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-019/wrapper-batch.json",
+        "work/logs/20261020/skill-release-cannon-right-019/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-cannon-right-019-52108-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/input-2972-52108-5.json",
+          "Sha256": "3fc2188dca5370689c5b954ca066989482e5df84f23111af786225fe823365b0"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/frames.json",
+          "Sha256": "f8744c7766b42e7c9d83605c1084ee64f8ba15a6257eddad7cac4581da2369e2"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/sources-2972.json",
+          "Sha256": "0e5d7a494e255fc55dacb83f5cdcd3b7b12c2f09dfbf3ac799d9de824bc76c8f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/admission-2972.json",
+          "Sha256": "626b8a5b260f24cf06e6aa15b3f86b014236c3b10f05352cd9cb3e0358195bfb"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/release-2972.json",
+          "Sha256": "5ed57fe6aec254016c980a6f1d07caa6b31b43f5e051e9ec63f302fa8069b198"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/wrapper-batch.json",
+          "Sha256": "59fcdeb35e877a3b9aa9b38e4e16b67a9c022da12940789dc261b3b225067f00"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/wrapper-map-whole-append.log",
+          "Sha256": "306740caadabf109cbd66b7b537c36c0a09f62ac9587e927362e075559fd4ede"
+        },
+        {
+          "Path": "work/tmp/skill-release-cannon-right-019-52108-review.json",
+          "Sha256": "a3fe0084990be5f930dc63d72e5b3b9b8b3dd79e623fde29494ec65043941744"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-cannon-right-019-52108-review.json",
+        "Sha256": "a3fe0084990be5f930dc63d72e5b3b9b8b3dd79e623fde29494ec65043941744"
+      }
+    },
+    {
+      "ClassMask": 32,
+      "Branch": 1,
+      "SkillId": 52110,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-cannon-right-019",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "已确认释放及本次动作/合法状态；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-cannon-right-019/input-2972-52110-6.json",
+        "work/logs/20261020/skill-release-cannon-right-019/frames.json",
+        "work/logs/20261020/skill-release-cannon-right-019/sources-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-019/admission-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-019/release-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-019/wrapper-batch.json",
+        "work/logs/20261020/skill-release-cannon-right-019/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-cannon-right-019-52110-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/input-2972-52110-6.json",
+          "Sha256": "490e209b52db86a9c0c4cabe22a9e6744f1196b5f61ef2b20dce6f885834afcb"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/frames.json",
+          "Sha256": "f8744c7766b42e7c9d83605c1084ee64f8ba15a6257eddad7cac4581da2369e2"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/sources-2972.json",
+          "Sha256": "0e5d7a494e255fc55dacb83f5cdcd3b7b12c2f09dfbf3ac799d9de824bc76c8f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/admission-2972.json",
+          "Sha256": "626b8a5b260f24cf06e6aa15b3f86b014236c3b10f05352cd9cb3e0358195bfb"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/release-2972.json",
+          "Sha256": "5ed57fe6aec254016c980a6f1d07caa6b31b43f5e051e9ec63f302fa8069b198"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/wrapper-batch.json",
+          "Sha256": "59fcdeb35e877a3b9aa9b38e4e16b67a9c022da12940789dc261b3b225067f00"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/wrapper-map-whole-append.log",
+          "Sha256": "306740caadabf109cbd66b7b537c36c0a09f62ac9587e927362e075559fd4ede"
+        },
+        {
+          "Path": "work/tmp/skill-release-cannon-right-019-52110-review.json",
+          "Sha256": "1687e04425450f8033cbe1dfa4a0acb0ce4ba363a97119be821da60e2791bf5c"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-cannon-right-019-52110-review.json",
+        "Sha256": "1687e04425450f8033cbe1dfa4a0acb0ce4ba363a97119be821da60e2791bf5c"
+      }
+    },
+    {
+      "ClassMask": 32,
+      "Branch": 1,
+      "SkillId": 52881,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-cannon-right-019",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体4次正结果/合计230034；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-cannon-right-019/input-2972-52881-7.json",
+        "work/logs/20261020/skill-release-cannon-right-019/frames.json",
+        "work/logs/20261020/skill-release-cannon-right-019/sources-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-019/admission-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-019/release-2972.json",
+        "work/logs/20261020/skill-release-cannon-right-019/wrapper-batch.json",
+        "work/logs/20261020/skill-release-cannon-right-019/wrapper-map-whole-append.log",
+        "work/tmp/skill-release-cannon-right-019-52881-review.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/input-2972-52881-7.json",
+          "Sha256": "c955e92af4476b2068ffadab56779c3f9daf9c148685acbbf13e48bd6f02b4cd"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/frames.json",
+          "Sha256": "f8744c7766b42e7c9d83605c1084ee64f8ba15a6257eddad7cac4581da2369e2"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/sources-2972.json",
+          "Sha256": "0e5d7a494e255fc55dacb83f5cdcd3b7b12c2f09dfbf3ac799d9de824bc76c8f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/admission-2972.json",
+          "Sha256": "626b8a5b260f24cf06e6aa15b3f86b014236c3b10f05352cd9cb3e0358195bfb"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/release-2972.json",
+          "Sha256": "5ed57fe6aec254016c980a6f1d07caa6b31b43f5e051e9ec63f302fa8069b198"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/wrapper-batch.json",
+          "Sha256": "59fcdeb35e877a3b9aa9b38e4e16b67a9c022da12940789dc261b3b225067f00"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-cannon-right-019/wrapper-map-whole-append.log",
+          "Sha256": "306740caadabf109cbd66b7b537c36c0a09f62ac9587e927362e075559fd4ede"
+        },
+        {
+          "Path": "work/tmp/skill-release-cannon-right-019-52881-review.json",
+          "Sha256": "b586e60ee872432738efab03c2521b28e753b4cdba0e9275206e7bd15b237d67"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-cannon-right-019-52881-review.json",
+        "Sha256": "b586e60ee872432738efab03c2521b28e753b4cdba0e9275206e7bd15b237d67"
+      }
+    }
+  ]
+}

@@ -1,0 +1,711 @@
+{
+  "SchemaVersion": 1,
+  "Records": [
+    {
+      "ClassMask": 1024,
+      "Branch": 0,
+      "SkillId": 52879,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-tachi-left-normal-051",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体3次正结果/合计168700；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-tachi-left-normal-051/ordered-input-2975-007-52879.json",
+        "work/logs/20261020/skill-release-tachi-left-normal-051/frames.json",
+        "work/logs/20261020/skill-release-tachi-left-normal-051/sources-2975.json",
+        "work/logs/20261020/skill-release-tachi-left-normal-051/admission-2975.json",
+        "work/logs/20261020/skill-release-tachi-left-normal-051/release-2975.json",
+        "work/logs/20261020/skill-release-tachi-left-normal-051/wrapper-batch.json",
+        "work/logs/20261020/skill-release-tachi-left-normal-051/wrapper-map-whole-append.log",
+        "work/logs/20261020/skill-release-tachi-left-normal-051/wrapper-map-whole-append.stderr.log",
+        "work/tmp/skill-release-tachi-left-normal-051-52879-review-20261020.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-left-normal-051/ordered-input-2975-007-52879.json",
+          "Sha256": "91a9715d92e82e9744cda76d9f410ab7b2f03ca87289f75c863845af34067924"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-left-normal-051/frames.json",
+          "Sha256": "c00382b5264b7049f0dd7a500461888e451f85c48177cdf7c1fe09ffcbd4c81f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-left-normal-051/sources-2975.json",
+          "Sha256": "17e94036e4112567b1ad2d1d1ba34ee70b9f02be6e5b4d1c7ed04b83a2d4eed1"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-left-normal-051/admission-2975.json",
+          "Sha256": "d710c76c9b1f863886eae1141d8679e1feb77f8ad3cf2d7259b4a81e06fae09e"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-left-normal-051/release-2975.json",
+          "Sha256": "502d76a80483a38a37c69ea3995ffb6558d0baff83b2625acaa9aea82bfdf158"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-left-normal-051/wrapper-batch.json",
+          "Sha256": "566c674dc2c06699bedc813b9c0b4aa2753c82c7cf76601a5358713e73cce5bb"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-left-normal-051/wrapper-map-whole-append.log",
+          "Sha256": "61283daf350cf897b9335a6462da3ab220081f50437c37bf5f567e606f2cafcd"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-left-normal-051/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/skill-release-tachi-left-normal-051-52879-review-20261020.json",
+          "Sha256": "15041b4c9e2d25d1ac0c5b6f7bc8e428a68e1928239de535276a22ac785eacc6"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-tachi-left-normal-051-52879-review-20261020.json",
+        "Sha256": "15041b4c9e2d25d1ac0c5b6f7bc8e428a68e1928239de535276a22ac785eacc6"
+      }
+    },
+    {
+      "ClassMask": 1024,
+      "Branch": 0,
+      "SkillId": 52404,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-tachi-left-movement-052",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体1次正结果/合计125659；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-tachi-left-movement-052/input-2975-52404-0.json",
+        "work/logs/20261020/skill-release-tachi-left-movement-052/frames.json",
+        "work/logs/20261020/skill-release-tachi-left-movement-052/sources-2975.json",
+        "work/logs/20261020/skill-release-tachi-left-movement-052/admission-2975.json",
+        "work/logs/20261020/skill-release-tachi-left-movement-052/release-2975.json",
+        "work/logs/20261020/skill-release-tachi-left-movement-052/wrapper-batch.json",
+        "work/logs/20261020/skill-release-tachi-left-movement-052/wrapper-map-whole-append.log",
+        "work/logs/20261020/skill-release-tachi-left-movement-052/wrapper-map-whole-append.stderr.log",
+        "work/tmp/tachi-acceptance-catalog-20261020.json",
+        "work/tmp/skill-release-tachi-left-movement-052-52404-review-20261020.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-left-movement-052/input-2975-52404-0.json",
+          "Sha256": "16042ca111cf943c59358353dab25e8173afa31e7ac425571f036b3a9dc3d4dc"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-left-movement-052/frames.json",
+          "Sha256": "2258441d3168c665ed0f836ff572cda8e53a647377e44261d2f57469f8ec7bb2"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-left-movement-052/sources-2975.json",
+          "Sha256": "17e94036e4112567b1ad2d1d1ba34ee70b9f02be6e5b4d1c7ed04b83a2d4eed1"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-left-movement-052/admission-2975.json",
+          "Sha256": "53ac93cd8d5b71d91468674f785edc4bdee4c9d3f05b937747983898068babfe"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-left-movement-052/release-2975.json",
+          "Sha256": "2c06aaad12e1c1c4cab3395135a34cf3c649ebf89e4c963586202c9d0ee49a9b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-left-movement-052/wrapper-batch.json",
+          "Sha256": "98f2cb097c083dc68a0104721ec795b2ae72de41e0e38e4763f44f8bc890e0e1"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-left-movement-052/wrapper-map-whole-append.log",
+          "Sha256": "12e647784fb762b08d7141efad6a298eebad970c5eb0efc637c008832d683931"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-left-movement-052/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/tachi-acceptance-catalog-20261020.json",
+          "Sha256": "85051be6911bb380da3ccbb24fdeb4744a1431bf40a26351852c6db81086da8f"
+        },
+        {
+          "Path": "work/tmp/skill-release-tachi-left-movement-052-52404-review-20261020.json",
+          "Sha256": "5e64b950830d0d525ea0a60a2fce2dc6fbcf6401115534c77c98a402b2a2f62a"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-tachi-left-movement-052-52404-review-20261020.json",
+        "Sha256": "5e64b950830d0d525ea0a60a2fce2dc6fbcf6401115534c77c98a402b2a2f62a"
+      }
+    },
+    {
+      "ClassMask": 1024,
+      "Branch": 1,
+      "SkillId": 52401,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-tachi-right-normal-053",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体3次正结果/合计127907；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-tachi-right-normal-053/ordered-input-2975-000-52401.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/frames.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/sources-2975.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/admission-2975.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/release-2975.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-batch.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-map-whole-append.log",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-map-whole-append.stderr.log",
+        "work/tmp/tachi-acceptance-catalog-20261020.json",
+        "work/tmp/skill-release-tachi-right-normal-053-52401-review-20261020.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/ordered-input-2975-000-52401.json",
+          "Sha256": "2eff669017965369e3500f9eac8b70a861ebc69c728edfb1db715e4bbcebe9a0"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/frames.json",
+          "Sha256": "dc9607ec548e7f27661c929f52a27bc26dc48ea34784eb3fd1ccee33675ad67a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/sources-2975.json",
+          "Sha256": "91552aa629630e1190efae1aebb7b4b601b40b6ecb1d36dcf8c64febe9825690"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/admission-2975.json",
+          "Sha256": "016850bb3d5409a158b2ad27ea01aee62a567b52d1ab6f71b1d29e4412dced51"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/release-2975.json",
+          "Sha256": "a6bbc3f3ffc78ef634849d0bfe4d73adef85dcc7f9794224efaf1f4780a8622f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-batch.json",
+          "Sha256": "01553258c0a059935a03e847bf718fefd1dc1d4ee7fd5d5809ec525c9ea29a76"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-map-whole-append.log",
+          "Sha256": "bbd4000de98f6f2cc696eb22a40cc369061739eb3afe855829087aed58fa5d79"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/tachi-acceptance-catalog-20261020.json",
+          "Sha256": "85051be6911bb380da3ccbb24fdeb4744a1431bf40a26351852c6db81086da8f"
+        },
+        {
+          "Path": "work/tmp/skill-release-tachi-right-normal-053-52401-review-20261020.json",
+          "Sha256": "5b113f4d337031961cfd8e58abff76818b457fb016017e082bbbfe98b0d86842"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-tachi-right-normal-053-52401-review-20261020.json",
+        "Sha256": "5b113f4d337031961cfd8e58abff76818b457fb016017e082bbbfe98b0d86842"
+      }
+    },
+    {
+      "ClassMask": 1024,
+      "Branch": 1,
+      "SkillId": 52402,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-tachi-right-normal-053",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体3次正结果/合计124460；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-tachi-right-normal-053/ordered-input-2975-001-52402.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/frames.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/sources-2975.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/admission-2975.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/release-2975.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-batch.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-map-whole-append.log",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-map-whole-append.stderr.log",
+        "work/tmp/tachi-acceptance-catalog-20261020.json",
+        "work/tmp/skill-release-tachi-right-normal-053-52402-review-20261020.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/ordered-input-2975-001-52402.json",
+          "Sha256": "4cb4dd8887b399f1666bc6cc5818b34ac5f78ba4d1dc9e7e07a17b549c226c22"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/frames.json",
+          "Sha256": "dc9607ec548e7f27661c929f52a27bc26dc48ea34784eb3fd1ccee33675ad67a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/sources-2975.json",
+          "Sha256": "91552aa629630e1190efae1aebb7b4b601b40b6ecb1d36dcf8c64febe9825690"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/admission-2975.json",
+          "Sha256": "016850bb3d5409a158b2ad27ea01aee62a567b52d1ab6f71b1d29e4412dced51"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/release-2975.json",
+          "Sha256": "a6bbc3f3ffc78ef634849d0bfe4d73adef85dcc7f9794224efaf1f4780a8622f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-batch.json",
+          "Sha256": "01553258c0a059935a03e847bf718fefd1dc1d4ee7fd5d5809ec525c9ea29a76"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-map-whole-append.log",
+          "Sha256": "bbd4000de98f6f2cc696eb22a40cc369061739eb3afe855829087aed58fa5d79"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/tachi-acceptance-catalog-20261020.json",
+          "Sha256": "85051be6911bb380da3ccbb24fdeb4744a1431bf40a26351852c6db81086da8f"
+        },
+        {
+          "Path": "work/tmp/skill-release-tachi-right-normal-053-52402-review-20261020.json",
+          "Sha256": "43090df460fcdb0c23f56331105fbced3cef2cd82d0e7052eef6d61b2531c3d1"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-tachi-right-normal-053-52402-review-20261020.json",
+        "Sha256": "43090df460fcdb0c23f56331105fbced3cef2cd82d0e7052eef6d61b2531c3d1"
+      }
+    },
+    {
+      "ClassMask": 1024,
+      "Branch": 1,
+      "SkillId": 52403,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-tachi-right-normal-053",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "已确认释放及本次动作/合法状态；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-tachi-right-normal-053/ordered-input-2975-002-52403.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/frames.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/sources-2975.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/admission-2975.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/release-2975.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-batch.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-map-whole-append.log",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-map-whole-append.stderr.log",
+        "work/tmp/tachi-acceptance-catalog-20261020.json",
+        "work/tmp/skill-release-tachi-right-normal-053-52403-review-20261020.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/ordered-input-2975-002-52403.json",
+          "Sha256": "778f13b11a70015dc59eca13730b325a69b679563b5766fc7cbdab696405d136"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/frames.json",
+          "Sha256": "dc9607ec548e7f27661c929f52a27bc26dc48ea34784eb3fd1ccee33675ad67a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/sources-2975.json",
+          "Sha256": "91552aa629630e1190efae1aebb7b4b601b40b6ecb1d36dcf8c64febe9825690"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/admission-2975.json",
+          "Sha256": "016850bb3d5409a158b2ad27ea01aee62a567b52d1ab6f71b1d29e4412dced51"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/release-2975.json",
+          "Sha256": "a6bbc3f3ffc78ef634849d0bfe4d73adef85dcc7f9794224efaf1f4780a8622f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-batch.json",
+          "Sha256": "01553258c0a059935a03e847bf718fefd1dc1d4ee7fd5d5809ec525c9ea29a76"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-map-whole-append.log",
+          "Sha256": "bbd4000de98f6f2cc696eb22a40cc369061739eb3afe855829087aed58fa5d79"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/tachi-acceptance-catalog-20261020.json",
+          "Sha256": "85051be6911bb380da3ccbb24fdeb4744a1431bf40a26351852c6db81086da8f"
+        },
+        {
+          "Path": "work/tmp/skill-release-tachi-right-normal-053-52403-review-20261020.json",
+          "Sha256": "c6b0bd48691c09195eeaa9cead169eaf98f188607667dc05c6176edecd98dd6f"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-tachi-right-normal-053-52403-review-20261020.json",
+        "Sha256": "c6b0bd48691c09195eeaa9cead169eaf98f188607667dc05c6176edecd98dd6f"
+      }
+    },
+    {
+      "ClassMask": 1024,
+      "Branch": 1,
+      "SkillId": 52405,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-tachi-right-normal-053",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "held-full-key-up",
+      "EffectStatus": "本体1次正结果/合计284938；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-tachi-right-normal-053/ordered-input-2975-003-52405.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/frames.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/sources-2975.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/admission-2975.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/release-2975.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-batch.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-map-whole-append.log",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-map-whole-append.stderr.log",
+        "work/tmp/tachi-acceptance-catalog-20261020.json",
+        "work/tmp/skill-release-tachi-right-normal-053-52405-review-20261020.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/ordered-input-2975-003-52405.json",
+          "Sha256": "aac982dbdbf17ea5c4e00417b7169d622b93f17a955398e6d025dec773bbfc72"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/frames.json",
+          "Sha256": "dc9607ec548e7f27661c929f52a27bc26dc48ea34784eb3fd1ccee33675ad67a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/sources-2975.json",
+          "Sha256": "91552aa629630e1190efae1aebb7b4b601b40b6ecb1d36dcf8c64febe9825690"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/admission-2975.json",
+          "Sha256": "016850bb3d5409a158b2ad27ea01aee62a567b52d1ab6f71b1d29e4412dced51"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/release-2975.json",
+          "Sha256": "a6bbc3f3ffc78ef634849d0bfe4d73adef85dcc7f9794224efaf1f4780a8622f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-batch.json",
+          "Sha256": "01553258c0a059935a03e847bf718fefd1dc1d4ee7fd5d5809ec525c9ea29a76"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-map-whole-append.log",
+          "Sha256": "bbd4000de98f6f2cc696eb22a40cc369061739eb3afe855829087aed58fa5d79"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/tachi-acceptance-catalog-20261020.json",
+          "Sha256": "85051be6911bb380da3ccbb24fdeb4744a1431bf40a26351852c6db81086da8f"
+        },
+        {
+          "Path": "work/tmp/skill-release-tachi-right-normal-053-52405-review-20261020.json",
+          "Sha256": "5d9f0cef9776d7192e707620b68ac4f75c1520288adea1d6e3008782cfc75053"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-tachi-right-normal-053-52405-review-20261020.json",
+        "Sha256": "5d9f0cef9776d7192e707620b68ac4f75c1520288adea1d6e3008782cfc75053"
+      }
+    },
+    {
+      "ClassMask": 1024,
+      "Branch": 1,
+      "SkillId": 52411,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-tachi-right-normal-053",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体1次正结果/合计200755；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-tachi-right-normal-053/ordered-input-2975-004-52411.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/frames.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/sources-2975.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/admission-2975.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/release-2975.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-batch.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-map-whole-append.log",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-map-whole-append.stderr.log",
+        "work/tmp/tachi-acceptance-catalog-20261020.json",
+        "work/tmp/skill-release-tachi-right-normal-053-52411-review-20261020.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/ordered-input-2975-004-52411.json",
+          "Sha256": "32f72329f0b2517fe9b460284f74917ee3db9405d34c3f11653b58a9e8b28329"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/frames.json",
+          "Sha256": "dc9607ec548e7f27661c929f52a27bc26dc48ea34784eb3fd1ccee33675ad67a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/sources-2975.json",
+          "Sha256": "91552aa629630e1190efae1aebb7b4b601b40b6ecb1d36dcf8c64febe9825690"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/admission-2975.json",
+          "Sha256": "016850bb3d5409a158b2ad27ea01aee62a567b52d1ab6f71b1d29e4412dced51"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/release-2975.json",
+          "Sha256": "a6bbc3f3ffc78ef634849d0bfe4d73adef85dcc7f9794224efaf1f4780a8622f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-batch.json",
+          "Sha256": "01553258c0a059935a03e847bf718fefd1dc1d4ee7fd5d5809ec525c9ea29a76"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-map-whole-append.log",
+          "Sha256": "bbd4000de98f6f2cc696eb22a40cc369061739eb3afe855829087aed58fa5d79"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/tachi-acceptance-catalog-20261020.json",
+          "Sha256": "85051be6911bb380da3ccbb24fdeb4744a1431bf40a26351852c6db81086da8f"
+        },
+        {
+          "Path": "work/tmp/skill-release-tachi-right-normal-053-52411-review-20261020.json",
+          "Sha256": "60354687b70d14231b8bc8f8c6220a0e974394a1a3c92a6e1c38baa539d61fa7"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-tachi-right-normal-053-52411-review-20261020.json",
+        "Sha256": "60354687b70d14231b8bc8f8c6220a0e974394a1a3c92a6e1c38baa539d61fa7"
+      }
+    },
+    {
+      "ClassMask": 1024,
+      "Branch": 1,
+      "SkillId": 52416,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-tachi-right-normal-053",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体1次正结果/合计162230；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-tachi-right-normal-053/ordered-input-2975-005-52416.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/frames.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/sources-2975.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/admission-2975.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/release-2975.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-batch.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-map-whole-append.log",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-map-whole-append.stderr.log",
+        "work/tmp/tachi-acceptance-catalog-20261020.json",
+        "work/tmp/skill-release-tachi-right-normal-053-52416-review-20261020.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/ordered-input-2975-005-52416.json",
+          "Sha256": "c1f3bd1f3e6c80496e25bb7c3da79aca88a016a0d2bd3593c0d7efbd6dbb649b"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/frames.json",
+          "Sha256": "dc9607ec548e7f27661c929f52a27bc26dc48ea34784eb3fd1ccee33675ad67a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/sources-2975.json",
+          "Sha256": "91552aa629630e1190efae1aebb7b4b601b40b6ecb1d36dcf8c64febe9825690"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/admission-2975.json",
+          "Sha256": "016850bb3d5409a158b2ad27ea01aee62a567b52d1ab6f71b1d29e4412dced51"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/release-2975.json",
+          "Sha256": "a6bbc3f3ffc78ef634849d0bfe4d73adef85dcc7f9794224efaf1f4780a8622f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-batch.json",
+          "Sha256": "01553258c0a059935a03e847bf718fefd1dc1d4ee7fd5d5809ec525c9ea29a76"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-map-whole-append.log",
+          "Sha256": "bbd4000de98f6f2cc696eb22a40cc369061739eb3afe855829087aed58fa5d79"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/tachi-acceptance-catalog-20261020.json",
+          "Sha256": "85051be6911bb380da3ccbb24fdeb4744a1431bf40a26351852c6db81086da8f"
+        },
+        {
+          "Path": "work/tmp/skill-release-tachi-right-normal-053-52416-review-20261020.json",
+          "Sha256": "9375291f5e25b64c1a7f696e2cb5bed31b146e795b471102f4963a8fdd1e290c"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-tachi-right-normal-053-52416-review-20261020.json",
+        "Sha256": "9375291f5e25b64c1a7f696e2cb5bed31b146e795b471102f4963a8fdd1e290c"
+      }
+    },
+    {
+      "ClassMask": 1024,
+      "Branch": 1,
+      "SkillId": 52417,
+      "Status": "已通过",
+      "Counted": true,
+      "Batch": "skill-release-tachi-right-normal-053",
+      "VerifiedAt": "2026-10-20",
+      "InputKind": "ordinary",
+      "EffectStatus": "本体6次正结果/合计183278；完整效果另验",
+      "Issue": "",
+      "Facts": {
+        "LegalSource": true,
+        "PositiveNativeRegistration": true,
+        "Accepted": true,
+        "ActionOrQualifiedActionlessEffect": true,
+        "FullObservation": true,
+        "NoUnexpectedFailureOrCancellation": true,
+        "ActualConfirmedRelease": true
+      },
+      "Evidence": [
+        "work/logs/20261020/skill-release-tachi-right-normal-053/ordered-input-2975-006-52417.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/frames.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/sources-2975.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/admission-2975.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/release-2975.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-batch.json",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-map-whole-append.log",
+        "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-map-whole-append.stderr.log",
+        "work/tmp/tachi-acceptance-catalog-20261020.json",
+        "work/tmp/skill-release-tachi-right-normal-053-52417-review-20261020.json"
+      ],
+      "EvidenceHashes": [
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/ordered-input-2975-006-52417.json",
+          "Sha256": "2c30b4f8c590b68157c56029935f4b7ca583c4565ae1a7742731dedb3654594e"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/frames.json",
+          "Sha256": "dc9607ec548e7f27661c929f52a27bc26dc48ea34784eb3fd1ccee33675ad67a"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/sources-2975.json",
+          "Sha256": "91552aa629630e1190efae1aebb7b4b601b40b6ecb1d36dcf8c64febe9825690"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/admission-2975.json",
+          "Sha256": "016850bb3d5409a158b2ad27ea01aee62a567b52d1ab6f71b1d29e4412dced51"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/release-2975.json",
+          "Sha256": "a6bbc3f3ffc78ef634849d0bfe4d73adef85dcc7f9794224efaf1f4780a8622f"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-batch.json",
+          "Sha256": "01553258c0a059935a03e847bf718fefd1dc1d4ee7fd5d5809ec525c9ea29a76"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-map-whole-append.log",
+          "Sha256": "bbd4000de98f6f2cc696eb22a40cc369061739eb3afe855829087aed58fa5d79"
+        },
+        {
+          "Path": "work/logs/20261020/skill-release-tachi-right-normal-053/wrapper-map-whole-append.stderr.log",
+          "Sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "Path": "work/tmp/tachi-acceptance-catalog-20261020.json",
+          "Sha256": "85051be6911bb380da3ccbb24fdeb4744a1431bf40a26351852c6db81086da8f"
+        },
+        {
+          "Path": "work/tmp/skill-release-tachi-right-normal-053-52417-review-20261020.json",
+          "Sha256": "523e34fcdbc0988405e5ef5c45ad7a5d3e874ec25f19a28bc0ebfb4e5a07556f"
+        }
+      ],
+      "Review": {
+        "Path": "work/tmp/skill-release-tachi-right-normal-053-52417-review-20261020.json",
+        "Sha256": "523e34fcdbc0988405e5ef5c45ad7a5d3e874ec25f19a28bc0ebfb4e5a07556f"
+      }
+    }
+  ]
+}
