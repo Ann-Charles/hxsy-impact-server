@@ -38,8 +38,8 @@ public sealed class ClientItemCatalog(ClientDataCatalog catalog, ClientResourceC
     {
         if (resources is null || source is not ("C_Item.ini" or "C_ItemMall.ini"))
             throw new InvalidDataException("GM requires a canonical item source.");
-        var expected = source == "C_Item.ini" ? "b0e4d02ebec315a7e7be6c46248681aff31b05cdc77fa1225afc70083fe494fa"
-            : "10e51760523777816f3f11e9375aea939242b6d38e4bea940927503c910789ba";
+        var expected = source == "C_Item.ini" ? "9b85412a4848bfc2ca30806ec82d946a95d4dea4e13eda179c7d879c91435f7e"
+            : "fe3007da9123a5a15dd939ed92303b11e25ac2beb1d4094b1e2d7d898fb326be";
         if (resources.GetSourceInfo(source) is not { ColumnCount: 69 } info || info.Sha256 != expected)
             throw new InvalidDataException($"{source}: current item layout/hash differs.");
         var rows = resources.GetByClientKey(source, clientKey);

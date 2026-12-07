@@ -57,10 +57,13 @@ def doctor() -> int:
         failures.append("Client sample is not ignored by Git.")
     for failure in failures:
         print(f"ERROR: {failure}")
-    mcp_result = check_connection()
-    if not failures and mcp_result == 0:
+    # IDA MCP is optional for this checkout (no reverse-engineering host is
+    # required to build, run or fix the server). Report it, never fail on it.
+    if check_connection() != 0:
+        print("WARNING: IDA MCP unavailable; IDA-dependent analysis stays paused.")
+    if not failures:
         print("Workspace setup OK.")
-    return int(bool(failures) or mcp_result != 0)
+    return int(bool(failures))
 
 
 if __name__ == "__main__":

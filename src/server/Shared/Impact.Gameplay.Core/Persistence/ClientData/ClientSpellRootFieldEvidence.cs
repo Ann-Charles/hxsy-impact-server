@@ -4,7 +4,7 @@ internal static class ClientSpellRootFieldEvidence
 {
     internal const string GameSha256 = ClientResourceIdentity.GameSha256;
     internal const string PackageIndexSha256 = ClientResourceIdentity.PackageIndexSha256;
-    internal const string SourceSha256 = "532c608d1f5b8d09ca675798955f5bf52c8e58c6211fcad6f736cc093b20b072";
+    internal const string SourceSha256 = "11c66df91b764c3d85a9e29ce805c3f13219c4fd64a06516c962bd2406d2d8ce";
 
     internal const int SkillActionIndex = 3;
     internal const int BaseCooldownIndex = 37;

@@ -259,7 +259,7 @@ internal sealed class ArchiveBusinessExecutor(BusinessDatabaseTarget business,Bu
     }
     private static bool UsesAccountLock(ArchiveBusinessOperation operation)=>operation is
         ArchiveBusinessOperation.MallPurchase or ArchiveBusinessOperation.MallClaimPrepared or ArchiveBusinessOperation.MallBalance
-        or ArchiveBusinessOperation.CharacterCreate or ArchiveBusinessOperation.EidolonAcquirePrepared or ArchiveBusinessOperation.EidolonTeam
+        or ArchiveBusinessOperation.CharacterCreate or ArchiveBusinessOperation.CharacterDelete or ArchiveBusinessOperation.EidolonAcquirePrepared or ArchiveBusinessOperation.EidolonTeam
         or ArchiveBusinessOperation.EidolonSummon or ArchiveBusinessOperation.EidolonRecall or ArchiveBusinessOperation.EidolonRenew
         or ArchiveBusinessOperation.EidolonWashPrepared or ArchiveBusinessOperation.EidolonFinishWash or ArchiveBusinessOperation.EidolonRelease;
     private static ArchiveBusinessResult Result(ArchiveBusinessCall call,ArchiveBusinessStatus status,object? value)

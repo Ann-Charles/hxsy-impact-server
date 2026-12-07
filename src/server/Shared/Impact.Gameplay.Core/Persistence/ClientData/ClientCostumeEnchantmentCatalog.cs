@@ -15,8 +15,8 @@ public sealed class ClientCostumeEnchantmentCatalog(ClientResourceCatalog resour
     {
         string table = resources.GetByClientId("C_ItemMall.ini", id).Count > 0 ? "C_ItemMall.ini" : "C_Item.ini";
         var source = resources.GetSourceInfo(table); var rows = resources.GetByClientId(table, id);
-        string hash = table == "C_Item.ini" ? "b0e4d02ebec315a7e7be6c46248681aff31b05cdc77fa1225afc70083fe494fa"
-            : "10e51760523777816f3f11e9375aea939242b6d38e4bea940927503c910789ba";
+        string hash = table == "C_Item.ini" ? "9b85412a4848bfc2ca30806ec82d946a95d4dea4e13eda179c7d879c91435f7e"
+            : "fe3007da9123a5a15dd939ed92303b11e25ac2beb1d4094b1e2d7d898fb326be";
         if (resources.GameSha256 != ClientLevelFieldEvidence.GameSha256 || resources.PackageIndexSha256 != ClientLevelFieldEvidence.PackageIndexSha256
             || source is not { ColumnCount: 69 } || source.Sha256 != hash || rows.Count != 1 || rows[0].Fields.Length != 69 || rows[0].ClientId != id)
             throw new InvalidDataException($"costume-enchant/{table}/{id}: source-identity-unavailable");

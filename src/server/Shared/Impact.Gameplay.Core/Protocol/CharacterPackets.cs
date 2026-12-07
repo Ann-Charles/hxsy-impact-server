@@ -8,6 +8,12 @@ public static class CharacterPackets
     public const ushort ListMessage = 60647;
     public const ushort CreationResultMessage = 8154;
     public const ushort SelectionAllowanceMessage = 13856;
+    // .63 0x14060B99B -> 0x14039CB60 sends C54094 (u32 characterId, u8 flag=0) on Delete button click;
+    // S21962 (reader 0x14113ADF0: u8 extraWarning, u8 reserved; handler 0x14041A2C0 -> event 0x115 -> 0x14060EED0)
+    // opens the confirmation dialog; confirming sends C44722 (writer 0x140385890: u32 characterId, string confirm).
+    public const ushort DeleteCheckRequestMessage = 54094;
+    public const ushort DeleteConfirmPromptMessage = 21962;
+    public const ushort DeleteRequestMessage = 44722;
 
     // .58 14037FDD0 reads two u16; 140413960 stores the selection counters.
     // 140600D00 permits another normal creation if counter2 < counter1.
@@ -90,4 +96,7 @@ public static class CharacterPackets
 
     public static byte[] CreationResult(ushort error, byte operation) =>
         new PacketWriter(CreationResultMessage).U16(error).Byte(operation).Build();
+
+    public static byte[] DeleteConfirmPrompt(bool extraWarning = false) =>
+        new PacketWriter(DeleteConfirmPromptMessage).Byte(extraWarning ? (byte)1 : (byte)0).Byte(0).Build();
 }

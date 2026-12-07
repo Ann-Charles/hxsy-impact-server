@@ -2,7 +2,7 @@ namespace Impact.Server.Persistence.ClientData;
 
 internal static class ClientBiologyFieldEvidence
 {
-    internal const string SourceSha256 = "d5d5fe2cc98a0b562a7f3f3ae504b03cb8decfccddaffbf037024c36fefd759e";
+    internal const string SourceSha256 = "f3254975454359811600d538b3a00d09076d2a893fc6c72056d63bd8e57018e2";
     internal const int AiTemplateIndex = 27;
     internal const int TemplateLevelIndex = 8, TemplateFlagsIndex = 11;
     internal static IReadOnlyList<ConfirmedResourceFieldName> Names { get; } =

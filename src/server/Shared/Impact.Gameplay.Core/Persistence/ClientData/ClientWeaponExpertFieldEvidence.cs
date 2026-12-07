@@ -2,7 +2,7 @@ namespace Impact.Server.Persistence.ClientData;
 
 internal static class ClientWeaponExpertFieldEvidence
 {
-    internal const string SourceSha256 = "9da40f7d0b24f1cd1a6bb689790d36cfad29f77b966c7d471c945b80658df4b3";
+    internal const string SourceSha256 = "a581d68eca92d7b64750559a636bb6e2262aaf7f88fcf44aed954b979b09b900";
     internal static IReadOnlyList<ConfirmedResourceFieldName> Names { get; } = Array.AsReadOnly(new[]
     {
         Field(2, "weapon_class_mask_raw"), Field(3, "expert_branch_raw"), Field(4, "expert_icon_raw"),

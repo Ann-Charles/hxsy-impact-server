@@ -7,6 +7,10 @@ public static class GlobalPropertyPackets
     // does not carry an explicit request/response correlation ID.
     public const ushort PropertiesRequest = 22971;
     public const ushort PropertiesMessage = 63789;
+    // .58 EquipmentWnd init (0x140C721B7) checks key 133; .63 (0x140C71217) shifted
+    // the same Dress/Slot6..10 wrapper gate to key 129 (0x81), and slots 9..10 visibility
+    // at 0x140C85CDA from 134 to 130 (0x82). Retain both 129 and 133 across S60647/S63789.
+    public const ushort DressSlotsCapabilityV63 = 129;
     public const ushort DressSlotsCapability = 133;
     public const ushort MainItemMallCapability = 2;
     // .58 140605DEE/140605DFD show the normal/mall selection tabs only when key21 > 0.
@@ -40,6 +44,7 @@ public static class GlobalPropertyPackets
             [WeaponExpertCapability] = new uint[] { 1 },
             [CharacterAppearanceCapability] = new uint[] { 1 },
             [AdventureSpecialCurrencyCapability] = new uint[] { 1 },
+            [DressSlotsCapabilityV63] = new uint[] { 1 },
             [DressSlotsCapability] = new uint[] { 1 },
             [OriginHelperCapability] = new uint[] { 1 },
             [NewbieBenefitCapability] = new uint[] { 1 },

@@ -1,5 +1,6 @@
 using Impact.Server.Domain;
 using Impact.Server.Persistence;
+using Impact.Server.Persistence.ClientData;
 using Impact.Server.Protocol;
 
 namespace Impact.Server.Hosting;
@@ -70,6 +71,25 @@ public sealed class CharacterSession(long accountId, CharacterStore store, Inven
                 reader.End();
                 await SendListAsync(connection, token);
                 return true;
+            case CharacterPackets.DeleteCheckRequestMessage:
+                var checkCharacterId = reader.U32();
+                reader.Byte(); // 0 on initial delete-button pre-check (0x14060B98F).
+                reader.End();
+                if (!store.List(accountId).Any(character => character.Id == checkCharacterId))
+                {
+                    await SendListAsync(connection, token);
+                    return true;
+                }
+                await connection.SendAsync(CharacterPackets.DeleteConfirmPrompt(extraWarning: false), token);
+                return true;
+            case CharacterPackets.DeleteRequestMessage:
+                var deleteCharacterId = reader.U32();
+                reader.String(); // Confirmation input ("DELETE" or secondary text, verified client-side at 0x14060C136).
+                reader.End();
+                if (store.List(accountId).Any(character => character.Id == deleteCharacterId))
+                    store.Delete(accountId, deleteCharacterId);
+                await SendListAsync(connection, token);
+                return true;
             default:
                 return false;
         }
@@ -92,4 +112,5 @@ public sealed class CharacterSession(long accountId, CharacterStore store, Inven
     private ushort NameError(string name) =>
         string.IsNullOrWhiteSpace(name) || name.Length > 16 || name.Any(char.IsControl) ? (ushort)1 :
         store.NameExists(name) ? (ushort)3 : (ushort)0;
+
 }

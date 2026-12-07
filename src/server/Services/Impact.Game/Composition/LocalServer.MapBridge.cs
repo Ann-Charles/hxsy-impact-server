@@ -33,6 +33,12 @@ public sealed partial class LocalServer
     internal NpcShopPurchaseStore? MapShopPurchases => npcShopPurchases;
     internal ClientNpcInteractionCatalog? MapNpcInteractions => npcInteractionCatalog;
     internal ClientSkillCatalog? MapSkills => skillCatalog;
+    // A role enters the world with the main-weapon skills it already qualifies for.
+    // The selection is the same whole-class rule the level-up spell_on reward uses,
+    // so creation and level-up cannot diverge; cold initialization seeds it.
+    internal IReadOnlyList<ulong>? InitialSkillShortcuts(Character character) =>
+        skillCatalog is null ? null
+            : SkillHotbarPlanner.MainBarValues(skillCatalog, CharacterInitialProfile.Create(checked((uint)character.ClassId)));
     internal GmGameplayServices? MapGmGameplay => gmGameplay;
     internal CostumeServices? MapCostumes => costumes;
     internal CharacterProgressStore MapProgress => progress;
@@ -66,7 +72,7 @@ public sealed partial class LocalServer
         if (preparation is not null) preparation.AssetsStarted = true;
         CharacterSessionInitialization.Initialize(character, progress, inventory, strengtheningStore,
             StarterInventory.ProfileKey, StarterInventory.InitialContainers, starter,
-            additionalContainers);
+            additionalContainers, InitialSkillShortcuts(character));
         await MapAssets.AttachAsync(character.AccountId, character.Id, connection.ConnectionGeneration, cancellationToken);
         if (preparation is not null) preparation.Owner = MapAssets.CaptureCommonOwner(game, character.AccountId, character.Id)
             ?? throw new InvalidDataException("Attached entry has no exact Game asset owner.");

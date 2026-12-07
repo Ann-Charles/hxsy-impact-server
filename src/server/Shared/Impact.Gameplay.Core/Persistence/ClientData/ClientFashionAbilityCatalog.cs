@@ -21,8 +21,8 @@ public sealed class ClientFashionAbilityCatalog(ClientResourceCatalog resources)
         var rows = resources.GetByClientId(table, id);
         if (resources.GameSha256 != ClientLevelFieldEvidence.GameSha256 || resources.PackageIndexSha256 != ClientLevelFieldEvidence.PackageIndexSha256
             || info is not { ColumnCount: 69 } || info.Sha256 != (table == "C_Item.ini"
-                ? "b0e4d02ebec315a7e7be6c46248681aff31b05cdc77fa1225afc70083fe494fa"
-                : "10e51760523777816f3f11e9375aea939242b6d38e4bea940927503c910789ba")
+                ? "9b85412a4848bfc2ca30806ec82d946a95d4dea4e13eda179c7d879c91435f7e"
+                : "fe3007da9123a5a15dd939ed92303b11e25ac2beb1d4094b1e2d7d898fb326be")
             || rows.Count != 1 || rows[0].Fields.Length != 69 || rows[0].ClientId != id)
             throw new InvalidDataException($"fashion-material/{table}/{id}: source-layout-unavailable");
         return rows[0].Fields;

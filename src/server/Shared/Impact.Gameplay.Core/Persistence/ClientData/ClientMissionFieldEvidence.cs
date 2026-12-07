@@ -7,7 +7,7 @@ namespace Impact.Server.Persistence.ClientData;
 // Impact .58 only. A parsed layout without a qualified consumer remains unverified.
 internal static class ClientMissionFieldEvidence
 {
-    internal const string SourceSha256 = "44f97c50c2a8828066b870debd42e4c1af716ecc8b55221a669deb181a18397c";
+    internal const string SourceSha256 = "b20a33d3a5b643a2b898df8bbc043613b7198ae984be3b1803edff62277ef6ab";
     internal static IReadOnlyList<ConfirmedResourceFieldName> Names { get; } = Array.AsReadOnly(new[]
     {
         Name(2, "icon_reference_raw"), Name(4, "mission_level_raw"), Name(5, "mission_kind_raw"), Name(6, "mission_flags_raw"),

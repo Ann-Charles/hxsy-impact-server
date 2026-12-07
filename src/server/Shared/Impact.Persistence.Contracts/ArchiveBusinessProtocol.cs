@@ -7,7 +7,7 @@ namespace Impact.Persistence.Contracts;
 public enum ArchiveBusinessOperation
 {
     AccountRegister, AccountAuthenticate, AccountResetPassword, AccountChangePassword,
-    LocalAccount, CharacterCreate, CharacterList, CharacterNameExists,
+    LocalAccount, CharacterCreate, CharacterDelete, CharacterList, CharacterNameExists,
     ProfileLoad, CharacterListProgress, CharacterSecondaryClass,
     InventoryLoad, InventoryInitialize, InventoryEnsureContainer, InventoryRepairDurability,
     LocationLoad, LocationSave, FinalHealthCheckpoint,

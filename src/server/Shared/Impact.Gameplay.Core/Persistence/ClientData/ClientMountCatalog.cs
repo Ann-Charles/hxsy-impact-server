@@ -27,8 +27,8 @@ public sealed class ClientMountCatalog(ClientResourceCatalog resources, ClientCo
         var source = "C_Item.ini";
         var rows = resources.GetByClientId(source, template);
         if (rows.Count == 0) { source = "C_ItemMall.ini"; rows = resources.GetByClientId(source, template); }
-        var hash = source == "C_Item.ini" ? "b0e4d02ebec315a7e7be6c46248681aff31b05cdc77fa1225afc70083fe494fa"
-            : "10e51760523777816f3f11e9375aea939242b6d38e4bea940927503c910789ba";
+        var hash = source == "C_Item.ini" ? "9b85412a4848bfc2ca30806ec82d946a95d4dea4e13eda179c7d879c91435f7e"
+            : "fe3007da9123a5a15dd939ed92303b11e25ac2beb1d4094b1e2d7d898fb326be";
         RequireSource(resources, source, 69, hash);
         if (rows.Count != 1 || rows[0].Fields.Length != 69) throw Missing("missing-or-ambiguous-item");
         var f = rows[0].Fields;
@@ -38,8 +38,8 @@ public sealed class ClientMountCatalog(ClientResourceCatalog resources, ClientCo
         var program = effects.Get(effect).Program;
         if (effect == 0 || program is null || program.Gaps.Count != 0 || program.Rides.Count != 1
             || program.Definition.Kind != 1 || program.Definition.SourceSha256 is not
-                ("2afca672ce663032a45be65d16305d2e2f23cebd96dabbd328e1e1eef697f7ac" or
-                 "45400339fa3962759bf14ec7b3aeaff865b22a5394d7684f56b930fc80bcc381")
+                ("6281aec39d102ba62db971b1e291718b6917b343f490356a56828d969e9afb17" or
+                 "b52b6915bcbb5977d57b2ee920bb10496f10dadfeeab7abaa66041a9a41b1428")
             || program.Definition.EventMacroSlots.Count != 0
             || program.Definition.Macros.Any(m => m.Kind is not (2134 or 2051)))
             throw Missing($"effect={effect}:incomplete-ride-program:{string.Join(';', program?.Gaps ?? [])}");
