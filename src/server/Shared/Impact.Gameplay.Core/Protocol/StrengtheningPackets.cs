@@ -37,13 +37,14 @@ public static class StrengtheningPackets
     }
 
     public static bool Supported(StrengtheningRequest request) => request.Kind == Kind &&
-        request.EquipmentCtfs is 1 or 6 && request.Pairs.Count == 2 &&
+        request.EquipmentCtfs is 1 or 6 or 7 or 8 && request.Pairs.Count == 2 &&
         request.Pairs.All(pair => pair == (ushort.MaxValue, ushort.MaxValue));
 
-    // CTFS1 resolves 1404B2470 (bag); CTFS6 resolves 1404B2250 (equipment).
+    // CTFS1 resolves bag (kind 0); client StrengtheningWnd jump table (0x140cbcefc in .63)
+    // maps CTFS 6, 7, and 8 identically to equipment container lookup (kind 1).
     // CTFS is a selector enumeration and must NOT be used directly as inventory kind.
     public static InventoryAddress EquipmentAddress(StrengtheningRequest request) => new(
-        request.EquipmentCtfs switch { 1 => (ushort)0, 6 => (ushort)1, _ => throw new InvalidDataException("Unsupported strengthening CTFS.") },
+        request.EquipmentCtfs switch { 1 => (ushort)0, 6 or 7 or 8 => (ushort)1, _ => throw new InvalidDataException("Unsupported strengthening CTFS.") },
         request.EquipmentGroup, request.EquipmentSlot);
     public static InventoryAddress MaterialAddress(StrengtheningRequest request) => new(0, request.MaterialGroup, request.MaterialSlot);
 

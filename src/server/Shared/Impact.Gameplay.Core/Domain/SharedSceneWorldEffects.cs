@@ -267,6 +267,7 @@ public sealed partial class SharedSceneInstance
             {
                 var lease = new ScenePlayerLease(input.Caster.ActorId, input.Caster.Incarnation);
                 if (mapSceneEventProduction && mapRetiringPlayers.Contains(lease)) continue;
+                if (scriptSource is null || trigger.MapId != scriptSource.MapClientId) continue;
                 if (caster.Actor.Kind != SceneActorKind.Player || input.Target != input.Caster
                     || !PlayerEventPrepared(lease, trigger.MapId, trigger.EventId)) return false;
                 result.Add(new(input.Caster, input.Caster, source, 0, 0, null, elapsed)

@@ -26,6 +26,8 @@ public sealed record CharacterInitialProfile(
     public PlayerStatPoints StatPoints { get; init; } = new();
     public NewbieBenefitState NewbieBenefits { get; init; } = new();
     public FashionAbilityState FashionAbilities { get; init; } = new();
+    // Active combat equipment preset page (0 = page 1, 4 = page 2, 5 = page 3).
+    public ushort ActiveEquipmentGroup { get; init; }
     // Current S4038 second class-vector word; PlayerData+1964, 140346990 index1.
     // Zero means no secondary class has been selected. Older JSON remains readable.
     public uint SecondaryClassMask { get; init; }
@@ -86,6 +88,16 @@ public sealed record CharacterInitialProfile(
     // before updating name/level/HP. ID 1 is the table's initial default (panel0000); ID 0 is absent.
     // The initializer also supplies the required default for already-saved JSON profiles.
     public ushort HudPanelId { get; init; } = 1;
+    // Unlocked C_Panel.ini IDs published via S36235 (mode 2/0) into PlayerData+0xf30.
+    // Null preserves compatibility with profiles created before ChangePanelWnd support.
+    public IReadOnlyList<ushort>? UnlockedHudPanels { get; init; }
+    [System.Text.Json.Serialization.JsonIgnore]
+    public IReadOnlyList<ushort> EffectiveUnlockedHudPanels => (UnlockedHudPanels ?? [])
+        .Append((ushort)1)
+        .Append(HudPanelId == 0 ? (ushort)1 : HudPanelId)
+        .Distinct()
+        .OrderBy(id => id)
+        .ToArray();
 
     // Set by a qualified equipment rebuild, never inferred from fallback HP.
     // Persist the captured core identity so later cache/resource validation can

@@ -25,7 +25,7 @@ public sealed partial class SharedSceneInstance
         new(Key.MapId, SceneEventCapabilities.GeneratorCount | SceneEventCapabilities.GeneratorControl | SceneEventCapabilities.MonsterAction,
             condition => condition is SceneGeneratorCountCondition count
                 && generators.TryGetValue(count.PlacementId, out var generator)
-                && SceneEventExecutor.Compare(generator.Controller.State.CurrentAmount, count.Quantity, count.Compare),
+                && SceneEventExecutor.Compare(LiveGeneratorCount(count.PlacementId, generator), count.Quantity, count.Compare),
             ApplyGeneratorEventAction));
     }
 

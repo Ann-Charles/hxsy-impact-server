@@ -33,7 +33,7 @@ public sealed class ClientSceneGatewayCatalog(ClientResourceCatalog resources)
         if (graph.Graph is null) throw new InvalidDataException(graph.Diagnostic);
         var destinations = graph.Graph.Events.Values.SelectMany(e => e.Branches).SelectMany(b => b.Actions)
             .OfType<ScenePlayerTransport>().Select(t => t.MapId).Distinct().ToArray();
-        if (!destinations.Contains((uint)input.SelectedNode))
+        if (input.SelectedNode == 0 ? destinations.Length == 0 : !destinations.Contains((uint)input.SelectedNode))
             throw new InvalidDataException("Native gateway selected node is absent from its canonical transport graph.");
         return candidates[0];
     }

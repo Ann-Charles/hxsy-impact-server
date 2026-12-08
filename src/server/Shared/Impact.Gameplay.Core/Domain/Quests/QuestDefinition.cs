@@ -87,7 +87,6 @@ public sealed record QuestDefinition(uint Id, string Name, IReadOnlyDictionary<Q
             if (tokens.Length != 0)
                 instructions.Add(new(slot, tokens[0], Array.AsReadOnly(tokens[1..])));
         }
-        return new(raw, instructions.AsReadOnly(), phase == QuestPhase.Objective && instructions.Count == 0
-            ? "Empty goals require an explicit completion policy." : null);
+        return new(raw, instructions.AsReadOnly(), null);
     }
 }

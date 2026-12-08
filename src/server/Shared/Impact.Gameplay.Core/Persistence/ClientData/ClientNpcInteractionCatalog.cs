@@ -7,6 +7,19 @@ namespace Impact.Server.Persistence.ClientData;
 // Service 1/2/3 ordinary-store interpretation is a documented candidate mapping.
 public sealed class ClientNpcInteractionCatalog(ClientResourceCatalog resources)
 {
+    private readonly Lazy<ClientTransportCatalog> transport = new(() => new(resources));
+    public ClientTransportCatalog Transport => transport.Value;
+
+    // C_Biology col11 == 3 (friendly NPC) and col49 == "#6##" marks world transport crystals
+    // that open TransportWnd (S14600) instead of a standard text dialogue.
+    public bool IsTransportNpc(uint biologyId)
+    {
+        var rows = resources.GetByClientId("C_Biology.ini", biologyId);
+        if (biologyId == 0 || rows.Count != 1 || rows[0].Fields.Length != 71) return false;
+        var fields = rows[0].Fields;
+        return fields[10] == "3" && fields[48].Trim() == "#6##";
+    }
+
     public NpcDialogueDefinition? GetDialogue(uint biologyId)
     {
         var rows = resources.GetByClientId("C_Biology.ini", biologyId);

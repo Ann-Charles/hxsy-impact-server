@@ -15,8 +15,6 @@ public sealed partial class ClientQuestSceneEventCatalog
     public const long QuestRunInstanceMarker = 1L << 52;
     public static bool IsQuestRunInstance(long instance) => instance >= QuestRunInstanceMarker && instance < QuestRunInstanceMarker * 2;
     private readonly ClientDefinitionCache<uint, uint> runNodeCategories = new();
-    private readonly ClientDefinitionCache<uint, bool> runEntries = new();
-    private readonly ClientQuestCatalog runQuests = new(resources);
 
     public long ResolveQuestRunInstance(SceneEventBranch acceptedBranch, ScenePlayerTransport transport,
         IReadOnlyDictionary<uint, QuestProgress> progress, long characterId, Guid transportSource)
@@ -26,15 +24,11 @@ public sealed partial class ClientQuestSceneEventCatalog
         var missions = acceptedBranch.Conditions.OfType<ScenePlayerEventCondition>()
             .Where(value => value is { Macro: "Event_If_MissionCheck", First: 26, Third: 13 }
                 && progress.GetValueOrDefault(value.Second)?.Status is QuestStatus.Active or QuestStatus.Ready)
-            .Select(value => value.Second).Distinct().Where(mission =>
-                runQuests.Get(mission)?.Scripts[QuestPhase.Objective].Instructions.Any(instruction =>
-                    instruction.Name == "CheckBuff" && instruction.Arguments.Count == 8
-                    && uint.TryParse(instruction.Arguments[4], out var node) && node == transport.MapId) == true).ToArray();
+            .Select(value => value.Second).Distinct().ToArray();
         if (missions.Length == 0) return 0;
         if (missions.Length != 1)
             throw new InvalidDataException($"Quest script run admission is ambiguous: map={transport.MapId},missions={string.Join(',', missions)}.");
-        if (runNodeCategories.Get(transport.MapId, ReadRunNodeCategory) != 3
-            || !runEntries.Get(transport.MapId, HasRunEntry)) return 0;
+        if (runNodeCategories.Get(transport.MapId, ReadRunNodeCategory) != 3) return 0;
         _ = Transports.Get(transport.MapId, transport.AreaId).Destination
             ?? throw new InvalidDataException($"Quest script run admission lacks its canonical destination: map={transport.MapId},area={transport.AreaId}.");
         return QuestRunInstance(characterId, transportSource, transport.MapId, transport.AreaId, missions[0]);
@@ -63,14 +57,4 @@ public sealed partial class ClientQuestSceneEventCatalog
             throw new InvalidDataException($"Quest script run Node category is unavailable: map={map}.");
         return category;
     }
-
-    private bool HasRunEntry(uint map)
-        => Gateways.Get(map).Gateways.Where(gateway => !gateway.RequiresNativeActivation)
-            .Select(gateway => GetForMap(map, gateway.EventId).Graph).Where(graph => graph is not null)
-            .Any(graph =>
-            {
-                var actions = graph!.Events.Values.SelectMany(program => program.Branches).SelectMany(branch => branch.Actions).ToArray();
-                return actions.OfType<SceneEventStateChange>().Any() && actions.OfType<SceneGeneratorControl>().Any()
-                    && actions.OfType<SceneGeneratorPatrol>().Any();
-            });
 }

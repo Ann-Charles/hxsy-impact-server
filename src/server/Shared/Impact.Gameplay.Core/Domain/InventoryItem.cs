@@ -7,10 +7,19 @@ public sealed record InventoryContainer(ushort Id, ushort Capacity, InventoryCon
 
 public static class InventoryEquipmentScope
 {
-    // Main equipment, costume equipment and the independent jade container
+    public const ushort LockedEquipmentGroup = 7;
+
+    public static bool IsCombatEquipmentPage(ushort groupId) => groupId is 0 or 4 or 5;
+
+    public static bool IsCombatEquipmentGroup(ushort groupId) => groupId is 0 or 4 or 5 or LockedEquipmentGroup;
+
+    // Main equipment (active page + locked slots), costume equipment and the independent jade container
     // form one complete combat attribute/instance-validation scope.
-    public static bool ContributesAttributes(InventoryContainer container) =>
-        container.Kind == InventoryContainerKind.Equipment && container.GroupId is 0 or 1
+    public static bool ContributesAttributes(InventoryContainer container) => ContributesAttributes(container, 0);
+
+    public static bool ContributesAttributes(InventoryContainer container, ushort activeCombatGroup) =>
+        container.Kind == InventoryContainerKind.Equipment
+            && (container.GroupId == activeCombatGroup || container.GroupId == 1 || container.GroupId == LockedEquipmentGroup)
         || container.Kind == InventoryContainerKind.WeaponGem;
 }
 public readonly record struct InventorySlot(ushort ContainerId, ushort Slot);

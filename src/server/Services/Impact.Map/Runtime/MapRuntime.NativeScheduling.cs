@@ -11,7 +11,7 @@ namespace Impact.Map.Runtime;
 public sealed partial class MapRuntime
 {
     private readonly CharacterCommandScheduler nativeCommands = new(new(MaximumOwners: 4096,
-        MaximumCommandsPerOwner: 64, MaximumCommands: 16384, MaximumBytesPerOwner: 1024 * 1024));
+        MaximumCommandsPerOwner: 256, MaximumCommands: 16384, MaximumBytesPerOwner: 2 * 1024 * 1024));
 
     public bool CanPipelineNativeInput(SceneActorIdentity identity)
         => RequireActor(identity) is { Ready: true, Active: true, Retiring: false, Transfer: null };

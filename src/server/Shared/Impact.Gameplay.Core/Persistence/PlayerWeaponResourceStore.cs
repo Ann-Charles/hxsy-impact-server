@@ -130,7 +130,7 @@ public sealed partial class PlayerWeaponResourceStore(BusinessDatabaseTarget dat
         BusinessDatabase.RequireOwner(connection, transaction, accountId, characterId);
         var inventory = InventoryStore.ReadSnapshot(connection, transaction, characterId);
         var profile = ReadProfile(connection, transaction, characterId);
-        RequireExpectedGear(inventory, expected.EquipmentContributions);
+        RequireExpectedGear(inventory, expected.EquipmentContributions, expected.Profile.ActiveEquipmentGroup);
         var (calculated, capability, projection) = Calculate(profile, inventory, activeAttributePercentages, healthProjection);
         RequireDurableProfile(profile, inventory, healthProjection);
         RequireExpectedProfile(calculated, expected.Profile, expected.SourceCache);
@@ -168,7 +168,7 @@ public sealed partial class PlayerWeaponResourceStore(BusinessDatabaseTarget dat
         BusinessDatabase.RequireOwner(connection, transaction, accountId, characterId);
         var inventory = InventoryStore.ReadSnapshot(connection, transaction, characterId);
         var profile = ReadProfile(connection, transaction, characterId);
-        RequireExpectedGear(inventory, expected.EquipmentContributions);
+        RequireExpectedGear(inventory, expected.EquipmentContributions, expected.Profile.ActiveEquipmentGroup);
         if (!weapons.TryCreateUnarmed(profile, inventory, activeAttributePercentages, out var qualified, out var reason)
             || qualified.SourceCache != expected.SourceCache || qualified.DefensiveCache != expected.DefensiveCache
             || qualified.Attacker != expected.Attacker || qualified.ActionId != expected.ActionId
@@ -300,7 +300,7 @@ public sealed partial class PlayerWeaponResourceStore(BusinessDatabaseTarget dat
         {
             RequireDurableProfile(profile, before, healthProjection);
             RequireExpectedProfile(qualifiedProfile, expected.Profile, expected.SourceCache);
-            RequireExpectedGear(before, expected.EquipmentContributions);
+            RequireExpectedGear(before, expected.EquipmentContributions, expected.Profile.ActiveEquipmentGroup);
         }
         if (!PlayerOffensiveCacheSnapshot.TryCreate(qualifiedProfile, out var cache) || cache != expected.SourceCache
             || profile.Level != expected.Profile.Level || qualifiedProfile.DerivedField60 != expected.Profile.DerivedField60
@@ -338,7 +338,7 @@ public sealed partial class PlayerWeaponResourceStore(BusinessDatabaseTarget dat
         || before.DerivedField32 != after.DerivedField32 || before.DerivedField36 != after.DerivedField36
         || before.DerivedField40 != after.DerivedField40 || before.DerivedField48 != after.DerivedField48
         || before.DerivedField52 != after.DerivedField52 || before.DerivedField56 != after.DerivedField56
-        || before.DerivedField60 != after.DerivedField60
+        || before.DerivedField60 != after.DerivedField60 || before.DerivedField68 != after.DerivedField68
         || before.DerivedField72 != after.DerivedField72 || before.DerivedField76 != after.DerivedField76
         || before.DerivedField80 != after.DerivedField80 || before.PacketField180 != after.PacketField180;
 
@@ -357,13 +357,13 @@ public sealed partial class PlayerWeaponResourceStore(BusinessDatabaseTarget dat
         // equipment/offensive qualification and is never overwritten by expected.
     }
 
-    private void RequireExpectedGear(InventorySnapshot inventory, IReadOnlyList<StrengthenedItemContribution> expected)
+    private void RequireExpectedGear(InventorySnapshot inventory, IReadOnlyList<StrengthenedItemContribution> expected, ushort activeEquipmentGroup = 0)
     {
         if (!weapons.RebuildsFullEquipment)
             throw new InvalidDataException("Complete current equipment snapshot validation requires its mapped adapter.");
-        var groups = inventory.Containers.Where(InventoryEquipmentScope.ContributesAttributes).ToArray();
+        var groups = inventory.Containers.Where(c => InventoryEquipmentScope.ContributesAttributes(c, activeEquipmentGroup)).ToArray();
         var groupIds = groups.Select(group => group.Id).ToHashSet();
-        if (groups.Count(group => group.Kind == InventoryContainerKind.Equipment && group.GroupId == 0) != 1
+        if (groups.Count(group => group.Kind == InventoryContainerKind.Equipment && group.GroupId == activeEquipmentGroup) != 1
             || groups.Count(group => group.Kind == InventoryContainerKind.Equipment && group.GroupId == 1) > 1
             || !inventory.Items.Where(i => groupIds.Contains(i.ContainerId)).OrderBy(i => i.InstanceId)
             .SequenceEqual(expected.Select(c => c.Item).OrderBy(i => i.InstanceId)))
@@ -395,6 +395,7 @@ public sealed partial class PlayerWeaponResourceStore(BusinessDatabaseTarget dat
             [nameof(CharacterInitialProfile.DerivedField52)] = profile.DerivedField52,
             [nameof(CharacterInitialProfile.DerivedField56)] = profile.DerivedField56,
             [nameof(CharacterInitialProfile.DerivedField60)] = profile.DerivedField60,
+            [nameof(CharacterInitialProfile.DerivedField68)] = profile.DerivedField68,
             [nameof(CharacterInitialProfile.DerivedField72)] = profile.DerivedField72,
             [nameof(CharacterInitialProfile.DerivedField76)] = profile.DerivedField76,
             [nameof(CharacterInitialProfile.DerivedField80)] = profile.DerivedField80,

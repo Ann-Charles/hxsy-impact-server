@@ -23,6 +23,7 @@ public sealed record SharedSceneActor(uint ActorId, SceneActorKind Kind, uint Pl
     public float? MovementSpeed { get; init; }
     public bool IsEidolon { get; init; }
     public SceneMountState? Mount { get; init; }
+    public bool IsSitting { get; init; }
     public float? ScriptHeading { get; init; }
     public ushort EidolonTeamSlot { get; init; }
     public uint EidolonPartnerClientId { get; init; }
@@ -449,7 +450,7 @@ public sealed partial class SharedSceneInstance
             RequireNoHealthTransaction();
             if (!TryPlayer(lease, out var player)) return null;
             if (movementEpoch is { } epoch && epoch != player.Actor.MovementEpoch) return new(false, player.Actor);
-            if (ActorReserved(player)) return new(false, player.Actor);
+            if (ActorReserved(player)) return new(false, player.Actor) { DeferredByReservation = true };
             if (!scheduledSnapshots) UpdateActors();
             if (!player.Actor.IsAlive || elapsed < player.NativeFloatUntil || elapsed < player.ForcedMoveUntil
                 || !MovementAllowed(player.CombatControls)) return new(false, player.Actor);
@@ -466,7 +467,7 @@ public sealed partial class SharedSceneInstance
                     CancelPlayerTargetSkill(lease, "skill-keeping-interrupted-by-native-movement");
                 if (playerTargetSkills.TryGetValue(lease, out var skill) && !skill.ActionStarted)
                     CancelPlayerTargetSkill(lease, "skill-preparation-interrupted-by-native-movement");
-                player.Actor = player.Actor with { Position = position };
+                player.Actor = player.Actor with { Position = position, IsSitting = false };
                 version++;
                 if (!scheduledSnapshots) UpdateActors();
             }

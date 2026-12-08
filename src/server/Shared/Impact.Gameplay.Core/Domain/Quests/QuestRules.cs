@@ -50,8 +50,6 @@ public sealed class QuestRules
         void CheckScript(QuestPhase phase, QuestScript script)
         {
             if (script.Error is not null) errors.Add(new(phase, -1, "", script.Error));
-            else if (phase == QuestPhase.Objective && script.Instructions.Count == 0)
-                errors.Add(new(phase, -1, "", "Empty goals require an explicit completion policy."));
             foreach (var instruction in script.Instructions)
             {
                 if (!handlers.TryGetValue((phase, instruction.Name), out var handler))

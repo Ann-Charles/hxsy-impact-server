@@ -347,7 +347,10 @@ internal sealed partial class GameMapBridge : IServiceRpcHandler
                 {
                     try { MapBusinessSourcePolicy.RequireObservationResult(observedUpdate); }
                     catch (InvalidDataException error)
-                    { qualificationFailure = error; candidate = null; }
+                    {
+                        LogCommonQualificationFailure(identity, kind, "observation-result", error);
+                        qualificationFailure = error; candidate = null;
+                    }
                 }
                 // A pre-Commit refusal must close the exact non-freezing source
                 // through the same single Game terminal proof as success.

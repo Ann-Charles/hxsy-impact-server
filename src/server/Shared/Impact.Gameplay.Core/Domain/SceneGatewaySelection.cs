@@ -6,13 +6,26 @@ public sealed record SceneGatewaySelection(uint GatewayId, ushort SelectedNode, 
 public static class SceneGatewaySelectionPolicy
 {
     public static int Select(SceneEventProgram root, ushort node, Func<SceneEventCondition, bool> condition)
+        => SelectWithResolvedNode(root, node, condition).BranchIndex;
+
+    public static (int BranchIndex, ushort ResolvedNode) SelectWithResolvedNode(SceneEventProgram root, ushort node,
+        Func<SceneEventCondition, bool> condition)
     {
         var eligible = root.Branches.Select((branch, index) => (branch, index))
             .Where(pair => pair.branch.Actions.OfType<ScenePlayerTransport>().Any()
                 && pair.branch.Conditions.All(condition)).ToArray();
         if (eligible.Length != 1)
             throw new InvalidDataException("Native gateway requires one unambiguous branch accepted by the original role facts.");
-        ValidateBranch(root, node, eligible[0].index); return eligible[0].index;
+        var resolvedNode = node;
+        if (resolvedNode == 0)
+        {
+            var transports = eligible[0].branch.Actions.OfType<ScenePlayerTransport>().ToArray();
+            if (transports.Length != 1 || transports[0].MapId is 0 or > ushort.MaxValue)
+                throw new InvalidDataException("Native gateway branch lacks one canonical destination node.");
+            resolvedNode = (ushort)transports[0].MapId;
+        }
+        ValidateBranch(root, resolvedNode, eligible[0].index);
+        return (eligible[0].index, resolvedNode);
     }
     public static void Validate(SceneEventProgram root, SceneGatewaySelection selection)
     {

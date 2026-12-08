@@ -9,7 +9,8 @@ public sealed class ClientEquipmentScoreCatalog(ClientResourceCatalog resources,
     public uint Calculate(CharacterInitialProfile profile, InventorySnapshot snapshot)
     {
         float total = 0;
-        var groups = snapshot.Containers.Where(c => c.Kind == InventoryContainerKind.Equipment && c.GroupId == 0)
+        var groups = snapshot.Containers.Where(c => c.Kind == InventoryContainerKind.Equipment
+            && (c.GroupId == profile.ActiveEquipmentGroup || c.GroupId == InventoryEquipmentScope.LockedEquipmentGroup))
             .Select(c => c.Id).ToHashSet();
         foreach (var item in snapshot.Items.Where(i => groups.Contains(i.ContainerId)))
         {

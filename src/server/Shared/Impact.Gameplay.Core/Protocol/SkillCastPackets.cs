@@ -28,6 +28,14 @@ public static class SkillCastPackets
         return Action(castId, targetActorId, skillId, 0, sourcePosition, uint.MaxValue);
     }
 
+    public static byte[] BuiltInActionEndWithCooldown(uint castId, uint targetActorId, ushort skillId,
+        uint cooldownTenths, ScenePoint sourcePosition)
+    {
+        if (castId == 0 || targetActorId == 0 || skillId == 0 || !float.IsFinite(sourcePosition.X)
+            || !float.IsFinite(sourcePosition.Y)) throw new ArgumentOutOfRangeException(nameof(castId));
+        return Action(castId, targetActorId, skillId, cooldownTenths, sourcePosition, uint.MaxValue);
+    }
+
     // Current1404374B0 handles the local player and clears castingbar226 and
     // Holy Sword223. Its 140475DB0 -> 14052C040 -> ACTOR232/1403CF3B0
     // also clears actor+1354 and stops the preparing action, without a new cast.

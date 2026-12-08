@@ -45,7 +45,7 @@ public static class PlayerAttributeMacroFactory
             new PlayerAttributeDefinition("movement.fixed-rate", null, AttributeStage.Limit,
                 AttributeUnit.PercentagePoints, new(), true, "Current2051 p2 fixed70 description; V15 AD6870/AD6E80/97F9F0 minimum active fixed percentage"),
             new PlayerAttributeDefinition("core.critical-damage", null, AttributeStage.Critical,
-                AttributeUnit.PercentagePoints, new(), true, "Existing2043 mode0 candidate consumer"),
+                AttributeUnit.PercentagePoints, new(), true, "Existing2043 mode0 candidate consumer; panel.10.8 key1080", 1080),
             new PlayerAttributeDefinition("core.hit", null, AttributeStage.Hit,
                 AttributeUnit.PercentagePoints, new(), true, "Existing2091 candidate consumer"),
             new PlayerAttributeDefinition(CandidateHitRatePolicy.CapExtraChannel, null, AttributeStage.Limit,
@@ -59,10 +59,10 @@ public static class PlayerAttributeMacroFactory
                 "Current Impact2039 P2 and same-row outgoing/received healing descriptions; local additive percentage candidate"),
             new PlayerAttributeDefinition("core.healing-flat", null, AttributeStage.BaseFlat,
                 AttributeUnit.Flat, new(), true,
-                "Current2038 P1 flat healing descriptions and current outgoing-axis test rows; local pre-rate additive candidate"),
+                "Current2038 P1 flat healing descriptions and current outgoing-axis test rows; local pre-rate additive candidate; panel.20.12 key1256", 1256),
             new PlayerAttributeDefinition("core.received-healing-flat", null, AttributeStage.BaseFlat,
                 AttributeUnit.Flat, new(), true,
-                "Current2038 P2 received-healing test rows and negative healing prohibition; local pre-recipient-rate additive candidate")
+                "Current2038 P2 received-healing test rows and negative healing prohibition; local pre-recipient-rate additive candidate; panel.20.13 key1257", 1257)
         }).Concat(CombatAdditionalElementSnapshot.Definitions).Concat(CombatElementBonusTransfers.Definitions).Concat(EquipmentAttributeChannels.Definitions).Concat(PlayerPassiveAttributeChannels.Definitions).Concat(PlayerConditionalAttributeChannels.Definitions).Concat(PlayerExtendedCombatMacros.Definitions)
         .Concat(CombatModifierAttributeChannels.Definitions).Concat(PlayerAttributeBuildPlan.Definitions).ToArray());
 

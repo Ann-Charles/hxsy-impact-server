@@ -147,7 +147,12 @@ public sealed class LoginServiceApplication : IServiceApplication, IServiceRpcHa
             case ServiceRpcOperation.LoginConsumeLauncher:
             {
                 var request = ArchiveJson.DeserializeValue<LoginConsumeLauncherRequest>(arguments);
-                RequireGatewayOrigin(requestContext.Source, request.Connection); result = tickets.ConsumeForNative(request); break;
+                RequireGatewayOrigin(requestContext.Source, request.Connection);
+                var nativeResult = tickets.ConsumeForNative(request);
+                if (!nativeResult.Accepted && request.LauncherToken.Length != 64)
+                    nativeResult = await authentication!.AuthenticateNativePasswordAsync(requestId, request, acceptedLifetime).ConfigureAwait(false);
+                result = nativeResult;
+                break;
             }
             case ServiceRpcOperation.LoginIssueWorld:
             {

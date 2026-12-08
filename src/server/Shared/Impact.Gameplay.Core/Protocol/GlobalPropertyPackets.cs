@@ -18,6 +18,11 @@ public static class GlobalPropertyPackets
     // .58 SkillWnd 140826080 adds native tab3 only with key51. InventoryWnd
     // 140C57570/type119 -> WeaponExpertWnd event1361 selects it without this check.
     public const ushort WeaponExpertCapability = 51;
+    // .58 WeaponExpertWnd checks keys 170/171 for /Page2 (源神注魂) and /Page3 (武器宝玉);
+    // .63 (0x140CAE64B / 0x140CAE66F in 0x140CABFB0) shifted them by -4 to 166/167.
+    // Retain both .58 and .63 keys across S60647/S63789.
+    public const ushort WeaponInfusionCapabilityV63 = 166;
+    public const ushort WeaponGemCapabilityV63 = 167;
     public const ushort WeaponInfusionCapability = 170;
     // Global UI availability only; the character unlock is a durable quest reward.
     public const ushort WeaponGemCapability = 171;
@@ -31,6 +36,25 @@ public static class GlobalPropertyPackets
     // .58 bottom toolbar14077D1D0 -> global getter14107A030(key200)
     // controls the FateTower button; independent of mission-gated dungeon UI.
     public const ushort FateTowerCapability = 200;
+    // .63 EquipmentWnd (0x140C6B000..0x140C98000) boolean (>0 / ==1) capability gates:
+    // 32/78/100/106/107/108 show extra equipment slots [rsi+0x258..0x280] (mount/emblem/soul/crystal);
+    // 27/41 enable Archeology/Crystal/Soul/Booty bases; 16/127/130/168/187 enable equip/dress presets & slots 9..10;
+    // 54/82/173 enable durability/status display, BreakDressPointText, and /GemStorageBtn.
+    public const ushort EquipmentSubTabsCapability = 16;
+    public const ushort EquipmentSpecialSlotBaseCapability = 27;
+    public const ushort EquipmentSlot12Capability = 32;
+    public const ushort EquipmentBootySoulSlotCapability = 41;
+    public const ushort EquipmentSlot13Capability = 78;
+    public const ushort BreakDressPointCapability = 82;
+    public const ushort EquipmentSlot14Capability = 100;
+    public const ushort EquipmentSlot15Capability = 106;
+    public const ushort EquipmentSlot16Capability = 107;
+    public const ushort EquipmentSlot17Capability = 108;
+    public const ushort EquipmentPresetFeatureCapability = 127;
+    public const ushort DressExtendedSlotsVisibilityCapabilityV63 = 130;
+    public const ushort EquipmentCharacterExtensionCapability = 168;
+    public const ushort GemStorageCapability = 173;
+    public const ushort DressPresetTabsCapability = 187;
 
     // Current .58 compatibility policy: both observed official S63789 maps carry
     // 1=[120],66=[1]. TreasureIndex applies these to whole definition families.
@@ -40,17 +64,34 @@ public static class GlobalPropertyPackets
         {
             [AdventureContentThresholdCapability] = new uint[] { 120 },
             [MainItemMallCapability] = new uint[] { 1 },
+            [EquipmentSubTabsCapability] = new uint[] { 1 },
             [CharacterSelectionTabsCapability] = new uint[] { 1 },
+            [EquipmentSpecialSlotBaseCapability] = new uint[] { 1 },
+            [EquipmentSlot12Capability] = new uint[] { 1 },
+            [EquipmentBootySoulSlotCapability] = new uint[] { 1 },
             [WeaponExpertCapability] = new uint[] { 1 },
             [CharacterAppearanceCapability] = new uint[] { 1 },
             [AdventureSpecialCurrencyCapability] = new uint[] { 1 },
+            [EquipmentSlot13Capability] = new uint[] { 1 },
+            [BreakDressPointCapability] = new uint[] { 1 },
+            [EquipmentSlot14Capability] = new uint[] { 1 },
+            [EquipmentSlot15Capability] = new uint[] { 1 },
+            [EquipmentSlot16Capability] = new uint[] { 1 },
+            [EquipmentSlot17Capability] = new uint[] { 1 },
+            [EquipmentPresetFeatureCapability] = new uint[] { 1 },
             [DressSlotsCapabilityV63] = new uint[] { 1 },
+            [DressExtendedSlotsVisibilityCapabilityV63] = new uint[] { 1 },
             [DressSlotsCapability] = new uint[] { 1 },
             [OriginHelperCapability] = new uint[] { 1 },
-            [NewbieBenefitCapability] = new uint[] { 1 },
+            [WeaponInfusionCapabilityV63] = new uint[] { 1 },
+            [WeaponGemCapabilityV63] = new uint[] { 1 },
+            [EquipmentCharacterExtensionCapability] = new uint[] { 1 },
             [WeaponInfusionCapability] = new uint[] { 1 },
             [WeaponGemCapability] = new uint[] { 1 },
-            [FateTowerCapability] = new uint[] { 1 }
+            [GemStorageCapability] = new uint[] { 1 },
+            [DressPresetTabsCapability] = new uint[] { 1 },
+            [FateTowerCapability] = new uint[] { 1 },
+            [NewbieBenefitCapability] = new uint[] { 1 }
         };
 
     // .58 reader 0x141192350: u32 count, then u16 key/u16 count/u32 values.

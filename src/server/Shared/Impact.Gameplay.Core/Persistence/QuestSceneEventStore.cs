@@ -37,14 +37,16 @@ public sealed class QuestSceneEventStore(BusinessDatabaseTarget databasePath)
                 || effect.Arguments[5] != "0" || uint.Parse(effect.Arguments[4], CultureInfo.InvariantCulture) > 3600)
                 return "Malformed task scene event root.";
             var definition = missions.Get(uint.Parse(effect.Arguments[0], CultureInfo.InvariantCulture));
+            var phase = (QuestPhase)uint.Parse(effect.Arguments[1], CultureInfo.InvariantCulture);
             return definition is null ? "Missing current mission source." : scenes.GetQuestRoot(definition.Id,
-                (QuestPhase)uint.Parse(effect.Arguments[1]), int.Parse(effect.Arguments[2]), definition.StartNpcId,
+                phase, int.Parse(effect.Arguments[2]), ClientQuestSceneEventCatalog.OriginNpc(definition, phase),
                 uint.Parse(effect.Arguments[3], CultureInfo.InvariantCulture)).Diagnostic;
         }
         effects.Register(QuestNativeEffects.SceneEvent, Validate, (db, tx, character, effect) =>
         {
             var n = effect.Arguments.Select(a => uint.Parse(a, CultureInfo.InvariantCulture)).ToArray();
             var mission = missions.Get(n[0])!;
+            var originNpc = ClientQuestSceneEventCatalog.OriginNpc(mission, (QuestPhase)n[1]);
             using var insert = db.CreateCommand(); insert.Transaction = tx;
             insert.CommandText = """
                 INSERT INTO character_quest_scene_events(character_id,mission_id,phase,slot,start_npc,event_id,delay_seconds)
@@ -52,7 +54,7 @@ public sealed class QuestSceneEventStore(BusinessDatabaseTarget databasePath)
                 """;
             insert.Parameters.AddWithValue("@character", character); insert.Parameters.AddWithValue("@mission", (long)n[0]);
             insert.Parameters.AddWithValue("@phase", n[1]); insert.Parameters.AddWithValue("@slot", n[2]);
-            insert.Parameters.AddWithValue("@npc", (long)mission.StartNpcId); insert.Parameters.AddWithValue("@event", (long)n[3]);
+            insert.Parameters.AddWithValue("@npc", (long)originNpc); insert.Parameters.AddWithValue("@event", (long)n[3]);
             insert.Parameters.AddWithValue("@delay", n[4]); insert.ExecuteNonQuery();
             tx.RecordPendingSceneEvents(character, PendingSceneEventKinds.Quest);
         });
@@ -63,7 +65,8 @@ public sealed class QuestSceneEventStore(BusinessDatabaseTarget databasePath)
             var roots = context.Quests.SceneEvents.ToDictionary();
             if (roots.TryGetValue(key, out var previous) && !previous.Completed)
                 throw new InvalidDataException("Task scene root already exists.");
-            roots[key] = new(key, missions.Get(n[0])!.StartNpcId, n[3], n[4]) { SourceIdentity = Guid.NewGuid() };
+            var originNpc = ClientQuestSceneEventCatalog.OriginNpc(missions.Get(n[0])!, key.Phase);
+            roots[key] = new(key, originNpc, n[3], n[4]) { SourceIdentity = Guid.NewGuid() };
             context.Quests = context.Quests with { SceneEvents = roots };
         });
     }

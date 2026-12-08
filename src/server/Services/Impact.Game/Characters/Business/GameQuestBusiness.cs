@@ -131,6 +131,8 @@ internal sealed class GameQuestBusiness(QuestSessionServices services, ClientNpc
             next = next with { Window = window };
             frames.Add(QuestPackets.Window(window.State, window.MissionId, window.BiologyId));
         }
+        else if (npcCatalog.IsTransportNpc(npc.BiologyId))
+            frames.Add(TransportPackets.Open(npcCatalog.Transport.UnlockedMapIds, actor));
         else if (npcCatalog.GetDialogue(npc.BiologyId) is { } dialogue)
         {
             next = next with { Menu = new(actor, dialogue) { Authority = facts.Npc } };
@@ -147,7 +149,7 @@ internal sealed class GameQuestBusiness(QuestSessionServices services, ClientNpc
         var menu = session.Menu;
         var next = session with { Menu = null, ShopContext = null };
         if (index == ushort.MaxValue || menu is null || index >= menu.Definition.Options.Count)
-            return NoChange(source, next, [NpcInteractionPackets.CloseDialogue()]);
+            return NoChange(source, next, session.Window is null ? [NpcInteractionPackets.CloseDialogue()] : []);
         RequireNpc(facts, menu.ActorId, menu.Definition.BiologyId);
         if (menu.Authority != facts.Npc)
             throw new InvalidDataException("NPC menu incarnation/scene/lease changed before selection.");
@@ -229,7 +231,8 @@ internal sealed class GameQuestBusiness(QuestSessionServices services, ClientNpc
         }
         var opened = session.Window;
         if (opened is null || opened.MissionId != request.MissionId || opened.State != request.WindowState
-            || request.WindowState is not (1 or 2)) throw new InvalidDataException("No matching Game-opened task window.");
+            || request.WindowState is not (1 or 2))
+            throw new InvalidDataException($"No matching Game-opened task window (requested={request.MissionId}:{request.WindowState}, opened={opened?.MissionId}:{opened?.State}).");
         if (opened.ActorId != 0)
         {
             RequireNpc(facts, opened.ActorId, opened.BiologyId);
@@ -243,6 +246,12 @@ internal sealed class GameQuestBusiness(QuestSessionServices services, ClientNpc
             experienceBonus: facts.ExperienceBonus, sourceIdentity: facts.SourceId, capturedUtcMs: facts.CapturedUtcMs);
         var committed = proposal.Result;
         if (!committed.Commit.Planning.Success) throw new InvalidDataException(committed.Commit.Planning.Rejection ?? "Task proposal refused.");
+        if (operation == QuestOperation.Accept)
+        {
+            var grantedProfile = services.Catalog.GrantAcceptedUtilityAbilities(proposal.Profile, request.MissionId);
+            if (grantedProfile != proposal.Profile)
+                proposal = proposal with { Profile = grantedProfile, Changed = true };
+        }
         var snapshot = committed.ClientSnapshot ?? throw new InvalidDataException("Task proposal snapshot is missing.");
         var frames = new List<byte[]>();
         if (operation == QuestOperation.TurnIn) frames.Add(QuestPackets.Window(4, request.MissionId, opened.BiologyId));

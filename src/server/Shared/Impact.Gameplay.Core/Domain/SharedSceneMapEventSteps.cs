@@ -108,7 +108,7 @@ public sealed partial class SharedSceneInstance
         return branch.Actions[actionIndex] switch
         {
             SceneGeneratorControl { Clear: true } control => actors.Values.Where(entry => entry.Actor.Kind == SceneActorKind.Biology
-                && entry.Actor.PlacementId == control.PlacementId && entry.PendingCleanup is null),
+                && entry.Actor.PlacementId == control.PlacementId),
             SceneGeneratorAction action => actors.Values.Where(entry => entry.Actor.Kind == SceneActorKind.Biology && entry.Actor.IsAlive
                 && entry.Actor.PlacementId == action.PlacementId),
             SceneGeneratorWorldAction action => actors.Values.Where(entry => entry.Actor.Kind == SceneActorKind.Biology && entry.Actor.IsAlive

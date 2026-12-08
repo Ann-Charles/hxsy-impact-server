@@ -184,6 +184,7 @@ public static class MapGameBusinessMessages
         || message is EidolonRequests.SpaceMessage or EidolonRequests.GenericMessage or EidolonRequests.GenericCloseMessage or HotbarPackets.UpdateMessage
         or QuestTrackingPackets.UpdateMessage
         or QuestTransportPackets.RequestMessage
+        or TransportPackets.RequestMessage
         or SceneGatewayActivationPackets.RequestMessage
         or SceneClientTriggerPackets.CompleteMessage
         or PlayerStatPointPackets.AllocateRequest or PlayerStatPointPackets.ResetRequest
@@ -195,5 +196,7 @@ public static class MapGameBusinessMessages
         or ItemUseRequests.NormalMessage or ItemUseRequests.BatchMessage or QuestPackets.OperationMessage or QuestTeachingPackets.CompleteRequest
         or NpcInteractionPackets.InteractMessage or NpcInteractionPackets.SelectMessage
         or NpcInteractionPackets.BuyMessage or GmChatPackets.RequestMessage
-        or PlayerChatPackets.TextRequest or PlayerChatPackets.PositionRequest;
+        or PlayerChatPackets.TextRequest or PlayerChatPackets.PositionRequest
+        or CharacterAppearancePackets.Request or EquipmentPresetPackets.SwitchRequestMessage
+        or HudPanelPackets.RequestMessage;
 }

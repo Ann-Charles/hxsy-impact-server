@@ -80,7 +80,7 @@ internal sealed class MapGatewayConnection : IGameConnection, IMapPublicationCon
             if (sequence == received && lastHash == hash) return;
             if (ended || IsClosed || !RouteConnected || sequence != received + 1)
                 throw new InvalidDataException("Map input changed its exact route or FIFO sequence.");
-            if (pending.Count >= 64 || bytes + plaintext.Length > 1024 * 1024)
+            if (pending.Count >= 256 || bytes + plaintext.Length > 2 * 1024 * 1024)
                 throw new IOException("This Map actor's input budget is full.");
             pending.Enqueue(plaintext.ToArray()); bytes += plaintext.Length; received = sequence; lastHash = hash; available.Release();
         }
@@ -207,7 +207,7 @@ internal sealed class MapGatewayConnection : IGameConnection, IMapPublicationCon
         // FIFO is still owned and must reach its real per-frame outcome.
         EndInput(); var error = reason ?? new IOException("Original Map route retired.");
         var snapshot = output.Snapshot;
-        Console.WriteLine($"Map presentation retired: character={Binding.Owner.Key.CharacterId}; reason={OutputFailureCode(error)}; groups={snapshot.RetainedGroups}; bytes={snapshot.RetainedBytes}; ageMs={snapshot.OldestAgeMilliseconds}; prefix={OutputSequence}.");
+        Console.WriteLine($"Map presentation retired: character={Binding.Owner.Key.CharacterId}; reason={OutputFailureCode(error)}; error={error.GetType().Name}: {error.Message}; groups={snapshot.RetainedGroups}; bytes={snapshot.RetainedBytes}; ageMs={snapshot.OldestAgeMilliseconds}; prefix={OutputSequence}.");
         output.Abort(error);
         if (RouteConnected) _ = NotifyGatewayAbortAsync();
     }

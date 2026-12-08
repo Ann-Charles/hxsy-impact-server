@@ -94,7 +94,8 @@ public sealed partial class ZoneSceneRuntime : IAsyncDisposable
         this.effectNames = effectNames;
         this.publicationAllowed = publicationAllowed;
         this.skillLevels = skillLevels;
-        playerAliveFlags = readyActorFlags & ~(ActorStatePackets.DeadActorFlag | ActorStatePackets.InCombatFlag);
+        playerAliveFlags = readyActorFlags & ~(ActorStatePackets.DeadActorFlag | ActorStatePackets.RidingFlag
+            | ActorStatePackets.SittingFlag | ActorStatePackets.InCombatFlag);
         policy = scene.Policy;
         state = new LocalSceneState(observerLease.ActorId, policy);
         // ZoneSession sends this registered HP in the initial player packet.
@@ -159,7 +160,7 @@ public sealed partial class ZoneSceneRuntime : IAsyncDisposable
             await connection.SendAsync(movement.Field28 != player.MovementEpoch
                 ? MovementPackets.PositionReset(player.Position.X, player.Position.Y, player.MovementEpoch)
                 : MovementPackets.PositionAcknowledgement(observerLease.ActorId, player.Position.X, player.Position.Y), cancellationToken);
-            if (!observation.Accepted || player.MovementStopSequence > sentPlayerMovementStopSequence)
+            if ((!observation.Accepted && !observation.DeferredByReservation) || player.MovementStopSequence > sentPlayerMovementStopSequence)
             {
                 await connection.SendAsync(SceneEntityPackets.Stop(observerLease.ActorId,
                     player.Position.X, player.Position.Y, player.MovementEpoch), cancellationToken);
@@ -297,9 +298,22 @@ public sealed partial class ZoneSceneRuntime : IAsyncDisposable
                     remaining -= delta;
                 }
             }
-            group.AddRange(fixedFrames); group.AddRange(recoveryFrames);
             var publication = attributes is not null ? PrepareOwnAttributes(actualMapProfile, attributes, fixedFrames) : null;
+            var trailingUiRefreshFrames = new List<byte[]>();
+            foreach (var frame in fixedFrames)
+            {
+                if (publication is not null && frame.Length >= 2
+                    && System.Buffers.Binary.BinaryPrimitives.ReadUInt16LittleEndian(frame) is
+                        EquipmentPresetPackets.SwitchReplyMessage
+                        or InventoryPackets.SlotUpdateMessage
+                        or InventoryPackets.RemoveItemMessage
+                        or InventoryPackets.MoveReplyMessage)
+                    trailingUiRefreshFrames.Add(frame);
+                else group.Add(frame);
+            }
+            group.AddRange(recoveryFrames);
             if (publication is not null) group.AddRange(publication.Frames);
+            group.AddRange(trailingUiRefreshFrames);
             enqueue(group);
             if (publication is not null) AcceptOwnAttributes(attributes!, publication);
             // Failed local admission must leave the previous sent baseline.
@@ -800,6 +814,10 @@ public sealed partial class ZoneSceneRuntime : IAsyncDisposable
                 sentSpeeds[actor.ActorId] = actor.PatrolMotion?.Speed ?? 0;
             }
             // A new or re-entered biology must exist before its current buffs.
+            // Publish riding control flag (S63709 0x200) before S38006 and ride speed
+            // so ChangeRideModel resolves mount run action 101 while moving.
+            await PublishPlayerAliveFlagsAsync(connection, observation.Player, observation.InCombat, cancellationToken);
+            await PublishMountsAsync(connection, observation.Scene, actorsById, cancellationToken);
             await PublishCombatBuffsAsync(connection, observation.Scene, actorsById, cancellationToken);
             await PublishCombatAttributesAsync(connection, observation.Scene, actorsById, cancellationToken);
             // Native ordinary motion consumes a full goal at actor speed. Publish each new goal
@@ -951,7 +969,6 @@ public sealed partial class ZoneSceneRuntime : IAsyncDisposable
             await PublishGroundFieldsAsync(connection, observation, cancellationToken);
             await PublishScriptWorldVisualsAsync(connection, observation.Scene, cancellationToken);
             await PublishPlayerDeathAsync(connection, observation.Player, observation.InCombat, cancellationToken);
-            await PublishMountsAsync(connection, observation.Scene, actorsById, cancellationToken);
             await buffPublisher.FlushAsync(connection, owner => BuffOwnerVisible(observation.Scene, actorsById, owner), cancellationToken);
             retiredPeriodicSourceInterest.RemoveWhere(source => !scene.World.HasRetiredOwnedPeriodicSource(source, observerLease));
             if (changes.Spawned.Count != 0 || changes.Removed.Count != 0)

@@ -291,7 +291,9 @@ public sealed partial class ClientStrengtheningAttributeCatalog(ClientResourceCa
             throw new InvalidDataException("Equipment rebuild requires a unique current equipment group0.");
         var costumes = inventory.Containers.Where(c => c.Kind == InventoryContainerKind.Equipment && c.GroupId == 1).ToArray();
         if (costumes.Length > 1) throw new InvalidDataException("Duplicate costume equipment group1.");
-        var equipmentGroups = inventory.Containers.Where(InventoryEquipmentScope.ContributesAttributes).ToDictionary(c => c.Id);
+        var equipmentGroups = inventory.Containers
+            .Where(c => InventoryEquipmentScope.ContributesAttributes(c, profile.ActiveEquipmentGroup))
+            .ToDictionary(c => c.Id);
         var equipped = inventory.Items.Where(i => equipmentGroups.ContainsKey(i.ContainerId)).ToArray();
         if (equipped.Select(i => (i.ContainerId, i.Slot)).Distinct().Count() != equipped.Length
             || equipped.Select(i => i.InstanceId).Distinct().Count() != equipped.Length)
@@ -404,7 +406,9 @@ public sealed partial class ClientStrengtheningAttributeCatalog(ClientResourceCa
         var combinations = ReadCombinations(instance);
         var item = items(instance.TemplateId) ?? throw new InvalidDataException("Missing current equipment definition.");
         var definition = GetDefinition(instance.TemplateId);
-        if (group.Kind != InventoryContainerKind.Equipment || group.GroupId != 0 || instance.ContainerId != group.Id
+        if (group.Kind != InventoryContainerKind.Equipment
+            || (group.GroupId != profile.ActiveEquipmentGroup && group.GroupId != InventoryEquipmentScope.LockedEquipmentGroup)
+            || instance.ContainerId != group.Id
             || instance.Quantity != 1 || instance.Slot >= group.Capacity || item.EquipmentGroup != 0
             || !item.AllowsEquipmentSlot(instance.Slot) || profile.Level < item.RequiredLevel
             || (item.MaximumLevel != 0 && profile.Level > item.MaximumLevel)
