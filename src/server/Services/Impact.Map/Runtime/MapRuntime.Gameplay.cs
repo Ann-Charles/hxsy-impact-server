@@ -84,7 +84,7 @@ public sealed partial class MapRuntime
         private PlayerTargetSkillServices targetSkills => owner.gameplay!.TargetSkills;
         private ClientMainWeaponCatalog mainWeaponCatalog => owner.gameplay!.Weapons;
         private float playerCombatRadius => actor.Scene.Definition.Policy.PlayerAiRadius;
-        private byte[] characterAppearance => actor.Seed.Appearance.ToBytes();
+        private byte[] characterAppearance => (actor.AssetView.Appearance ?? actor.Seed.Appearance).ToBytes();
         private IReadOnlyDictionary<ushort, ushort> registeredSkills
         {
             get

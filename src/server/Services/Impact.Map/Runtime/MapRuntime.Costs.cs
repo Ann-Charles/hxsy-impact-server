@@ -167,13 +167,14 @@ public sealed partial class MapRuntime
         var main = projection.Capability;
         var unarmed = projection.UnarmedCapability;
         ScenePlayerOrdinaryAttackProfile? profile;
+        var appearanceBytes = (actor.AssetView.Appearance ?? actor.Seed.Appearance).ToBytes();
         var qualified = main is not null
-            ? catalogs.Ordinary.TryCreateQualified(projection.Profile, actor.Seed.Appearance.ToBytes(), main.Attacker, main.SourceCache,
+            ? catalogs.Ordinary.TryCreateQualified(projection.Profile, appearanceBytes, main.Attacker, main.SourceCache,
                 main.ActionId, main.EffectiveBaseRange, actor.Scene.Definition.Policy.PlayerAiRadius, radius, out profile, out reason)
             : unarmed is not null
-                ? catalogs.Ordinary.TryCreateQualified(projection.Profile, actor.Seed.Appearance.ToBytes(), unarmed.Attacker, unarmed.SourceCache,
+                ? catalogs.Ordinary.TryCreateQualified(projection.Profile, appearanceBytes, unarmed.Attacker, unarmed.SourceCache,
                     unarmed.ActionId, unarmed.EffectiveBaseRange, actor.Scene.Definition.Policy.PlayerAiRadius, radius, out profile, out reason)
-                : catalogs.Ordinary.TryCreate(projection.Profile, actor.Seed.Appearance.ToBytes(), actor.AssetView.EquipmentView,
+                : catalogs.Ordinary.TryCreate(projection.Profile, appearanceBytes, actor.AssetView.EquipmentView,
                     actor.Scene.Definition.Policy.PlayerAiRadius, radius, out profile, out reason);
         if (!qualified || profile is null) { reason ??= "ordinary-profile-unavailable"; return null; }
         return new(target, targetProfile, profile, main);

@@ -14,6 +14,9 @@ public static class ActorStatePackets
     public const ushort MovementSpeedProperty = 2;
     public const uint LoadingInputBlockedFlag = 0x10000;
     public const uint DeadActorFlag = 1;
+    // .63 0x140350230 / 0x1404EAFA0: CharacterActor+120 bit 0x200 marks riding state.
+    // Sending S63709 with 0x200 before S38006 lets ChangeRideModel resolve mount run action 101.
+    public const uint RidingFlag = 0x200;
     // .58 own override1403C7760: mask18 edge -> NotifyWnd text165/166,
     // OptionMenuUI1004 and DPSWnd419. Getter140472530 reads the same bit.
     public const uint InCombatFlag = 0x40000;

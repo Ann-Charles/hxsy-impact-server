@@ -23,6 +23,7 @@ public sealed partial class MapRuntime
         internal readonly HashSet<uint> OccupiedGateways = [];
         internal readonly Dictionary<uint, MapSceneEventProducedSource> CommittedGatewaySources = new();
         internal readonly HashSet<uint> AreaTravelGraphDiagnostics = [];
+        internal readonly HashSet<uint> UnresolvedGatewayDiagnostics = [];
         internal long GatewaySequence;
         internal long? ProductionDeferredRevision;
         internal long ProductionDeferredUntilUtcMs;
@@ -158,6 +159,8 @@ public sealed partial class MapRuntime
             .Where(pair => pair.condition is not (ScenePlayerEventCondition or ScenePlayerBuffCondition))
             .Select(pair => new MapSceneEventConditionFact(pair.index, world.EvaluatePlayerSceneCondition(actor.Lease, pair.condition))).ToArray() : [];
         SceneMapPreparedEffects? cut = null;
+        SceneMapPreparedEffects? worldBuff = null;
+        SceneMapGmDamage? scriptKill = null;
         MapGameSelfItemFact? facts = null;
         if (enabled && cursor.BranchAccepted == true && branch.Actions[cursor.ActionIndex] is ScenePlayerBuff buff)
         {
@@ -181,19 +184,48 @@ public sealed partial class MapRuntime
                     Instance(value.Change.Before), value.Change.After is { } after ? Instance(after) : null)).ToArray(), [],
                 cut.ProposedKnownStates.GetValueOrDefault(self) ?? throw new InvalidDataException("Scene event accepted effect state is unavailable."), []);
         }
+        else if (enabled && cursor.BranchAccepted == true)
+            switch (branch.Actions[cursor.ActionIndex])
+            {
+                case SceneAudienceAction { Action: ScenePlayerBuff or ScenePlayerBuffRemoval } audience:
+                    worldBuff = world.PrepareMapScriptBuff(reservation, audience);
+                    if (worldBuff is not null && audience is { Selector: 31, Action: ScenePlayerBuff })
+                    {
+                        var self = new CombatEffectEntity(actor.Lease.ActorId, actor.Lease.Token);
+                        var selfOutcomes = worldBuff.Result.Outcomes
+                            .Where(value => value.Application.Target == self && value.Application.PersistSelfEffect
+                                && value.Accepted && !value.Suppressed)
+                            .Select(value => new MapSelfItemApplication(value.Application.EffectId,
+                                value.Application.Caster, value.Application.Target, value.Application.Level, value.Application.StackDelta,
+                                value.Application.DurationTenths, value.Application.PersistSelfEffect, value.Accepted, value.Suppressed, value.Reason))
+                            .ToArray();
+                        if (selfOutcomes.Length == 1 && worldBuff.ProposedKnownStates.TryGetValue(self, out var selfKnownState))
+                        {
+                            var player = reservation.BeforeSource with { Attributes = null, CombatCache = null, OffensiveCache = null,
+                                CombatCacheRevision = 0, OffensiveCacheRevision = 0, PatrolMotion = null, AiState = null };
+                            var selfTransitions = worldBuff.Result.Transitions
+                                .Where(value => value.Owner == self)
+                                .Select(value => new MapSelfItemTransition(value.Owner, value.Change.Kind,
+                                    Instance(value.Change.Before), value.Change.After is { } after ? Instance(after) : null))
+                                .ToArray();
+                            facts = new(reservation.OperationId, 0, 0, player, worldBuff.CapturedElapsed.Ticks, false,
+                                selfOutcomes, selfTransitions, [], selfKnownState, []);
+                        }
+                    }
+                    break;
+                case SceneScriptKill kill:
+                    scriptKill = world.PrepareMapScriptKill(reservation, kill); break;
+            }
         var step = new MapSceneEventStep(registration.Origin, registration.Progress, cursor, enabled, conditions) { SelfBuff = facts };
         var trigger = enabled && cursor.BranchAccepted == true
             ? PrepareClientTriggerAction(actor, reservation, step, branch.Actions[cursor.ActionIndex]) : (Frames: Array.Empty<byte[]>(), Source: (MapSceneClientTriggerSource?)null);
         step = step with { ClientTrigger = trigger.Source };
-        var prepared = new PreparedEventStep(step, graph, cut) { ClientTriggerFrames = trigger.Frames };
-        if (enabled && cursor.BranchAccepted == true)
-            switch (branch.Actions[cursor.ActionIndex])
-            {
-                case SceneAudienceAction { Action: ScenePlayerBuff or ScenePlayerBuffRemoval } audience:
-                    prepared.WorldBuff = world.PrepareMapScriptBuff(reservation, audience); break;
-                case SceneScriptKill kill:
-                    prepared.ScriptKill = world.PrepareMapScriptKill(reservation, kill); break;
-            }
+        var prepared = new PreparedEventStep(step, graph, cut)
+        {
+            ClientTriggerFrames = trigger.Frames,
+            WorldBuff = worldBuff,
+            ScriptKill = scriptKill
+        };
         sceneEventSteps.Add(reservation, prepared);
         return step;
     }
@@ -293,23 +325,29 @@ public sealed partial class MapRuntime
         // scene gate held; release callbacks never invert those gate orders.
         try
         {
-            MapSceneEventRegistration? due;
-            var now = DateTimeOffset.UtcNow.ToUnixTimeMilliseconds();
-            lock (state.Gate)
-                due = state.Runs.Values.Where(run => MapSceneEventProgression.Dispatch(run.Progress, now) is not null)
-                    .Where(run => !state.DeferredRevisions.TryGetValue(run.Origin.RunId, out var revision)
-                        || revision != actor.AssetView.AssetRevision || state.DeferredUntilUtcMs.GetValueOrDefault(run.Origin.RunId) <= now)
-                    .OrderBy(run => run.Progress.Pending.Count == 0 ? 0 : run.Progress.Pending.Min(value => value.DueUtcMs))
-                    .ThenBy(run => run.Origin.RunId).FirstOrDefault();
-            if (!actor.Scene.Definition.World.TryReadPlayerState(actor.Lease, out var player, out _) || !player.IsAlive) due = null;
-            if (HasSceneEventProduction(actor) && (due is null || !state.LastTurnWasProduction))
+            for (var turn = 0; turn < 32; turn++)
             {
-                state.LastTurnWasProduction = true;
-                await ProduceBusinessSceneEventsAsync(actor, state).ConfigureAwait(false);
-                return;
+                if (!actor.Active || !actor.Ready || actor.Retiring || actor.Transfer is not null) return;
+                lock (state.Gate) if (state.Closing || state.Faulted) return;
+                MapSceneEventRegistration? due;
+                var now = DateTimeOffset.UtcNow.ToUnixTimeMilliseconds();
+                lock (state.Gate)
+                    due = state.Runs.Values.Where(run => MapSceneEventProgression.Dispatch(run.Progress, now) is not null)
+                        .Where(run => !state.DeferredRevisions.TryGetValue(run.Origin.RunId, out var revision)
+                            || revision != actor.AssetView.AssetRevision || state.DeferredUntilUtcMs.GetValueOrDefault(run.Origin.RunId) <= now)
+                        .OrderBy(run => run.Progress.Pending.Count == 0 ? 0 : run.Progress.Pending.Min(value => value.DueUtcMs))
+                        .ThenBy(run => run.Origin.RunId).FirstOrDefault();
+                if (!actor.Scene.Definition.World.TryReadPlayerState(actor.Lease, out var player, out _) || !player.IsAlive) due = null;
+                if (HasSceneEventProduction(actor) && (due is null || !state.LastTurnWasProduction))
+                {
+                    state.LastTurnWasProduction = true;
+                    await ProduceBusinessSceneEventsAsync(actor, state).ConfigureAwait(false);
+                    continue;
+                }
+                state.LastTurnWasProduction = false;
+                if (due is null) break;
+                await AdvanceBusinessSceneEventAsync(actor, state, due).ConfigureAwait(false);
             }
-            state.LastTurnWasProduction = false;
-            if (due is not null) await AdvanceBusinessSceneEventAsync(actor, state, due).ConfigureAwait(false);
         }
         catch (Exception error)
         {
@@ -398,7 +436,8 @@ public sealed partial class MapRuntime
         foreach (var registration in capabilities.SceneEvents) WarmSceneEventTransports(SceneEventGraph(registration.Origin));
         foreach (var source in capabilities.QuestEvents)
         {
-            var lookup = MissionScripts.Get(source.StartNpc, source.EventId);
+            var lookup = MissionScripts.GetQuestRoot(source.Key.MissionId, source.Key.Phase, source.Key.SourceSlot,
+                source.StartNpc, source.EventId);
             WarmSceneEventTransports(lookup.Graph ?? throw new InvalidDataException(lookup.Diagnostic));
         }
     }
@@ -459,7 +498,16 @@ public sealed partial class MapRuntime
         lock (state.Gate)
         foreach (var gateway in gateways.Where(value => !value.RequiresNativeActivation))
         {
-            if (ObserveGatewayBoundary(state, gateway, player.Position)) return true;
+            if (!ObserveGatewayBoundary(state, gateway, player.Position)) continue;
+            var lookup = MissionScripts.GetForMap(actor.Seed.MapClientId, gateway.EventId);
+            if (lookup.Graph is null && !MissionScripts.Travel.References(actor.Seed.MapClientId, gateway.EventId))
+            {
+                ReportUnresolvedGatewayGraphDiagnostic(actor, gateway.EventId, lookup.Diagnostic);
+                if (SceneGatewayBoundaryPolicy.CommittedOccupancy(gateway.FiresOnLeave)) state.OccupiedGateways.Add(gateway.Id);
+                else state.OccupiedGateways.Remove(gateway.Id);
+                continue;
+            }
+            return true;
         }
         return false;
     }
@@ -482,7 +530,8 @@ public sealed partial class MapRuntime
             if (lookup.Graph is { } graph) WarmSceneEventTransports(graph);
             else if (MissionScripts.Travel.References(actor.Seed.MapClientId, gateway.EventId))
                 ReportAreaTravelGraphDiagnostic(actor, gateway.EventId, lookup.Diagnostic);
-            else throw new InvalidDataException(lookup.Diagnostic);
+            else
+                ReportUnresolvedGatewayGraphDiagnostic(actor, gateway.EventId, lookup.Diagnostic);
         }
     }
 
@@ -492,6 +541,15 @@ public sealed partial class MapRuntime
         lock (state.Gate)
             if (!state.AreaTravelGraphDiagnostics.Add(eventId)) return;
         log($"Map AreaTravel geometry source admitted with unresolved presentation graph: actor={actor.Admission.Actor},"
+            + $"map={actor.Seed.MapClientId},event={eventId}: {diagnostic}");
+    }
+
+    private void ReportUnresolvedGatewayGraphDiagnostic(ActorEntry actor, uint eventId, string? diagnostic)
+    {
+        var state = sceneEventRuns.GetValue(actor, _ => new());
+        lock (state.Gate)
+            if (!state.UnresolvedGatewayDiagnostics.Add(eventId)) return;
+        log($"Map automatic gateway skipped with unresolved presentation graph: actor={actor.Admission.Actor},"
             + $"map={actor.Seed.MapClientId},event={eventId}: {diagnostic}");
     }
 
@@ -513,7 +571,12 @@ public sealed partial class MapRuntime
                 if (lookup.Graph is null)
                 {
                     if (!MissionScripts.Travel.References(actor.Seed.MapClientId, gateway.EventId))
-                        throw new InvalidDataException(lookup.Diagnostic);
+                    {
+                        ReportUnresolvedGatewayGraphDiagnostic(actor, gateway.EventId, lookup.Diagnostic);
+                        if (SceneGatewayBoundaryPolicy.CommittedOccupancy(gateway.FiresOnLeave)) state.OccupiedGateways.Add(gateway.Id);
+                        else state.OccupiedGateways.Remove(gateway.Id);
+                        continue;
+                    }
                     ReportAreaTravelGraphDiagnostic(actor, gateway.EventId, lookup.Diagnostic);
                 }
                 sources.Add(new(Guid.NewGuid(), checked(++state.GatewaySequence), actor.Seed.MapClientId,
@@ -559,8 +622,13 @@ public sealed partial class MapRuntime
         {
             if (input.SelectedNode == 0)
             {
-                ObserveAutomaticGatewayActivation(actor, player.Position, input, inputPrefix);
-                return true;
+                var hasInteractive = MissionScripts.Gateways.Get(actor.Seed.MapClientId).Gateways.Any(gateway =>
+                    gateway.RequiresNativeActivation && gateway.EventId == input.RootEvent && gateway.Contains(player.Position));
+                if (!hasInteractive)
+                {
+                    ObserveAutomaticGatewayActivation(actor, player.Position, input, inputPrefix);
+                    return true;
+                }
             }
             _ = MissionScripts.Gateways.QualifyNative(actor.Seed.MapClientId, player.Position, input, MissionScripts);
             WarmSceneEventTransports(MissionScripts.GetForMap(actor.Seed.MapClientId, input.RootEvent).Graph!);

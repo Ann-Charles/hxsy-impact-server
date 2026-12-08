@@ -25,7 +25,7 @@ public sealed record LocalScenePlacement(uint PlacementId, uint BiologyId, Scene
 public sealed record LocalScenePolicy(float SpawnRadius = 100, float DespawnRadius = 140,
     int MaximumVisibleActors = 128, float PatrolSpeed = 3, float MovementEpsilon = .05f, int TickMilliseconds = 500,
     int ReentryDelayMilliseconds = 2000, int PatrolRestSeconds = 2, int SameGoalRestExtraSeconds = 5,
-    float PlayerAiRadius = 1.5f, int BiologyDeathDelayMilliseconds = 500, int BossCorpseSeconds = 30,
+    float PlayerAiRadius = 1.5f, int BiologyDeathDelayMilliseconds = 500, int BossCorpseSeconds = 5,
     int AutomaticCombatTickMilliseconds = 100, int CombatExitDelayMilliseconds = 5000,
     float EidolonRecallDistance = 30);
 

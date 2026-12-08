@@ -62,7 +62,10 @@ internal static class PlayerDerivedStatsPublisher
         // The current bridge refreshes EquipmentWnd before writing its own
         // property. A repeated absolute first key refreshes after all channels
         // have been installed, including zero residuals after gem removal.
+        // Trailing S51692 mode3 emits UI event 0x3f4 so EquipmentWnd::UpdateEquipScore
+        // refreshes /Equip/BG/Score immediately after S8825 updates PlayerData+0x50.
         return new[] { stats }.Concat(flats).Concat(rates)
-            .Concat(flats.Count != 0 && rates.Count != 0 ? new[] { rates[0] } : []).ToArray();
+            .Concat(flats.Count != 0 && rates.Count != 0 ? new[] { rates[0] } : [])
+            .Concat([WeaponClassPackets.RefreshEquipmentWindow()]).ToArray();
     }
 }

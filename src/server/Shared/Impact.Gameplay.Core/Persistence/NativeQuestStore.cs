@@ -212,7 +212,7 @@ public sealed partial class NativeQuestStore
                 if (instruction.Name == "NPCTalk" && instruction.Arguments.Count == 2)
                 {
                     var npc = QuestNativeRules.U(instruction.Arguments[0]);
-                    result.Add(new(task.MissionId, 5, npc, npc,
+                    result.Add(new(task.MissionId, (byte)QuestItemTransferKind.Talk, npc, npc,
                         checked((ushort)Math.Min(1, counts(task.MissionId).GetValueOrDefault(instruction.Slot)))));
                     continue;
                 }

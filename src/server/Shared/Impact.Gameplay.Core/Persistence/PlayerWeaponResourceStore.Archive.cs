@@ -24,7 +24,7 @@ public sealed partial class PlayerWeaponResourceStore
         Func<CharacterInitialProfile, uint>? healthProjection)
     {
         var state = ReadArchiveSource(account, character);
-        RequireExpectedGear(state.Inventory, expected.EquipmentContributions);
+        RequireExpectedGear(state.Inventory, expected.EquipmentContributions, expected.Profile.ActiveEquipmentGroup);
         var snapshot = ProjectSnapshot(state.Profile, state.Inventory, active);
         var qualified = snapshot.UnarmedCapability;
         if (qualified is null || qualified.SourceCache != expected.SourceCache || qualified.DefensiveCache != expected.DefensiveCache

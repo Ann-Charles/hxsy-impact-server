@@ -10,9 +10,10 @@ public sealed partial class MapRuntime
 {
     private readonly ConditionalWeakTable<ActionEntry, SceneMapPreparedMountRemoval> mountEquipmentCuts = new();
 
-    private static InventoryItem? EquippedMount(InventorySnapshot view)
+    private static InventoryItem? EquippedMount(InventorySnapshot view, ushort activeEquipmentGroup = 0)
     {
-        var groups = view.Containers.Where(c => c.Kind == InventoryContainerKind.Equipment && c.GroupId == 0)
+        var groups = view.Containers.Where(c => c.Kind == InventoryContainerKind.Equipment
+            && (c.GroupId == activeEquipmentGroup || c.GroupId == InventoryEquipmentScope.LockedEquipmentGroup))
             .Select(c => c.Id).ToHashSet();
         var slots = view.Items.Where(i => groups.Contains(i.ContainerId) && i.Slot == 16).ToArray();
         if (slots.Length > 1) throw new InvalidDataException("mount/ambiguous-equipped-slot16");
@@ -31,11 +32,11 @@ public sealed partial class MapRuntime
             if (mounted)
             {
                 if (actor.ItemCast is not null) throw new InvalidDataException("mount/item-cast-active");
-                var item = EquippedMount(actor.AssetView.EquipmentView)
+                var item = EquippedMount(actor.AssetView.EquipmentView, actor.AssetView.Profile.ActiveEquipmentGroup)
                     ?? throw new InvalidDataException(reason);
                 var definition = gameplay!.Mounts.Get(item.TemplateId);
                 nodeType = gameplay.Mounts.NodeType(actor.Seed.MapClientId);
-                var flags = (byte)(BinaryPrimitives.ReadUInt64LittleEndian(actor.Seed.Appearance.ToBytes().AsSpan(24, 8)) >> 38);
+                var flags = (byte)(BinaryPrimitives.ReadUInt64LittleEndian((actor.AssetView.Appearance ?? actor.Seed.Appearance).ToBytes().AsSpan(24, 8)) >> 38);
                 source = new(item.InstanceId, definition, item.ExpiresUtcSeconds, flags);
             }
             if (!world.TrySetPlayerMount(actor.Lease, source, nodeType, out var diagnostic))
@@ -53,7 +54,8 @@ public sealed partial class MapRuntime
 
     private void PrepareMountEquipment(ActionEntry action, MapAssetView view)
     {
-        var cut = action.Actor.Scene.Definition.World.PrepareMapMountEquipment(action.Reservation, EquippedMount(view.EquipmentView));
+        var cut = action.Actor.Scene.Definition.World.PrepareMapMountEquipment(action.Reservation,
+            EquippedMount(view.EquipmentView, view.Profile.ActiveEquipmentGroup));
         if (cut is not null) mountEquipmentCuts.Add(action, cut);
     }
 }

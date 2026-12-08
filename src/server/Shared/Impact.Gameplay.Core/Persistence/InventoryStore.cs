@@ -288,7 +288,9 @@ public sealed partial class InventoryStore(BusinessDatabaseTarget databasePath, 
                 automaticContainer.Kind != InventoryContainerKind.Equipment || quantity != 0)
                 throw new InventoryOperationException(InventoryError.InvalidSlot);
             var definition = Definition(item.TemplateId);
-            if (definition.EquipmentGroup != automaticContainer.GroupId)
+            var groupMatches = definition.EquipmentGroup == automaticContainer.GroupId
+                || definition.EquipmentGroup == 0 && InventoryEquipmentScope.IsCombatEquipmentGroup(automaticContainer.GroupId);
+            if (!groupMatches)
                 throw new InventoryOperationException(InventoryError.EquipmentUnverified);
             var equipmentSlot = resolveEquipmentSlot(automaticContainer, snapshot, definition);
             target = target with { Slot = equipmentSlot };
@@ -301,6 +303,54 @@ public sealed partial class InventoryStore(BusinessDatabaseTarget databasePath, 
         if (other is not null && other.CharacterId != characterId) throw new InvalidDataException("Inventory target owner differs.");
         validateEquipment(targetContainer, target.Slot, item);
         if (other is not null) validateEquipment(sourceContainer, source.Slot, other);
+        if (targetContainer.Kind == InventoryContainerKind.Equipment
+            && InventoryEquipmentScope.IsCombatEquipmentPage(targetContainer.GroupId)
+            && sourceContainer.GroupId != InventoryEquipmentScope.LockedEquipmentGroup)
+        {
+            var lockedContainer = snapshot.Containers.SingleOrDefault(c =>
+                c.Kind == InventoryContainerKind.Equipment && c.GroupId == InventoryEquipmentScope.LockedEquipmentGroup);
+            if (lockedContainer is not null && snapshot.Items.Any(i => i.ContainerId == lockedContainer.Id && i.Slot == target.Slot))
+                throw new InventoryOperationException(InventoryError.InvalidSlot);
+        }
+        if (targetContainer.Kind == InventoryContainerKind.Equipment
+            && targetContainer.GroupId == InventoryEquipmentScope.LockedEquipmentGroup)
+        {
+            var pageContainers = snapshot.Containers
+                .Where(c => c.Kind == InventoryContainerKind.Equipment
+                    && InventoryEquipmentScope.IsCombatEquipmentPage(c.GroupId)
+                    && c.Id != sourceContainer.Id)
+                .Select(c => c.Id).ToHashSet();
+            var conflicts = snapshot.Items
+                .Where(i => pageContainers.Contains(i.ContainerId) && i.Slot == target.Slot)
+                .ToArray();
+            if (conflicts.Length > 0)
+            {
+                var occupied = snapshot.Items.Select(value => new InventorySlot(value.ContainerId, value.Slot)).ToHashSet();
+                occupied.Add(source);
+                var bags = snapshot.Containers.Where(value => value.Kind == InventoryContainerKind.Bag)
+                    .OrderBy(value => value.GroupId).ThenBy(value => value.Id).ToArray();
+                var destinations = new List<(InventoryItem Conflict, InventorySlot Slot)>(conflicts.Length);
+                foreach (var conflict in conflicts)
+                {
+                    InventorySlot? empty = null;
+                    foreach (var bag in bags)
+                    {
+                        for (ushort slot = 0; slot < bag.Capacity; slot++)
+                        {
+                            var candidate = new InventorySlot(bag.Id, slot);
+                            if (occupied.Contains(candidate)) continue;
+                            empty = candidate;
+                            occupied.Add(candidate);
+                            break;
+                        }
+                        if (empty is not null) break;
+                    }
+                    if (empty is null) throw new InventoryOperationException(InventoryError.StackFull);
+                    destinations.Add((conflict, empty.Value));
+                }
+                foreach (var (conflict, slot) in destinations) relocate(conflict, slot);
+            }
+        }
         if (other is null)
         {
             if (amount == item.Quantity) relocate(item, target);
@@ -535,7 +585,9 @@ public sealed partial class InventoryStore(BusinessDatabaseTarget databasePath, 
 
     private static void ValidateEquipmentDefinition(InventoryContainer container, ushort slot, InventoryItem item, ItemDefinition definition)
     {
-        if (definition.EquipmentGroup != container.GroupId || !definition.AllowsEquipmentSlot(slot) || !definition.AllowsEquipmentQuantity(item.Quantity))
+        var groupMatches = definition.EquipmentGroup == container.GroupId
+            || definition.EquipmentGroup == 0 && InventoryEquipmentScope.IsCombatEquipmentGroup(container.GroupId);
+        if (!groupMatches || !definition.AllowsEquipmentSlot(slot) || !definition.AllowsEquipmentQuantity(item.Quantity))
             throw new InventoryOperationException(InventoryError.EquipmentUnverified,
                 definition.EquipmentIssue ?? $"client_id={item.TemplateId}, group={container.GroupId}, slot={slot}, quantity={item.Quantity}.");
     }
@@ -546,7 +598,7 @@ public sealed partial class InventoryStore(BusinessDatabaseTarget databasePath, 
         CharacterClassRules.ValidateSecondary(classMask, secondaryMask);
         // Native 0x140346990 checks the weapon family independently of column69.
         // A zero/unrestricted template mask must not allow another main weapon family.
-        if (container.GroupId == 0 && definition.ItemType is >= 7 and <= 27 &&
+        if (InventoryEquipmentScope.IsCombatEquipmentGroup(container.GroupId) && definition.ItemType is >= 7 and <= 27 &&
             (slot == 5 ? classMask : slot == 6 ? secondaryMask : 0) != (1u << (definition.ItemType - 7)))
             throw new InventoryOperationException(InventoryError.RequirementNotMet, requirement: EquipmentRequirementFailure.WeaponClass);
         var allowedClasses = classMask | secondaryMask;

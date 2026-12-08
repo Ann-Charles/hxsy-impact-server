@@ -25,7 +25,11 @@ internal sealed class GameFashionAbilityBusiness(LocalServer server)
             if (operation == 17) frames.Add(FashionAbilityPackets.Active(ability.Part, ability.Tier, ability.ComboId));
             frames.Add(FashionAbilityPackets.Pending(ability.Part, ability.Tier, ability.PendingComboId));
         }
-        else frames.Add(FashionAbilityPackets.State(result.Profile.FashionAbilities, costumes.Catalog.Effect));
+        else
+        {
+            frames.Add(FashionAbilityPackets.State(result.Profile.FashionAbilities, costumes.Catalog.Effect));
+            if (operation == 26) frames.Add(FashionAbilityPackets.PresetSwitched(result.Profile.FashionAbilities.SelectedPreset));
+        }
         return GameEquipmentItemBusiness.MapMutation(context, mutation, frames.ToArray(), new() { RequireOutOfCombat = true });
     }
 }

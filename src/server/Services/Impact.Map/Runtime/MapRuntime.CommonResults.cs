@@ -118,6 +118,8 @@ public sealed partial class MapRuntime
             return;
         }
         view = FreezeView(view);
+        if (view.Appearance is null && action.Actor.AssetView.Appearance is not null)
+            view = view with { Appearance = action.Actor.AssetView.Appearance };
         action.Actor.Scene.Definition.World.RetainMapSceneEventProductionAllowance(action.Reservation,
             view.SceneEventProductionAllowance);
         if (view.RegisteredSkills is null && gameplay is not null)

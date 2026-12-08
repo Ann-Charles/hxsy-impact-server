@@ -102,7 +102,11 @@ public sealed partial class CharacterAssetCoordinator
             var retained = entry.CommonHistory.Values.Where(value => value.Plan.CapacityClass == capacityClass).ToArray();
             if (retained.Length >= Math.Min(32, options.MaximumPendingOperations)
                 || retained.Sum(value => value.ReservedBytes) + reservedBytes > options.MaximumRetainedAssetBytes)
+            {
+                if (entry.Saving is null && entry.Sequence > entry.Persisted && !entry.Quarantined)
+                    _ = StartSave(entry);
                 throw new CharacterAssetCapacityException("This owner's common recovery lane awaits its actual saved-prefix acknowledgement.", true);
+            }
             fixedValue.ApprovedBudget = reservedBytes;
         }
     }
@@ -112,14 +116,17 @@ public sealed partial class CharacterAssetCoordinator
     {
         if (entry.Sequence != candidate.Before.LocalSequence)
             throw new CharacterAssetVersionConflictException("The unadmitted fixed candidate's role revision changed; it cannot be recalculated or installed.");
-        var acknowledged = entry.Persisted >= candidate.Before.LocalSequence
-            && (entry.Persisted != candidate.Before.PersistedSequence || !ReferenceEquals(entry.Quests, candidate.Before.Quests));
+        var acknowledged = entry.Persisted != candidate.Before.PersistedSequence
+            || !ReferenceEquals(entry.Quests, candidate.Before.Quests);
         if (acknowledged)
         {
             // Only acknowledgement bookkeeping may change while a fixed
             // candidate waits. Keep its IDs/RNG/results, and do not reintroduce
             // already saved terminal outboxes into a later asset batch.
-            candidate.Mutation = candidate.Mutation with { Quests = candidate.Mutation.Quests!.AcknowledgeSaved(candidate.Before.Quests) };
+            candidate.Mutation = candidate.Mutation with
+            {
+                Quests = candidate.Mutation.Quests!.ReconcileAcknowledged(candidate.Before.Quests, entry.Quests)
+            };
             candidate.Before = Snapshot(entry);
         }
         if (candidate.Hash.Length != 0 && !acknowledged) return;

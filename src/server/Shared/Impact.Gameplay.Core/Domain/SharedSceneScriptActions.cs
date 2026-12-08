@@ -122,9 +122,20 @@ public sealed partial class SharedSceneInstance
                 PrepareScriptEffectEvents(new(recipient.Actor.ActorId, token), source.Programs(buff.EffectId).Program!, reservation);
         }
         ordinarySpellMetadataRuntimes.Add(runtime!);
-        applications ??= action.Action is ScenePlayerBuff value
-            ? recipients.Select(recipient => new CandidateCombatEffectApplication(value.EffectId, Entity(recipient), Entity(recipient),
-                value.Level, value.Stack, value.DurationTenths)).ToArray() : [];
+        if (applications is null && action.Action is ScenePlayerBuff value)
+        {
+            var persistAudiencePlayer = action.Selector == 31 && reservation is not null && value.DurationTenths != -1
+                && source.Programs(value.EffectId).Program is { } buffProgram
+                && buffProgram.LimitedSkillGrants.Count == 0 && buffProgram.Rides.Count == 0
+                && !(buffProgram.Definition.Kind == 0 && CandidateFiniteOwnerModifierCapabilities.IsQualified(buffProgram.Definition, source.Programs));
+            applications = recipients.Select(recipient => new CandidateCombatEffectApplication(value.EffectId, Entity(recipient), Entity(recipient),
+                value.Level, value.Stack, value.DurationTenths)
+                {
+                    RestoreWithoutOnce = value.RestoreWithoutOnce,
+                    PersistSelfEffect = persistAudiencePlayer && recipient.Actor.Kind == SceneActorKind.Player
+                }).ToArray();
+        }
+        applications ??= [];
         var proposal = action.Action switch
         {
             ScenePlayerBuff => runtime!.PrepareBatch(applications, elapsed),
@@ -135,19 +146,22 @@ public sealed partial class SharedSceneInstance
         return proposal;
     }
 
-    private void PrepareScriptEffectEvents(ScenePlayerLease owner, CandidateCombatEffectProgram effect, SceneMapActionReservation? reservation)
+    private void PrepareScriptEffectEvents(ScenePlayerLease owner, CandidateCombatEffectProgram effect,
+        SceneMapActionReservation? reservation, bool ignoreOtherMapEvents = false)
     {
         var source = scriptSource?.ScriptEffects ?? throw new InvalidDataException("Canonical scene effect source unavailable.");
         // Qualify the entire potential lifecycle before publishing any owner
         // registration. Health-floor and End/periodic children retain the same
         // real owner; this does not fire them or select a substitute player.
-        var targets = CandidateSceneEffectEventClosure.Collect(effect, source.Programs).Select(command =>
-        {
-            if (scriptSource is null || command.MapId != scriptSource.MapClientId
-                || scriptSource.GeneratorEvents?.Invoke(command.EventId) is not { } graph)
-                throw new InvalidDataException($"Scene effect event target unavailable: effect={effect.Definition.EffectId},map={command.MapId},event={command.EventId}.");
-            return graph;
-        }).ToArray();
+        var targets = CandidateSceneEffectEventClosure.Collect(effect, source.Programs)
+            .Where(command => !ignoreOtherMapEvents || scriptSource is null || command.MapId == scriptSource.MapClientId)
+            .Select(command =>
+            {
+                if (scriptSource is null || command.MapId != scriptSource.MapClientId
+                    || scriptSource.GeneratorEvents?.Invoke(command.EventId) is not { } graph)
+                    throw new InvalidDataException($"Scene effect event target unavailable: effect={effect.Definition.EffectId},map={command.MapId},event={command.EventId}.");
+                return graph;
+            }).ToArray();
         foreach (var graph in targets)
         {
             if (!(reservation is null ? PreparePlayerSceneEvents(owner, graph.InitialStates, graph.Events.Values, graph.MapId)
@@ -156,13 +170,13 @@ public sealed partial class SharedSceneInstance
         }
     }
 
-    public void PrepareMapScriptEffectEvents(SceneMapActionReservation reservation, uint effectId)
+    public void PrepareMapScriptEffectEvents(SceneMapActionReservation reservation, uint effectId, bool ignoreOtherMapEvents = false)
     {
         lock (gate)
         {
             var program = scriptSource?.ScriptEffects?.Programs(effectId).Program
                 ?? throw new InvalidDataException("Scene self effect source unavailable.");
-            PrepareScriptEffectEvents(reservation.Source, program, reservation);
+            PrepareScriptEffectEvents(reservation.Source, program, reservation, ignoreOtherMapEvents);
         }
     }
 
@@ -265,9 +279,12 @@ public sealed partial class SharedSceneInstance
             && entry.Actor.PlacementId == action.PlacementId).ToArray();
         if (sources.Length == 0)
         {
-            if (generators.TryGetValue(action.PlacementId, out var generator) && generator.Controller.State is { Enabled: true, NextDueAt: not null })
+            if (generators.TryGetValue(action.PlacementId, out var generator)
+                && generator.Controller.State is { Enabled: true, NextDueAt: { } dueAt }
+                && dueAt - elapsed <= TimeSpan.FromSeconds(5))
                 throw new IOException($"Scripted player threat awaits actual birth: placement={action.PlacementId}.");
-            throw new InvalidDataException($"Scripted player threat has no live source: placement={action.PlacementId}.");
+            // Monster already defeated or despawned before delayed Event_HateTarget ran; treat as no-op.
+            return;
         }
         if (sources.Any(source => source.Ai is null)) throw new InvalidDataException("Scripted player threat has no qualified AI owner.");
     }

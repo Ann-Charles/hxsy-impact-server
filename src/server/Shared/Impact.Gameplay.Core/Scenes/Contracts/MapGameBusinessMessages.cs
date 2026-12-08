@@ -195,5 +195,7 @@ public static class MapGameBusinessMessages
         or ItemUseRequests.NormalMessage or ItemUseRequests.BatchMessage or QuestPackets.OperationMessage or QuestTeachingPackets.CompleteRequest
         or NpcInteractionPackets.InteractMessage or NpcInteractionPackets.SelectMessage
         or NpcInteractionPackets.BuyMessage or GmChatPackets.RequestMessage
-        or PlayerChatPackets.TextRequest or PlayerChatPackets.PositionRequest;
+        or PlayerChatPackets.TextRequest or PlayerChatPackets.PositionRequest
+        or CharacterAppearancePackets.Request or EquipmentPresetPackets.SwitchRequestMessage
+        or HudPanelPackets.RequestMessage;
 }

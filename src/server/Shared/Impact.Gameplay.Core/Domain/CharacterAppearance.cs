@@ -46,8 +46,9 @@ public sealed record CharacterAppearanceSelection(byte BodyType, byte Face, byte
     {
         if (BodyType > 3 || Face > 63 || Hair > 63 || HairColor > 63 || SkinColor > 63 || EyeColor > 63)
             throw new InvalidDataException("appearance-selection/outside-model-modifier-layout");
-        // Current panel passes data+208-1 and zero. Nonzero alternate modes are unqualified.
-        if (Field7 != 0 || Field8 != 0)
+        // Current panel echoes unchecked((byte)(PlayerData+0xd0 - 1)) in Field7 (255 when PlayerData+0xd0==0,
+        // 0 when PlayerData+0xd0==1) and literal 0 in Field8 (.63 0x140894e0c / 0x140895887).
+        if (Field7 is not (0 or byte.MaxValue) || Field8 != 0)
             throw new InvalidDataException("appearance-selection/unmapped-field7-or-field8");
     }
 }

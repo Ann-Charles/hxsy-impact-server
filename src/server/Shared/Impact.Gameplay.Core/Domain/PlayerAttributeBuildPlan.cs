@@ -184,6 +184,13 @@ public sealed class PlayerAttributeBuildPlan : IEquatable<PlayerAttributeBuildPl
                 - Math.Clamp(Rate("combat.attack-speed-effect"), -50f, 9999f)) / 100f;
             interval = checked((ushort)Math.Max(5, (int)MathF.Round(weaponClock * remaining, MidpointRounding.AwayFromZero)));
         }
+        float baseMovement = Rate("baseline.movement");
+        float liveMovement = CandidatePlayerMovement.Speed(baseMovement, Rate("movement.rate"),
+            Rate("movement.total-rate"),
+            totals.SingleOrDefault(t => t.Definition.Id == "movement.fixed-rate") is { } fixedMove ? (float)fixedMove.Value : null);
+        float movementPercent = baseMovement > 0f && float.IsFinite(liveMovement)
+            ? MathF.Round(liveMovement / baseMovement * 100f, 2, MidpointRounding.AwayFromZero)
+            : template.DerivedField68;
         var calculated = template with
         {
             AttributeBuildPlan = this,
@@ -194,7 +201,8 @@ public sealed class PlayerAttributeBuildPlan : IEquatable<PlayerAttributeBuildPl
             DerivedField32 = checked((uint)critical), DerivedField36 = checked((uint)defence), DerivedField40 = checked((uint)dodge),
             DerivedField48 = criticalDamage, DerivedField52 = hit,
             DerivedField56 = Math.Max(0f, Rate("baseline.healing") + Rate("core.healing-rate")),
-            DerivedField60 = interval, DerivedField72 = checked((uint)main), DerivedField76 = checked((uint)sub), DerivedField80 = checked((uint)speed)
+            DerivedField60 = interval, DerivedField68 = movementPercent,
+            DerivedField72 = checked((uint)main), DerivedField76 = checked((uint)sub), DerivedField80 = checked((uint)speed)
         };
         return projectPanel ? calculated with { NativePanelFlatAdjustments = NativePanelFlats(totals, calculated) } : calculated;
     }
@@ -203,15 +211,24 @@ public sealed class PlayerAttributeBuildPlan : IEquatable<PlayerAttributeBuildPl
         => CombatDamageMath.Round(maximum
             * (float)(totals.SingleOrDefault(t => t.Definition.Id == "conversion.hp.attack")?.Value ?? 0) / 100f);
 
+    private static bool IsOmittedFromNativePanel(PlayerAttributeDefinition definition, PlayerAttributeContribution row) =>
+        row.NativePanelEquipmentOmission
+        || definition.Id.StartsWith("basic.total-rate.", StringComparison.Ordinal)
+        || definition.Id.StartsWith("conversion.", StringComparison.Ordinal)
+        || (definition.Id.StartsWith("basic.flat.", StringComparison.Ordinal)
+            && row.Source != PointsSource && row.Source != LevelSource && row.Source != DefaultsSource
+            && (row.Source.Kind != AttributeSourceKind.Equipment || row.Source.Instance.StartsWith("set/", StringComparison.Ordinal)));
+
     private EquipmentAttributeValues NativePanelFlats(IReadOnlyList<PlayerAttributeTotal> totals, CharacterInitialProfile full)
     {
-        if (!totals.Any(total => total.Sources.Any(row => row.NativePanelEquipmentOmission)))
+        if (!totals.Any(total => total.Sources.Any(row => IsOmittedFromNativePanel(total.Definition, row))))
             return EquipmentAttributeValues.Zero;
-        // Native keys1343..1348 are final flat adjustments. Project the omitted
-        // equipment through the same point/rate/cap stages before encoding the
-        // difference; sending raw gem values would lose those stages in the UI.
-        var nativeTotals = totals.Select(total => total.Sources.Any(row => row.NativePanelEquipmentOmission)
-            ? total with { Value = total.Sources.Where(row => !row.NativePanelEquipmentOmission).Sum(row => row.Value) }
+        // Native keys1343..1348 are final flat adjustments. Project everything the
+        // client's EquipmentWnd omits (weapon gems, total-rate 2102, conversions
+        // 2089/2090/2094, and passive/set flat bonuses) through the same stages
+        // before encoding the difference so panel six-axis totals match S8825.
+        var nativeTotals = totals.Select(total => total.Sources.Any(row => IsOmittedFromNativePanel(total.Definition, row))
+            ? total with { Value = total.Sources.Where(row => !IsOmittedFromNativePanel(total.Definition, row)).Sum(row => row.Value) }
             : total).ToArray();
         var native = Compose(nativeTotals, projectPanel: false);
         return new(checked((int)full.DerivedField72 - (int)native.DerivedField72),

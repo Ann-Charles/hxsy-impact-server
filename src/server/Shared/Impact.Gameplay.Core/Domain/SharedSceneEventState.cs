@@ -149,11 +149,23 @@ public sealed partial class SharedSceneInstance
                 SceneVariableCondition c => SceneEventExecutor.Compare(sceneVariables.GetValueOrDefault(c.VariableId), c.Value, c.Compare),
                 SceneGeneratorStateCondition c => generators.TryGetValue(c.PlacementId, out var g) && g.Controller.State.Enabled == c.Enabled,
                 SceneGeneratorCountCondition c => generators.TryGetValue(c.PlacementId, out var g)
-                    && SceneEventExecutor.Compare(g.Controller.State.CurrentAmount, c.Quantity, c.Compare),
+                    && SceneEventExecutor.Compare(LiveGeneratorCount(c.PlacementId, g), c.Quantity, c.Compare),
                 ScenePlayerBuffCondition c => c.Evaluate(player.KnownEnchants),
                 _ => false
             };
         }
+    }
+
+    // Event_If_Monster checks live population. A monster whose HP just reached 0
+    // still holds its generator ticket until its 0.5s NotificationReady tick;
+    // exclude those already-dead corpses so immediate death-triggered scripts
+    // observe the true post-death live count.
+    private int LiveGeneratorCount(uint placementId, GeneratorEntry generator)
+    {
+        var pendingDead = actors.Values.Count(entry => entry.Actor.Kind == SceneActorKind.Biology
+            && entry.Actor.PlacementId == placementId && !entry.Actor.IsAlive
+            && entry.PendingCleanup is { NotificationReady: false });
+        return Math.Max(0, generator.Controller.State.CurrentAmount - pendingDead);
     }
 
     public bool TryApplyPlayerSceneState(ScenePlayerLease lease, SceneEventAction action)

@@ -8,6 +8,23 @@ public sealed partial class ZoneSceneRuntime
     private readonly uint playerAliveFlags;
     private bool sentPlayerDeath;
     private bool sentPlayerCombat;
+    private bool sentPlayerRiding;
+
+    // Publish alive control-flag edges (riding 0x200 / combat 0x40000) before
+    // S38006 so ChangeRideModel sees the target 0x200 state when resolving run actions.
+    private async Task PublishPlayerAliveFlagsAsync(IGameConnection connection, SharedSceneActor player, bool? inCombat,
+        CancellationToken cancellationToken)
+    {
+        if (!player.IsAlive || sentPlayerDeath) return;
+        var combat = inCombat ?? sentPlayerCombat;
+        var riding = player.Mount is not null;
+        if (sentPlayerCombat == combat && sentPlayerRiding == riding) return;
+        var flags = playerAliveFlags | (combat ? ActorStatePackets.InCombatFlag : 0u)
+            | (riding ? ActorStatePackets.RidingFlag : 0u);
+        await connection.SendAsync(ActorStatePackets.ControlFlags(player.ActorId, flags), cancellationToken);
+        sentPlayerCombat = combat;
+        sentPlayerRiding = riding;
+    }
 
     // Only the exact own lease has a registered player appearance in this view.
     // Keep this separate from biology corpse removal and its delayed cleanup clock.
@@ -17,12 +34,15 @@ public sealed partial class ZoneSceneRuntime
         if (player.IsAlive)
         {
             var combat = inCombat ?? sentPlayerCombat;
-            var flags = playerAliveFlags | (combat ? ActorStatePackets.InCombatFlag : 0u);
+            var riding = player.Mount is not null;
+            var flags = playerAliveFlags | (combat ? ActorStatePackets.InCombatFlag : 0u)
+                | (riding ? ActorStatePackets.RidingFlag : 0u);
             if (!sentPlayerDeath)
             {
-                if (sentPlayerCombat == combat) return;
+                if (sentPlayerCombat == combat && sentPlayerRiding == riding) return;
                 await connection.SendAsync(ActorStatePackets.ControlFlags(player.ActorId, flags), cancellationToken);
                 sentPlayerCombat = combat;
+                sentPlayerRiding = riding;
                 return;
             }
             if (player.PlayerReviveSequence > 0)
@@ -35,6 +55,7 @@ public sealed partial class ZoneSceneRuntime
             if (player.PlayerReviveSequence > 0)
                 await connection.SendAsync(PlayerRevivePackets.Revived(player.ActorId, flags), cancellationToken);
             sentPlayerCombat = combat;
+            sentPlayerRiding = riding;
             sentPlayerDeath = false;
             return;
         }
@@ -44,6 +65,7 @@ public sealed partial class ZoneSceneRuntime
         await connection.SendAsync(ActorStatePackets.ControlFlags(player.ActorId,
             playerAliveFlags | ActorStatePackets.DeadActorFlag), cancellationToken);
         sentPlayerCombat = false;
+        sentPlayerRiding = false;
         await connection.SendAsync(PlayerDeathPackets.Died(player.ActorId,
             player.Death?.KillerActorId ?? 0), cancellationToken);
         sentPlayerDeath = true;

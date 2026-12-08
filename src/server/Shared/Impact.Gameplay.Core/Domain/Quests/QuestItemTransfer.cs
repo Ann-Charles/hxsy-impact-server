@@ -1,6 +1,6 @@
 namespace Impact.Server.Domain.Quests;
 
-public enum QuestItemTransferKind { Receive = 3, Give = 4, Talk = 5 }
+public enum QuestItemTransferKind { Receive = 3, Give = 4, Talk = 9 }
 
 // Detached option created from a qualified active mission, never decoded from a client packet.
 // Revision binds the menu to the mission state observed when it was opened.

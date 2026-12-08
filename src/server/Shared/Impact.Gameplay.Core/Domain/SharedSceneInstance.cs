@@ -449,7 +449,7 @@ public sealed partial class SharedSceneInstance
             RequireNoHealthTransaction();
             if (!TryPlayer(lease, out var player)) return null;
             if (movementEpoch is { } epoch && epoch != player.Actor.MovementEpoch) return new(false, player.Actor);
-            if (ActorReserved(player)) return new(false, player.Actor);
+            if (ActorReserved(player)) return new(false, player.Actor) { DeferredByReservation = true };
             if (!scheduledSnapshots) UpdateActors();
             if (!player.Actor.IsAlive || elapsed < player.NativeFloatUntil || elapsed < player.ForcedMoveUntil
                 || !MovementAllowed(player.CombatControls)) return new(false, player.Actor);

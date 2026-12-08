@@ -12,6 +12,7 @@ public sealed class LoginTicketAuthority(TimeProvider? timeProvider = null, int 
     private readonly object gate = new();
     private readonly TimeProvider clock = timeProvider ?? TimeProvider.System;
     private readonly Dictionary<string, LauncherTicket> launchers = new(StringComparer.Ordinal);
+    private readonly Dictionary<string, LauncherTicket> reusableNativeTokens = new(StringComparer.Ordinal);
     private readonly Dictionary<GatewayConnectionIdentity, NativeSession> native = new();
     private readonly Dictionary<string, WorldTicket> worlds = new(StringComparer.Ordinal);
     private sealed record LauncherTicket(string Account, long AccountId, DateTimeOffset ExpiresUtc);
@@ -55,10 +56,39 @@ public sealed class LoginTicketAuthority(TimeProvider? timeProvider = null, int 
             var now = clock.GetUtcNow(); Prune(now);
             if (native.ContainsKey(request.Connection)) return new(false, null, "This native connection was already authenticated.");
             if (native.Count >= maximumTickets) throw new InvalidOperationException("Native login capacity is full.");
-            if (!ConsumeLauncher(request.Account, request.LauncherToken, now, out var account))
+            if (ConsumeLauncher(request.Account, request.LauncherToken, now, out var account))
+            {
+                foreach (var old in reusableNativeTokens.Where(pair => pair.Value.AccountId == account).Select(pair => pair.Key).ToArray())
+                    reusableNativeTokens.Remove(old);
+                reusableNativeTokens[request.LauncherToken] = new(request.Account, account, now.AddHours(12));
+            }
+            else if (reusableNativeTokens.TryGetValue(request.LauncherToken, out var reused)
+                && reused.ExpiresUtc > now && string.Equals(request.Account, reused.Account, StringComparison.Ordinal))
+            {
+                reusableNativeTokens[request.LauncherToken] = reused with { ExpiresUtc = now.AddHours(12) };
+                account = reused.AccountId;
+            }
+            else
+            {
                 return new(false, null, "The launcher ticket is expired, unknown or does not belong to this account.");
+            }
             native.Add(request.Connection, new(account, now.AddMinutes(3)));
             return new(true, account, "The original native connection is authenticated.");
+        }
+    }
+
+    public LoginNativeAuthenticationResult RegisterNativeSession(GatewayConnectionIdentity connection, long accountId)
+    {
+        connection.Validate();
+        if (connection.Endpoint != ClientEndpoint.Login) throw new InvalidDataException("Native authentication requires its actual Login connection.");
+        if (accountId <= 0) return new(false, null, "Native authentication requires a verified account.");
+        lock (gate)
+        {
+            var now = clock.GetUtcNow(); Prune(now);
+            if (native.ContainsKey(connection)) return new(false, null, "This native connection was already authenticated.");
+            if (native.Count >= maximumTickets) throw new InvalidOperationException("Native login capacity is full.");
+            native.Add(connection, new(accountId, now.AddMinutes(3)));
+            return new(true, accountId, "The original native connection is authenticated.");
         }
     }
 
@@ -103,10 +133,11 @@ public sealed class LoginTicketAuthority(TimeProvider? timeProvider = null, int 
     public void ConnectionClosed(GatewayConnectionIdentity connection)
     { connection.Validate(); lock (gate) native.Remove(connection); }
     public void Clear()
-    { lock (gate) { launchers.Clear(); native.Clear(); worlds.Clear(); } }
+    { lock (gate) { launchers.Clear(); reusableNativeTokens.Clear(); native.Clear(); worlds.Clear(); } }
     private void Prune(DateTimeOffset now)
     {
         foreach (var pair in launchers.Where(pair => pair.Value.ExpiresUtc <= now).ToArray()) launchers.Remove(pair.Key);
+        foreach (var pair in reusableNativeTokens.Where(pair => pair.Value.ExpiresUtc <= now).ToArray()) reusableNativeTokens.Remove(pair.Key);
         foreach (var pair in native.Where(pair => pair.Value.ExpiresUtc <= now).ToArray()) native.Remove(pair.Key);
         foreach (var pair in worlds.Where(pair => pair.Value.ExpiresUtc <= now).ToArray()) worlds.Remove(pair.Key);
     }

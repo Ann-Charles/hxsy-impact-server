@@ -17,8 +17,10 @@ public static class PlayerCombatEquipmentProjection
         ClientEquipmentQualityComboCatalog combinations, CharacterInitialProfile profile, InventorySnapshot inventory,
         long characterId, PlayerAttributeBuildPlan plan)
     {
-        var group = inventory.Containers.SingleOrDefault(value => value.Kind == InventoryContainerKind.Equipment && value.GroupId == 0);
-        var main = group is null ? null : inventory.Items.SingleOrDefault(value => value.ContainerId == group.Id && value.Slot == 5);
+        var activeGroups = inventory.Containers.Where(value => value.Kind == InventoryContainerKind.Equipment
+            && (value.GroupId == profile.ActiveEquipmentGroup || value.GroupId == InventoryEquipmentScope.LockedEquipmentGroup))
+            .Select(value => value.Id).ToHashSet();
+        var main = inventory.Items.SingleOrDefault(value => activeGroups.Contains(value.ContainerId) && value.Slot == 5);
         MainWeaponDefinition? definition = null;
         ushort attribute = 0;
         if (main is not null)

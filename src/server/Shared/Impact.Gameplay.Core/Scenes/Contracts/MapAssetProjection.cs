@@ -74,7 +74,7 @@ public static class MapAssetProjection
         QuestEidolonRewards = Array.Empty<uint>(),
         QuestEidolonMinimumLevel = 0,
         EidolonGrowthRewards = NoEidolonGrowth,
-        UtilityAbilities = Array.Empty<InitialPlayerAbility>(),
+        UtilityAbilities = Array.AsReadOnly(value.UtilityAbilities.ToArray()),
         UnlockedFeatures = Array.AsReadOnly(value.UnlockedFeatures.ToArray()),
         WeaponInfusion = value.WeaponInfusion.Freeze(),
         WeaponExpert = (value.WeaponExpert with

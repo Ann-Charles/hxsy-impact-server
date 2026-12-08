@@ -37,16 +37,24 @@ public sealed partial class ClientQuestSceneEventCatalog(ClientResourceCatalog r
     public QuestSceneEventLookup GetForMap(uint mapId, uint rootEvent) =>
         mapCache.Get((mapId, rootEvent), CompileMap);
 
-    public string? Validate(QuestDefinition mission, QuestInstruction instruction) => instruction.Name is "AcceptTime" or "RewardBuff"
-        ? GetMissionAction(mission, instruction).Diagnostic
-        : Get(mission.StartNpcId, uint.Parse(instruction.Arguments[1], CultureInfo.InvariantCulture)).Diagnostic;
+    public static uint OriginNpc(QuestDefinition mission, QuestPhase phase)
+        => phase == QuestPhase.RewardAction && mission.FinishNpcId != 0 ? mission.FinishNpcId : mission.StartNpcId;
+
+    public string? Validate(QuestDefinition mission, QuestInstruction instruction)
+    {
+        if (instruction.Name is "AcceptTime" or "RewardBuff")
+            return GetMissionAction(mission, instruction).Diagnostic;
+        var phase = mission.Scripts[QuestPhase.RewardAction].Instructions.Contains(instruction)
+            ? QuestPhase.RewardAction : QuestPhase.AcceptAction;
+        return Get(OriginNpc(mission, phase), uint.Parse(instruction.Arguments[1], CultureInfo.InvariantCulture)).Diagnostic;
+    }
 
     public QuestSceneEventLookup GetQuestRoot(uint missionId, QuestPhase phase, int slot, uint npc, uint root)
     {
         if (root != uint.MaxValue) return Get(npc, root);
         var mission = new ClientQuestCatalog(resources).Get(missionId);
         var instruction = mission?.Scripts[phase].Instructions.SingleOrDefault(i => i.Slot == slot);
-        return mission is not null && mission.StartNpcId == npc && instruction is not null
+        return mission is not null && OriginNpc(mission, phase) == npc && instruction is not null
             ? GetMissionAction(mission, instruction) : new(null, "Quest effect root lost its original mission action.");
     }
 
@@ -60,7 +68,8 @@ public sealed partial class ClientQuestSceneEventCatalog(ClientResourceCatalog r
                 || !uint.TryParse(args[0], out var effectId)) return Reject("Invalid effect source.");
             var program = effects.Programs.Get(effectId).Program;
             if (program is null || program.Gaps.Count != 0) return Reject("Effect producer unavailable: " + string.Join(';', program?.Gaps ?? []));
-            var maps = resources.GetMapsContainingBiology(mission.StartNpcId);
+            var phase = instruction.Name == "RewardBuff" ? QuestPhase.RewardAction : QuestPhase.AcceptAction;
+            var maps = resources.GetMapsContainingBiology(OriginNpc(mission, phase));
             if (maps.Count != 1 || resources.GetSceneForMap(maps[0]) is not { } scene) return Reject("Ambiguous source map.");
             var duration = instruction.Name == "AcceptTime" ? checked(int.Parse(args[2], CultureInfo.InvariantCulture) * 10) : -2;
             // Local mapping: zero AcceptTime level selects the basic effect tier;
