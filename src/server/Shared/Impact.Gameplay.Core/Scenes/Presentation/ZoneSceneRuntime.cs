@@ -94,7 +94,8 @@ public sealed partial class ZoneSceneRuntime : IAsyncDisposable
         this.effectNames = effectNames;
         this.publicationAllowed = publicationAllowed;
         this.skillLevels = skillLevels;
-        playerAliveFlags = readyActorFlags & ~(ActorStatePackets.DeadActorFlag | ActorStatePackets.RidingFlag | ActorStatePackets.InCombatFlag);
+        playerAliveFlags = readyActorFlags & ~(ActorStatePackets.DeadActorFlag | ActorStatePackets.RidingFlag
+            | ActorStatePackets.SittingFlag | ActorStatePackets.InCombatFlag);
         policy = scene.Policy;
         state = new LocalSceneState(observerLease.ActorId, policy);
         // ZoneSession sends this registered HP in the initial player packet.

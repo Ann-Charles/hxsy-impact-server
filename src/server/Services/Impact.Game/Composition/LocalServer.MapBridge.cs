@@ -177,7 +177,8 @@ public sealed partial class LocalServer
             34542 => InventoryPackets.EquipmentState(state.Inventory, inventory.GetDefinition, abilities),
             2202 or 18883 or 46055 => AuxiliaryInventoryPackets.ForRequest(message),
             42145 => InventoryPackets.FinalState(state.Inventory, inventory.GetDefinition),
-            HotbarPackets.InitialRequestMessage => HotbarPackets.Initial(hotbars.Get(character.AccountId, character.Id)),
+            HotbarPackets.InitialRequestMessage => HotbarPackets.Initial(state.Quests.HasHotbars
+                ? state.Quests.Hotbars : hotbars.Get(character.AccountId, character.Id)),
             _ => ZoneInitializationPackets.ForRequest(message)
         }});
         var readyFlags = profile.ActorFlags & ~(ActorStatePackets.LoadingInputBlockedFlag | ActorStatePackets.InCombatFlag);

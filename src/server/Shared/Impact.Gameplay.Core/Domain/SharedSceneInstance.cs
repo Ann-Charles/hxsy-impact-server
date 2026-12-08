@@ -23,6 +23,7 @@ public sealed record SharedSceneActor(uint ActorId, SceneActorKind Kind, uint Pl
     public float? MovementSpeed { get; init; }
     public bool IsEidolon { get; init; }
     public SceneMountState? Mount { get; init; }
+    public bool IsSitting { get; init; }
     public float? ScriptHeading { get; init; }
     public ushort EidolonTeamSlot { get; init; }
     public uint EidolonPartnerClientId { get; init; }
@@ -466,7 +467,7 @@ public sealed partial class SharedSceneInstance
                     CancelPlayerTargetSkill(lease, "skill-keeping-interrupted-by-native-movement");
                 if (playerTargetSkills.TryGetValue(lease, out var skill) && !skill.ActionStarted)
                     CancelPlayerTargetSkill(lease, "skill-preparation-interrupted-by-native-movement");
-                player.Actor = player.Actor with { Position = position };
+                player.Actor = player.Actor with { Position = position, IsSitting = false };
                 version++;
                 if (!scheduledSnapshots) UpdateActors();
             }

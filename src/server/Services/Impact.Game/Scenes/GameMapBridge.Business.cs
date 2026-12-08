@@ -245,6 +245,8 @@ internal sealed partial class GameMapBridge
                             planned = GameQuestTrackingBusiness.Plan(context, Body(source), skills);
                         else if (message == QuestTransportPackets.RequestMessage)
                             planned = PlanQuestNpcTransport(context, source);
+                        else if (message == TransportPackets.RequestMessage)
+                            planned = PlanWorldTransport(context, source);
                         else if (message == EidolonRequests.SpaceMessage)
                             planned = PlanEidolon(context, source);
                         else if (message == EidolonRequests.GenericMessage)
@@ -368,9 +370,9 @@ internal sealed partial class GameMapBridge
                         else if (GameChatBusiness.Handles(message))
                         { chat = GameChatBusiness.ParseChat(message, Body(source)); planned = NoBusinessChange(context, []); }
                         else throw new InvalidDataException("Native request has no Game business capability.");
-                        // A tracking preference owns no scene advancement or
-                        // objective refresh and may be saved while dead/casting.
-                        var refreshed = message == QuestTrackingPackets.UpdateMessage
+                        // Tracking and hotbar preferences own no scene advancement or
+                        // objective refresh and must remain pure AssetObservation writes.
+                        var refreshed = message is QuestTrackingPackets.UpdateMessage or HotbarPackets.UpdateMessage
                             || MailboxPackets.Handles(message) && message is not (MailboxPackets.ItemClaimRequest or MailboxPackets.BatchClaimRequest) ? planned
                             : RefreshBusinessQuestGoals(context, planned, source, out nextTemporarySkills);
                         RequireLocalSceneQualification(source, refreshed.Result.SceneChange);
@@ -391,8 +393,12 @@ internal sealed partial class GameMapBridge
                     catch (Exception error) when (BusinessQualificationFailure(error))
                     {
                         if (GameInventoryBusiness.Handles(message))
+                        {
                             rejection = new GameInventoryBusiness(server.MapInventory, server.MapWeapons, server.MapShopPurchases)
                                 .Rejected(message, Body(source), context.State.Inventory, error);
+                            if (message == HotbarPackets.UpdateMessage)
+                                Console.Error.WriteLine($"Game hotbar update rejected: character={character.Id}; reason={error.Message}");
+                        }
                         else if (GameStatPointBusiness.Handles(message))
                         {
                             rejection = GameStatPointBusiness.Rejected(message, context.State.Profile.StatPoints, error);

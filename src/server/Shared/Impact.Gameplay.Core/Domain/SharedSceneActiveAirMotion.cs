@@ -105,6 +105,7 @@ public sealed partial class SharedSceneInstance
                 && !ClearFlightEffects(new(lease.ActorId, lease.Token), previous)) return false;
             player.ActiveAirMotion = CandidateActiveAirMotion.Begin(motion.RelativeHeight, support,
                 motion.VelocityParameter, motion.Mode, elapsed) with { TrackOnly = true };
+            if (player.Actor.IsSitting) { player.Actor = player.Actor with { IsSitting = false }; version++; }
             return true;
         }
     }

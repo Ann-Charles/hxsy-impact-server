@@ -198,7 +198,9 @@ public static class MapAssetProjection
     // WeaponExpertState implements structural branch/allocation equality.
     // The immutable runtime AttributeBuildPlan is compared separately.
     private static bool ProfilesEqual(CharacterInitialProfile left, CharacterInitialProfile right) =>
-        left.UnlockedFeatures.SequenceEqual(right.UnlockedFeatures) && left with { UnlockedFeatures = right.UnlockedFeatures } == right;
+        left.UnlockedFeatures.SequenceEqual(right.UnlockedFeatures)
+        && left.UtilityAbilities.SequenceEqual(right.UtilityAbilities)
+        && left with { UnlockedFeatures = right.UnlockedFeatures, UtilityAbilities = right.UtilityAbilities } == right;
     private static bool InventoryEqual(InventorySnapshot left, InventorySnapshot right) => left.Containers.SequenceEqual(right.Containers)
         && left.Items.SequenceEqual(right.Items);
     private static bool DictionariesEqual(IReadOnlyDictionary<ushort, ushort>? left, IReadOnlyDictionary<ushort, ushort>? right)

@@ -131,6 +131,8 @@ internal sealed class GameQuestBusiness(QuestSessionServices services, ClientNpc
             next = next with { Window = window };
             frames.Add(QuestPackets.Window(window.State, window.MissionId, window.BiologyId));
         }
+        else if (npcCatalog.IsTransportNpc(npc.BiologyId))
+            frames.Add(TransportPackets.Open(npcCatalog.Transport.UnlockedMapIds, actor));
         else if (npcCatalog.GetDialogue(npc.BiologyId) is { } dialogue)
         {
             next = next with { Menu = new(actor, dialogue) { Authority = facts.Npc } };

@@ -74,6 +74,39 @@ public sealed partial class SharedSceneInstance
         }
     }
 
+    public bool TryRelocatePlayer(ScenePlayerLease lease, ScenePoint position, out uint nextEpoch)
+    {
+        nextEpoch = 0;
+        if (!Finite(position)) return false;
+        lock (gate)
+        {
+            RequireNoHealthTransaction();
+            if (!TryPlayer(lease, out var player) || !player.Actor.IsAlive || ActorClockReserved(player)
+                || PlayerInCombat(lease)) return false;
+            StopPlayerActions(lease);
+            nextEpoch = Impact.Server.Protocol.MovementPackets.NextPositionEpoch(player.Actor.MovementEpoch);
+            player.Actor = player.Actor with
+            {
+                Position = position,
+                MovementEpoch = nextEpoch,
+                MovementStopSequence = player.Actor.MovementStopSequence + 1,
+                IsSitting = false
+            };
+            if (player.ProgressFollower is { } follower)
+            {
+                follower.Actor = follower.Actor with
+                {
+                    Position = position,
+                    PatrolMotion = new(position, follower.Placement!.RunSpeed!.Value, false,
+                        (follower.Actor.PatrolMotion?.Revision ?? 0) + 1, -1)
+                };
+                follower.EidolonMotionAt = elapsed;
+            }
+            version++;
+            return true;
+        }
+    }
+
     private void RequireMapBusinessOwner(ScenePlayerLease lease, out Entry player, bool allowObservation = false)
     {
         if (!TryPlayer(lease, out player!) || !(allowObservation && OwnsMapSourceObservation(lease, player)

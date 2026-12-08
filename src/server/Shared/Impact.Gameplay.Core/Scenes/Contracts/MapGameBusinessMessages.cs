@@ -184,6 +184,7 @@ public static class MapGameBusinessMessages
         || message is EidolonRequests.SpaceMessage or EidolonRequests.GenericMessage or EidolonRequests.GenericCloseMessage or HotbarPackets.UpdateMessage
         or QuestTrackingPackets.UpdateMessage
         or QuestTransportPackets.RequestMessage
+        or TransportPackets.RequestMessage
         or SceneGatewayActivationPackets.RequestMessage
         or SceneClientTriggerPackets.CompleteMessage
         or PlayerStatPointPackets.AllocateRequest or PlayerStatPointPackets.ResetRequest
