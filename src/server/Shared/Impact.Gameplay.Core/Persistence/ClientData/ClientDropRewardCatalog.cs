@@ -12,7 +12,7 @@ public sealed record ClientDropRewardDefinition(uint Id, IReadOnlyList<ClientDro
 // the reader, not a property column. Weight uses the client's million scale.
 public sealed class ClientDropRewardCatalog(ClientResourceCatalog resources)
 {
-    public const string SourceHash = "05ccab0205168a1f4a51626d3ca197191c85f1821390ee1fc9b3ba2fb8ade3ba";
+    public const string SourceHash = "27bb94cf2ec3a4cb3e51db8fb3d0a98e006ab2f8b400a1cc4c47fa97295664f1";
     public static bool IsItemContainerType(uint type) => type is 62 or 104;
 
     // C_DropItem has no source-kind discriminator. Equal numeric keys are not

@@ -91,8 +91,7 @@ public sealed partial class SharedSceneInstance
                     + (attributes?.Channels.GetValueOrDefault("reward.monster-experience-rate")?.Value ?? 0),
                 RewardWeaponExpertExperienceBonus = attributes?.Channels.GetValueOrDefault("reward.weapon-expert-experience-rate")?.Value ?? 0,
                 KillerLease = rewardKillerOverrides.TryGetValue(entry.Incarnation, out var retainedKiller) ? retainedKiller
-                    : death.KillerActorId is { } killer && actors.TryGetValue(killer, out var player) && player.Token is { } token
-                        ? new(killer, token) : null };
+                    : source is { Token: { } token } ? new(source.Actor.ActorId, token) : null };
     }
 
     private SceneKnownEnchantState FreezeRewardEnchantFacts(long? characterId, Entry? fallback)

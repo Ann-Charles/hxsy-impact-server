@@ -49,6 +49,7 @@ public static class FashionAbilityPackets
     }
     public static byte[] Pending(ushort part, ushort tier, uint combo) => Wrap(new PacketWriter(0).U32(18).U32(part).U32(tier).U32(combo));
     public static byte[] Active(ushort part, ushort tier, uint combo) => Wrap(new PacketWriter(0).U32(20).U32(part).U32(tier).U32(combo));
+    public static byte[] PresetSwitched(ushort preset) => Wrap(new PacketWriter(0).U32(26).Byte(1).U16(preset));
     public static byte[] State(FashionAbilityState state, Func<uint, uint> effect)
     {
         state.Validate();

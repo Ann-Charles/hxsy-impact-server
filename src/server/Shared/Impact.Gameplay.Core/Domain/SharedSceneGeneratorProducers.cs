@@ -106,7 +106,7 @@ public sealed partial class SharedSceneInstance
                         SceneGeneratorStateCondition value => generators.TryGetValue(value.PlacementId, out var generator)
                             && generator.Controller.State.Enabled == value.Enabled,
                         SceneGeneratorCountCondition value => generators.TryGetValue(value.PlacementId, out var generator)
-                            && SceneEventExecutor.Compare(generator.Controller.State.CurrentAmount, value.Quantity, value.Compare),
+                            && SceneEventExecutor.Compare(LiveGeneratorCount(value.PlacementId, generator), value.Quantity, value.Compare),
                         _ => false // Node context has no invented player predicate.
                     });
                     if (run.Matched != true || run.Action >= branch.Actions.Count)

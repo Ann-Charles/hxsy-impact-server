@@ -87,6 +87,51 @@ public sealed class CharacterStore
         return result;
     }
 
+    public bool Delete(long accountId, long characterId)
+    {
+        if (characterId <= 0) return false;
+        if (DatabasePath.Archive is { } archive)
+            return archive.Invoke<bool>(ArchiveBusinessOperation.CharacterDelete, new { }, accountId, characterId);
+        using var connection = Open();
+        using var transaction = connection.BeginTransaction();
+        using var check = connection.CreateCommand();
+        check.Transaction = transaction;
+        check.CommandText = connection.IsPostgres
+            ? "SELECT id FROM characters WHERE id=@id AND account_id=@account FOR UPDATE;"
+            : "SELECT id FROM characters WHERE id=@id AND account_id=@account;";
+        check.Parameters.AddWithValue("@id", characterId);
+        check.Parameters.AddWithValue("@account", accountId);
+        if (check.ExecuteScalar() is null)
+            return false;
+        if (connection.IsPostgres)
+        {
+            using var lease = connection.CreateCommand();
+            lease.Transaction = transaction;
+            lease.CommandText = """
+                SELECT 1 FROM character_asset_state
+                WHERE character_id=@id AND owner_token IS NOT NULL AND owner_lease_until_utc_ms > @now
+                FOR UPDATE;
+                """;
+            lease.Parameters.AddWithValue("@id", characterId);
+            lease.Parameters.AddWithValue("@now", DateTimeOffset.UtcNow.ToUnixTimeMilliseconds());
+            if (lease.ExecuteScalar() is not null)
+                return false;
+            DevelopmentCharacterRoster.DeleteCharacterRows(connection, transaction, [characterId]);
+        }
+        else
+        {
+            using var del = connection.CreateCommand();
+            del.Transaction = transaction;
+            del.CommandText = "DELETE FROM characters WHERE id=@id AND account_id=@account;";
+            del.Parameters.AddWithValue("@id", characterId);
+            del.Parameters.AddWithValue("@account", accountId);
+            if (del.ExecuteNonQuery() == 0)
+                return false;
+        }
+        transaction.Commit();
+        return true;
+    }
+
     public bool NameExists(string name)
     {
         if (DatabasePath.Archive is { } archive)

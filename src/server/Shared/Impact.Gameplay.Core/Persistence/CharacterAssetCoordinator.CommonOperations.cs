@@ -45,7 +45,12 @@ public sealed partial class CharacterAssetCoordinator
         internal readonly CharacterAssetMutation<T> Mutation = mutation;
         internal override bool Changed => Mutation.Changed;
         internal override void Install(CharacterAssetCoordinator owner, Entry entry)
-            => owner.AcceptFixedMutation(entry, Mutation, Identities);
+        {
+            var effective = !ReferenceEquals(entry.Quests, Before.Quests) && Mutation.Quests is not null
+                ? Mutation with { Quests = Mutation.Quests.ReconcileAcknowledged(Before.Quests, entry.Quests) }
+                : Mutation;
+            owner.AcceptFixedMutation(entry, effective, Identities);
+        }
     }
 
     private readonly object commonJournalGate = new();

@@ -67,11 +67,14 @@ public sealed partial class MapRuntime
                 applications.Add(new(restored.EffectId, self, self, restored.Level, restored.Stack, duration)
                     { RestoreWithoutOnce = restored.RestoreWithoutOnce, PersistSelfEffect = true });
             }
+            var restoredIds = applications.Select(value => value.EffectId).Distinct().ToArray();
             // Explicit local entry policy: self source at the actual player
             // level, one stack, map lifetime. Original42 supplies no mode.
             applications.AddRange(plan.Source.EffectIds.Select(id => new CandidateCombatEffectApplication(id,
                 self, self, actor.AssetView.Profile.Level, 1, -2)));
-            foreach (var id in applications.Select(value => value.EffectId).Distinct())
+            foreach (var id in restoredIds)
+                world.PrepareMapScriptEffectEvents(reservation, id, ignoreOtherMapEvents: true);
+            foreach (var id in plan.Source.EffectIds.Distinct())
                 world.PrepareMapScriptEffectEvents(reservation, id);
             var proposal = runtime!.PrepareBatch(applications, world.ReadSceneElapsed());
             if (!proposal.CanCommit || !proposal.Result.Accepted)

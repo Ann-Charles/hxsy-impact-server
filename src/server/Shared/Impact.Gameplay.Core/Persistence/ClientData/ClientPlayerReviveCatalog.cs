@@ -14,6 +14,47 @@ public sealed class ClientPlayerReviveCatalog(ClientResourceCatalog resources)
             resources.GetSceneSection(key, "event_area"));
     }
 
+    public PlayerRevivePoint ResolveNearest(ushort mapId, SceneInstanceKey scene, ScenePoint currentPosition)
+    {
+        var key = resources.GetSceneForMap(mapId);
+        if (key is null || key != scene.MapId)
+            throw new InvalidDataException("Revive map does not match the current resource scene.");
+        var areas = resources.GetSceneSection(key, "revive_area");
+        var geometry = resources.GetSceneSection(key, "event_area");
+        var qualified = new List<(uint LogicalId, uint GeometryId)>();
+        foreach (var row in areas.OrderBy(row => row.SourceRow))
+        {
+            if (row.Fields.Length != 3 || row.ClientId is not > 0
+                || !PositiveId(row.Fields[1], out var logicalId) || !PositiveId(row.Fields[2], out var geometryId))
+                continue;
+            qualified.Add((logicalId, geometryId));
+        }
+        PlayerRevivePoint? best = null;
+        var bestDistSq = float.MaxValue;
+        foreach (var group in qualified.GroupBy(item => item.LogicalId))
+        {
+            if (group.Count() != 1) continue;
+            var reference = group.First();
+            var matches = geometry.Where(row => row.ClientId == reference.GeometryId
+                && row.Fields.Length > ClientSceneCoreFieldEvidence.AreaKindIndex
+                && row.Fields[ClientSceneCoreFieldEvidence.AreaKindIndex] == "REVIVE").ToArray();
+            if (matches.Length != 1 || matches[0].Fields.Length != 9
+                || !Coordinate(matches[0].Fields[ClientSceneCoreFieldEvidence.AreaXIndex], out var x)
+                || !Coordinate(matches[0].Fields[ClientSceneCoreFieldEvidence.AreaYIndex], out var y))
+                continue;
+            var dx = x - currentPosition.X;
+            var dy = y - currentPosition.Y;
+            var distSq = dx * dx + dy * dy;
+            if (distSq < bestDistSq)
+            {
+                bestDistSq = distSq;
+                best = new(mapId, key, reference.LogicalId, new(x, y),
+                    $"Impact58 nearest revive_area original2={reference.LogicalId},original3={reference.GeometryId}->event_area/REVIVE");
+            }
+        }
+        return best ?? throw new InvalidDataException($"map={mapId},scene={key}:no-qualified-revive-point");
+    }
+
     // Current revive_area has the same three-column association shape as
     // normal_area: editor row, logical point, kind-specific geometry. Original2
     // is not a position row ID (S002 position11 is an unrelated effect point).

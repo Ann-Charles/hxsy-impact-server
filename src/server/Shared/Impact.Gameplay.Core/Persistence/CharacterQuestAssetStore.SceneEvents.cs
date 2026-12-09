@@ -153,7 +153,11 @@ public static partial class CharacterQuestAssetStore
             write.Parameters.AddWithValue("@completed", progress.Completed ? 1 : 0);
             write.Parameters.AddWithValue("@termination", (int)progress.Termination);
             write.Parameters.AddWithValue("@native", (object?)EncodeNativeGatewaySelection(origin.NativeGatewaySelection) ?? DBNull.Value);
-            if (write.ExecuteNonQuery() != 1) throw new InvalidDataException("Scene graph saved origin or progress differs from its owner.");
+            if (write.ExecuteNonQuery() != 1)
+            {
+                Console.Error.WriteLine($"SaveSceneEventProgress mismatch: character={character}; run={origin.RunId:N}; kind={origin.Kind}; map={origin.MapId}; root={origin.RootEventId}; step={progress.StepSequence}; completed={progress.Completed}; priorStep={prior?.Progress.StepSequence.ToString() ?? "null"}; priorCompleted={prior?.Progress.Completed.ToString() ?? "null"}");
+                throw new InvalidDataException("Scene graph saved origin or progress differs from its owner.");
+            }
             var pendingBefore = (prior?.Progress.Pending ?? []).ToDictionary(value => value.Sequence);
             var pendingAfter = progress.Pending.ToDictionary(value => value.Sequence);
             foreach (var removed in pendingBefore.Keys.Except(pendingAfter.Keys))

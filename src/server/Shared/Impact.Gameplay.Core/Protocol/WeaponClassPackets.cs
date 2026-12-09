@@ -16,8 +16,10 @@ public static class WeaponClassPackets
     public const ushort OpenSelectionMessage = 51692;
 
     // Current Zone ordinal756, factory1410E5200 -> reader141022BE0: one u16.
-    // Consumer1404109D0 mode2 opens SetWeaponWnd event1056 with secondary index1.
+    // Consumer1404109D0 mode2 opens SetWeaponWnd event1056 with secondary index1;
+    // mode3 emits UI event 0x3f4 (EquipmentWnd::UpdateEquipScore 0x140c8c0d0 in .63).
     public static byte[] OpenSecondarySelection() => new PacketWriter(OpenSelectionMessage).U16(2).Build();
+    public static byte[] RefreshEquipmentWindow() => new PacketWriter(OpenSelectionMessage).U16(3).Build();
 
     // .58 14112B950 reads mode, actor, class index, class mask, then u16/u32 map.
     // 141173D40 -> 14041E210 mode0 stores index1 at PlayerData+1964 and refreshes skill/equipment UI.

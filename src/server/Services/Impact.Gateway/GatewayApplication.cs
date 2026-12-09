@@ -164,7 +164,7 @@ public sealed partial class GatewayApplication : IServiceApplication, IServiceRp
                     }
                 }
             }
-            catch (Exception error) { Console.Error.WriteLine($"Gateway connection {id} stopped ({error.GetType().Name}); no submitted asset operation is rerun under a new identity."); }
+            catch (Exception error) { Console.Error.WriteLine($"Gateway connection {id} stopped ({error.GetType().Name}: {error.Message}); no submitted asset operation is rerun under a new identity."); }
             finally
             {
                 if (route is not null)
@@ -264,7 +264,7 @@ public sealed partial class GatewayApplication : IServiceApplication, IServiceRp
     private async Task RunNativeLoginAsync(GatewayClientSession route)
     {
         await route.Connection.SendAsync(LoginPackets.Ready(), route.InputStopped).ConfigureAwait(false);
-        bool authenticated = false, issuedWorld = false;
+        bool authenticated = false;
         while (!route.InputStopped.IsCancellationRequested)
         {
             using var timeout = CancellationTokenSource.CreateLinkedTokenSource(route.InputStopped); timeout.CancelAfter(TimeSpan.FromMinutes(3));
@@ -278,13 +278,13 @@ public sealed partial class GatewayApplication : IServiceApplication, IServiceRp
                 if (!result.Accepted || result.AccountId is not > 0) throw new InvalidDataException("Native launcher authorization was refused.");
                 authenticated = true; await route.Connection.SendAsync(LoginPackets.WorldList(checked((ushort)options.WorldPort), options.ResolvedPublicAddress), route.InputStopped).ConfigureAwait(false);
             }
-            else if (message == 2 && authenticated && !issuedWorld)
+            else if (message == 2 && authenticated)
             {
                 var world = reader.U16(); reader.String(); reader.String(); reader.End();
                 var result = await route.LoginClient!.InvokeAsync<LoginIssueWorldRequest, LoginWorldTicketResult>(ServiceRpcOperation.LoginIssueWorld,
                     Guid.NewGuid(), new(route.Identity, world)).ConfigureAwait(false);
                 if (!result.Accepted || result.Token is not { Length: 22 }) throw new InvalidDataException("Login refused the original native World ticket.");
-                issuedWorld = true; await route.Connection.SendAsync(LoginPackets.WorldTicket(result.Token), route.InputStopped).ConfigureAwait(false);
+                await route.Connection.SendAsync(LoginPackets.WorldTicket(result.Token), route.InputStopped).ConfigureAwait(false);
                 await route.Connection.FlushAsync(route.InputStopped).ConfigureAwait(false);
             }
             else throw new InvalidDataException("Unsupported or repeated native login operation.");

@@ -24,7 +24,9 @@ public sealed partial class ClientStrengtheningAttributeCatalog
     private StrengthenedItemContribution BuildMount(CharacterInitialProfile profile, InventoryContainer group, InventoryItem instance)
     {
         var item = items(instance.TemplateId) ?? throw new InvalidDataException("mount-equipment/template-unavailable");
-        if (group.Kind != InventoryContainerKind.Equipment || group.GroupId != 0 || group.Capacity <= 16
+        if (group.Kind != InventoryContainerKind.Equipment
+            || (group.GroupId != profile.ActiveEquipmentGroup && group.GroupId != InventoryEquipmentScope.LockedEquipmentGroup)
+            || group.Capacity <= 16
             || instance.ContainerId != group.Id || instance.Slot != 16 || instance.Quantity != 1
             || item.ItemType != 41 || item.EquipmentGroup != 0 || !item.AllowsEquipmentSlot(instance.Slot)
             || profile.Level < item.RequiredLevel || item.MaximumLevel != 0 && profile.Level > item.MaximumLevel

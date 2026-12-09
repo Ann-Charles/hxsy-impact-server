@@ -43,8 +43,8 @@ internal static class ClientItemFieldEvidence
             (65, "tooltip_argument_2_raw"), (66, "tooltip_argument_3_raw"),
             (68, "chat_link_policy_raw"), (69, "class_mask_raw")
         ];
-        Add("C_Item.ini", "b0e4d02ebec315a7e7be6c46248681aff31b05cdc77fa1225afc70083fe494fa", itemFields);
-        Add("C_ItemMall.ini", "10e51760523777816f3f11e9375aea939242b6d38e4bea940927503c910789ba", itemFields);
+        Add("C_Item.ini", "9b85412a4848bfc2ca30806ec82d946a95d4dea4e13eda179c7d879c91435f7e", itemFields);
+        Add("C_ItemMall.ini", "fe3007da9123a5a15dd939ed92303b11e25ac2beb1d4094b1e2d7d898fb326be", itemFields);
         for (var slot = 0; slot < 40; slot++)
             Add("C_Store.ini", "e754ca1f4d32d2d7a5736bebd4be117ec1da83ce7a92adee01df19335e0003e7",
                 (4 + slot * 3, $"goods_{slot + 1}_item_id_raw"),
@@ -68,12 +68,12 @@ internal static class ClientItemFieldEvidence
             (15, "defence_raw"), (16, "dodge_raw"), (21, "attack_attribute_raw"), (22, "effect_id_raw"),
             (23, "locale_limit_raw"), (24, "combo_group_raw"));
         Add("T_ItemCombo_cn.ini", "028a4d3d4e85bc4e2b607de5abfbd1a9ceb241caadc41780270513eace05ca83", (2, "name"));
-        Add("T_Enchant_cn.ini", "7e13b15d6c84e547d5bd1f74b40d53d5f451fc3b561c5ce8c139840710469fc6",
+        Add("T_Enchant_cn.ini", "a9ad89db2c667166ff95ebc42882646221c24f060e6218353a57b9365f31e4a9",
             (2, "name"), (3, "description"));
-        Add("T_ItemMall_cn.ini", "687ffb302348b78842d4f6cabcb84a47e477f78412b2b21e718be5608b35329b",
+        Add("T_ItemMall_cn.ini", "7230e794ca5e150ed81f59b33479cc27fdd33561d7e88e371e05d1e7cd11889e",
             (2, "name"), (3, "description"));
-        const string enchantHash = "2afca672ce663032a45be65d16305d2e2f23cebd96dabbd328e1e1eef697f7ac";
-        const string mallEnchantHash = "45400339fa3962759bf14ec7b3aeaff865b22a5394d7684f56b930fc80bcc381";
+        const string enchantHash = "6281aec39d102ba62db971b1e291718b6917b343f490356a56828d969e9afb17";
+        const string mallEnchantHash = "b52b6915bcbb5977d57b2ee920bb10496f10dadfeeab7abaa66041a9a41b1428";
         Add("C_Enchant.ini", enchantHash, (2, "icon_reference_raw"), (47, "event_icon_reference_raw"));
         Add("C_ItemMallEnchant.ini", mallEnchantHash, (2, "icon_reference_raw"), (47, "event_icon_reference_raw"));
         for (var slot = 0; slot < 4; slot++)

@@ -164,6 +164,70 @@ public sealed record CharacterQuestAssetState
         };
     }
 
+    // Reconcile a fixed mutation planned from `before` when `current` (at the
+    // same LocalSequence) has since acknowledged one or more Archive batches.
+    // Only terminal bookkeeping present in `before` and already cleared from
+    // `current` is dropped, so newly produced mutations are preserved intact.
+    public CharacterQuestAssetState ReconcileAcknowledged(CharacterQuestAssetState before, CharacterQuestAssetState current)
+    {
+        if (ReferenceEquals(before, current)) return this;
+        var currentAudits = current.PendingExperienceAudits.Select(a => a.Id).ToHashSet();
+        var acknowledgedAudits = before.PendingExperienceAudits.Select(a => a.Id)
+            .Where(id => !currentAudits.Contains(id)).ToHashSet();
+        var currentTerminalGraphs = current.SceneEventProgress.Where(p => p.Progress.Completed)
+            .ToDictionary(p => p.Origin.RunId, p => p.Progress.StepSequence);
+        var acknowledgedTerminalGraphs = before.SceneEventProgress.Where(p => p.Progress.Completed
+            && (!currentTerminalGraphs.TryGetValue(p.Origin.RunId, out var seq) || seq != p.Progress.StepSequence))
+            .ToDictionary(p => p.Origin.RunId, p => p.Progress.StepSequence);
+        var currentRetirements = current.SceneEventRetirements.ToDictionary(p => p.RetirementId);
+        var acknowledgedRetirements = before.SceneEventRetirements
+            .Where(p => !currentRetirements.TryGetValue(p.RetirementId, out var live) || live != p)
+            .ToDictionary(p => p.RetirementId);
+        var acknowledgedSceneEvents = before.SceneEvents
+            .Where(p => p.Value.Completed && (!current.SceneEvents.TryGetValue(p.Key, out var live) || live != p.Value))
+            .ToDictionary(p => p.Key, p => p.Value);
+        var currentRetiredQuestSources = current.RetiredQuestSceneSources.ToHashSet();
+        var acknowledgedRetiredQuestSources = before.RetiredQuestSceneSources
+            .Where(v => !currentRetiredQuestSources.Contains(v)).ToHashSet();
+        var currentTransfers = current.SceneTransfers.ToHashSet();
+        var acknowledgedTransfers = before.SceneTransfers
+            .Where(t => t.Completed && !currentTransfers.Contains(t)).ToHashSet();
+        var currentItemEvents = current.ItemSceneEvents.ToHashSet();
+        var acknowledgedItemEvents = before.ItemSceneEvents
+            .Where(t => t.Completed && !currentItemEvents.Contains(t)).ToHashSet();
+        var acknowledgedReceipts = before.EventReceipts.Keys
+            .Where(k => !current.EventReceipts.ContainsKey(k)).ToHashSet();
+        var receipts = EventReceipts;
+        var order = ReceiptOrder;
+        if (acknowledgedReceipts.Count != 0)
+        {
+            receipts = EventReceipts.Where(p => !acknowledgedReceipts.Contains(p.Key)).ToFrozenDictionary();
+            order = Array.AsReadOnly(ReceiptOrder.Where(k => !acknowledgedReceipts.Contains(k)).ToArray());
+        }
+        return this with
+        {
+            EventReceipts = receipts,
+            ReceiptOrder = order,
+            PendingExperienceAudits = acknowledgedAudits.Count == 0 ? PendingExperienceAudits
+                : Array.AsReadOnly(PendingExperienceAudits.Where(a => !acknowledgedAudits.Contains(a.Id)).ToArray()),
+            SceneEvents = acknowledgedSceneEvents.Count == 0 ? SceneEvents
+                : SceneEvents.Where(p => !(p.Value.Completed
+                    && acknowledgedSceneEvents.TryGetValue(p.Key, out var ack) && ack == p.Value)).ToFrozenDictionary(),
+            RetiredQuestSceneSources = acknowledgedRetiredQuestSources.Count == 0 ? RetiredQuestSceneSources
+                : Array.AsReadOnly(RetiredQuestSceneSources.Where(v => !acknowledgedRetiredQuestSources.Contains(v)).ToArray()),
+            SceneTransfers = acknowledgedTransfers.Count == 0 ? SceneTransfers
+                : Array.AsReadOnly(SceneTransfers.Where(t => !(t.Completed && acknowledgedTransfers.Contains(t))).ToArray()),
+            ItemSceneEvents = acknowledgedItemEvents.Count == 0 ? ItemSceneEvents
+                : Array.AsReadOnly(ItemSceneEvents.Where(t => !(t.Completed && acknowledgedItemEvents.Contains(t))).ToArray()),
+            SceneEventProgress = acknowledgedTerminalGraphs.Count == 0 ? SceneEventProgress
+                : Array.AsReadOnly(SceneEventProgress.Where(p => !(p.Progress.Completed
+                    && acknowledgedTerminalGraphs.TryGetValue(p.Origin.RunId, out var seq) && seq == p.Progress.StepSequence)).ToArray()),
+            SceneEventRetirements = acknowledgedRetirements.Count == 0 ? SceneEventRetirements
+                : Array.AsReadOnly(SceneEventRetirements.Where(p =>
+                    !acknowledgedRetirements.TryGetValue(p.RetirementId, out var ack) || ack != p).ToArray())
+        };
+    }
+
     public CharacterQuestAssetState WithoutPendingAudits()
     {
         var order = ReceiptOrder.TakeLast(RetainedReceiptWindow).ToArray();

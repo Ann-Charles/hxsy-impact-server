@@ -6,7 +6,8 @@ namespace Impact.Server.Persistence;
 
 internal sealed record CharacterSessionInitialState(CharacterInitialProfile Profile, InventorySnapshot Inventory);
 internal sealed record CharacterSessionInitializeRequest(string InventoryProfile, InventoryContainer[] Containers,
-    InitialInventoryItem[] Starter, InventoryContainer[] AdditionalContainers, int? InitialGold);
+    InitialInventoryItem[] Starter, InventoryContainer[] AdditionalContainers, int? InitialGold,
+    ulong[]? InitialSkillShortcuts);
 
 // Existing state uses one read snapshot. Missing/changed state is revalidated
 // under one owner lock and commit through the existing initialization primitives.
@@ -15,7 +16,8 @@ internal static class CharacterSessionInitialization
     internal static CharacterSessionInitialState Initialize(Character character, CharacterProgressStore progress,
         InventoryStore inventory, StrengtheningStore? strengthening, string inventoryProfile,
         IReadOnlyList<InventoryContainer> containers, IReadOnlyList<InitialInventoryItem> starter,
-        IReadOnlyList<InventoryContainer> additionalContainers)
+        IReadOnlyList<InventoryContainer> additionalContainers,
+        IReadOnlyList<ulong>? initialSkillShortcuts = null)
     {
         var target = progress.DatabasePath;
         if (!target.SameDatabase(inventory.DatabasePath)
@@ -30,7 +32,7 @@ internal static class CharacterSessionInitialization
             remote.ClearFailedSessionOperations(character.AccountId, character.Id);
             remote.PrepareSessionInitialization(character.AccountId, character.Id,
                 ArchiveDomainJson.Encode(new CharacterSessionInitializeRequest(inventoryProfile, containers.ToArray(), starter.ToArray(),
-                    additionalContainers.ToArray(), initialGold)));
+                    additionalContainers.ToArray(), initialGold, initialSkillShortcuts?.ToArray())));
             // Initialization runs after acquiring the new owner, inside the
             // same fixed cold load transaction and its durable receipt.
             var assets = target.EnableAssets();
@@ -39,16 +41,18 @@ internal static class CharacterSessionInitialization
                 throw new CharacterAssetUnavailableException("Initialized character memory authority is not ready.");
             return new(state!.Profile, state.Inventory);
         }
-        return InitializeLocal(character, progress, inventory, inventoryProfile, containers, starter, additionalContainers, initialGold);
+        return InitializeLocal(character, progress, inventory, inventoryProfile, containers, starter, additionalContainers,
+            initialGold, initialSkillShortcuts);
     }
 
     internal static CharacterSessionInitialState InitializeLocal(Character character, CharacterProgressStore progress,
         InventoryStore inventory, string inventoryProfile, IReadOnlyList<InventoryContainer> containers,
-        IReadOnlyList<InitialInventoryItem> starter, IReadOnlyList<InventoryContainer> additionalContainers, int? initialGold)
+        IReadOnlyList<InitialInventoryItem> starter, IReadOnlyList<InventoryContainer> additionalContainers, int? initialGold,
+        IReadOnlyList<ulong>? initialSkillShortcuts = null)
     {
         var target = progress.DatabasePath;
         if (!target.SameDatabase(inventory.DatabasePath) || string.IsNullOrWhiteSpace(inventoryProfile)
-            || inventoryProfile.Length > 128 || initialGold < 0)
+            || inventoryProfile.Length > 128 || initialGold < 0 || initialSkillShortcuts is { Count: > 64 })
             throw new InvalidDataException("Session initialization semantic values differ.");
         if (containers.Count > 4096 || starter.Count > 4096 || additionalContainers.Count > 4096
             || additionalContainers.Select(c => c.Id).Distinct().Count() != additionalContainers.Count
@@ -78,6 +82,11 @@ internal static class CharacterSessionInitialization
                     || InventoryStore.NeedsContainers(connection, transaction, character.Id, additionalContainers, snapshot.Containers))
                     return (null, true);
                 var profile = CharacterProgressStore.ReadExisting(connection, transaction, character, json);
+                // Main-bar skill shortcuts are part of the same fixed cold state:
+                // a role that still misses its qualified values must be completed here.
+                if (initialSkillShortcuts is { Count: > 0 } pending
+                    && SkillHotbarPlanner.Plan(HotbarStore.Read(connection, transaction, character.Id, fillEmpty: true), pending).Count > 0)
+                    return (null, true);
                 return (new CharacterSessionInitialState(profile, snapshot), false);
             },
             (connection, transaction) =>
@@ -88,6 +97,8 @@ internal static class CharacterSessionInitialization
                     profile = StrengtheningStore.EnsureInitialGold(connection, transaction, character.Id, profile, gold);
                 var snapshot = inventory.EnsureInitial(connection, transaction, character.Id,
                     inventoryProfile, containers, starter, additionalContainers);
+                if (initialSkillShortcuts is { Count: > 0 } shortcuts)
+                    HotbarStore.EnsureInitial(connection, transaction, character.Id, shortcuts);
                 return new(profile, snapshot);
             }) ?? throw new InvalidDataException("Session initialization did not produce a state.");
     }

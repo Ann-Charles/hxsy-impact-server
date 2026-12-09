@@ -139,11 +139,37 @@ public sealed partial class SharedSceneInstance
         if (control.Resume) explicitlyInactiveScriptActors.Remove(control.PlacementId);
         else explicitlyInactiveScriptActors[control.PlacementId] = control;
         version++;
-        if (!control.Clear) return;
+        if (!control.Clear)
+        {
+            if (!control.Resume)
+            {
+                var shortDeadline = elapsed + TimeSpan.FromSeconds(2);
+                foreach (var actor in actors.Values.Where(e => e.Actor.Kind == SceneActorKind.Biology
+                    && e.Actor.PlacementId == control.PlacementId && e.PendingCleanup is { } pending && pending.Deadline > shortDeadline))
+                    actor.PendingCleanup!.Deadline = shortDeadline;
+            }
+            return;
+        }
         foreach (var actor in actors.Values.Where(e => e.Actor.Kind == SceneActorKind.Biology
-            && e.Actor.PlacementId == control.PlacementId && e.PendingCleanup is null).ToArray())
+            && e.Actor.PlacementId == control.PlacementId).ToArray())
         {
             actor.PendingAttack = null; actor.Threats.Clear();
+            if (actor.PendingCleanup is { } pending)
+            {
+                actor.PendingCleanup = null;
+                if (!pending.NotificationReady) CompleteGeneratorDeath(actor);
+                RemoveBiologyActor(actor);
+                retiredBiology.Add(actor.Actor.ActorId, actor.Actor);
+                if (biologyDeaths.TryGetValue(actor.Actor.ActorId, out var deathRecord))
+                    biologyDeaths[actor.Actor.ActorId] = deathRecord with
+                    {
+                        NotificationReadyAt = deathRecord.NotificationReadyAt ?? elapsed,
+                        Phase = SceneBiologyDeathPhase.Removed,
+                        RemovedAt = elapsed
+                    };
+                removedBiologyOrder.Enqueue(actor.Actor.ActorId);
+                continue;
+            }
             if (actor.GeneratorTicket is { } ticket)
                 target.Controller.Complete(ticket, SceneGeneratorCompletionReason.Death, elapsed);
             generatorCombatStarted.Remove(actor.Incarnation);

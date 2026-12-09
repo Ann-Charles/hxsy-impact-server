@@ -12,8 +12,8 @@ namespace Impact.Server.Hosting;
 // Impact .58 repeats 12767/43672 later on the same connection; it must not reset the scene.
 public sealed partial class ZoneSession : IAsyncDisposable
 {
-    private const float SpawnX = 466.198f;
-    private const float SpawnY = 437.207f;
+    private const float SpawnX = 517.00f;
+    private const float SpawnY = 299.00f;
     private Character character;
     private readonly CharacterProgressStore progress;
     private readonly PlayerHealthCheckpoint? healthCheckpoint;
@@ -186,7 +186,9 @@ public sealed partial class ZoneSession : IAsyncDisposable
         // auxiliary equipment containers without repeating the starter grant.
         var initial = CharacterSessionInitialization.Initialize(character, progress, inventory, strengthening,
             StarterInventory.ProfileKey, StarterInventory.InitialContainers, starter,
-            [new(2, 32, InventoryContainerKind.Equipment, 1), new(3, 32, InventoryContainerKind.Equipment, 2)]);
+            [new(2, 32, InventoryContainerKind.Equipment, 1), new(3, 32, InventoryContainerKind.Equipment, 2)],
+            skillCatalog is null ? null
+                : SkillHotbarPlanner.MainBarValues(skillCatalog, CharacterInitialProfile.Create(checked((uint)character.ClassId))));
         profile = initial.Profile;
         snapshot = initial.Inventory;
         // Reconcile persisted recovery before S4038 constructs the player's initial HP.

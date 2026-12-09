@@ -57,7 +57,7 @@ public static class ZoneCharacterPackets
             .U32(0).U32(0).U32(0) // +176/+178/+180/+184/+748/+752.
             .U16(0) // +760 map<u16, pair<u32,u32>>.
             .U16(0).U32(0).U32(0).U16(0) // +776/+780/+784, +792 vector<u32> count.
-            .U16(0).U32(profile.PacketField820).U32(profile.PacketField824)
+            .U16(profile.ActiveEquipmentGroup).U32(profile.PacketField820).U32(profile.PacketField824)
             .U32(profile.PacketField828).U16(profile.PacketField832).U32(0) // +816 through +836.
             .U16(0).U16(0).U16(profile.HudPanelId).U16(0) // +840/+842/+844 HUD panel, +848 map<u16,pair<u16,u32>> count.
             .U16(0).U16(0) // +864, +872 map<u16,map<u32,u32>> count.

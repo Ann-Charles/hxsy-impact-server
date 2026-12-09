@@ -1,6 +1,7 @@
 using System.Buffers.Binary;
 using Impact.Server.Domain;
 using Impact.Server.Hosting;
+using Impact.Server.Persistence.ClientData;
 using Impact.Server.Protocol;
 using Impact.Service.Contracts;
 
@@ -78,6 +79,33 @@ public sealed partial class MapRuntime
                 // construction and before 15433. Reuse the native classification.
                 if (action.Kind == 7) return true;
                 if (!actor.Ready) throw new InvalidDataException("Map player action arrived before native scene-ready.");
+                if (action.Kind is 4 or 5)
+                {
+                    if (actor.Scene.Definition.World.TrySetPlayerSitting(actor.Lease, action.Kind == 4, out var sitReason))
+                    {
+                        await output.SendAsync(ActorStatePackets.ActionAck(actor.Lease.ActorId, action.Kind), cancellationToken);
+                        await actor.View!.RefreshAsync(output, cancellationToken);
+                        return true;
+                    }
+                    log($"Map sit/stand rejected: actor={actor.Lease.ActorId}/{actor.Lease.Token},kind={action.Kind},reason={sitReason}");
+                    await output.SendBatchAsync([
+                        ActorStatePackets.ActionAck(actor.Lease.ActorId, action.Kind),
+                        RequestFailurePackets.Failure(PlayerActionRequests.ActionMessage)
+                    ], cancellationToken);
+                    return true;
+                }
+                if (action.Kind == 17)
+                {
+                    if (gameplay?.Transport is { } transport
+                        && actor.Scene.Definition.World.TryReadPlayerState(actor.Lease, out var playerState, out _)
+                        && playerState.IsAlive)
+                    {
+                        await output.SendAsync(TransportPackets.Open(transport.UnlockedMapIds, 0), cancellationToken);
+                        return true;
+                    }
+                    await output.SendAsync(RequestFailurePackets.Failure(PlayerActionRequests.ActionMessage), cancellationToken);
+                    return true;
+                }
                 await output.SendAsync(RequestFailurePackets.Failure(PlayerActionRequests.ActionMessage), cancellationToken);
                 return true;
             }
@@ -103,6 +131,19 @@ public sealed partial class MapRuntime
                 // the new action so a later cancellation cannot clear that skill.
                 actor.ItemCast = null;
                 await output.SendBatchAsync(ItemCastCancellationFrames(actor, pendingItem), cancellationToken);
+            }
+            if (actor.RecallCast is { } pendingRecall && message is MountPackets.RequestMessage
+                or JumpRequests.ActionMessage or CombatRequests.OrdinaryAttackMessage
+                or CombatRequests.TargetedSkillMessage or CombatRequests.CenteredSkillMessage
+                or CombatRequests.ReleasePreparationMessage)
+            {
+                actor.RecallCast = null;
+                await output.SendAsync(SkillCastPackets.ClearPreparation(actor.Lease.ActorId, pendingRecall.SkillId), cancellationToken);
+                if (message == CombatRequests.ReleasePreparationMessage)
+                {
+                    reader.End();
+                    return true;
+                }
             }
             if (message == PlayerRevivePackets.RequestMessage)
             { var mode = reader.U32(); reader.End(); await ReviveAsync(actor, mode, output, cancellationToken); return true; }
@@ -133,6 +174,7 @@ public sealed partial class MapRuntime
                 await output.SendBatchAsync([JumpPackets.SkillStart(request.SkillId),
                     JumpPackets.SkillAction(checked(++actor.JumpCastId), request.SkillId, source.Position.X, source.Position.Y, motion.RelativeHeight),
                     JumpPackets.SkillResult(actor.Lease.ActorId, request.SkillId), JumpPackets.Jump(actor.Lease.ActorId, motion)], cancellationToken);
+                if (source.IsSitting) await actor.View!.RefreshAsync(output, cancellationToken);
                 return true;
             }
             if (message == MovementRequests.MoveMessage)
@@ -258,6 +300,7 @@ public sealed partial class MapRuntime
     {
         await actor.View!.ObserveMovementAsync(output, movement, cancellationToken);
         await AdvanceGatherAsync(actor, output, cancellationToken);
+        await AdvanceRecallAsync(actor, output, cancellationToken);
         await SynchronizeGroundAsync(actor, output, cancellationToken);
     }
 
@@ -278,6 +321,89 @@ public sealed partial class MapRuntime
         // this view while BeginActorRetirement waits for their actual proofs.
         // RetireActor owns final view disposal after those sources settle.
         if (actor.View is not null) await actor.View.StopObservingAsync().AsTask().WaitAsync(cancellationToken);
+    }
+
+    private sealed record PendingRecallCast(ushort SkillId, uint CooldownTenths, long CompletesAtUtcMs,
+        ScenePoint StartPosition, ScenePoint Destination);
+
+    private async Task HandleRecallSkillAsync(ActorEntry actor, RecallSkillDefinition recall,
+        IGameConnection output, CancellationToken cancellationToken)
+    {
+        var world = actor.Scene.Definition.World;
+        var now = DateTimeOffset.UtcNow.ToUnixTimeMilliseconds();
+        if (gameplay is not { } catalogs || !world.TryReadPlayerState(actor.Lease, out var source, out _) || !source.IsAlive
+            || !world.TryGetPlayerMenuExitState(actor.Lease, out var menu) || menu.InCombat
+            || actor.ItemCast is not null || actor.RecallCast is not null)
+        {
+            await output.SendAsync(TargetedSkillFailurePackets.Refused(recall.SkillId), cancellationToken);
+            return;
+        }
+        var learning = catalogs.Skills.AssessLearning(recall.SkillId,
+            new(actor.AssetView.Profile.Level, actor.AssetView.Profile.ClassMask,
+                actor.AssetView.Profile.SecondaryClassMask,
+                actor.AssetView.RegisteredSkills ?? new Dictionary<ushort, ushort>()));
+        if (!learning.MeetsKnownConditions
+            || actor.RecallCooldowns.TryGetValue(recall.SkillId, out var readyAt) && now < readyAt)
+        {
+            await output.SendAsync(TargetedSkillFailurePackets.Refused(recall.SkillId), cancellationToken);
+            return;
+        }
+        PlayerRevivePoint revivePoint;
+        try { revivePoint = catalogs.Revive.ResolveNearest(actor.Seed.MapClientId, world.Key, source.Position); }
+        catch (InvalidDataException error)
+        {
+            log($"recall skill refused: actor={actor.Lease.ActorId}, skill={recall.SkillId}, reason={error.Message}");
+            await output.SendAsync(TargetedSkillFailurePackets.Refused(recall.SkillId), cancellationToken);
+            return;
+        }
+        if (recall.PreparationTenths == 0)
+        {
+            await CompleteRecallAsync(actor, new(recall.SkillId, recall.CooldownTenths, now, source.Position, revivePoint.Position),
+                output, cancellationToken);
+            return;
+        }
+        actor.RecallCast = new(recall.SkillId, recall.CooldownTenths, now + recall.PreparationTenths * 100L,
+            source.Position, revivePoint.Position);
+        await output.SendAsync(SkillCastPackets.Preparation(recall.SkillId, recall.PreparationTenths,
+            actor.Lease.ActorId, playPreparationAction: true), cancellationToken);
+    }
+
+    private async Task AdvanceRecallAsync(ActorEntry actor, IGameConnection output, CancellationToken cancellationToken)
+    {
+        if (actor.RecallCast is not { } pending) return;
+        var world = actor.Scene.Definition.World;
+        var now = DateTimeOffset.UtcNow.ToUnixTimeMilliseconds();
+        if (!world.TryReadPlayerState(actor.Lease, out var source, out _) || !source.IsAlive
+            || !world.TryGetPlayerMenuExitState(actor.Lease, out var menu) || menu.InCombat
+            || source.Position != pending.StartPosition)
+        {
+            actor.RecallCast = null;
+            await output.SendAsync(SkillCastPackets.ClearPreparation(actor.Lease.ActorId, pending.SkillId), cancellationToken);
+            return;
+        }
+        if (now < pending.CompletesAtUtcMs) return;
+        actor.RecallCast = null;
+        await CompleteRecallAsync(actor, pending, output, cancellationToken);
+    }
+
+    private async Task CompleteRecallAsync(ActorEntry actor, PendingRecallCast pending,
+        IGameConnection output, CancellationToken cancellationToken)
+    {
+        var world = actor.Scene.Definition.World;
+        if (!world.TryRelocatePlayer(actor.Lease, pending.Destination, out var nextEpoch))
+        {
+            await output.SendAsync(SkillCastPackets.ClearPreparation(actor.Lease.ActorId, pending.SkillId), cancellationToken);
+            return;
+        }
+        if (pending.CooldownTenths > 0)
+            actor.RecallCooldowns[pending.SkillId] = DateTimeOffset.UtcNow.ToUnixTimeMilliseconds() + pending.CooldownTenths * 100L;
+        await output.SendBatchAsync([
+            SkillCastPackets.BuiltInActionEndWithCooldown(checked(++actor.GatherActionId), actor.Lease.ActorId,
+                pending.SkillId, pending.CooldownTenths, pending.StartPosition),
+            MovementPackets.PositionReset(pending.Destination.X, pending.Destination.Y, nextEpoch),
+            SceneEntityPackets.GroundedRelocation(actor.Lease.ActorId, pending.Destination.X, pending.Destination.Y, nextEpoch)
+        ], cancellationToken);
+        await actor.View!.RefreshAsync(output, cancellationToken);
     }
 
     private async Task HandleGatherAsync(ActorEntry actor, TargetedSkillRequest request, SceneGatherSkill skill,
@@ -326,6 +452,7 @@ public sealed partial class MapRuntime
                     using var scope = actor.Completion is { } proof
                         ? (output as IMapPublicationContext)?.BindPublication(0, proof) : null;
                     await AdvanceGatherAsync(actor, output, cancellationToken);
+                    await AdvanceRecallAsync(actor, output, cancellationToken);
                     ground.Expire(actor.Admission.Actor.Scene, DateTimeOffset.UtcNow.ToUnixTimeMilliseconds());
                     await SynchronizeGroundAsync(actor, output, cancellationToken);
                 }

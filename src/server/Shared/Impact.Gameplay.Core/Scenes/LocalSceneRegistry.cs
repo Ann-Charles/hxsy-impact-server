@@ -66,7 +66,7 @@ public sealed class LocalSceneRegistry
     public static LocalSceneRegistry Fixed(SceneMapData? map, TimeProvider? clock, SceneActivityPolicy? activities) =>
         new(new(checked((ushort)(map?.MapClientId ?? 2)), map,
             SceneDefinitionFactory.CreateSharedScene(map, clock, activities: activities),
-            map is null or { MapClientId: 2 } ? new(466.198f, 437.207f) : null)); // Existing isolated local landing policy.
+            map is null or { MapClientId: 2 } ? new(517.00f, 299.00f) : null)); // Existing isolated local landing policy.
 
     public LocalSceneWorld Get(ushort mapClientId, long instanceId = 0)
     {

@@ -5,7 +5,7 @@ namespace Impact.Server.Persistence.ClientData;
 // Skill references are current-client facts. Phase/chance/timing remain separate candidates.
 internal static class ClientAiFieldEvidence
 {
-    internal const string SourceSha256 = "99a6c0d8282796a9036e708b35a0f0d817333aac02848612c51e8f8e6f9cbd73";
+    internal const string SourceSha256 = "4388a49f051ef844a21bc4efc255d634a3026ba41daf0ed37f02315c1237825b";
     internal const string Evidence = "Impact58 SHA21b311448cd9; C_Ai parser141238660 original15/25/35 -> DWORD48+64*i, "
         + "original18/28/38 -> vector<ushort>56+64*i; consumer14086FBB0 queries GameData+832 "
         + "(1411E27A0 tree1352; loader1411EF820 C_Spell.ini holder1296); AI getter1411D9510; "

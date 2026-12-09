@@ -33,8 +33,15 @@ public sealed partial class LocalServer
     internal NpcShopPurchaseStore? MapShopPurchases => npcShopPurchases;
     internal ClientNpcInteractionCatalog? MapNpcInteractions => npcInteractionCatalog;
     internal ClientSkillCatalog? MapSkills => skillCatalog;
+    // A role enters the world with the main-weapon skills it already qualifies for.
+    // The selection is the same whole-class rule the level-up spell_on reward uses,
+    // so creation and level-up cannot diverge; cold initialization seeds it.
+    internal IReadOnlyList<ulong>? InitialSkillShortcuts(Character character) =>
+        skillCatalog is null ? null
+            : SkillHotbarPlanner.MainBarValues(skillCatalog, CharacterInitialProfile.Create(checked((uint)character.ClassId)));
     internal GmGameplayServices? MapGmGameplay => gmGameplay;
     internal CostumeServices? MapCostumes => costumes;
+    internal CharacterAppearanceStore? MapCharacterAppearance => characterAppearance;
     internal CharacterProgressStore MapProgress => progress;
     internal CharacterStatPointStore MapStatPoints => statPoints
         ?? throw new InvalidDataException("Canonical stat point calculation is unavailable.");
@@ -61,12 +68,16 @@ public sealed partial class LocalServer
         // A partially completed cold acquisition is not proof that no writer
         // exists. Cleanup may claim an owner only after exact Attach completes.
         var additionalContainers = new InventoryContainer[] { new(2, 32, InventoryContainerKind.Equipment, 1),
-            new(3, 32, InventoryContainerKind.Equipment, 2), WeaponGemInventory.Container(MapGems.Capacity),
+            new(3, 32, InventoryContainerKind.Equipment, 2),
+            new(24, 32, InventoryContainerKind.Equipment, 4),
+            new(25, 32, InventoryContainerKind.Equipment, 5),
+            new(27, 32, InventoryContainerKind.Equipment, InventoryEquipmentScope.LockedEquipmentGroup),
+            WeaponGemInventory.Container(MapGems.Capacity),
             new ClientBagExpansionCatalog(BenefitResources).Container };
         if (preparation is not null) preparation.AssetsStarted = true;
         CharacterSessionInitialization.Initialize(character, progress, inventory, strengtheningStore,
             StarterInventory.ProfileKey, StarterInventory.InitialContainers, starter,
-            additionalContainers);
+            additionalContainers, InitialSkillShortcuts(character));
         await MapAssets.AttachAsync(character.AccountId, character.Id, connection.ConnectionGeneration, cancellationToken);
         if (preparation is not null) preparation.Owner = MapAssets.CaptureCommonOwner(game, character.AccountId, character.Id)
             ?? throw new InvalidDataException("Attached entry has no exact Game asset owner.");
@@ -96,7 +107,8 @@ public sealed partial class LocalServer
                 MapAssets.Mutate<bool>(character.AccountId, character.Id, context =>
                 {
                     var restored = questServices.Catalog.RestoreCompletedFeatures(context.State.Profile,
-                        context.State.Quests.Progress.Values.Where(p => p.Status == Impact.Server.Domain.Quests.QuestStatus.Completed).Select(p => p.MissionId));
+                        context.State.Quests.Progress.Values.Where(p => p.Status == Impact.Server.Domain.Quests.QuestStatus.Completed).Select(p => p.MissionId),
+                        context.State.Quests.Progress.Keys);
                     if (eidolonBaseline is not null)
                     {
                         // Existing selections must be reconciled against the
@@ -105,7 +117,13 @@ public sealed partial class LocalServer
                         var infusion = restored.WeaponInfusion.WithOwnedStars(eidolonBaseline.Owned);
                         if (infusion != restored.WeaponInfusion) restored = restored with { WeaponInfusion = infusion, AttributeBuildPlan = null };
                     }
-                    return new(context.State.Inventory, restored, true) { Changed = restored != context.State.Profile };
+                    var restoredQuests = questServices.Catalog.RestoreActiveTemporarySkillBuffs(context.State.Quests,
+                        DateTimeOffset.UtcNow.ToUnixTimeMilliseconds());
+                    return new(context.State.Inventory, restored, true)
+                    {
+                        Changed = restored != context.State.Profile || !ReferenceEquals(restoredQuests, context.State.Quests),
+                        Quests = restoredQuests
+                    };
                 });
             if (itemUseStore is not null) recovery = itemUseStore.Advance(character.AccountId, character.Id, DateTimeOffset.UtcNow.ToUnixTimeMilliseconds());
             if (adventureRoad is not null) adventureRoad.Store.Reconcile(character);
@@ -159,7 +177,8 @@ public sealed partial class LocalServer
             34542 => InventoryPackets.EquipmentState(state.Inventory, inventory.GetDefinition, abilities),
             2202 or 18883 or 46055 => AuxiliaryInventoryPackets.ForRequest(message),
             42145 => InventoryPackets.FinalState(state.Inventory, inventory.GetDefinition),
-            HotbarPackets.InitialRequestMessage => HotbarPackets.Initial(hotbars.Get(character.AccountId, character.Id)),
+            HotbarPackets.InitialRequestMessage => HotbarPackets.Initial(state.Quests.HasHotbars
+                ? state.Quests.Hotbars : hotbars.Get(character.AccountId, character.Id)),
             _ => ZoneInitializationPackets.ForRequest(message)
         }});
         var readyFlags = profile.ActorFlags & ~(ActorStatePackets.LoadingInputBlockedFlag | ActorStatePackets.InCombatFlag);
@@ -193,10 +212,17 @@ public sealed partial class LocalServer
         }
         ready.Add(WeaponGemPackets.State(checked((uint)character.Id), state.Inventory, MapGems.Capacity));
         ready.Add(WeaponInfusionPackets.State(checked((uint)character.Id), profile.WeaponInfusion));
+        ready.Add(HudPanelPackets.ListSnapshot(checked((uint)character.Id), 2, profile.EffectiveUnlockedHudPanels));
+        ready.Add(HudPanelPackets.ListSnapshot(checked((uint)character.Id), 0, profile.EffectiveUnlockedHudPanels));
+        ready.Add(LifeSkillPackets.ZeroAttributes());
         if (costumes is not null) ready.Add(FashionAbilityPackets.State(profile.FashionAbilities, costumes.Catalog.Effect));
         if (profile.AttributeBuildPlan is { } build)
-            ready.AddRange(PlayerPanelAttributePackets.ConditionalAttributes(checked((uint)character.Id),
-                build.CreateFactory(checked((uint)character.Id)).ReadSnapshot(DateTimeOffset.UtcNow)));
+        {
+            var initialAttributes = build.CreateFactory(checked((uint)character.Id)).ReadSnapshot(DateTimeOffset.UtcNow);
+            ready.AddRange(PlayerPanelAttributePackets.ConditionalAttributes(checked((uint)character.Id), initialAttributes));
+            if (initialAttributes.Core?.MovementSpeed is { } initialMovementSpeed)
+                ready.Add(ActorStatePackets.MovementSpeed(checked((uint)character.Id), initialMovementSpeed));
+        }
         if (statPoints is not null)
         {
             ready.Add(PlayerStatPointPackets.State(profile.StatPoints, 0));

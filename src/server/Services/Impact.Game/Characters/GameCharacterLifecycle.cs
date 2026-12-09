@@ -2,6 +2,7 @@ using System.Collections.Concurrent;
 using System.Net;
 using Impact.Server.Domain;
 using Impact.Server.Persistence;
+using Impact.Server.Persistence.ClientData;
 using Impact.Server.Protocol;
 using Impact.Service.Contracts;
 

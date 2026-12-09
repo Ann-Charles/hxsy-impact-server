@@ -64,7 +64,7 @@ public sealed class ClientWeaponGemCatalog
     private WeaponGemDefinition Load(uint id)
     {
         if (resources.GetSourceInfo("C_Item.ini") is not { ColumnCount: 69 } source
-            || source.Sha256 != "b0e4d02ebec315a7e7be6c46248681aff31b05cdc77fa1225afc70083fe494fa")
+            || source.Sha256 != "9b85412a4848bfc2ca30806ec82d946a95d4dea4e13eda179c7d879c91435f7e")
             throw new InvalidDataException("Weapon gem item source differs.");
         var rows = resources.GetByClientId("C_Item.ini", id);
         if (rows.Count != 1 || rows[0].Fields.Length != 69 || Int(rows[0].Fields[8]) != 119)

@@ -81,21 +81,9 @@ public sealed partial class QuestStarterEffects(ClientResourceCatalog resources,
                 ?? throw new InvalidDataException("Skill shortcut event requires a qualified profile.");
             profile = CharacterCurrencyStore.Hydrate(db, tx, character, profile);
             if (profile.Level < minimumLevel || maximumLevel != 0 && profile.Level > maximumLevel) return;
-            var profession = skills.Value.Classes.SingleOrDefault(c => c.ClassMask == profile.ClassMask)
-                ?? throw new InvalidDataException("Unknown current profession for spell_on.");
-            var registered = skills.Value.GetLevelAbilities(profile).Where(a => a.RawValue != 0).Select(a => a.SkillId).ToHashSet();
-            var values = profession.Skills.Where(s => s.Kind == 2 && registered.Contains(s.SkillId)
-                && s.MainRequiredLevel <= profile.Level).OrderBy(s => s.SkillId)
-                .Select(s => (6UL << 56) | ((ulong)s.SkillId << 28) | s.SkillId).ToArray();
-            var bars = ReadHotbars(db, tx, character).Select(b => b.ToArray()).ToArray();
-            foreach (var value in values)
-            {
-                if (bars.SelectMany(b => b).Contains(value)) continue;
-                var slot = Array.IndexOf(bars[0], HotbarPackets.EmptySlot);
-                if (slot < 0) break; // candidate: preserve custom slots; only seed free main-bar slots
-                bars[0][slot] = value;
-                HotbarStore.Save(db, tx, character, new(0, checked((ushort)slot), value));
-            }
+            var values = SkillHotbarPlanner.MainBarValues(skills.Value, profile);
+            foreach (var request in SkillHotbarPlanner.Plan(ReadHotbars(db, tx, character), values))
+                HotbarStore.Save(db, tx, character, request);
         });
         effects.RegisterMemory(QuestNativeEffects.CloseMissions, (context, effect) =>
         {
@@ -112,17 +100,9 @@ public sealed partial class QuestStarterEffects(ClientResourceCatalog resources,
             if (!TrySpellOn(effect, out var minimum, out var maximum, out var reason)) throw new InvalidDataException(reason);
             var profile = context.Profile;
             if (profile.Level < minimum || maximum != 0 && profile.Level > maximum) return;
-            var profession = skills.Value.Classes.SingleOrDefault(c => c.ClassMask == profile.ClassMask)
-                ?? throw new InvalidDataException("Unknown current profession for spell_on.");
-            var learned = skills.Value.GetLevelAbilities(profile).Where(a => a.RawValue != 0).Select(a => a.SkillId).ToHashSet();
-            foreach (var value in profession.Skills.Where(s => s.Kind == 2 && learned.Contains(s.SkillId) && s.MainRequiredLevel <= profile.Level)
-                .OrderBy(s => s.SkillId).Select(s => (6UL << 56) | ((ulong)s.SkillId << 28) | s.SkillId))
-            {
-                if (context.Quests.Hotbars.SelectMany(b => b).Contains(value)) continue;
-                var slot = Array.IndexOf(context.Quests.Hotbars[0].ToArray(), HotbarPackets.EmptySlot);
-                if (slot < 0) break;
-                context.Quests = context.Quests.WithHotbar(new(0, checked((ushort)slot), value));
-            }
+            foreach (var request in SkillHotbarPlanner.Plan(context.Quests.Hotbars,
+                SkillHotbarPlanner.MainBarValues(skills.Value, profile)))
+                context.Quests = context.Quests.WithHotbar(request);
         });
     }
 

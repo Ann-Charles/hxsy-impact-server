@@ -112,8 +112,8 @@ public static class QuestPackets
 
     private static ulong InventoryKey(QuestClientInventoryGoal goal)
     {
-        if (goal.MissionId is 0 or >= ushort.MaxValue || goal.Kind is not (2 or 3 or 4 or 5 or 7 or 10 or 29) || goal.TargetId == 0 || goal.ItemId == 0
-            || goal.Kind is 3 or 4 && (goal.TargetId >= ushort.MaxValue || goal.Count > 1))
+        if (goal.MissionId is 0 or >= ushort.MaxValue || goal.Kind is not (2 or 3 or 4 or 5 or 7 or 9 or 10 or 29) || goal.TargetId == 0 || goal.ItemId == 0
+            || goal.Kind is 3 or 4 or 9 && (goal.TargetId >= ushort.MaxValue || goal.Count > 1))
             throw new InvalidDataException("Inventory goal exceeds the current mapped PMS range.");
         return ((ulong)goal.MissionId << 48) | ((ulong)goal.Kind << 32) | goal.TargetId;
     }

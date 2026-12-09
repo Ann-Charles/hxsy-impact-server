@@ -41,6 +41,8 @@ public static class ArchiveCharacterOperations
             case ArchiveBusinessOperation.CharacterCreate:
                 result = new CharacterStore(target).Create(account, Read<int>(arguments, "slot"), Read<string>(arguments, "name"),
                     Read<int>(arguments, "classId"), Read<byte[]>(arguments, "appearance")); break;
+            case ArchiveBusinessOperation.CharacterDelete:
+                result = new CharacterStore(target).Delete(account, character); break;
             case ArchiveBusinessOperation.CharacterList:
                 result = new CharacterStore(target).List(account); break;
             case ArchiveBusinessOperation.CharacterNameExists:

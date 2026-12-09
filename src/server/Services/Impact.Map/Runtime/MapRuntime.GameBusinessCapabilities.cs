@@ -31,7 +31,23 @@ public sealed partial class MapRuntime
         if (IsWeaponClassReset(plaintext))
             return actor.Scene.Definition.World.WeaponClassChangeEffectParticipants(actor.Lease);
         var reader = new PacketReader(plaintext);
-        if (reader.U16() != GmChatPackets.RequestMessage) return [];
+        var message = reader.U16();
+        if (message == TransportPackets.RequestMessage)
+        {
+            var request = TransportPackets.Read(reader);
+            if (request.TargetMapId > 0 && gameplay?.Transport.Get(request.TargetMapId) is { } node
+                && node.DestinationMapId != actor.Seed.MapClientId)
+            {
+                try
+                {
+                    var destination = PrepareTransferDestination(new(root, node.DestinationMapId, node.DestinationAreaId, 0, 0, true));
+                    gmMapTransfers.Remove(actor); gmMapTransfers.Add(actor, new(root, destination));
+                }
+                catch (InvalidDataException) { gmMapTransfers.Remove(actor); }
+            }
+            return [];
+        }
+        if (message != GmChatPackets.RequestMessage) return [];
         var text = reader.String(); reader.End();
         var words = text.Trim().TrimStart('/').Split((char[]?)null, StringSplitOptions.RemoveEmptyEntries);
         if (words.Length < 2 || !words[0].Equals("gm", StringComparison.OrdinalIgnoreCase)) return [];
@@ -61,7 +77,25 @@ public sealed partial class MapRuntime
     {
         if (plaintext.Length < 2) return facts;
         var reader = new PacketReader(plaintext);
-        if (reader.U16() != GmChatPackets.RequestMessage) return facts;
+        var message = reader.U16();
+        if (message == TransportPackets.RequestMessage)
+        {
+            var request = TransportPackets.Read(reader);
+            if (request.TargetMapId > 0 && gameplay?.Transport.Get(request.TargetMapId) is { } node
+                && gmMapTransfers.TryGetValue(actor, out var prepared)
+                && prepared.Root == root && prepared.Destination.MapId == node.DestinationMapId)
+            {
+                var destination = prepared.Destination;
+                return facts with
+                {
+                    TransferDestination = destination,
+                    Transfer = new(root, destination.MapId, destination.AreaId, destination.EntryEventId, 0, true)
+                    { Destination = new(destination.MapId, destination.SceneKey, 0, destination.Position, facts.CapturedUtcMs) }
+                };
+            }
+            return facts;
+        }
+        if (message != GmChatPackets.RequestMessage) return facts;
         var text = reader.String(); reader.End();
         var words = text.Trim().TrimStart('/').Split((char[]?)null, StringSplitOptions.RemoveEmptyEntries);
         if (words.Length < 2 || !words[0].Equals("gm", StringComparison.OrdinalIgnoreCase)) return facts;

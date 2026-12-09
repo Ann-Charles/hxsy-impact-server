@@ -25,7 +25,8 @@ public static class ArchiveSessionInitializationOperations
                 throw new InvalidDataException("Session initialization requires fixed declared inventory values.");
             var inventory = ArchiveCharacterOperations.Inventory(target);
             result = CharacterSessionInitialization.InitializeLocal(owned, progress, inventory, request.InventoryProfile,
-                request.Containers, request.Starter, request.AdditionalContainers, request.InitialGold);
+                request.Containers, request.Starter, request.AdditionalContainers, request.InitialGold,
+                request.InitialSkillShortcuts);
         }
         else
         {

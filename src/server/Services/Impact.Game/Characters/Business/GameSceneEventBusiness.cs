@@ -43,14 +43,15 @@ internal sealed class GameSceneEventBusiness(LocalServer server)
             if (request.Facts.CurrentHp == 0 || production.Sources.Count != 1
                 || production.Sources[0].GatewayId != gateway.Id || production.Sources[0].EventId != input.RootEvent)
                 throw new InvalidDataException("Native gateway input differs from its retained Map geometry source.");
-            var branch = SceneGatewaySelectionPolicy.Select(scenes.GetForMap(map, input.RootEvent).Graph!.Events[input.RootEvent],
+            var (branch, resolvedNode) = SceneGatewaySelectionPolicy.SelectWithResolvedNode(
+                scenes.GetForMap(map, input.RootEvent).Graph!.Events[input.RootEvent],
                 input.SelectedNode, condition => condition switch
                 {
                     ScenePlayerEventCondition role => EvaluateRole(role, context.State, character),
                     ScenePlayerBuffCondition buff => buff.Evaluate(request.Facts.Enchants),
                     _ => throw new InvalidDataException("Native gateway branch requires unqualified scene-side condition facts.")
                 });
-            nativeSelection = new(gateway.Id, input.SelectedNode, input.ActivationKind, branch);
+            nativeSelection = new(gateway.Id, resolvedNode, input.ActivationKind, branch);
         }
         var tasks = context.State.Quests.NormalizeScenePendingSources();
         if (nativeClientTrigger) tasks = tasks with { PendingClientTrigger = null };
@@ -257,6 +258,22 @@ internal sealed class GameSceneEventBusiness(LocalServer server)
                     break;
                 case SceneScreenMessage or SceneBlackOut or ScenePlayCutScene or SceneShowMessage or ScenePlaySound or SceneScreenEffect:
                     break; // Map's common event result group publishes the fixed canonical presentation once.
+                case SceneAudienceAction { Selector: 31, Action: ScenePlayerBuff audienceBuff } when step.SelfBuff is { } audienceSource:
+                    if (audienceSource.CutId != request.OperationId || audienceSource.Preview || audienceSource.Diagnostic is not null
+                        || audienceSource.Applications.Count != 1 || audienceSource.Applications[0].EffectId != audienceBuff.EffectId
+                        || audienceSource.Applications[0].Level != audienceBuff.Level || audienceSource.Applications[0].StackDelta != audienceBuff.Stack
+                        || audienceSource.Applications[0].DurationTenths != audienceBuff.DurationTenths
+                        || audienceSource.Applications[0].Caster.ActorId != request.Binding.Actor.ActorId
+                        || audienceSource.Applications[0].Target.ActorId != request.Binding.Actor.ActorId
+                        || !audienceSource.Applications[0].PersistSelfEffect || !audienceSource.Applications[0].Accepted || audienceSource.Applications[0].Suppressed)
+                        throw new InvalidDataException("Scene graph audience Buff cut changed its canonical self application.");
+                    tasks = ItemUseStore.PlanSceneEffectTransitions(tasks, request.Binding.Actor.ActorId,
+                        new GameSelfItemBusiness(server).ReconstructEffects(audienceSource), TimeSpan.FromTicks(audienceSource.ElapsedTicks), facts.CapturedUtcMs);
+                    break;
+                case SceneAudienceAction { Selector: 31, Action: ScenePlayerBuffRemoval audienceRemoval }:
+                    if (tasks.SceneBuffs.ContainsKey(audienceRemoval.EffectId))
+                        tasks = tasks with { SceneBuffs = tasks.SceneBuffs.Where(value => value.Key != audienceRemoval.EffectId).ToDictionary() };
+                    break;
                 case SceneWorldVisualAction or SceneVariableAction or SceneEventStateChange or SceneGeneratorControl or SceneGeneratorAction or SceneGeneratorWorldAction or SceneTriggerEvent
                     or SceneAudienceAction or SceneScriptKill or SceneScriptThreat:
                     break; // Actual compiled scene action and schedule remain Map-owned.

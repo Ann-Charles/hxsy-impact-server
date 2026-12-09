@@ -7,7 +7,7 @@ namespace Impact.Server.Domain;
 // unimplemented native equipment/effect attribute calculation.
 public sealed record PlayerCombatCacheSnapshot
 {
-    public const string ClientSha256 = "798360b01a81bb1dd5b38d5b05488cbb6282e9ff70926ea626ad2cab46c247b4";
+    public const string ClientSha256 = "2800d548e6ad9c4a2e71bc1ace97c1c0585b6962c4cf28fd598cb1a1ba843247";
     public const string SupportedProfileProvenance = "Impact58ObservedLevelOneClass4";
 
     private PlayerCombatCacheSnapshot(ushort level, uint defenceRaw, uint dodgeRaw, string profileProvenance,

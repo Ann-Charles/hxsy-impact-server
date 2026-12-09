@@ -93,7 +93,8 @@ public sealed partial class InventoryStore
 
     public static bool ChangesCombatEquipment(InventorySnapshot before, InventorySnapshot after)
     {
-        var groups = before.Containers.Where(c => c.Kind == InventoryContainerKind.Equipment && c.GroupId is 0 or 1
+        var groups = before.Containers.Where(c => c.Kind == InventoryContainerKind.Equipment
+                && (c.GroupId == 1 || InventoryEquipmentScope.IsCombatEquipmentGroup(c.GroupId))
                 || c.Kind == InventoryContainerKind.WeaponGem)
             .Select(c => c.Id).ToHashSet();
         return !before.Items.Where(i => groups.Contains(i.ContainerId)).OrderBy(i => i.InstanceId)

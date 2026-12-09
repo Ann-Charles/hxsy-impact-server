@@ -39,6 +39,7 @@ public sealed partial class SharedSceneInstance
                 if (!proposal.Result.Accepted || proposal.Result.Outcomes.Any(o => !o.Accepted || o.Suppressed)
                     || !TryCommitCombatEffectStateCore(proposal, null, null, false, advanceActors: false))
                 { diagnostic = proposal.Result.Reason ?? "mount-complete-effect-commit-refused"; return false; }
+                if (player.Actor.IsSitting) { player.Actor = player.Actor with { IsSitting = false }; version++; }
                 player.MountInputReadyAt = elapsed + TimeSpan.FromSeconds(1);
                 diagnostic = null;
                 return true;
@@ -84,10 +85,50 @@ public sealed partial class SharedSceneInstance
     public void DismountForCombat(ScenePlayerLease lease)
     {
         lock (gate)
-            if (TryPlayer(lease, out var player) && !ActorClockReserved(player)
-                && player.MountSource?.Definition.Restrictions.Contains(3u) == true
-                && combatEffectOwners.TryGetValue(new(lease.ActorId, lease.Token), out var runtime))
-                if (!RemoveMountCore(lease, player, runtime, out var diagnostic)) throw new InvalidDataException(diagnostic);
+            if (TryPlayer(lease, out var player) && !ActorClockReserved(player))
+            {
+                if (player.Actor.IsSitting) { player.Actor = player.Actor with { IsSitting = false }; version++; }
+                if (player.MountSource?.Definition.Restrictions.Contains(3u) == true
+                    && combatEffectOwners.TryGetValue(new(lease.ActorId, lease.Token), out var runtime))
+                    if (!RemoveMountCore(lease, player, runtime, out var diagnostic)) throw new InvalidDataException(diagnostic);
+            }
+    }
+
+    public bool TrySetPlayerSitting(ScenePlayerLease lease, bool sitting, out string? diagnostic)
+    {
+        lock (gate)
+        {
+            RequireNoHealthTransaction();
+            diagnostic = "sit-owner-unavailable";
+            if (!TryPlayer(lease, out var player) || ActorClockReserved(player) || !player.Actor.IsAlive) return false;
+            if (!sitting)
+            {
+                if (player.Actor.IsSitting) { player.Actor = player.Actor with { IsSitting = false }; version++; }
+                diagnostic = null;
+                return true;
+            }
+            if (PlayerInCombat(lease)) { diagnostic = "sit-in-combat"; return false; }
+            if (player.Actor.Mount is not null) { diagnostic = "sit-while-mounted"; return false; }
+            if (playerGathering.ContainsKey(lease) || playerTargetSkills.ContainsKey(lease)
+                || playerOrdinaryAttacks.ContainsKey(lease)
+                || player.ActiveAirMotion is { } flight && flight.Until > elapsed
+                || player.NativeFloatUntil > elapsed || player.ForcedMoveUntil > elapsed)
+            { diagnostic = "sit-action-active"; return false; }
+            if (!player.Actor.IsSitting) { player.Actor = player.Actor with { IsSitting = true }; version++; }
+            diagnostic = null;
+            return true;
+        }
+    }
+
+    public bool ClearPlayerSitting(ScenePlayerLease lease)
+    {
+        lock (gate)
+        {
+            if (!TryPlayer(lease, out var player) || !player.Actor.IsSitting) return false;
+            player.Actor = player.Actor with { IsSitting = false };
+            version++;
+            return true;
+        }
     }
 
     private void AdvanceMountLifecycles()

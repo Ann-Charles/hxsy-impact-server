@@ -20,8 +20,8 @@ public sealed class ClientContainerRewardItemCatalog(ClientResourceCatalog resou
         var source = "C_ItemMall.ini";
         var rows = resources.GetByClientId(source, id);
         if (rows.Count == 0) { source = "C_Item.ini"; rows = resources.GetByClientId(source, id); }
-        var hash = source == "C_Item.ini" ? "b0e4d02ebec315a7e7be6c46248681aff31b05cdc77fa1225afc70083fe494fa"
-            : "10e51760523777816f3f11e9375aea939242b6d38e4bea940927503c910789ba";
+        var hash = source == "C_Item.ini" ? "9b85412a4848bfc2ca30806ec82d946a95d4dea4e13eda179c7d879c91435f7e"
+            : "fe3007da9123a5a15dd939ed92303b11e25ac2beb1d4094b1e2d7d898fb326be";
         if (resources.GetSourceInfo(source) is not { ColumnCount: 69 } info || info.Sha256 != hash
             || rows.Count != 1 || rows[0].Fields.Length != 69 || rows[0].ClientId != id)
             throw new InvalidDataException($"reward={id},source={source}: current item source differs.");

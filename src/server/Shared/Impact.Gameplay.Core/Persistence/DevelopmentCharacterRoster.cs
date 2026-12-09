@@ -301,7 +301,7 @@ public sealed partial class DevelopmentCharacterRoster
         command.ExecuteNonQuery(); return id;
     }
 
-    private static Dictionary<string, int> DeleteCharacterRows(BusinessConnection db, BusinessTransaction tx, IReadOnlyList<long> ids)
+    internal static Dictionary<string, int> DeleteCharacterRows(BusinessConnection db, BusinessTransaction tx, IReadOnlyList<long> ids)
     {
         var result = new Dictionary<string, int>(StringComparer.Ordinal);
         if (ids.Count == 0) return result;

@@ -99,8 +99,30 @@ internal sealed partial class GameMapBridge
         // This final value is frozen with the whole common proposal. It is only
         // adopted by Game/Map after both complete; no live skill registry changes here.
         nextTemporarySkills = ReadTemporarySkills(observedEnchants, next);
+        var learnedSetReplaced = frames.Any(frame => frame.Length >= 2
+            && BitConverter.ToUInt16(frame) == PlayerSkillRegistrationPackets.LearnedSetMessage);
         AddUniqueFrames(frames, PrepareTemporarySkillFrames(source.Binding.Owner, next, nextTemporarySkills, after.Quests.Hotbars,
-            frames.Any(frame => frame.Length >= 2 && BitConverter.ToUInt16(frame) == PlayerSkillRegistrationPackets.LearnedSetMessage)));
+            learnedSetReplaced));
+        // If a weapon class changed or LearnedSet replaced +3872 while an Eidolon is summoned,
+        // keep the active Eidolon's combo skill(s) synchronized on the client.
+        if (source.Facts.Eidolon is { } activeEidolon && planned.Result.SceneChange?.Eidolon is null)
+        {
+            var weaponChanged = context.State.Profile.ClassMask != after.Profile.ClassMask
+                || context.State.Profile.SecondaryClassMask != after.Profile.SecondaryClassMask;
+            if (weaponChanged || frames.Any(frame => frame.Length >= 2
+                && BitConverter.ToUInt16(frame) == PlayerSkillRegistrationPackets.LearnedSetMessage))
+            {
+                var nextCombo = ResolveEidolonComboSkills(after.Profile, activeEidolon.PartnerClientId);
+                if (weaponChanged)
+                {
+                    var obsolete = ResolveEidolonComboSkills(context.State.Profile, activeEidolon.PartnerClientId)
+                        .Where(id => !nextCombo.Contains(id))
+                        .Select(id => new KeyValuePair<ushort, ushort>(id, 0)).ToArray();
+                    if (obsolete.Length != 0) AddUniqueFrames(frames, [PlayerSkillRegistrationPackets.UpdateRegisteredStates(obsolete)]);
+                }
+                AddUniqueFrames(frames, nextCombo.Select(id => PlayerSkillRegistrationPackets.Register(id, 1)));
+            }
+        }
         var view = planned.Result with
         {
             AssetRevision = checked(context.State.LocalSequence + (changed ? 1 : 0)),

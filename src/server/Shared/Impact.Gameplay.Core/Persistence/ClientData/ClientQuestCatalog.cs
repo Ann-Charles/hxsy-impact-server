@@ -15,11 +15,13 @@ public sealed class ClientQuestCatalog(ClientResourceCatalog catalog)
     private readonly Lazy<FrozenDictionary<uint, QuestDefinition>> definitions = snapshots.GetValue(catalog,
         source => new(() => Load(source)));
     private readonly Lazy<ClientSkillCatalog> rewardSkills = new(() => new(catalog));
+    private readonly Lazy<CurrentSkillEffectCatalog> acceptEffects = new(() => new(catalog));
 
     public QuestDefinition? Get(uint id) => definitions.Value.GetValueOrDefault(id);
 
     public IReadOnlyList<QuestDefinition> GetAll() => definitions.Value.Values.OrderBy(d => d.Id).ToArray();
-    public CharacterInitialProfile RestoreCompletedFeatures(CharacterInitialProfile profile, IEnumerable<uint> completedMissions)
+    public CharacterInitialProfile RestoreCompletedFeatures(CharacterInitialProfile profile, IEnumerable<uint> completedMissions,
+        IEnumerable<uint>? acceptedMissions = null)
     {
         var completed = completedMissions.Select(Get).Where(d => d is not null).Select(d => d!).ToArray();
         var next = completed.SelectMany(d => d.FeatureRewards).Aggregate(profile, CharacterFeatures.Grant);
@@ -37,11 +39,84 @@ public sealed class ClientQuestCatalog(ClientResourceCatalog catalog)
             if (instruction.Name == "MC" && args.Count == 2 && args[0] == "get_spell" && ushort.TryParse(args[1], out var skill)
                 && rewardSkills.Value.GetQuestAbility(skill) is not null) learned.TryAdd(skill, new(skill, 1));
         }
+        if (acceptedMissions is not null)
+        {
+            foreach (var missionId in acceptedMissions)
+                foreach (var skill in AcceptedPermanentUtilitySkills(missionId))
+                    learned.TryAdd(skill, new(skill, 1));
+        }
         if (!next.UtilityAbilities.OrderBy(a => a.SkillId).SequenceEqual(learned.Values.OrderBy(a => a.SkillId)))
             next = next with { UtilityAbilities = Array.AsReadOnly(learned.Values.OrderBy(a => a.SkillId).ToArray()) };
         if (!next.QuestEidolonRewards.SequenceEqual(partners.Order()))
             next = next with { QuestEidolonRewards = Array.AsReadOnly(partners.Order().ToArray()) };
         return next;
+    }
+
+    // Missions whose AcceptAction applies a temporary-skill buff (AcceptTime + macro 2301)
+    // for the same utility skills also listed in their RewardAction (MC get_spell) permanently
+    // unlock those utility skills immediately on acceptance (e.g. 3277 -> 62048/62049).
+    public CharacterInitialProfile GrantAcceptedUtilityAbilities(CharacterInitialProfile profile, uint missionId)
+    {
+        var granted = AcceptedPermanentUtilitySkills(missionId);
+        if (granted.Length == 0) return profile;
+        var learned = profile.UtilityAbilities.ToDictionary(a => a.SkillId);
+        var added = false;
+        foreach (var skill in granted) added |= learned.TryAdd(skill, new(skill, 1));
+        return !added ? profile : profile with
+        {
+            UtilityAbilities = Array.AsReadOnly(learned.Values.OrderBy(a => a.SkillId).ToArray())
+        };
+    }
+
+    private ushort[] AcceptedPermanentUtilitySkills(uint missionId)
+    {
+        if (Get(missionId) is not { } mission) return [];
+        var rewardSpells = new HashSet<ushort>();
+        foreach (var instruction in mission.Scripts[QuestPhase.RewardAction].Instructions)
+            if (instruction.Name == "MC" && instruction.Arguments.Count == 2 && instruction.Arguments[0] == "get_spell"
+                && ushort.TryParse(instruction.Arguments[1], out var skill) && rewardSkills.Value.GetQuestAbility(skill) is not null)
+                rewardSpells.Add(skill);
+        if (rewardSpells.Count == 0) return [];
+        var accepted = new HashSet<ushort>();
+        foreach (var instruction in mission.Scripts[QuestPhase.AcceptAction].Instructions)
+        {
+            if (instruction.Name != "AcceptTime" || instruction.Arguments.Count != 4
+                || !uint.TryParse(instruction.Arguments[0], out var effectId) || effectId == 0) continue;
+            var program = acceptEffects.Value.Programs.Get(effectId).Program;
+            if (program is not { Gaps.Count: 0 } || program.GrantedSkills.Count == 0) continue;
+            foreach (var skill in program.GrantedSkills)
+                if (rewardSpells.Contains(skill)) accepted.Add(skill);
+        }
+        return accepted.Order().ToArray();
+    }
+
+    // Active quests whose AcceptAction grants a temporary-skill buff (AcceptTime + macro 2301,
+    // e.g. 3277 -> 113223 granting 62048/62049) must keep that buff across relogins/expiry
+    // until the quest reaches Ready/Completed or is abandoned.
+    public CharacterQuestAssetState RestoreActiveTemporarySkillBuffs(CharacterQuestAssetState quests, long nowUtcMs)
+    {
+        Dictionary<uint, QuestPersistentSceneBuff>? buffs = null;
+        foreach (var progress in quests.Progress.Values)
+        {
+            if (progress.Status != QuestStatus.Active || Get(progress.MissionId) is not { } mission) continue;
+            foreach (var instruction in mission.Scripts[QuestPhase.AcceptAction].Instructions)
+            {
+                var args = instruction.Arguments;
+                if (instruction.Name != "AcceptTime" || args.Count != 4
+                    || !uint.TryParse(args[0], out var effectId) || effectId == 0
+                    || !int.TryParse(args[2], out var seconds) || seconds <= 0) continue;
+                var current = buffs ?? (IReadOnlyDictionary<uint, QuestPersistentSceneBuff>)quests.SceneBuffs;
+                if (current.TryGetValue(effectId, out var existing) && existing.ExpiresUtcMs > nowUtcMs) continue;
+                // Skip if the accept scene event for this mission/slot is still pending execution.
+                if (quests.SceneEvents.TryGetValue(new(mission.Id, QuestPhase.AcceptAction, instruction.Slot), out var pending)
+                    && !pending.Completed) continue;
+                var program = acceptEffects.Value.Programs.Get(effectId).Program;
+                if (program is not { Gaps.Count: 0 } || program.GrantedSkills.Count == 0) continue;
+                buffs ??= quests.SceneBuffs.ToDictionary();
+                buffs[effectId] = new(1, 1, checked(nowUtcMs + seconds * 1000L), true);
+            }
+        }
+        return buffs is null ? quests : quests with { SceneBuffs = buffs };
     }
 
     public ushort ProgressionEudemonStage(IEnumerable<uint> completedMissions)

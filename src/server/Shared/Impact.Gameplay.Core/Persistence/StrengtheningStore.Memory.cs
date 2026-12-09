@@ -97,12 +97,23 @@ public sealed partial class StrengtheningStore
         var maximum = Math.Min(policy.MaximumLevel, scroll.MaximumLevel + 1);
         if (equipment.StrengthLevel < scroll.MinimumLevel || equipment.StrengthLevel >= maximum)
             Reject(StrengtheningError.LevelLimit);
-        if (targetLevel != 0 && (targetLevel <= equipment.StrengthLevel || targetLevel > maximum))
-            Reject(StrengtheningError.InvalidRequest);
-        if (scroll.Kind != StrengthMaterialKind.Ordinary && (quantity != 1 || scroll.GuaranteedLevel < 1 ||
-            scroll.GuaranteedLevel > maximum || scroll.GuaranteedLevel <= equipment.StrengthLevel ||
-            (targetLevel != 0 && targetLevel != scroll.GuaranteedLevel)))
-            Reject(StrengtheningError.InvalidRequest);
+        var effectiveTarget = 0;
+        if (scroll.Kind == StrengthMaterialKind.Ordinary)
+        {
+            if (targetLevel != 0)
+            {
+                if (targetLevel > policy.MaximumLevel || targetLevel <= equipment.StrengthLevel)
+                    Reject(StrengtheningError.InvalidRequest);
+                // Client StrengtheningWnd initializes +0x2d2 (targetLevel) to C_Parameter[827] (30).
+                // Clamp to this scroll's maximum tier rather than rejecting lower-tier scrolls.
+                effectiveTarget = Math.Min(targetLevel, maximum);
+            }
+        }
+        else
+        {
+            if (scroll.GuaranteedLevel < 1 || scroll.GuaranteedLevel > maximum || scroll.GuaranteedLevel <= equipment.StrengthLevel)
+                Reject(StrengtheningError.InvalidRequest);
+        }
         if (profile.CurrentHp == 0 || profile.Level < item.RequiredLevel || profile.Level < scrollItem.RequiredLevel ||
             (item.ClassMask != 0 && (item.ClassMask & profile.ClassMask) == 0) ||
             (scrollItem.ClassMask != 0 && (scrollItem.ClassMask & profile.ClassMask) == 0))
@@ -115,7 +126,7 @@ public sealed partial class StrengtheningStore
         var promotions = 0;
         var updated = equipment;
         while (attempts < quantity && updated.StrengthLevel < maximum &&
-            (targetLevel == 0 || updated.StrengthLevel < targetLevel))
+            (effectiveTarget == 0 || updated.StrengthLevel < effectiveTarget))
         {
             if (attempts >= material.Quantity) break;
             var nextLevel = scroll.Kind == StrengthMaterialKind.Ordinary ? updated.StrengthLevel + 1 : scroll.GuaranteedLevel;
@@ -137,6 +148,7 @@ public sealed partial class StrengtheningStore
             spent += rule.GoldCost;
             attempts++;
             if (promoted) promotions++;
+            if (scroll.Kind != StrengthMaterialKind.Ordinary) break;
         }
         if (attempts == 0) Reject(material.Quantity < 1 ? StrengtheningError.NotEnoughMaterial : StrengtheningError.NotEnoughGold);
         var consumption = InventoryConsumptionStore.PlanInstance(characterId, material, attempts);

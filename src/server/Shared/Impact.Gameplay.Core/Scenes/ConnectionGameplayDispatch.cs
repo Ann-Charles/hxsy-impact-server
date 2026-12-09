@@ -20,7 +20,7 @@ internal sealed class ConnectionGameplayDispatch(Action<Exception> failed)
         lock (gate)
         {
             if (closed || failure is not null) return false;
-            if (retainedBytes < 0 || retainedBytes > 1024 * 1024 - bytes || pending.Count >= 64)
+            if (retainedBytes < 0 || retainedBytes > 2 * 1024 * 1024 - bytes || pending.Count >= 256)
                 throw new InvalidDataException("The connection gameplay admission budget is exhausted.");
             id = ++sequence; bytes += retainedBytes;
             pending.Add(id, (Task.CompletedTask, retainedBytes));

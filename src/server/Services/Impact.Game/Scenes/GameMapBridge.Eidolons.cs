@@ -77,6 +77,12 @@ internal sealed partial class GameMapBridge
             frames.Add(EidolonPackets.Status(old.Slot, false));
         frames.Add(EidolonPackets.Status(request.TeamSlot, summon));
         frames.Add(EidolonPackets.State(summon, request.TeamSlot, source.Facts.EidolonComboCooldownTenths));
+        // Current .63 SkillMainWnd (0x140C94CB0/0x140C96190) requires the active partner's
+        // Kind4 combo skill to be registered in +3872 (S41655 skips popup/auto-hotbar for kind4)
+        // to display "精通" and allow dragging; recalling zeros the value while S554 greys the icon.
+        AddEidolonComboSkillFrames(frames, context.State.Profile,
+            oldPartnerId: source.Facts.Eidolon?.PartnerClientId,
+            nextPartnerId: summon ? owned.PartnerClientId : null);
         return NoBusinessChange(context, frames.ToArray()) with
         {
             Result = View(context.State) with
@@ -104,7 +110,7 @@ internal sealed partial class GameMapBridge
         }
     }
 
-    private static CharacterAssetMutation<MapAssetView> AddEidolonRetirementFrames(
+    private CharacterAssetMutation<MapAssetView> AddEidolonRetirementFrames(
         CharacterAssetMutation<MapAssetView> planned, MapGameBusinessRequest source)
     {
         if (source.Facts.EidolonRetirements.Count == 0) return planned;
@@ -120,8 +126,42 @@ internal sealed partial class GameMapBridge
             if (source.Facts.Eidolon is not { } current || current.Slot != retired.Eidolon.Slot)
                 frames.Add(EidolonPackets.Status(retired.Eidolon.Slot, false));
         }
-        if (source.Facts.Eidolon is null) frames.Add(EidolonPackets.State(false, source.Facts.EidolonRetirements[0].Eidolon.Slot));
+        if (source.Facts.Eidolon is null)
+        {
+            frames.Add(EidolonPackets.State(false, source.Facts.EidolonRetirements[0].Eidolon.Slot));
+            foreach (var retired in source.Facts.EidolonRetirements)
+                AddEidolonComboSkillFrames(frames, planned.Profile, oldPartnerId: retired.Eidolon.PartnerClientId, nextPartnerId: null);
+        }
         return planned with { Result = planned.Result with { BusinessFrames = [.. planned.Result.BusinessFrames, .. frames] } };
+    }
+
+    private ushort[] ResolveEidolonComboSkills(CharacterInitialProfile profile, uint partnerClientId)
+    {
+        if (partnerClientId == 0 || server.MapSkills is not { } skills) return [];
+        var result = new List<ushort>();
+        foreach (var mask in new[] { profile.ClassMask, profile.SecondaryClassMask }.Where(m => m != 0).Distinct())
+        {
+            var binding = skills.EidolonCombos.GetBase(partnerClientId, mask, out _);
+            if (binding is not null && !result.Contains(binding.SkillId))
+                result.Add(binding.SkillId);
+        }
+        return result.ToArray();
+    }
+
+    private void AddEidolonComboSkillFrames(List<byte[]> frames, CharacterInitialProfile profile,
+        uint? oldPartnerId, uint? nextPartnerId)
+    {
+        var nextSkills = nextPartnerId is { } nextId ? ResolveEidolonComboSkills(profile, nextId) : [];
+        if (oldPartnerId is { } oldId)
+        {
+            var deactivated = ResolveEidolonComboSkills(profile, oldId)
+                .Where(id => !nextSkills.Contains(id))
+                .Select(id => new KeyValuePair<ushort, ushort>(id, 0)).ToArray();
+            if (deactivated.Length != 0)
+                frames.Add(PlayerSkillRegistrationPackets.UpdateRegisteredStates(deactivated));
+        }
+        foreach (var id in nextSkills)
+            frames.Add(PlayerSkillRegistrationPackets.Register(id, 1));
     }
 
     private void CompleteEidolonRetirements(MapGameBusinessRequest source)

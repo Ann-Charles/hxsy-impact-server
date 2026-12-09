@@ -11,7 +11,7 @@ public sealed record ConfirmedResourceFieldName(string Source, string SourceSha2
 // dictionary and source_payloads; a semantic rename never changes source values.
 public static class ClientSemanticFieldNames
 {
-    private const string TextSpellSha256 = "89dacb23d8f57643f693fe19b9a474abc005d1937bf22b3e7af33ff444bfc07d";
+    private const string TextSpellSha256 = "bd37fd367741d07cbfbc2566bef56b47598a5149d12b084e85a52e97f8cdac3f";
     public static IReadOnlyList<ConfirmedResourceFieldName> Current { get; } = Array.AsReadOnly(new[]
     {
         Level(2, "normal_experience_threshold_raw"), Level(4, "base_damage_raw"),

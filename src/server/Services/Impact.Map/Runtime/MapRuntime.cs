@@ -87,6 +87,8 @@ public sealed partial class MapRuntime : IAsyncDisposable
         internal Impact.Server.Persistence.ItemRecoveryState Recovery = seed.Recovery;
         internal Task? RecoveryWork;
         internal MapGameItemCast? ItemCast;
+        internal PendingRecallCast? RecallCast;
+        internal Dictionary<ushort, long> RecallCooldowns { get; } = [];
         internal BuffStatePublisher Buffs { get; } = new();
         internal uint JumpCastId;
         internal LocalJumpState Jumps = new();

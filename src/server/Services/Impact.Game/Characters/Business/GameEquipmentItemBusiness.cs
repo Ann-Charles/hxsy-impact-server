@@ -23,17 +23,29 @@ internal sealed class GameEquipmentItemBusiness(LocalServer server)
     {
         var request = StrengtheningPackets.Parse(reader);
         if (!StrengtheningPackets.Supported(request))
+        {
+            Console.Error.WriteLine($"Strengthening unsupported request: kind={request.Kind},ctfs={request.EquipmentCtfs},eq=({request.EquipmentGroup},{request.EquipmentSlot}),mat=({request.MaterialGroup},{request.MaterialSlot}),pairs={string.Join(",", request.Pairs)},qty={request.Quantity},target={request.TargetLevel}");
             throw new StrengtheningOperationException(StrengtheningError.InvalidRequest);
+        }
         var facts = source.Facts;
         _ = Health(facts).Project(context.State.Profile);
         var random = new Random(facts.RandomSeed);
-        var mutation = server.MapStrengthening.PlanMemory(context.State,
-            source.Binding.Owner.Key.CharacterId,
-            current => (Resolve(current, StrengtheningPackets.EquipmentAddress(request)),
-                Resolve(current, StrengtheningPackets.MaterialAddress(request))),
-            request.Quantity, request.TargetLevel, server.MapWeapons,
-            GameEquipmentProjection.Percentages(facts.FuryPercent), facts.CurrentHp,
-            proposed => Math.Min(facts.CurrentHp, proposed.MaxHp), () => random.Next(10000));
+        CharacterAssetMutation<StrengtheningResult> mutation;
+        try
+        {
+            mutation = server.MapStrengthening.PlanMemory(context.State,
+                source.Binding.Owner.Key.CharacterId,
+                current => (Resolve(current, StrengtheningPackets.EquipmentAddress(request)),
+                    Resolve(current, StrengtheningPackets.MaterialAddress(request))),
+                request.Quantity, request.TargetLevel, server.MapWeapons,
+                GameEquipmentProjection.Percentages(facts.FuryPercent), facts.CurrentHp,
+                proposed => Math.Min(facts.CurrentHp, proposed.MaxHp), () => random.Next(10000));
+        }
+        catch (StrengtheningOperationException error)
+        {
+            Console.Error.WriteLine($"Strengthening rejected ({error.Error}): kind={request.Kind},ctfs={request.EquipmentCtfs},eq=({request.EquipmentGroup},{request.EquipmentSlot}),mat=({request.MaterialGroup},{request.MaterialSlot}),qty={request.Quantity},target={request.TargetLevel}");
+            throw;
+        }
         var result = mutation.Result;
         var frames = new List<byte[]>(InventoryStatePublisher.Prepare(result.Before, result.After,
             server.MapInventory.GetDefinition));
@@ -316,7 +328,7 @@ internal sealed class GameEquipmentItemBusiness(LocalServer server)
         var profile = mutation.Profile;
         var view = MapAssetProjection.CreateView(profile, mutation.Inventory,
             checked(context.State.LocalSequence + (mutation.Changed ? 1 : 0))) with
-        { BusinessFrames = frames, SceneChange = change };
+        { BusinessFrames = frames, SceneChange = change, Appearance = mutation.Appearance };
         return new(mutation.Inventory, mutation.Profile, view)
         {
             Changed = mutation.Changed, Deaths = mutation.Deaths, GroundAdded = mutation.GroundAdded,

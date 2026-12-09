@@ -83,6 +83,7 @@ public sealed record MapAssetView(CharacterInitialProfile Profile, InventorySnap
     public byte[][] BusinessFrames { get; init; } = [];
     public MapGameSceneChange? SceneChange { get; init; }
     public IReadOnlyDictionary<ushort, ushort>? RegisteredSkills { get; init; }
+    public CharacterAppearance? Appearance { get; init; }
 }
 public sealed record MapAssetCostResult(Guid OperationId, bool Accepted, string Diagnostic,
     MapAssetView? View, CommonCompletionProof? Completion)

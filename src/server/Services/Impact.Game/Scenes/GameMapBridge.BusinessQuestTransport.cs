@@ -25,6 +25,39 @@ internal sealed partial class GameMapBridge
         return PlanQuestPosition(context, source, map, point);
     }
 
+    private CharacterAssetMutation<MapAssetView> PlanWorldTransport(CharacterAssetMutationContext context, MapGameBusinessRequest source)
+    {
+        var request = TransportPackets.Read(Body(source));
+        if (request.TargetMapId == 0) return NoBusinessChange(context, []);
+        if (!CanQuestTransport(context, source))
+            throw new InvalidDataException("World transport requires an alive, available actor outside combat and without a pending arrival.");
+        var node = server.MapNpcInteractions?.Transport.Get(request.TargetMapId)
+            ?? throw new InvalidDataException($"World transport target map={request.TargetMapId} is not present in current resources.");
+        if (context.State.Profile.Level < node.MinLevel)
+            throw new InvalidDataException($"World transport target map={request.TargetMapId} requires level {node.MinLevel}.");
+        var currentMap = server.ResolveMapClientId(source.Binding.Actor.Scene.MapKey);
+        if (node.DestinationMapId == currentMap)
+        {
+            if (node.FallbackPosition is not { } localPoint)
+                throw new InvalidDataException("World transport target is already the current map.");
+            return PlanQuestPosition(context, source, currentMap, localPoint);
+        }
+        if (source.Facts.Transfer is not { } intent || source.Facts.TransferDestination is not { } destination
+            || intent.Identity != source.OperationId || intent.MapClientId != node.DestinationMapId
+            || destination.MapId != intent.MapClientId)
+            throw new InvalidDataException("World transport requires a qualified canonical Map landing destination.");
+        var transfer = SceneTransferStore.PlanFixedMemory(context.State.Quests, source.OperationId,
+            destination, intent.InstanceId, source.Facts.CapturedUtcMs);
+        return NoBusinessChange(context, []) with
+        {
+            Changed = true,
+            Quests = transfer.Quests,
+            Location = transfer.Location,
+            Result = View(context.State) with
+            { SceneChange = new() { Transfer = intent, RequireOutOfCombat = true } }
+        };
+    }
+
     private static CharacterAssetMutation<MapAssetView> PlanQuestPosition(CharacterAssetMutationContext context,
         MapGameBusinessRequest source, ushort map, ScenePoint point)
     {

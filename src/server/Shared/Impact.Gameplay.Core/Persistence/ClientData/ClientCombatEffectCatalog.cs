@@ -244,7 +244,7 @@ public sealed partial class ClientCombatEffectCatalog
             if (mallRows.Count == 1 && mallRows[0].Fields.Length == 63 && mall is
                 {
                     ColumnCount: 63,
-                    Sha256: "45400339fa3962759bf14ec7b3aeaff865b22a5394d7684f56b930fc80bcc381"
+                    Sha256: "b52b6915bcbb5977d57b2ee920bb10496f10dadfeeab7abaa66041a9a41b1428"
                 })
                 return Parse(id, mallRows[0], mall);
         }

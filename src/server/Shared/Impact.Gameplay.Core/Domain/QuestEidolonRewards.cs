@@ -10,11 +10,24 @@ public static class QuestEidolonRewards
         var team = baseline.Team.ToList();
         foreach (var partner in profile.QuestEidolonRewards)
         {
-            // Seed a team slot only when the grant first creates ownership.
-            // Reprojection must preserve a later deliberate team removal.
-            if (!owned.TryAdd(partner, new(partner, 1, 1, new Dictionary<byte, uint>()))) continue;
+            var created = owned.TryAdd(partner, new(partner, 1, 1, new Dictionary<byte, uint>()));
+            // Seed a team slot when the grant creates ownership, or when this
+            // character has no team yet while another character on the same
+            // account already unlocked the partner.
+            if (!created && team.Count != 0) continue;
+            if (team.Any(p => p.PartnerClientId == partner)) continue;
             var slot = Enumerable.Range(0, 4).FirstOrDefault(s => team.All(p => p.Slot != s), -1);
             if (slot >= 0) team.Add(new((byte)slot, partner));
+        }
+        // Account-shared Eidolons: if this character has no team rows yet but
+        // the account already owns Eidolons (e.g. unlocked by another character
+        // on the same account), project up to 4 owned partners into slots 0..3
+        // so all characters share the account's Eidolon roster immediately.
+        if (team.Count == 0 && owned.Count > 0)
+        {
+            byte nextSlot = 0;
+            foreach (var partner in owned.Values.OrderBy(p => p.PartnerClientId).Take(4))
+                team.Add(new(nextSlot++, partner.PartnerClientId));
         }
         foreach (var (partner, growth) in profile.EidolonGrowthRewards)
             if (owned.TryGetValue(partner, out var state) && growth.Version > state.GrowthVersion)

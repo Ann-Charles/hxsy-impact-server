@@ -33,6 +33,10 @@ public sealed partial class MapRuntime
             {
                 await HandleGatherAsync(request, gathering, connection, cancellationToken); return;
             }
+            if (owner.gameplay?.Transport.GetRecallSkill(request.SkillId) is { } recall)
+            {
+                await owner.HandleRecallSkillAsync(actor, recall, connection, cancellationToken); return;
+            }
             var visiblePlayer = !centered && scene is not null
                 ? await scene.ReadBusinessVisiblePlayerAsync(request.TargetActorId, cancellationToken) : null;
             var targetVisible = centered || visiblePlayer is not null || scene is not null

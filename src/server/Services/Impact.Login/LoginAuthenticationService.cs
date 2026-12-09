@@ -30,4 +30,16 @@ public sealed class LoginAuthenticationService(ILoginAccountStorage accounts, Lo
         return result.Status == AccountLoginStatus.Success && result.AccountId is { } account
             ? tickets.IssueLauncher(credentials.Account, account, verification.ExpiresUtc) : new(result.Status);
     }
+
+    public async Task<LoginNativeAuthenticationResult> AuthenticateNativePasswordAsync(Guid requestId,
+        LoginConsumeLauncherRequest request, CancellationToken cancellationToken)
+    {
+        if (!AccountCredentialPolicy.ValidAccount(request.Account) || !AccountCredentialPolicy.ValidPassword(request.LauncherToken))
+            return new(false, null, "Native credentials are invalid.");
+        var verification = await accounts.AuthenticateAsync(requestId,
+            new(request.Account, request.LauncherToken), cancellationToken).ConfigureAwait(false);
+        return verification.Result.Status == AccountLoginStatus.Success && verification.Result.AccountId is { } account
+            ? tickets.RegisterNativeSession(request.Connection, account)
+            : new(false, null, "Native credentials were refused.");
+    }
 }

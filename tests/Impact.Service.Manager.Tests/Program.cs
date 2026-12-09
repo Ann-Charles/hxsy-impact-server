@@ -73,19 +73,18 @@ static async Task VerifyIdentityFence()
     using var child = await Child(0);
     try
     {
-        try
-        {
-            using var rejected = ServiceManagerCommand.OpenOriginalProcess(child.Id, child.StartTime.ToUniversalTime().Ticks + 1);
-            throw new Exception("A wrong original StartTime was accepted.");
-        }
-        catch (InvalidDataException) { Require(!child.HasExited, "An identity rejection stopped the child."); }
+        // A reused PID is never the original instance: a different start time means
+        // the recorded original is gone, so no handle may be returned or terminated.
+        using var rejected = ServiceManagerCommand.OpenOriginalProcess(child.Id, child.StartTime.ToUniversalTime().Ticks + 1);
+        Require(rejected is null, "A wrong original StartTime was accepted as the original process.");
+        Require(!child.HasExited, "An identity rejection stopped the child.");
     }
     finally
     {
         await child.StandardInput.WriteLineAsync("exit");
         await child.WaitForExitAsync().WaitAsync(TimeSpan.FromSeconds(10));
     }
-    Console.WriteLine("Original PID/StartTime mismatch stays fail-closed: PASS.");
+    Console.WriteLine("Original PID/StartTime mismatch reports absence and never adopts the reused PID: PASS.");
 }
 static void VerifySafeDiagnostic()
 {

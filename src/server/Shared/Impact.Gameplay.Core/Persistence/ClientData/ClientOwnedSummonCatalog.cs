@@ -23,7 +23,7 @@ public sealed class ClientOwnedSummonCatalog
         if (resources.GetSourceInfo("C_Biology.ini") is not
             {
                 ColumnCount: 71,
-                Sha256: "d5d5fe2cc98a0b562a7f3f3ae504b03cb8decfccddaffbf037024c36fefd759e"
+                Sha256: "f3254975454359811600d538b3a00d09076d2a893fc6c72056d63bd8e57018e2"
             })
             throw new InvalidDataException("owned-summon-current-biology-source-mismatch");
         var rows = resources.GetByNumericSourceColumn("C_Biology.ini", 64, requestedGroup).Where(r => r.Fields.Length == 71 && r.ClientId.HasValue

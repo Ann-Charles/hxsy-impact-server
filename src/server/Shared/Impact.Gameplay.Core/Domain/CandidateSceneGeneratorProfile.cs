@@ -50,7 +50,13 @@ public static class CandidateSceneGeneratorProfile
             || !UInt(fields[12], out var lifetime) || lifetime != lifecycle.LifetimeSeconds)) return null;
 
         var patrol = source.Patrol;
-        if (patrol is null || patrol.ClientKey != source.PatrolClientKey
+        if (patrol is null)
+        {
+            if (source.PatrolClientKey is not ("" or "0" or "-1") || maximum != 1) return null;
+            return new(1, (int)reborn, activation == 1,
+                Array.AsReadOnly(new[] { new SceneGeneratorSlot(0, new(source.X, source.Y)) }));
+        }
+        if (patrol.ClientKey != source.PatrolClientKey
             || !UInt(patrol.ClientKey, out var patrolId) || patrol.ClientId != patrolId
             || patrol.RawFields.Count != 115 || patrol.RawFields[0] != patrol.ClientKey
             || !UInt(patrol.RawFields[113], out var mode) || mode > 6

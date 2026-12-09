@@ -2,7 +2,7 @@ namespace Impact.Server.Persistence.ClientData;
 
 public static class ClientNodeFieldEvidence
 {
-    public const string SourceSha256 = "e85b16a8fdfb590513487c111109bfd4e5bb2daf098ceb47de32cb77bc1690d1";
+    public const string SourceSha256 = "97deec1e7daaf8d796fd338782f704bf61d6f46269af291ca82cb67945c11cd2";
     public static IReadOnlyList<ConfirmedResourceFieldName> Names { get; } =
         [new("C_Node.ini", SourceSha256, 11, "node_type_raw")];
     public static string? For(string source, string hash, string game, string index, int ordinal)

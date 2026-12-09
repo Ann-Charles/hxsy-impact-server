@@ -8,6 +8,7 @@ public sealed class ClientSkillCatalog
 {
     private readonly ClientResourceCatalog resources;
     private readonly IReadOnlyDictionary<ushort, PlayerSkillDefinition> definitions;
+    private readonly IReadOnlyList<PlayerSkillDefinition> levelCommonSpecialSkills;
     private readonly ClientDefinitionCache<ushort, PlayerSkillDefinition?> commonDefinitions = new();
     public IReadOnlyList<PlayerSkillDefinition> Definitions { get; }
     public IReadOnlyList<PlayerSkillClass> Classes { get; }
@@ -33,6 +34,7 @@ public sealed class ClientSkillCatalog
             throw new InvalidDataException("Skill source layout differs from Impact .58.");
         var targetingIssues = new List<SkillTargetingLoadIssue>();
         var skills = new Dictionary<ushort, PlayerSkillDefinition>();
+        var commonSpecial = new List<PlayerSkillDefinition>();
         foreach (var row in resources.GetAll("C_Spell.ini"))
         {
             if (row.Fields.Length != 87 || row.ClientId is null or 0 or > ushort.MaxValue)
@@ -41,6 +43,26 @@ public sealed class ClientSkillCatalog
             var id = checked((ushort)row.ClientId.Value);
             var kind = checked((uint)Number(f[28]));
             var mask = checked((uint)Number(f[33]));
+            // Level-gated common special skills (Kind 13, ClassMask 0, MainRequiredLevel > 0,
+            // without flag0x2000000020 quest/hidden marker — e.g. 62047 Lv.2, 62032 Lv.27)
+            // auto-activate once the character meets MainRequiredLevel.
+            if (kind == 13 && mask == 0)
+            {
+                var flags = Number(f[30]);
+                var reqLevel = checked((ushort)Number(f[69]));
+                if (reqLevel > 0 && (flags & 0x2000000020UL) == 0)
+                {
+                    commonSpecial.Add(new(id, names.GetValueOrDefault(id, f[ClientSpellFieldEvidence.NameIndex]),
+                        kind, flags, 0, reqLevel, checked((ushort)Number(f[70])),
+                        checked((ushort)Number(f[71])), checked((ushort)Number(f[72])),
+                        ReadTargeting(id, row, source, targetingIssues))
+                    {
+                        Source = new(row.ClientKey, row.SourceRow, source.Name, source.Version,
+                            source.Sha256, source.ResourceHash, Array.AsReadOnly(f.ToArray()))
+                    });
+                }
+                continue;
+            }
             // Other skill families have different/invalid learning columns (e.g. literal '.').
             // Keep them in the resource database; this catalog covers profession panel kinds 2/18.
             if (kind is not (2 or 18) || (mask == 0 && id is not (62005 or 62006 or 62009 or 62029))) continue;
@@ -56,6 +78,7 @@ public sealed class ClientSkillCatalog
             if (!skills.TryAdd(id, definition)) throw new InvalidDataException("Ambiguous client skill ID.");
         }
         definitions = skills;
+        levelCommonSpecialSkills = Array.AsReadOnly(commonSpecial.OrderBy(s => s.SkillId).ToArray());
         Definitions = Array.AsReadOnly(skills.Values.OrderBy(s => s.SkillId).ToArray());
         TargetingIssues = targetingIssues.AsReadOnly();
         var classes = new List<PlayerSkillClass>();
@@ -180,6 +203,11 @@ public sealed class ClientSkillCatalog
                     || registered?.Contains(s.SkillId) == true)
                 && ((s.Flags & 0x2000000020UL) == 0 || IsWheelRelease(s)))
                 .Select(s => new InitialPlayerAbility(s.SkillId, checked((byte)profile.Level))));
+        }
+        foreach (var skill in levelCommonSpecialSkills)
+        {
+            if (skill.MainRequiredLevel <= profile.Level)
+                result.Add(new InitialPlayerAbility(skill.SkillId, 1));
         }
         return result.DistinctBy(s => s.SkillId).OrderBy(s => s.SkillId).ToArray();
     }

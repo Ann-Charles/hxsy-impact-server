@@ -1,6 +1,9 @@
 namespace Impact.Server.Domain;
 
-public sealed record ScenePlayerMovementObservation(bool Accepted, SharedSceneActor Player);
+public sealed record ScenePlayerMovementObservation(bool Accepted, SharedSceneActor Player)
+{
+    public bool DeferredByReservation { get; init; }
+}
 
 public sealed partial class SharedSceneInstance
 {

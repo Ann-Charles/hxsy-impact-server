@@ -85,6 +85,18 @@ public sealed class HotbarStore(BusinessDatabaseTarget databasePath)
         transaction.Commit();
     }
 
+    // Cold initialization seeding runs inside the caller's fixed initialization
+    // transaction, which already proved ownership. Existing slots are never
+    // rewritten, and the shared planner decides which free main-bar slots the
+    // values take, so re-running it after a completed seed writes nothing.
+    internal static void EnsureInitial(BusinessConnection connection, BusinessTransaction transaction,
+        long characterId, IReadOnlyList<ulong> values)
+    {
+        if (values.Count == 0) return;
+        foreach (var request in SkillHotbarPlanner.Plan(Read(connection, transaction, characterId, fillEmpty: true), values))
+            Save(connection, transaction, characterId, request);
+    }
+
     internal static void Save(BusinessConnection connection, BusinessTransaction transaction,
         long characterId, HotbarSlotRequest request)
     {
