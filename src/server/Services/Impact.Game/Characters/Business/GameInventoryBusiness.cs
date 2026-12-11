@@ -25,7 +25,7 @@ internal sealed class GameInventoryBusiness(InventoryStore inventory, PlayerWeap
 {
     internal static bool Handles(ushort message) => message is NpcInteractionPackets.BuyMessage
         or InventoryRequests.MoveMessage or InventoryRequests.SplitMessage or InventoryRequests.DiscardMessage
-        or InventoryRequests.OrganizeMessage or HotbarPackets.UpdateMessage;
+        or InventoryRequests.OrganizeMessage or InventoryRequests.BankOrganizeMessage or HotbarPackets.UpdateMessage;
 
     internal GameInventoryBusinessPlan Plan(ushort message, PacketReader reader,
         CharacterAssetMutationContext context, long characterId, GameInventorySceneFacts facts)
@@ -38,6 +38,7 @@ internal sealed class GameInventoryBusiness(InventoryStore inventory, PlayerWeap
             InventoryRequests.MoveMessage => Move(context, characterId, InventoryRequests.ParseMove(reader), facts),
             InventoryRequests.SplitMessage => Split(context, characterId, InventoryRequests.ParseSplit(reader), facts),
             InventoryRequests.DiscardMessage => Discard(context, characterId, InventoryRequests.ParseDiscard(reader), facts),
+            InventoryRequests.BankOrganizeMessage => OrganizeBank(context, InventoryRequests.ParseBankOrganize(reader), facts),
             InventoryRequests.OrganizeMessage => Organize(context, InventoryRequests.ParseOrganize(reader)),
             HotbarPackets.UpdateMessage => Hotbar(context, HotbarPackets.ParseUpdate(reader)),
             _ => throw new InvalidDataException("The native request has no inventory business capability.")
@@ -149,6 +150,22 @@ internal sealed class GameInventoryBusiness(InventoryStore inventory, PlayerWeap
         return Result(context, mutation.Inventory, mutation.Profile, mutation.Changed, frames);
     }
 
+    private GameInventoryBusinessPlan OrganizeBank(CharacterAssetMutationContext context, BankOrganizeRequest request,
+        GameInventorySceneFacts facts)
+    {
+        if (request.Kind != 4) throw new InventoryOperationException(InventoryError.UnknownContainer);
+        var bank = RequireBank(facts, new InventoryAddress(4, request.Group, 0));
+        var before = context.State.Inventory;
+        var plan = InventoryOrganizationPlanner.PlanBank(before, request.Kind, request.Group, inventory.GetDefinition);
+        // Native move-map ordering is slot then group, which cannot safely
+        // express cross-group stable packing. Install authoritative committed
+        // slots first; an empty successful bank completion only unlocks/refreshes.
+        byte[][] frames = [.. InventoryStatePublisher.Prepare(before, plan.After, inventory.GetDefinition),
+            InventoryPackets.OrganizeReply([], kind: request.Kind)];
+        return WithBankAuthority(Result(context, plan.After, context.State.Profile,
+            !before.Items.SequenceEqual(plan.After.Items), frames), bank);
+    }
+
     private static GameInventoryBusinessPlan Hotbar(CharacterAssetMutationContext context, HotbarSlotRequest request)
     {
         var mutation = HotbarStore.PlanMemorySave(context, request);
@@ -166,6 +183,12 @@ internal sealed class GameInventoryBusiness(InventoryStore inventory, PlayerWeap
 
     internal byte[][] Rejected(ushort message, PacketReader reader, InventorySnapshot current, Exception? failure = null)
     {
+        if (message == InventoryRequests.BankOrganizeMessage)
+        {
+            var request = InventoryRequests.ParseBankOrganize(reader);
+            return [InventoryPackets.OrganizeReply([], rejected: true, kind: request.Kind),
+                ChannelTextPackets.Literal("仓库整理未完成，请靠近保管员并重新打开银行后重试。")];
+        }
         if (message == InventoryRequests.OrganizeMessage) return [InventoryPackets.OrganizeReply([], rejected: true)];
         if (message is not (InventoryRequests.MoveMessage or InventoryRequests.SplitMessage or InventoryRequests.DiscardMessage))
             return [RequestFailurePackets.Failure(message)];

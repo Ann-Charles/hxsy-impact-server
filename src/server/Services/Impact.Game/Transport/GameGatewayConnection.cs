@@ -110,6 +110,16 @@ internal sealed class GameGatewayConnection : IGameConnection
         if (reply.Connection != Identity || reply.LastSendSequence != sequence || !reply.Written)
             throw new IOException("The original Gateway flush prefix remains unresolved.");
     }
+    internal async Task RetireZoneAsync(GatewayConnectionIdentity target, Guid root, CancellationToken token)
+    {
+        target.Validate();
+        if (target.Endpoint != ClientEndpoint.Zone || target.Gateway != Identity.Gateway || root == Guid.Empty)
+            throw new InvalidDataException("Takeover must retain the exact authenticated original Gateway/Zone route.");
+        if (!await context.InvokeAsync<GatewayAbortRequest, bool>(ServiceRpcOperation.GatewayAbort, root,
+            new(target, "Confirmed second character selection; retire the exact old Zone normally."), token).ConfigureAwait(false))
+            throw new IOException("Original Gateway did not accept the exact Zone retirement.");
+    }
+
     public void Abort(Exception? reason = null)
     {
         if (Interlocked.Exchange(ref closed, 1) != 0) return;

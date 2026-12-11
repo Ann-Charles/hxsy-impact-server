@@ -46,3 +46,5 @@ World角色创建、列表、选择与长期角色资料归Game；Zone首包由G
 - [five-service-game-character-lifecycle-migration-20261014](../history/implementation/services/five-service-game-character-lifecycle-migration-20261014.md)
 - [five-service-real-client-loading-repair-20261015](../history/implementation/services/five-service-real-client-loading-repair-20261015.md)
 - [five-service-cold-load-pg-parameter-20261015](../history/implementation/services/five-service-cold-load-pg-parameter-20261015.md)
+
+2026-12-12重复选角：首次选择已在线角色发送明确提示并保留选角，确认意向绑定原Zone generation，2分钟过期；第二次进入通过原认证Gateway关闭精确旧Zone，由现有Map/Game/Archive保存及释放流程完成退出。原lease真实释放后才签发新入场票据，最长等待15秒，未完成则提示重试。旧World保存退出后返回选角并弹框告知在别处登录。不得借此清owner或伪造保存回执。用户已实机确认功能并授权发布，详见[整理与重复登录](../findings/bank-sort-duplicate-login-20261212.md)。

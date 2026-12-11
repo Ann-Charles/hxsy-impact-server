@@ -17,11 +17,13 @@ $bridgeHash = GetLocalHash $bridgePath
 $runtimePath = Join-Path $workspacePath ('work\runtime\client-local-' + $bridgeHash.Substring(0, 12))
 if (-not (Test-Path -LiteralPath (Join-Path $sourcePath 'game.bin'))) { throw 'game.bin is missing.' }
 $clientRuntimePrefix = Join-Path $workspacePath 'work\runtime\client-local-'
-$runningLocalClient = Get-CimInstance Win32_Process -Filter "Name='game.bin'" | Where-Object {
+# Concurrent clients need separate writable settings/executables. Never copy
+# over a live game's files; duplicate-account confirmation belongs to World.
+$runningLocalClients = @(Get-CimInstance Win32_Process -Filter "Name='game.bin'" | Where-Object {
     $_.ExecutablePath -and $_.ExecutablePath.StartsWith($clientRuntimePrefix, [StringComparison]::OrdinalIgnoreCase)
-} | Select-Object -First 1
-if ($runningLocalClient) {
-    throw "本地游戏仍在运行（进程 $($runningLocalClient.ProcessId)）。请先完全退出游戏，再从启动器启动；更新前的旧客户端副本也需要关闭。"
+})
+if ($runningLocalClients.Count -gt 0) {
+    $runtimePath += '-session-' + [Guid]::NewGuid().ToString('N').Substring(0, 8)
 }
 New-Item -ItemType Directory -Path $runtimePath -Force | Out-Null
 # Copy executables/configuration: client failure cleanup must never delete the official game.bin.

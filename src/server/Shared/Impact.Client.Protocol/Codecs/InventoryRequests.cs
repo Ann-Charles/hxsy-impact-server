@@ -6,6 +6,7 @@ public readonly record struct InventoryAddress(ushort Kind, ushort Group, ushort
 public sealed record InventoryMoveRequest(InventoryAddress Source, InventoryAddress Target);
 public sealed record InventorySplitRequest(InventoryAddress Source, InventoryAddress Target, ushort Quantity);
 public sealed record InventoryDiscardRequest(InventoryAddress Source, ushort Quantity);
+public sealed record BankOrganizeRequest(ushort Kind, ushort Group);
 public sealed record InventoryOrganizeRequest(IReadOnlyList<InventoryMoveRequest> Merges);
 
 public static class InventoryRequests
@@ -14,6 +15,19 @@ public static class InventoryRequests
     public const ushort SplitMessage = 50553;
     public const ushort DiscardMessage = 36629;
     public const ushort OrganizeMessage = 498;
+    public const ushort BankOrganizeMessage = 37156;
+
+    // Current .63: 14039ADE0 ->385D60, registration14116050E.
+    public static BankOrganizeRequest ParseBankOrganize(PacketReader reader)
+    {
+        var kind = reader.U16(); var group = reader.U16();
+        var reserved = reader.U16(); var mode = reader.Byte(); reader.End();
+        if (kind is not (4 or 12) || kind == 4 && group != 0
+            || kind == 12 && group is not (0 or 10 or 20 or 30 or 40 or 50)
+            || reserved != 0 || mode != 0)
+            throw new InvalidDataException("Unsupported bank organization scope.");
+        return new(kind, group);
+    }
 
     // .58 AutoStackBtn -> 0x140C613F0 -> sender 0x1403A5B00 -> writer 0x140387C40.
     // u16 count, then source slot/group and target slot/group; kind is always bag0.

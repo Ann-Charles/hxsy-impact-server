@@ -95,10 +95,8 @@ public sealed partial class MapRuntime
                             && world.CaptureMapTargetTool(actor.Lease, item.TargetActorId, tool) is { } toolTarget)
                             targets = targets.Append(new CombatEffectEntity(toolTarget.Target.ActorId, toolTarget.Incarnation)).Distinct().ToArray();
                     }
-                    var needsNpc = plaintext.Length >= 2 && new PacketReader(plaintext).U16() is
-                        NpcInteractionPackets.InteractMessage or NpcInteractionPackets.SelectMessage
-                        or NpcInteractionPackets.BuyMessage or QuestPackets.OperationMessage
-                        or InventoryRequests.MoveMessage or InventoryRequests.SplitMessage or InventoryRequests.DiscardMessage;
+                    var needsNpc = plaintext.Length >= 2
+                        && MapGameBusinessMessages.RequiresNpcFacts(new PacketReader(plaintext).U16());
                     var npcStarted = ServicePerformanceDiagnostics.Timestamp();
                     var visibleNpcs = needsNpc ? await CaptureVisibleBusinessNpcsAsync(actor).ConfigureAwait(false)
                         : (IReadOnlySet<uint>)new HashSet<uint>();

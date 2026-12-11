@@ -31,3 +31,5 @@ SDK当前/旧样本地址不合并为通用地址，.57历史地址仅在归档�
 - [launcher-direct-login-ui-20261015](../history/implementation/tools/launcher-direct-login-ui-20261015.md)
 - [launcher-directinput-startup-20261015](../history/implementation/tools/launcher-directinput-startup-20261015.md)
 - [launcher-server-startup-wait-20261009](../history/implementation/tools/launcher-server-startup-wait-20261009.md)
+
+2026-12-12：允许从启动器再开独立客户端；检测到在用副本时使用独立session目录，避免覆盖运行文件。重复登录提示由固定18.0.1.63 SDK的选角错误回调处理本地60000/60001/60002；首次提示留选角，二次进入才接管，旧端保存退出后弹框说明账号在别处登录。完整保留52项原生回调及前缀，修复早期八项截断导致日志回调跳空闪退。用户已确认本轮功能并授权发布，原失败及最小复现见[记录](../findings/bank-sort-duplicate-login-20261212.md)。

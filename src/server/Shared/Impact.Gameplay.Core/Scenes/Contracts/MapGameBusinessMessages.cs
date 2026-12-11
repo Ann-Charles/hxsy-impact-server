@@ -180,6 +180,14 @@ public static class MapGameBusinessMessages
         return operation == NewbieBenefitPackets.ClaimOperation || FashionAbilityPackets.Handles(operation);
     }
 
+    // The same admitted business message must carry nearby NPC facts to Game;
+    // missing facts must not be mistaken for an actually distant banker.
+    public static bool RequiresNpcFacts(ushort message) => message is
+        NpcInteractionPackets.InteractMessage or NpcInteractionPackets.SelectMessage
+        or NpcInteractionPackets.BuyMessage or QuestPackets.OperationMessage
+        or InventoryRequests.MoveMessage or InventoryRequests.SplitMessage or InventoryRequests.DiscardMessage
+        or InventoryRequests.BankOrganizeMessage;
+
     public static bool Contains(ushort message) => message == NewbieBenefitPackets.Request || MailboxPackets.Handles(message) || WeaponGemPackets.Handles(message)
         || message is EidolonRequests.SpaceMessage or EidolonRequests.GenericMessage or EidolonRequests.GenericCloseMessage or HotbarPackets.UpdateMessage
         or QuestTrackingPackets.UpdateMessage
@@ -192,7 +200,7 @@ public static class MapGameBusinessMessages
         or WeaponExpertPackets.ChangeRequest or WeaponExpertPackets.LearnRequest or WeaponExpertPackets.ResetRequest
         or WeaponInfusionPackets.RequestMessage
         or InventoryRequests.MoveMessage or InventoryRequests.SplitMessage or InventoryRequests.DiscardMessage
-        or InventoryRequests.OrganizeMessage or StrengtheningPackets.RequestMessage
+        or InventoryRequests.OrganizeMessage or InventoryRequests.BankOrganizeMessage or StrengtheningPackets.RequestMessage
         or ItemUseRequests.NormalMessage or ItemUseRequests.BatchMessage or QuestPackets.OperationMessage or QuestTeachingPackets.CompleteRequest
         or NpcInteractionPackets.InteractMessage or NpcInteractionPackets.SelectMessage
         or NpcInteractionPackets.BuyMessage or GmChatPackets.RequestMessage

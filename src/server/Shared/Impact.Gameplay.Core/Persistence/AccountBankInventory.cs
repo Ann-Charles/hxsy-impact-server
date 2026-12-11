@@ -133,6 +133,16 @@ public static class AccountBankInventory
             destination.Kind == InventoryContainerKind.AccountBankExpansion ? (ushort)13 : destination.GroupId, moved.Target.Slot) });
     }
 
+    public static AccountBankPrepared Organize(InventoryStore store, CharacterAssetMutationContext context,
+        AccountBankSnapshot account, BankOrganizeRequest request)
+    {
+        if (request.Kind != 12) throw new InventoryOperationException(InventoryError.UnknownContainer);
+        Validate(account.Inventory, store.GetDefinition);
+        var plan = InventoryOrganizationPlanner.PlanBank(account.Inventory, request.Kind, request.Group, store.GetDefinition);
+        return new(account, context.State.Inventory, context.State.Inventory, plan.After,
+            new(new(12, request.Group, 0), new(12, request.Group, 0)));
+    }
+
     // Current C_Item type59 is the secret-stone family; the existing item
     // catalog qualifies costume31..36 as EquipmentGroup1. Other account pages
     // retain ordinary storage eligibility until a narrower family is mapped.

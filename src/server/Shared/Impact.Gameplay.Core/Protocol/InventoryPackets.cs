@@ -58,17 +58,18 @@ public static class InventoryPackets
     // .58 reader1411742A0 -> dispatcher141174390 -> bridge14042DCC0.
     // The native map sorts keys by target slot, then group. Each value is the
     // source address for a sequential local move. Rejected=1 only unlocks the UI.
-    public static byte[] OrganizeReply(IReadOnlyList<InventoryMoveRequest> moves, bool rejected = false)
+    public static byte[] OrganizeReply(IReadOnlyList<InventoryMoveRequest> moves, bool rejected = false, ushort kind = 0)
     {
+        if (kind is not (0 or 4 or 12)) throw new InvalidDataException("Unsupported organization kind.");
         if (rejected && moves.Count != 0) throw new InvalidDataException("Rejected organization cannot carry moves.");
         var packet = new PacketWriter(OrganizeReplyMessage).U32(checked((uint)moves.Count));
         foreach (var move in moves.OrderBy(m => m.Target.Slot).ThenBy(m => m.Target.Group))
         {
-            if (move.Source.Kind != 0 || move.Target.Kind != 0)
-                throw new InvalidDataException("Organization only supports bag addresses.");
+            if (move.Source.Kind != kind || move.Target.Kind != kind)
+                throw new InvalidDataException("Organization moves must retain their declared container kind.");
             packet.U16(move.Target.Slot).U16(move.Target.Group).U16(move.Source.Slot).U16(move.Source.Group);
         }
-        return packet.U16(0).Byte(rejected ? (byte)1 : (byte)0).Build();
+        return packet.U16(kind).Byte(rejected ? (byte)1 : (byte)0).Build();
     }
 
     // .58 model composition 0x1403CABB0 reads equipment group7 without a null check
