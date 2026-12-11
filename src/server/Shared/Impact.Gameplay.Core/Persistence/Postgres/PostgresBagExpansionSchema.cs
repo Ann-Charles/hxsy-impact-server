@@ -12,7 +12,7 @@ public static class PostgresBagExpansionSchema
         using var command = db.CreateCommand(); command.Transaction = tx;
         command.CommandText = """
             ALTER TABLE inventory_containers DROP CONSTRAINT inventory_containers_kind_check;
-            ALTER TABLE inventory_containers ADD CONSTRAINT inventory_containers_kind_check CHECK(kind IN (0,1,2,5));
+            ALTER TABLE inventory_containers ADD CONSTRAINT inventory_containers_kind_check CHECK(kind IN (0,1,2,4,5));
             COMMENT ON COLUMN inventory_containers.kind IS '0 ordinary bag, 1 equipment, 2 weapon gem ownership, 5 ordinary bag attachment slots; bank attachment groups are not enabled.';
             """;
         command.ExecuteNonQuery(); tx.Commit();

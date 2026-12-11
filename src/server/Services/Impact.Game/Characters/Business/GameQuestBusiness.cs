@@ -10,9 +10,10 @@ namespace Impact.Server.Hosting;
 internal sealed record GameQuestWindow(uint MissionId, ushort State, uint ActorId, uint BiologyId,
     SceneNpcInteractionContext? Authority = null);
 internal sealed record GameQuestBusinessSession(GameQuestWindow? Window = null,
-    NpcDialogueContext? Menu = null, NpcShopContext? ShopContext = null)
+    NpcDialogueContext? Menu = null, NpcShopContext? ShopContext = null,
+    SceneNpcInteractionContext? BankContext = null)
 {
-    internal uint NextTargetActorId => Menu?.ActorId ?? Window?.ActorId ?? ShopContext?.ActorId ?? 0;
+    internal uint NextTargetActorId => Menu?.ActorId ?? Window?.ActorId ?? ShopContext?.ActorId ?? BankContext?.ActorId ?? 0;
 }
 internal sealed record GameQuestSceneFacts(Guid SourceId, uint PlayerActorId, uint CurrentHp,
     uint CurrentMaxHp, ushort Level, float Fury, SceneKnownEnchantState Enchants,
@@ -97,7 +98,7 @@ internal sealed class GameQuestBusiness(QuestSessionServices services, ClientNpc
         Character character, GameQuestBusinessSession session, uint actor, GameQuestSceneFacts facts, NativeQuestStore store)
     {
         if (actor == 0)
-            return NoChange(source, session with { Menu = null, ShopContext = null },
+            return NoChange(source, session with { Menu = null, ShopContext = null, BankContext = null },
                 session.Window is null ? [NpcInteractionPackets.CloseDialogue()] : []);
         RequireNpc(facts, actor, null);
         var npc = facts.TalkingTarget!;
@@ -131,6 +132,13 @@ internal sealed class GameQuestBusiness(QuestSessionServices services, ClientNpc
             next = next with { Window = window };
             frames.Add(QuestPackets.Window(window.State, window.MissionId, window.BiologyId));
         }
+        else if (npcCatalog.IsBankNpc(npc.BiologyId))
+        {
+            after = after with { Inventory = CharacterBankInventory.Ensure(after.Inventory) };
+            next = next with { BankContext = facts.Npc };
+            frames.Add(BankPackets.State(after.Inventory, inventory.GetDefinition));
+            frames.Add(BankPackets.Open(actor));
+        }
         else if (npcCatalog.IsTransportNpc(npc.BiologyId))
             frames.Add(TransportPackets.Open(npcCatalog.Transport.UnlockedMapIds, actor));
         else if (npcCatalog.GetDialogue(npc.BiologyId) is { } dialogue)
@@ -140,14 +148,14 @@ internal sealed class GameQuestBusiness(QuestSessionServices services, ClientNpc
         }
         else frames.Add(NpcInteractionPackets.CloseDialogue());
         return new(after.Inventory, after.Profile, new(next, frames.ToArray(), facts.Npc))
-        { Changed = refreshed.Changed || credit.Changed, Quests = after.Quests };
+        { Changed = refreshed.Changed || credit.Changed || !source.State.Inventory.Containers.SequenceEqual(after.Inventory.Containers), Quests = after.Quests };
     }
 
     private CharacterAssetMutation<GameQuestBusinessResult> PlanSelect(CharacterAssetMutationContext source,
         Character character, GameQuestBusinessSession session, ushort index, GameQuestSceneFacts facts, NativeQuestStore store)
     {
         var menu = session.Menu;
-        var next = session with { Menu = null, ShopContext = null };
+        var next = session with { Menu = null, ShopContext = null, BankContext = null };
         if (index == ushort.MaxValue || menu is null || index >= menu.Definition.Options.Count)
             return NoChange(source, next, session.Window is null ? [NpcInteractionPackets.CloseDialogue()] : []);
         RequireNpc(facts, menu.ActorId, menu.Definition.BiologyId);
@@ -226,7 +234,7 @@ internal sealed class GameQuestBusiness(QuestSessionServices services, ClientNpc
                     throw new InvalidDataException($"mission={request.MissionId}; status=unaccepted: {acceptance.Rejection}");
             }
             var window = new GameQuestWindow(request.MissionId, previous is null ? (ushort)1 : (ushort)3, 0, 0);
-            return NoChange(source, session with { Window = window, Menu = null, ShopContext = null },
+            return NoChange(source, session with { Window = window, Menu = null, ShopContext = null, BankContext = null },
                 [QuestPackets.Window(window.State, request.MissionId, 0)]);
         }
         var opened = session.Window;
@@ -275,7 +283,7 @@ internal sealed class GameQuestBusiness(QuestSessionServices services, ClientNpc
         // once to show quest-use slots. Publish grants before creating that UI.
         frames.AddRange(sink.Frames);
         frames.AddRange(PrepareRefresh(source.State, snapshot));
-        var next = session with { Window = null, Menu = null, ShopContext = null };
+        var next = session with { Window = null, Menu = null, ShopContext = null, BankContext = null };
         if (facts.TalkingTarget is { } npc && proposal.Quests is { } quests)
         {
             var after = source.State with { Inventory = proposal.Inventory, Profile = proposal.Profile, Quests = quests };

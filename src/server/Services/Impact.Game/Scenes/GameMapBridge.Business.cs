@@ -258,11 +258,13 @@ internal sealed partial class GameMapBridge
                         }
                         else if (GameInventoryBusiness.Handles(message))
                         {
-                            var shopContext = businessSessions.GetValueOrDefault(owner)?.ShopContext;
+                            var businessSession = businessSessions.GetValueOrDefault(owner);
+                            var shopContext = businessSession?.ShopContext;
                             planned = new GameInventoryBusiness(server.MapInventory, server.MapWeapons, server.MapShopPurchases)
                                 .Plan(message, Body(source), context, character.Id,
                                     new(source.Facts.CurrentHp, source.Facts.MaxHp, source.Facts.CommittedMaxHp, source.Facts.FuryPercent,
-                                        source.Facts.RandomSeed, shopContext, source.Facts.Npcs.Select(value => value.Authority).ToArray())).Mutation;
+                                        source.Facts.RandomSeed, shopContext, source.Facts.Npcs.Select(value => value.Authority).ToArray())
+                                    { BankContext = businessSession?.BankContext }).Mutation;
                         }
                         else if (GameStatPointBusiness.Handles(message))
                             planned = new GameStatPointBusiness(server.MapStatPoints)

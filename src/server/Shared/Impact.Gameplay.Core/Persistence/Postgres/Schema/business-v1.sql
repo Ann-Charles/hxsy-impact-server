@@ -254,7 +254,7 @@ CREATE TABLE inventory_containers (
     character_id BIGINT NOT NULL REFERENCES characters(id),
     container_id BIGINT NOT NULL CHECK(container_id BETWEEN 0 AND 65535),
     capacity BIGINT NOT NULL CHECK(capacity BETWEEN 1 AND 65535),
-    kind BIGINT NOT NULL CHECK(kind IN (0,1,2,5)),
+    kind BIGINT NOT NULL CHECK(kind IN (0,1,2,4,5)),
     group_id BIGINT NOT NULL CHECK(group_id BETWEEN 0 AND 65535),
     PRIMARY KEY(character_id,container_id),
     UNIQUE(character_id,kind,group_id)

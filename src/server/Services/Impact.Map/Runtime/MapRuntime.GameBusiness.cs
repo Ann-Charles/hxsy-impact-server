@@ -97,7 +97,8 @@ public sealed partial class MapRuntime
                     }
                     var needsNpc = plaintext.Length >= 2 && new PacketReader(plaintext).U16() is
                         NpcInteractionPackets.InteractMessage or NpcInteractionPackets.SelectMessage
-                        or NpcInteractionPackets.BuyMessage or QuestPackets.OperationMessage;
+                        or NpcInteractionPackets.BuyMessage or QuestPackets.OperationMessage
+                        or InventoryRequests.MoveMessage or InventoryRequests.SplitMessage or InventoryRequests.DiscardMessage;
                     var npcStarted = ServicePerformanceDiagnostics.Timestamp();
                     var visibleNpcs = needsNpc ? await CaptureVisibleBusinessNpcsAsync(actor).ConfigureAwait(false)
                         : (IReadOnlySet<uint>)new HashSet<uint>();

@@ -7,7 +7,10 @@ namespace Impact.Server.Hosting;
 
 internal sealed record GameInventorySceneFacts(uint CurrentHp, uint MaxHp, uint CommittedMaxHp,
     float FuryPercent, int RandomSeed, NpcShopContext? ShopContext,
-    IReadOnlyList<SceneNpcInteractionContext> NpcAuthorities);
+    IReadOnlyList<SceneNpcInteractionContext> NpcAuthorities)
+{
+    internal SceneNpcInteractionContext? BankContext { get; init; }
+}
 
 internal sealed record GameInventoryBusinessPlan(CharacterAssetMutation<MapAssetView> Mutation,
     PlayerWeaponResourceReceipt? EquipmentReceipt = null)
@@ -34,7 +37,7 @@ internal sealed class GameInventoryBusiness(InventoryStore inventory, PlayerWeap
             NpcInteractionPackets.BuyMessage => Buy(context, characterId, NpcInteractionPackets.ReadBuy(reader), facts),
             InventoryRequests.MoveMessage => Move(context, characterId, InventoryRequests.ParseMove(reader), facts),
             InventoryRequests.SplitMessage => Split(context, characterId, InventoryRequests.ParseSplit(reader), facts),
-            InventoryRequests.DiscardMessage => Discard(context, characterId, InventoryRequests.ParseDiscard(reader)),
+            InventoryRequests.DiscardMessage => Discard(context, characterId, InventoryRequests.ParseDiscard(reader), facts),
             InventoryRequests.OrganizeMessage => Organize(context, InventoryRequests.ParseOrganize(reader)),
             HotbarPackets.UpdateMessage => Hotbar(context, HotbarPackets.ParseUpdate(reader)),
             _ => throw new InvalidDataException("The native request has no inventory business capability.")
@@ -64,6 +67,7 @@ internal sealed class GameInventoryBusiness(InventoryStore inventory, PlayerWeap
     private GameInventoryBusinessPlan Move(CharacterAssetMutationContext context, long character,
         InventoryMoveRequest request, GameInventorySceneFacts facts)
     {
+        var bank = RequireBank(facts, request.Source, request.Target);
         var automaticUnequip = request.Target.Kind == (ushort)InventoryContainerKind.Bag
             && request.Target.Group == ushort.MaxValue && request.Target.Slot == ushort.MaxValue;
         var before = context.State.Inventory;
@@ -71,21 +75,22 @@ internal sealed class GameInventoryBusiness(InventoryStore inventory, PlayerWeap
             automaticUnequip ? default : Address(before, request.Target), automaticUnequip: automaticUnequip);
         var container = moved.Snapshot.Containers.Single(value => value.Id == moved.Target.ContainerId);
         var acknowledged = request with { Target = new((ushort)container.Kind, container.GroupId, moved.Target.Slot) };
-        return MovementResult(context, moved, facts,
+        return WithBankAuthority(MovementResult(context, moved, facts,
             request.Source.Kind == (ushort)InventoryContainerKind.Equipment
                 || request.Target.Kind == (ushort)InventoryContainerKind.Equipment,
-            [InventoryPackets.MoveReply(acknowledged, true)]);
+            [InventoryPackets.MoveReply(acknowledged, true)]), bank);
     }
 
     private GameInventoryBusinessPlan Split(CharacterAssetMutationContext context, long character,
         InventorySplitRequest request, GameInventorySceneFacts facts)
     {
+        var bank = RequireBank(facts, request.Source, request.Target);
         if (request.Quantity == 0) throw new InventoryOperationException(InventoryError.InvalidQuantity);
         var before = context.State.Inventory;
         var moved = inventory.PlanMove(context, character, Address(before, request.Source), Address(before, request.Target), request.Quantity);
-        return MovementResult(context, moved, facts,
+        return WithBankAuthority(MovementResult(context, moved, facts,
             request.Source.Kind == (ushort)InventoryContainerKind.Equipment
-                || request.Target.Kind == (ushort)InventoryContainerKind.Equipment, []);
+                || request.Target.Kind == (ushort)InventoryContainerKind.Equipment, []), bank);
     }
 
     private GameInventoryBusinessPlan MovementResult(CharacterAssetMutationContext context,
@@ -108,12 +113,13 @@ internal sealed class GameInventoryBusiness(InventoryStore inventory, PlayerWeap
     }
 
     private GameInventoryBusinessPlan Discard(CharacterAssetMutationContext context, long character,
-        InventoryDiscardRequest request)
+        InventoryDiscardRequest request, GameInventorySceneFacts facts)
     {
+        var bank = RequireBank(facts, request.Source);
         var before = context.State.Inventory;
         var after = InventoryStore.PlanDiscard(before, character, Address(before, request.Source), request.Quantity);
-        return Result(context, after, context.State.Profile, !before.Items.SequenceEqual(after.Items),
-            InventoryStatePublisher.Prepare(before, after, inventory.GetDefinition).ToArray());
+        return WithBankAuthority(Result(context, after, context.State.Profile, !before.Items.SequenceEqual(after.Items),
+            InventoryStatePublisher.Prepare(before, after, inventory.GetDefinition).ToArray()), bank);
     }
 
     private GameInventoryBusinessPlan Organize(CharacterAssetMutationContext context, InventoryOrganizeRequest request)
@@ -180,10 +186,25 @@ internal sealed class GameInventoryBusiness(InventoryStore inventory, PlayerWeap
 
     internal static InventorySlot Address(InventorySnapshot current, InventoryAddress address)
     {
-        if (address.Kind is not (0 or 1 or 5) || address.Kind == 5 && address.Group != 0)
+        if (address.Kind is not (0 or 1 or 4 or 5) || address.Kind == 5 && address.Group != 0)
             throw new InventoryOperationException(InventoryError.UnknownContainer);
         var container = current.Containers.SingleOrDefault(value => (ushort)value.Kind == address.Kind && value.GroupId == address.Group)
             ?? throw new InventoryOperationException(InventoryError.UnknownContainer);
         return new(container.Id, address.Slot);
     }
+
+    private static SceneNpcInteractionContext? RequireBank(GameInventorySceneFacts facts, params InventoryAddress[] addresses)
+    {
+        if (!addresses.Any(a => a.Kind == (ushort)InventoryContainerKind.Bank)) return null;
+        // Character bank exchanges only with ordinary bags or its own slots. Account bank,
+        // equipment and bag attachments require their own capabilities.
+        if (addresses.Any(a => a.Kind is not (0 or 4)) || facts.CurrentHp == 0
+            || facts.BankContext is not { } bank || !facts.NpcAuthorities.Contains(bank))
+            throw new InventoryOperationException(InventoryError.UnknownContainer, "Bank requires its current nearby NPC authority.");
+        return bank;
+    }
+
+    private static GameInventoryBusinessPlan WithBankAuthority(GameInventoryBusinessPlan plan, SceneNpcInteractionContext? bank)
+        => bank is null ? plan : plan with { Mutation = plan.Mutation with
+        { Result = plan.Mutation.Result with { SceneChange = new() { NpcAuthority = bank } } } };
 }

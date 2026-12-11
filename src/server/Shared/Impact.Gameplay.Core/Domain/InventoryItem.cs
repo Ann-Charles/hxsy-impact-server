@@ -1,6 +1,6 @@
 namespace Impact.Server.Domain;
 
-public enum InventoryContainerKind { Bag, Equipment, WeaponGem, BagExpansion = 5 }
+public enum InventoryContainerKind { Bag, Equipment, WeaponGem, Bank = 4, BagExpansion = 5 }
 
 public sealed record InventoryContainer(ushort Id, ushort Capacity, InventoryContainerKind Kind = InventoryContainerKind.Bag,
     ushort GroupId = 0);

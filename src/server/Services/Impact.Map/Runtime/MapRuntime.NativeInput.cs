@@ -330,7 +330,12 @@ public sealed partial class MapRuntime
         // Retained recovery/event results may still need to publish through
         // this view while BeginActorRetirement waits for their actual proofs.
         // RetireActor owns final view disposal after those sources settle.
-        if (actor.View is not null) await actor.View.StopObservingAsync().AsTask().WaitAsync(cancellationToken);
+        if (actor.View is not null)
+        {
+            await actor.View.StopObservingAsync().AsTask().WaitAsync(cancellationToken);
+            if (actor.Output is { IsClosed: false } output)
+                await actor.View.ClearMapMarkersAsync(output, cancellationToken).ConfigureAwait(false);
+        }
     }
 
     private sealed record PendingRecallCast(ushort SkillId, uint CooldownTenths, long CompletesAtUtcMs,

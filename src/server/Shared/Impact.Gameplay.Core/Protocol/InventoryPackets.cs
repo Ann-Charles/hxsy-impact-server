@@ -20,7 +20,7 @@ public static class InventoryPackets
         var bags = snapshot.Containers.Where(c => c.Kind == InventoryContainerKind.Bag).ToDictionary(c => c.Id);
         return snapshot.Items.Where(i => bags.ContainsKey(i.ContainerId) && templates.Contains(i.TemplateId))
             .OrderBy(i => i.ContainerId).ThenBy(i => i.Slot)
-            .Select(i => QuantityUpdate(new(0, i.Slot, bags[i.ContainerId].GroupId), i, resolve)).ToArray();
+            .Select(i => QuantityUpdate(new(0, bags[i.ContainerId].GroupId, i.Slot), i, resolve)).ToArray();
     }
     public const ushort MoveReplyMessage = 45251;
     public const ushort OrganizeReplyMessage = 59616;
@@ -148,6 +148,7 @@ public static class InventoryPackets
     // Update addresses differ from move requests: kind, group, slot, followed by DataItem.
     public static byte[] SlotUpdate(InventoryAddress address, InventoryItem? item, Func<uint, ItemDefinition?> resolve)
     {
+        if (address.Kind == (ushort)InventoryContainerKind.Bank) return BankPackets.Slot(address, item, resolve);
         var packet = new PacketWriter(SlotUpdateMessage).U16(address.Kind).U16(address.Group).U16(address.Slot);
         WriteItem(packet, item, resolve);
         return packet.Build();

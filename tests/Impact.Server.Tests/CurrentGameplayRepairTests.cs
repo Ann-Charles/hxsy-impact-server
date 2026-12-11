@@ -19,8 +19,8 @@ internal static class CurrentGameplayRepairTests
         var inventory = new InventoryStore("work/tmp/unused-gameplay-repair.db", items.GetItem);
         var equipment = new ClientStrengtheningAttributeCatalog(resources, items.GetItem, new(resources));
         var quests = NativeQuestStore.CreateCurrent(inventory.DatabasePath, resources, inventory, equipment);
-        var bag = new InventorySnapshot([new(0, 30), new(1, 32, InventoryContainerKind.Equipment)],
-            [new(1, 1, 0, 0, 30298, 2), new(2, 1, 1, 0, 30298, 9)]);
+        var bag = new InventorySnapshot([new(0, 30), new(1, 32, InventoryContainerKind.Equipment), new(2, 30, InventoryContainerKind.Bag, 4)],
+            [new(1, 1, 2, 7, 30298, 2), new(2, 1, 1, 0, 30298, 9)]);
         var state = new CharacterAssetSnapshot(bag, CharacterInitialProfile.Create(16384), 1, 0, 0)
         { Quests = CharacterQuestAssetState.Empty with { Progress = new Dictionary<uint, QuestProgress>
             { [3238] = new(3238, QuestStatus.Active, 1) } } };
@@ -34,6 +34,8 @@ internal static class CurrentGameplayRepairTests
         var quantity = Array.FindLastIndex(frames, f => BitConverter.ToUInt16(f) == InventoryPackets.QuantityUpdateMessage);
         Require(quantity > migration && BitConverter.ToUInt16(frames[quantity], 6) == 2,
             "Existing held items were not notified after task view construction.");
+        Require(BitConverter.ToUInt16(frames[quantity], 4) == 7 && BitConverter.ToUInt16(frames[quantity], 10) == 4,
+            "Task item notification exchanged bag group and slot.");
         Require(InventoryPackets.HeldItemQuantities(bag, items.GetItem, new HashSet<uint> { 30298 }).Count == 1,
             "Non-bag items acquired task quantity notifications.");
 
