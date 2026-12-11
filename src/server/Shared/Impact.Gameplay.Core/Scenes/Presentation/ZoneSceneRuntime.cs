@@ -968,6 +968,7 @@ public sealed partial class ZoneSceneRuntime : IAsyncDisposable
             await PublishActiveAirMotionsAsync(connection, observation.Scene, cancellationToken);
             await PublishGroundFieldsAsync(connection, observation, cancellationToken);
             await PublishScriptWorldVisualsAsync(connection, observation.Scene, cancellationToken);
+            await PublishMapMarkersAsync(connection, observation.Scene, cancellationToken);
             await PublishPlayerDeathAsync(connection, observation.Player, observation.InCombat, cancellationToken);
             await buffPublisher.FlushAsync(connection, owner => BuffOwnerVisible(observation.Scene, actorsById, owner), cancellationToken);
             retiredPeriodicSourceInterest.RemoveWhere(source => !scene.World.HasRetiredOwnedPeriodicSource(source, observerLease));

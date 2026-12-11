@@ -9,6 +9,47 @@ using Impact.Service.Contracts;
 
 internal static partial class FiveServicePublicFoundationTests
 {
+    internal static async Task BankPurePlanningRefusalBaseline()
+    {
+        var persistence = new StrictBaselinePersistence();
+        await using var assets = new CharacterAssetCoordinator(persistence,
+            new(SaveIntervalMs: 30000, MaximumUnsavedAgeMs: 600000));
+        await assets.PrepareAsync(1, 1);
+        var game = Identity(ServiceKind.Game); var map = Identity(ServiceKind.Map);
+        var owner = assets.CaptureCommonOwner(game, 1, 1)!;
+        try
+        {
+            await assets.ExecuteStrictStorageAsync<int>(1, "bank-eligibility-refusal", () =>
+                assets.PlanReservedInventory<int>(1, 1, _ => throw new InventoryOperationException(InventoryError.AccountStorageForbidden)));
+            throw new Exception("A forbidden item was accepted.");
+        }
+        catch (InventoryOperationException e) when (e.Error == InventoryError.AccountStorageForbidden) { }
+        Require(assets.TryRead(1, 1, out _) && persistence.Loads == 1
+            && assets.CaptureCommonOwner(game, 1, 1) == owner,
+            "Pure bank refusal invalidated the real loaded owner and poisoned subsequent Map commands.");
+        var actor = new SceneActorIdentity(new("bank-refusal", 0, 1, map), 1, Guid.NewGuid(), Guid.NewGuid());
+        var root = new CommonOperationIdentity(Guid.NewGuid(), Guid.NewGuid(), owner, actor,
+            new("bank-refusal-followup", 1, 1, Hash, 1), CommonConsistency.OrdinaryMemory, null);
+        var proposal = assets.PlanCommonMutation(game, root,
+            context => new CharacterAssetMutation<bool>(context.State.Inventory, context.State.Profile, true) { Changed = false },
+            _ => (Hash, 1024L));
+        assets.RequireCommonProposalCapacity(game, proposal, CommonOperationCapacityClass.Completion,
+            Math.Max(proposal.RequiredBytes, 8192));
+        await assets.ReadAsync(1, 1);
+        try
+        {
+            await assets.ExecuteStrictStorageAsync<int>(1, "unknown-before-planning-refusal", () =>
+            {
+                _ = assets.TrackStrictArchiveCall(1, Guid.NewGuid());
+                return assets.PlanReservedInventory<int>(1, 1,
+                    _ => throw new InventoryOperationException(InventoryError.AccountStorageForbidden));
+            });
+        }
+        catch (InventoryOperationException) { }
+        Require(!assets.TryRead(1, 1, out _), "Pure refusal hid a preceding storage attempt with an unknown outcome.");
+        Console.WriteLine("PASS bank pure rejection preserves original Game owner and subsequent common planning; unknown storage is not cleared.");
+    }
+
     internal static async Task StrictRejectionRetirementBaseline()
     {
         var persistence = new StrictBaselinePersistence();

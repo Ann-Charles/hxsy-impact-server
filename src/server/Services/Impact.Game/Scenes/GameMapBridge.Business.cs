@@ -158,6 +158,17 @@ internal sealed partial class GameMapBridge
         PlayerChatRequest? chat = null;
         MapAssetView? resultView = null;
         IReadOnlyDictionary<ushort, ushort>? nextTemporarySkills = null;
+        var accountBankFrames = await AccountBankBusinessAsync(source, message).ConfigureAwait(false);
+        AccountBankSnapshot? openingBank = null;
+        byte[][] openingBankFrames = [];
+        if (message is NpcInteractionPackets.InteractMessage or NpcInteractionPackets.SelectMessage)
+        {
+            var current = businessSessions.GetValueOrDefault(owner);
+            var target = message == NpcInteractionPackets.InteractMessage ? NpcInteractionPackets.ReadActor(Body(source)) : current?.NextTargetActorId;
+            if (source.Facts.Npcs.Any(n => n.Actor.ActorId == target && server.MapNpcInteractions?.IsBankNpc(n.Authority.BiologyId) == true))
+                openingBank = server.MapAccountBank.Read(owner.Key.AccountId, owner.Key.CharacterId);
+            if (openingBank is not null) openingBankFrames = AccountBankOpeningFrames(owner, openingBank);
+        }
         try
         {
             var proof = await ExecuteCommon(source.OperationId, owner, source.Binding.Actor, MapCommonKind.GameBusiness, source,
@@ -172,7 +183,9 @@ internal sealed partial class GameMapBridge
                             || context.State.OwnerEpoch != owner.Epoch)
                             throw new InvalidDataException("Original Game business asset source revision or owner epoch changed.");
                         CharacterAssetMutation<MapAssetView> planned;
-                        if (source.Kind == MapGameBusinessSourceKind.ManagementPresentation)
+                        if (accountBankFrames is not null)
+                            planned = NoBusinessChange(context, accountBankFrames);
+                        else if (source.Kind == MapGameBusinessSourceKind.ManagementPresentation)
                         {
                             var presentation = GameGmPresentationBusiness.Prepare(source.Presentation!, character,
                                 source.Binding.Actor.ActorId, server.MapGmModelActions);
@@ -258,11 +271,13 @@ internal sealed partial class GameMapBridge
                         }
                         else if (GameInventoryBusiness.Handles(message))
                         {
-                            var shopContext = businessSessions.GetValueOrDefault(owner)?.ShopContext;
+                            var businessSession = businessSessions.GetValueOrDefault(owner);
+                            var shopContext = businessSession?.ShopContext;
                             planned = new GameInventoryBusiness(server.MapInventory, server.MapWeapons, server.MapShopPurchases)
                                 .Plan(message, Body(source), context, character.Id,
                                     new(source.Facts.CurrentHp, source.Facts.MaxHp, source.Facts.CommittedMaxHp, source.Facts.FuryPercent,
-                                        source.Facts.RandomSeed, shopContext, source.Facts.Npcs.Select(value => value.Authority).ToArray())).Mutation;
+                                        source.Facts.RandomSeed, shopContext, source.Facts.Npcs.Select(value => value.Authority).ToArray())
+                                    { BankContext = businessSession?.BankContext }).Mutation;
                         }
                         else if (GameStatPointBusiness.Handles(message))
                             planned = new GameStatPointBusiness(server.MapStatPoints)
@@ -295,6 +310,14 @@ internal sealed partial class GameMapBridge
                                     GameQuestSceneFacts.Capture(source, npc, skills));
                             nextSession = quest.Result.NextSession;
                             sessionUpdated = true;
+                            if (nextSession.BankContext is not null && openingBank is not null
+                                && quest.Result.Frames.Any(frame => new PacketReader(frame).U16() == BankPackets.OpenMessage))
+                            {
+                                quest = quest with { Result = quest.Result with { Frames = quest.Result.Frames.SelectMany(frame =>
+                                    new PacketReader(frame).U16() == BankPackets.OpenMessage
+                                        ? openingBankFrames.Append(frame)
+                                        : new[] { frame }).ToArray() } };
+                            }
                             var transfer = (quest.Quests ?? context.State.Quests).SceneTransfers
                                 .SingleOrDefault(value => !value.Completed && !context.State.Quests.SceneTransfers.Any(old => old.Identity == value.Identity));
                             var rewardFrames = QuestEidolonRewardFrames(source.Binding.Owner, context.State.Profile, quest.Profile);
@@ -367,6 +390,19 @@ internal sealed partial class GameMapBridge
                                 else planned = GameGmLiveBusiness.Plan(context, character, command, source, gmRevivePoint);
                             }
                         }
+                        else if (message == TreasureIndexRequests.ExchangeMessage)
+                        {
+                            var exchanges = server.MapTreasureIndexExchanges
+                                ?? throw new InvalidDataException("treasure-index-service-unavailable");
+                            var exchanged = exchanges.PlanMemory(context, character.Id, TreasureIndexRequests.Read(Body(source)),
+                                GlobalPropertyPackets.InitialCapability(GlobalPropertyPackets.AdventureContentThresholdCapability),
+                                GlobalPropertyPackets.InitialCapability(GlobalPropertyPackets.AdventureSpecialCurrencyCapability) != 0,
+                                source.Facts.CapturedUtcMs);
+                            var receipt = exchanged.Result;
+                            var frames = InventoryStatePublisher.Prepare(receipt.Before, receipt.After, server.MapInventory.GetDefinition)
+                                .Concat(CurrencyStatePublisher.PrepareBalance(receipt.CurrencyKey, receipt.BalanceAfter)).ToArray();
+                            planned = GameEquipmentItemBusiness.MapMutation(context, exchanged, frames);
+                        }
                         else if (GameChatBusiness.Handles(message))
                         { chat = GameChatBusiness.ParseChat(message, Body(source)); planned = NoBusinessChange(context, []); }
                         else throw new InvalidDataException("Native request has no Game business capability.");
@@ -438,6 +474,15 @@ internal sealed partial class GameMapBridge
                                 .. NewbieBenefitPackets.Snapshot(server.MapBenefits, context.State)];
                             Console.Error.WriteLine($"Newbie benefit rejected: character={character.Id}; reason={error.Message}");
                         }
+                        else if (message == TreasureIndexRequests.ExchangeMessage)
+                        {
+                            rejection = [RequestFailurePackets.Failure(message), ChannelTextPackets.Literal(
+                                error.Message == "Insufficient currency balance." ? "神域点数或金色神域点数不足。"
+                                : error is InventoryOperationException ? "背包空间不足，未扣除兑换费用。"
+                                : error.Message == "Not enough eligible inventory items." ? "兑换材料不足。"
+                                : "此百科条目暂时无法兑换，未扣除费用。")];
+                            Console.Error.WriteLine($"Game treasure-index rejected: character={character.Id}; reason={error.Message}");
+                        }
                         else if (fashion && server.MapCostumes is { } costumes)
                         {
                             rejection = [RequestFailurePackets.Failure(message),
@@ -490,6 +535,9 @@ internal sealed partial class GameMapBridge
                         source.SourceSequence, source.Facts.BeforeAssetRevision, plan.Identity.FixedProposal)),
                 view => resultView = view).ConfigureAwait(false);
             if (sessionUpdated) businessSessions[owner] = nextSession;
+            if (openingBank is not null && resultView?.BusinessFrames.Any(frame => new PacketReader(frame).U16() == BankPackets.OpenMessage) == true
+                && !bankLayoutRequiresLogin.ContainsKey(owner))
+                businessBanks[owner] = openingBank;
             businessSkills[owner] = resultView?.RegisteredSkills ?? skills;
             if (nextTemporarySkills is not null) temporarySkills[owner] = nextTemporarySkills;
             businessPrefixes[owner] = source.SourceSequence;

@@ -38,7 +38,8 @@ public static class ArchiveAssetBusinessOperations
             or ArchiveBusinessOperation.GmGrantReplay or ArchiveBusinessOperation.GmGrantHistory
             or ArchiveBusinessOperation.GmGrantPrepared or ArchiveBusinessOperation.GmQuestRetestPreview
             or ArchiveBusinessOperation.GmQuestRetestApply or ArchiveBusinessOperation.GmOfflineMapMovePreview
-            or ArchiveBusinessOperation.GmOfflineMapMoveApply)) return false;
+            or ArchiveBusinessOperation.GmOfflineMapMoveApply or ArchiveBusinessOperation.AccountBankRead
+            or ArchiveBusinessOperation.AccountBankTransferPrepared)) return false;
         var configured = Volatile.Read(ref services)
             ?? throw new InvalidOperationException("Archive asset operations require the canonical catalog composition.");
         if (!target.IsPostgres || target.RuntimePublicationEnabled || target.IsArchive)
@@ -49,6 +50,12 @@ public static class ArchiveAssetBusinessOperations
         var grants = new GmItemGrantStore(target, inventory, configured.Grants.Resolve);
         switch (operation)
         {
+            case ArchiveBusinessOperation.AccountBankRead:
+                result = new AccountBankStore(target).Read(account, character); break;
+            case ArchiveBusinessOperation.AccountBankTransferPrepared:
+                var bankPlan = Decode<AccountBankPrepared>(arguments);
+                AccountBankInventory.Validate(bankPlan.AfterAccount, configured.Items.GetItem);
+                result = new AccountBankStore(target).Commit(account, character, bankPlan); break;
             case ArchiveBusinessOperation.GmOfflineMapMovePreview:
                 var moveSelection = Decode<GmOfflineMapMoveSelection>(arguments);
                 GmOfflineMapMoveStore.Validate(moveSelection);

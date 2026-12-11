@@ -9,6 +9,8 @@ WinForms登录器直接请求已运行的Gateway账号入口，提供注册、�
 
 ## 回调与本机数据
 
+18.0.1.63补个人银行首次开窗布局：`local_bank_ui.c`按完整样本哈希及work运行路径门控，使用当前原生分页重建／容量标签入口读取服务器已下发的容量，并隐藏后续原生刷新再次创建的越界控件，修复左上角覆盖格子。不修改game.bin和资产。默认120格与重叠原因、实现及待实机范围见[仓库协议](../protocols/storage-map.18.0.1.63.md#首次开窗布局)。用户已在后续反馈中明确改为新增个人扩容袋位，暂存页继续保持原生规则。个人原生控件注册及已绑定背包拖拽漏发请求的事件补齐见[右键与拖拽追补](../findings/bank-rightclick-drag-feedback-20261211.md)，实际回调/请求日志与服务端接纳分别核对，未用控件显示宣称操作完成。个人已保存包的图标刷新现改用当前774AF0完整原生袋图入口；776020是鼠标离开/选择刷新，未激活的包位不画图。真实模板绘制阶段有独立日志，见[个人图标追补](../findings/personal-bank-icons-rightclick-20261212.md)。个人扩展内容也需完整绘制：774EA0只处理基础组；SDK现在对原生4B6FF0/4B6CD0解析的扩展真实记录补完整774AF0内容图标/交互刷新，并在客户端库存忙时跳过，见[扩展内容追补](../findings/personal-bank-extension-content-20261212.md)。账户页原生袋位归服务器存储处理。旧18.0.1.58血条残影桥接仍仅适用原哈希，没有把旧地址直接改名为当前版本。
+
 本地SDK桥接在当前Impact样本的入场/首次视图登录回调后，对齐顶部血条未初始化的损失显示层。完整game.bin哈希与work运行root通过后，只处理“浅色层仍是默认满条且未启动受击/淡出”的初态，调用原生UI函数对齐实血比例并隐藏残影；不写真实HP，不改游戏主程序或服务器HP消息。已有HP变化/原生动画/样本不符时跳过；有界UI等待结束即撤销timer。新桥接及独立副本已准备，下次完整退出并通过登录器启动后生效，真实图形重登与随后受击/回血待验。现场读数、MCP链与交付边界见[血条初始化记录](../history/research/impact/hp-hud-login-ghost-20261018.md)。
 
 客户端UI在Native_Login返回后会清SDK登录标志，因此桥接在同UI线程消息循环延后回调；服务端先发登录ready才触发客户端SDK消息8。副本连接端点、运行目录和账号绑定不满足时拒绝回调，不使用旧固定token。
@@ -29,3 +31,5 @@ SDK当前/旧样本地址不合并为通用地址，.57历史地址仅在归档�
 - [launcher-direct-login-ui-20261015](../history/implementation/tools/launcher-direct-login-ui-20261015.md)
 - [launcher-directinput-startup-20261015](../history/implementation/tools/launcher-directinput-startup-20261015.md)
 - [launcher-server-startup-wait-20261009](../history/implementation/tools/launcher-server-startup-wait-20261009.md)
+
+2026-12-12：允许从启动器再开独立客户端；检测到在用副本时使用独立session目录，避免覆盖运行文件。重复登录提示由固定18.0.1.63 SDK的选角错误回调处理本地60000/60001/60002；首次提示留选角，二次进入才接管，旧端保存退出后弹框说明账号在别处登录。完整保留52项原生回调及前缀，修复早期八项截断导致日志回调跳空闪退。用户已确认本轮功能并授权发布，原失败及最小复现见[记录](../findings/bank-sort-duplicate-login-20261212.md)。

@@ -31,7 +31,7 @@ internal sealed partial class GameMapBridge
     // All callbacks are application-local; Archive receives only its existing typed fixed request.
     private async Task<(T Receipt, bool Queued)> StrictInventoryAsync<T>(MapRouteBinding binding, string kind, CommandSourceIdentity source,
         object request, Func<T> execute, Func<T, (InventorySnapshot? Before, InventorySnapshot? After)> snapshots,
-        Func<bool>? requireSource = null)
+        Func<bool>? requireSource = null, bool publishInventory = true)
     {
         var owner = binding.Owner;
         var serial = owners.GetOrAdd(owner, _ => new(1, 1)); await serial.WaitAsync().ConfigureAwait(false);
@@ -54,10 +54,10 @@ internal sealed partial class GameMapBridge
                     await server.MapAssets.ReadAsync(owner.Key.AccountId, owner.Key.CharacterId);
                 return committed;
             }, expectedFailure: error => error is ArgumentException or InvalidDataException or InventoryOperationException
-                or IOException or CharacterAssetUnavailableException).ConfigureAwait(false);
+                or IOException or CharacterAssetUnavailableException or AccountBankRejectedException).ConfigureAwait(false);
             var (before, after) = snapshots(result);
             var queued = true;
-            if (before is not null && after is not null)
+            if (publishInventory && before is not null && after is not null)
             {
                 var frames = InventoryStatePublisher.Prepare(before, after, server.MapInventory.GetDefinition).ToArray();
                 queued = await QueueBusinessMessageAsync(binding, frames, CancellationToken.None).ConfigureAwait(false);

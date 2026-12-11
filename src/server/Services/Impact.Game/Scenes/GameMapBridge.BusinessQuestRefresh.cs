@@ -45,7 +45,13 @@ internal sealed partial class GameMapBridge
             if (refresh.Changed || !ReferenceEquals(context.State.Inventory, after.Inventory)
                 || context.State.Profile.Level != after.Profile.Level
                 || !ReferenceEquals(context.State.Quests, after.Quests))
+            {
                 AddUniqueFrames(frames, GameQuestBusiness.PrepareRefresh(context.State, refresh.Result.Snapshot));
+                // These dependencies must be emitted after new quest rows,
+                // even if the bag did not change during this operation.
+                frames.AddRange(InventoryPackets.HeldItemQuantities(after.Inventory, server.MapInventory.GetDefinition,
+                    refresh.Result.Snapshot.InventoryGoals.Where(g => g.Kind is 2 or 10).Select(g => g.ItemId).ToHashSet()));
+            }
         }
         var benefitProfile = server.MapBenefits.ObserveDay(after, source.Facts.CapturedUtcMs);
         if (benefitProfile != after.Profile)

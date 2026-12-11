@@ -623,15 +623,15 @@ public sealed partial class MapRuntime
             if (input.SelectedNode == 0)
             {
                 var hasInteractive = MissionScripts.Gateways.Get(actor.Seed.MapClientId).Gateways.Any(gateway =>
-                    gateway.RequiresNativeActivation && gateway.EventId == input.RootEvent && gateway.Contains(player.Position));
+                    gateway.RequiresNativeActivation && gateway.MatchesNativeReport(input.RootEvent) && gateway.Contains(player.Position));
                 if (!hasInteractive)
                 {
                     ObserveAutomaticGatewayActivation(actor, player.Position, input, inputPrefix);
                     return true;
                 }
             }
-            _ = MissionScripts.Gateways.QualifyNative(actor.Seed.MapClientId, player.Position, input, MissionScripts);
-            WarmSceneEventTransports(MissionScripts.GetForMap(actor.Seed.MapClientId, input.RootEvent).Graph!);
+            var selected = MissionScripts.Gateways.QualifyNative(actor.Seed.MapClientId, player.Position, input, MissionScripts);
+            WarmSceneEventTransports(MissionScripts.GetForMap(actor.Seed.MapClientId, selected.EventId).Graph!);
             return false;
         }
         catch (InvalidDataException error)
@@ -647,7 +647,7 @@ public sealed partial class MapRuntime
         lock (state.Gate)
         {
             var matches = MissionScripts.Gateways.Get(actor.Seed.MapClientId).Gateways.Where(gateway =>
-                !gateway.RequiresNativeActivation && gateway.EventId == input.RootEvent
+                !gateway.RequiresNativeActivation && gateway.MatchesNativeReport(input.RootEvent)
                 && gateway.SourceKindRaw == input.ActivationKind
                 && ((gateway.FiresOnLeave ? !gateway.Contains(position) && state.OccupiedGateways.Contains(gateway.Id)
                     : gateway.Contains(position)) || state.CommittedGatewaySources.ContainsKey(gateway.Id)))

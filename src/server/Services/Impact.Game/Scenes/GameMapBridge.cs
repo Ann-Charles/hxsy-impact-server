@@ -184,7 +184,7 @@ internal sealed partial class GameMapBridge : IServiceRpcHandler
         try
         {
             authorized = await server.MapCharacters.AuthorizeZoneAsync(token, request.Connection.ConnectionId,
-                request.Connection.ConnectionGeneration, CancellationToken.None);
+                request.Connection.ConnectionGeneration, CancellationToken.None, request.Connection);
         }
         catch (GameZoneAuthorizationRejectedException error)
         {

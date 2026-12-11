@@ -8,7 +8,7 @@ public enum ItemUseFamily
 }
 
 public enum ItemUseRequestKind { Normal, Batch }
-public enum ItemUseRoute { Unsupported, HpRecovery, PersonalCurrency, TargetTool, RewardContainer, SelfEvent, WeaponClassReset, SelfBuff }
+public enum ItemUseRoute { Unsupported, HpRecovery, PersonalCurrency, TargetTool, RewardContainer, SelfEvent, WeaponClassReset, SelfBuff, NativeWindow }
 
 // Bit1's nonconsumption behavior is a V15 candidate mapped onto the current
 // static flags field. It is independent of effect lifetime and item cooldown.
@@ -34,6 +34,7 @@ public sealed record ItemUsePlan(ItemUseRoute Route, ItemUseDefinition? Recovery
     public SelfEventItemDefinition? SelfEvent { get; init; }
     public ItemRewardContainerDefinition? RewardContainer { get; init; }
     public WeaponClassResetDefinition? WeaponClassReset { get; init; }
+    public uint? NativeWindow { get; init; }
     public bool Supported => Route != ItemUseRoute.Unsupported;
 }
 

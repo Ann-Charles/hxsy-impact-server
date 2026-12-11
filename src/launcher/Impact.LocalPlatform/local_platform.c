@@ -4,6 +4,8 @@
 #include <stdint.h>
 #include <string.h>
 #include "local_hp_hud.c"
+#include "local_bank_ui.c"
+#include "local_selection_notice.c"
 
 // .58 MCP: Native_SetLoginDataCB registers sub_14033E700(char*, char*).
 // A Windows x64 C bridge is required because the game loads a native SDK DLL.
@@ -106,10 +108,10 @@ EMPTY(Native_OpenWebViewTarget)
 EMPTY(Native_EventLog_ShowServerList)
 EMPTY(Native_EventLog_SelectServer)
 EMPTY(Native_EventLog_ClickEnterWorld)
-EMPTY(Native_EventLog_GetCharacterList)
+API void Native_EventLog_GetCharacterList(void) { SelectionInstallNotice(); }
 EMPTY(Native_EventLog_ClickCreateCharacter)
 EMPTY(Native_EventLog_CreateCharacterSucceed)
-API void Native_EventLog_EnterMainScene(void) { HudScheduleInitialization(); }
+API void Native_EventLog_EnterMainScene(void) { HudScheduleInitialization(); BankScheduleRefresh(); }
 EMPTY(Native_EventLog)
 EMPTY(Native_EventLog_purchase_showlist)
 EMPTY(Native_EventLog_TapToStart)
@@ -120,4 +122,4 @@ EMPTY(Native_Steam_GetAuthSessionTicket)
 EMPTY(Native_ShowAgeView)
 EMPTY(Native_EventLogS)
 EMPTY(Native_GameExtraData)
-API void Native_FirstViewLogined(void) { HudScheduleInitialization(); }
+API void Native_FirstViewLogined(void) { HudScheduleInitialization(); BankScheduleRefresh(); }

@@ -7,8 +7,8 @@ namespace Impact.Server.Hosting;
 internal static class InventoryStatePublisher
 {
     public static IReadOnlyList<byte[]> Prepare(InventorySnapshot before, InventorySnapshot after,
-        Func<uint, ItemDefinition?> definitions) => InventoryPackets.Updates(before, after, definitions)
-            .Concat(PlayerNotificationPackets.Items(before, after, definitions, includePickupUi: true)).ToArray();
+        Func<uint, ItemDefinition?> definitions, bool notifyItems = true) => InventoryPackets.Updates(before, after, definitions)
+            .Concat(notifyItems ? PlayerNotificationPackets.Items(before, after, definitions, includePickupUi: true) : []).ToArray();
 
     public static Task PublishAsync(IGameConnection connection, InventorySnapshot before,
         InventorySnapshot after, Func<uint, ItemDefinition?> definitions, CancellationToken ct)

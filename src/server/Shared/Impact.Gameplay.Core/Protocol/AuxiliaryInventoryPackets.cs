@@ -23,17 +23,24 @@ public static class AuxiliaryInventoryPackets
         Func<uint, ItemDefinition?> resolve)
     {
         BagExpansionInventory.Validate(snapshot, resolve);
-        var container = snapshot.Containers.SingleOrDefault(c => c.Kind == InventoryContainerKind.BagExpansion);
-        if (container is null) return AppendFinalAuxiliary(packet); // existing empty compatibility initialization
-        packet.Byte(1).Byte(0).U16(container.Capacity);
-        var installed = snapshot.Items.Where(i => i.ContainerId == container.Id).ToDictionary(i => i.Slot);
-        for (ushort slot = 0; slot < container.Capacity; slot++)
+        var groups = snapshot.Containers.Where(c => c.Kind == InventoryContainerKind.BagExpansion).ToList();
+        // Initial native cache only: an absent group grants no durable bag or
+        // usable child slots. Personal attachment controls use kind5/group4.
+        if (groups.All(c => c.GroupId != 0)) groups.Add(new(0, 21, InventoryContainerKind.BagExpansion));
+        if (groups.All(c => c.GroupId != 4)) groups.Add(new(0, 6, InventoryContainerKind.BagExpansion, 4));
+        packet.Byte(checked((byte)groups.Count));
+        foreach (var container in groups.OrderBy(c => c.GroupId))
         {
-            if (!installed.TryGetValue(slot, out var item)) { packet.U32(0); continue; }
-            // Current S8383 ->141086650 ->1404BBAA0: capacity->runtime+56,
-            // flag byte->runtime+4; the group is installed at inventory+96,
-            // the same map used by kind5 movement. This is not a DataItem bitmap.
-            packet.U32(item.TemplateId).String(string.Empty).U16(BagExpansionInventory.Capacity(item, resolve)).Byte(item.BindFlags);
+            packet.Byte(checked((byte)container.GroupId)).U16(container.Capacity);
+            var real = snapshot.Containers.Any(c => c.Kind == InventoryContainerKind.BagExpansion && c.GroupId == container.GroupId);
+            var installed = snapshot.Items.Where(i => real && i.ContainerId == container.Id).ToDictionary(i => i.Slot);
+            for (ushort slot = 0; slot < container.Capacity; slot++)
+            {
+                if (!installed.TryGetValue(slot, out var item)) { packet.U32(0); continue; }
+                // Compact capacity->runtime+56, flags->runtime+4; these
+                // groups are installed in the same map used by kind5.
+                packet.U32(item.TemplateId).String(string.Empty).U16(BagExpansionInventory.Capacity(item, resolve)).Byte(item.BindFlags);
+            }
         }
         return packet;
     }

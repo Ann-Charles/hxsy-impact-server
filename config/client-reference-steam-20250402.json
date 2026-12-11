@@ -1,13 +1,13 @@
 {
   "format_version": 1,
-  "client_version": "18.0.1.62",
-  "game_sha256": "798360b01a81bb1dd5b38d5b05488cbb6282e9ff70926ea626ad2cab46c247b4",
-  "packageindex_sha256": "c87b38beffde6cd8a0ecf2519d15b59b15d7c1cff9145a25b79e1600a8e141e4",
+  "client_version": "18.0.1.63",
+  "game_sha256": "f4db40f6dd13eb4d3c366f7f0b1a52a4dca9c2e08f6f9ab1df89428e140bc7d2",
+  "packageindex_sha256": "a7c0f515eeb7846a4e6e001991d597ed31197f0dee15c1e9f2ca3580a37ba1b1",
   "coverage": {
-    "sources": 1181,
-    "map_scene_links": 1002,
+    "sources": 1182,
+    "map_scene_links": 1003,
     "models": 1182,
-    "collisions": 916,
+    "collisions": 918,
     "cutscenes": 48
   },
   "references": [
@@ -49,7 +49,7 @@
       "virtual_path": "data/db/Equip.ini",
       "resource_hash": "ca3f67d1dae55389",
       "container": "nfs/7/7eed6c04",
-      "sha256": "0d929d2043c932ab413e31f0e3afee509f39c76739b625bc0d5f166bd88ba2e5"
+      "sha256": "b1170c488a57fff87f44c7fccfc449ac086091cd829d26ba53de4577fc05b4c2"
     },
     {
       "name": "Motion.ini",
@@ -105,7 +105,7 @@
       "virtual_path": "data/db/C_Ability.ini",
       "resource_hash": "45a17e790b8f35fd",
       "container": "nfs/a/a169100b",
-      "sha256": "f60c9714c867f3d07a8095875dad47cbdc83b53d35599a4acd38c5fe856b2995"
+      "sha256": "372b1e810b71de774d78f258df5be9f7ea995c0cd2433f03fe6522d2223c13e5"
     },
     {
       "name": "C_Achievement.ini",
@@ -137,7 +137,7 @@
       "virtual_path": "data/db/C_Ai.ini",
       "resource_hash": "406df7e89ee90855",
       "container": "nfs/a/a1691000",
-      "sha256": "99a6c0d8282796a9036e708b35a0f0d817333aac02848612c51e8f8e6f9cbd73"
+      "sha256": "4388a49f051ef844a21bc4efc255d634a3026ba41daf0ed37f02315c1237825b"
     },
     {
       "name": "C_Biology.ini",
@@ -145,7 +145,7 @@
       "virtual_path": "data/db/C_Biology.ini",
       "resource_hash": "ff79b814adfad478",
       "container": "nfs/9/9e690bd9",
-      "sha256": "d5d5fe2cc98a0b562a7f3f3ae504b03cb8decfccddaffbf037024c36fefd759e"
+      "sha256": "f3254975454359811600d538b3a00d09076d2a893fc6c72056d63bd8e57018e2"
     },
     {
       "name": "C_Card.ini",
@@ -233,7 +233,7 @@
       "virtual_path": "data/db/C_Collection.ini",
       "resource_hash": "4f3628fd125fd46f",
       "container": "nfs/9/9f690d2c",
-      "sha256": "3142443ccabbd420e845646991f78b35daaacf1980f88558506b4e77ed2693ce"
+      "sha256": "ed48faea949acfb81e495c9a1e63694a8b487fcf12fd2f219a74791c63a9e988"
     },
     {
       "name": "C_Combine.ini",
@@ -241,7 +241,7 @@
       "virtual_path": "data/db/C_Combine.ini",
       "resource_hash": "26193a7f80ca2b7a",
       "container": "nfs/9/9f690d2c",
-      "sha256": "7059066485acdd0f3fb0979a7de6e22ec3dae82e128938f79dcfa0416949e358"
+      "sha256": "653efd9aa0c1def883a695ac24323a843b0906790d9a6abeff9157985ec89e2f"
     },
     {
       "name": "C_CoupleEvent.ini",
@@ -297,7 +297,7 @@
       "virtual_path": "data/db/C_Dialogue.ini",
       "resource_hash": "8c010b2dd5172295",
       "container": "nfs/a/a469154b",
-      "sha256": "1ccf6f35e5a06dfe7b9377696c6ff879fde8f50fdc5e46a29f4209230f02999c"
+      "sha256": "2db61565295348e056cefd325608cc08f4919ddc51ad5507ee8cac12988a1b88"
     },
     {
       "name": "C_Divination.ini",
@@ -313,7 +313,7 @@
       "virtual_path": "data/db/C_DropItem.ini",
       "resource_hash": "bac86e8a738e4d75",
       "container": "nfs/a/a4691550",
-      "sha256": "05ccab0205168a1f4a51626d3ca197191c85f1821390ee1fc9b3ba2fb8ade3ba"
+      "sha256": "27bb94cf2ec3a4cb3e51db8fb3d0a98e006ab2f8b400a1cc4c47fa97295664f1"
     },
     {
       "name": "C_DyeingItems.ini",
@@ -329,7 +329,7 @@
       "virtual_path": "data/db/C_ElfMemory.ini",
       "resource_hash": "f6891faa479104f5",
       "container": "nfs/a/a56916d9",
-      "sha256": "df782003b28dce047855f8c20fd0e4b838b36c469e2e6c093367e62816d95c6f"
+      "sha256": "9bef610a8b82c64cb411513c8f72108c08f1d6ef44fcf981403dbac16f47c356"
     },
     {
       "name": "C_Emoji.ini",
@@ -345,7 +345,7 @@
       "virtual_path": "data/db/C_Enchant.ini",
       "resource_hash": "07a4a602fa79a04e",
       "container": "nfs/a/a56916db",
-      "sha256": "2afca672ce663032a45be65d16305d2e2f23cebd96dabbd328e1e1eef697f7ac"
+      "sha256": "6281aec39d102ba62db971b1e291718b6917b343f490356a56828d969e9afb17"
     },
     {
       "name": "C_EquipSet.ini",
@@ -465,7 +465,7 @@
       "virtual_path": "data/db/C_EventPost.ini",
       "resource_hash": "1cbfcb5d55eb6535",
       "container": "nfs/a/a56916c3",
-      "sha256": "ecab44ef2350818b830979642e3f974a9efa884dbfb73a5dfdb67a15685cea19"
+      "sha256": "9d3793b9604cf0ad9a64092aa4dbd42081eb42aaac94e97d53ac8394f953e093"
     },
     {
       "name": "C_Exchange.ini",
@@ -473,7 +473,7 @@
       "virtual_path": "data/db/C_Exchange.ini",
       "resource_hash": "7124985eb30ee8d6",
       "container": "nfs/a/a56916cd",
-      "sha256": "5a5f1d8c0acb998d77624328499583b0cfd865b20c549dcf6cbd0e05462eade2"
+      "sha256": "23daeace725cff7b41b11467cdef67fc32ef6240dc2a1ed1b517a2e76e085ba8"
     },
     {
       "name": "C_FamilyGame.ini",
@@ -489,7 +489,7 @@
       "virtual_path": "data/db/C_FashionCloset.ini",
       "resource_hash": "4e5521d4c3993443",
       "container": "nfs/a/a269119d",
-      "sha256": "ec736ed5e7873fa952fe038647bcf2f630696f47b83ae0fc6a5519d8759f0a7d"
+      "sha256": "9c80ac6246b0d4f8208280769ac8d4bc99ea49a5e78ffc6ab79df9854eb743a8"
     },
     {
       "name": "C_FateTower.ini",
@@ -497,7 +497,7 @@
       "virtual_path": "data/db/C_FateTower.ini",
       "resource_hash": "00e237102b1e746c",
       "container": "nfs/a/a269119d",
-      "sha256": "51b634f0f062fdbaf5a93478fe10e8318f95c32adaaaa6e6dce06b61a67915c5"
+      "sha256": "5ec27b39e0c7d39352b7988ef24c2c266f15873f2fa2c47c09468648955568f0"
     },
     {
       "name": "C_FateTowerAbility.ini",
@@ -577,7 +577,7 @@
       "virtual_path": "data/db/C_Item.ini",
       "resource_hash": "dea86bb82828017c",
       "container": "nfs/a/a9691d75",
-      "sha256": "b0e4d02ebec315a7e7be6c46248681aff31b05cdc77fa1225afc70083fe494fa"
+      "sha256": "9b85412a4848bfc2ca30806ec82d946a95d4dea4e13eda179c7d879c91435f7e"
     },
     {
       "name": "C_ItemCombo.ini",
@@ -593,7 +593,7 @@
       "virtual_path": "data/db/C_ItemMall.ini",
       "resource_hash": "59decff7f594d0aa",
       "container": "nfs/a/a9691d75",
-      "sha256": "10e51760523777816f3f11e9375aea939242b6d38e4bea940927503c910789ba"
+      "sha256": "fe3007da9123a5a15dd939ed92303b11e25ac2beb1d4094b1e2d7d898fb326be"
     },
     {
       "name": "C_ItemMallEnchant.ini",
@@ -601,7 +601,7 @@
       "virtual_path": "data/db/C_ItemMallEnchant.ini",
       "resource_hash": "490af1af56bde821",
       "container": "nfs/a/a9691d75",
-      "sha256": "45400339fa3962759bf14ec7b3aeaff865b22a5394d7684f56b930fc80bcc381"
+      "sha256": "b52b6915bcbb5977d57b2ee920bb10496f10dadfeeab7abaa66041a9a41b1428"
     },
     {
       "name": "C_Level.ini",
@@ -633,7 +633,7 @@
       "virtual_path": "data/db/C_Mission.ini",
       "resource_hash": "5679a0631f155809",
       "container": "nfs/a/ad692324",
-      "sha256": "44f97c50c2a8828066b870debd42e4c1af716ecc8b55221a669deb181a18397c"
+      "sha256": "b20a33d3a5b643a2b898df8bbc043613b7198ae984be3b1803edff62277ef6ab"
     },
     {
       "name": "C_MissionList.ini",
@@ -673,7 +673,7 @@
       "virtual_path": "data/db/C_Node.ini",
       "resource_hash": "effc657538a4d43b",
       "container": "nfs/a/aa691efb",
-      "sha256": "e85b16a8fdfb590513487c111109bfd4e5bb2daf098ceb47de32cb77bc1690d1"
+      "sha256": "97deec1e7daaf8d796fd338782f704bf61d6f46269af291ca82cb67945c11cd2"
     },
     {
       "name": "C_Panel.ini",
@@ -865,7 +865,7 @@
       "virtual_path": "data/db/C_Spell.ini",
       "resource_hash": "4de60e7808a82c91",
       "container": "nfs/8/8f68f463",
-      "sha256": "532c608d1f5b8d09ca675798955f5bf52c8e58c6211fcad6f736cc093b20b072"
+      "sha256": "11c66df91b764c3d85a9e29ce805c3f13219c4fd64a06516c962bd2406d2d8ce"
     },
     {
       "name": "C_SpellFormula.ini",
@@ -921,7 +921,7 @@
       "virtual_path": "data/db/C_TextIndex.ini",
       "resource_hash": "dec2f50e7f26f672",
       "container": "nfs/9/9468fb97",
-      "sha256": "97eb0d650d84a7af76446aaf59ac171976ab8605b38df86b55e3307443710ea6"
+      "sha256": "ca7aa0df7765a8bd4877edbdf2e9a032a3e9d86d79deeabee9e5ed53bd06b8e1"
     },
     {
       "name": "C_TextLimit.ini",
@@ -937,7 +937,7 @@
       "virtual_path": "data/db/C_Title.ini",
       "resource_hash": "4ee81bc08e019569",
       "container": "nfs/9/9468fb9b",
-      "sha256": "95464715bc60360607bfa938f9a5c3e0829505eeb7fd61e4127588a1fd6cbd63"
+      "sha256": "f0067c1f809a1e395a209efa4b7b9e5164ebd2b13d538f44f0eecee77da10ee0"
     },
     {
       "name": "C_ToxicCircle.ini",
@@ -969,7 +969,7 @@
       "virtual_path": "data/db/C_WeaponExpert.ini",
       "resource_hash": "04a8763f716058a3",
       "container": "nfs/9/9368fa3a",
-      "sha256": "9da40f7d0b24f1cd1a6bb689790d36cfad29f77b966c7d471c945b80658df4b3"
+      "sha256": "a581d68eca92d7b64750559a636bb6e2262aaf7f88fcf44aed954b979b09b900"
     },
     {
       "name": "C_WeaponSkill.ini",
@@ -1001,7 +1001,7 @@
       "virtual_path": "data/db/T_Biology_cn.ini",
       "resource_hash": "75086a74b6a79159",
       "container": "nfs/e/ece95068",
-      "sha256": "7bf005471c4390798867c3694ecc79b1176421175c4b487bb7f71bbcb096899e"
+      "sha256": "b4367e321efaae7b5a4696c65a8cc905efd505848843fdc41a542618776873bb"
     },
     {
       "name": "T_CardEnchant_cn.ini",
@@ -1097,7 +1097,7 @@
       "virtual_path": "data/db/T_Dialogue_cn.ini",
       "resource_hash": "69e04da5fae3f420",
       "container": "nfs/e/eee9534e",
-      "sha256": "674a9988a4236695e094e53437ca2527944d7bbf0c08b056d35dd359820dc3b5"
+      "sha256": "aa28e4a3ba01c79b31895b3acce4a028ee5be3cec9698c419449a31a314b2fd1"
     },
     {
       "name": "T_Divination_cn.ini",
@@ -1113,7 +1113,7 @@
       "virtual_path": "data/db/T_ElfMemory_cn.ini",
       "resource_hash": "ae84d6ea2b143d9e",
       "container": "nfs/e/ede951f8",
-      "sha256": "5796b1e619fcb6f9d1010aaa7b2455899e50efcfffd413443e43cc38378c02f8"
+      "sha256": "f34d44c1f8a40868ec7890e587aea48ad566fd142f85dea5b583632e63f39317"
     },
     {
       "name": "T_Emoji_cn.ini",
@@ -1129,7 +1129,7 @@
       "virtual_path": "data/db/T_Enchant_cn.ini",
       "resource_hash": "0cfb8c7de0fac377",
       "container": "nfs/e/ede951fa",
-      "sha256": "7e13b15d6c84e547d5bd1f74b40d53d5f451fc3b561c5ce8c139840710469fc6"
+      "sha256": "a9ad89db2c667166ff95ebc42882646221c24f060e6218353a57b9365f31e4a9"
     },
     {
       "name": "T_EquipSet_cn.ini",
@@ -1249,7 +1249,7 @@
       "virtual_path": "data/db/T_ItemMallEnchant_cn.ini",
       "resource_hash": "86a23fd09554f1fe",
       "container": "nfs/e/e1e93ec4",
-      "sha256": "5cb1cb1fa814b83f413d20ba3fc480e099a06bddb837de356c78dd902e1a417c"
+      "sha256": "7c0873a167115f0265f2cb379be211f1926403da6a5eb250b549de6537153582"
     },
     {
       "name": "T_ItemMall_cn.ini",
@@ -1257,7 +1257,7 @@
       "virtual_path": "data/db/T_ItemMall_cn.ini",
       "resource_hash": "a7761f70488c2495",
       "container": "nfs/e/e1e93ec4",
-      "sha256": "687ffb302348b78842d4f6cabcb84a47e477f78412b2b21e718be5608b35329b"
+      "sha256": "7230e794ca5e150ed81f59b33479cc27fdd33561d7e88e371e05d1e7cd11889e"
     },
     {
       "name": "T_Item_cn.ini",
@@ -1265,7 +1265,7 @@
       "virtual_path": "data/db/T_Item_cn.ini",
       "resource_hash": "39086467211fd0b3",
       "container": "nfs/e/e1e93ec4",
-      "sha256": "c44bec3245a7b74c3467b83ee486d2905eec99dd86addbed86c0ee9b04cbc52f"
+      "sha256": "8459ce3ec602d6b5305cf946008b3179136a0accc390afb29425aa14c22ba43b"
     },
     {
       "name": "T_LifePlan_cn.ini",
@@ -1281,7 +1281,7 @@
       "virtual_path": "data/db/T_Mission_cn.ini",
       "resource_hash": "ad0b5d11f80108d6",
       "container": "nfs/e/e5e94495",
-      "sha256": "e79e8a7252b9ac8c22c6fd255f6bfa6e88fa09bfccef019022437315b2dc2a6c"
+      "sha256": "e112b7de442161e90d107cca78e3131d177748de5fe6c70ebe023e6f10c162e1"
     },
     {
       "name": "T_Node_cn.ini",
@@ -1289,7 +1289,7 @@
       "virtual_path": "data/db/T_Node_cn.ini",
       "resource_hash": "f8e1cae39e7a30b2",
       "container": "nfs/e/e8e949da",
-      "sha256": "5ecc9e08096608d5cb4e553cd8d0192c7b521f769c3d3306560ce4f9ac6ff8eb"
+      "sha256": "32df47bcf774f95c6a8caa858a0b52f3d38ab0029c2c5a8cdb4b5feac0a16e60"
     },
     {
       "name": "T_Panel_cn.ini",
@@ -1353,7 +1353,7 @@
       "virtual_path": "data/db/T_Spell_cn.ini",
       "resource_hash": "aa299427d7ba27e6",
       "container": "nfs/d/dbe9354e",
-      "sha256": "89dacb23d8f57643f693fe19b9a474abc005d1937bf22b3e7af33ff444bfc07d"
+      "sha256": "bd37fd367741d07cbfbc2566bef56b47598a5149d12b084e85a52e97f8cdac3f"
     },
     {
       "name": "T_TextIndex_cn.ini",
@@ -1361,7 +1361,7 @@
       "virtual_path": "data/db/T_TextIndex_cn.ini",
       "resource_hash": "3e734f53c73bf4c7",
       "container": "nfs/d/dee93992",
-      "sha256": "7258b9175b0f1fc99492890273fa8e92538c6809f0211faf115632009fc6d2a0"
+      "sha256": "29f9fec267f75dd257f78c90bf172e3f5a2a8f626380c021a8137a86f7ffe726"
     },
     {
       "name": "T_Title_cn.ini",
@@ -1369,7 +1369,7 @@
       "virtual_path": "data/db/T_Title_cn.ini",
       "resource_hash": "6fb5f305322b38be",
       "container": "nfs/d/dee9399e",
-      "sha256": "f5dcaf76cfc91be392919323abf41e445bc0d568c8b03b81e2ded690d17720d3"
+      "sha256": "0c4ae3ce6c8e21341e15e7ab93b54e3169590c755f37313e680ac7586a0d716d"
     },
     {
       "name": "T_TreasureIndex_cn.ini",
@@ -3221,6 +3221,8 @@
     "s3123.smp",
     "s3124.fsmp",
     "s3124.smp",
+    "s3125.fsmp",
+    "s3125.smp",
     "s316.fsmp",
     "s316.smp",
     "s320.fsmp",

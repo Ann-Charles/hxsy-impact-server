@@ -40,12 +40,8 @@ static void HudLog(const char *message)
     if (log) { fprintf(log, "HP HUD initialization: %s\n", message); fclose(log); }
 }
 
-static int HudPinnedImage(void)
+static int LocalPinnedImage(const unsigned char expected[32])
 {
-    static const unsigned char expected[32] = {
-        0x21,0xb3,0x11,0x44,0x8c,0xd9,0xda,0xa3,0x1a,0xc7,0xdc,0xcf,0x3c,0x31,0x44,0x6b,
-        0x05,0x37,0x09,0xea,0x0b,0x17,0x8e,0x52,0x3f,0x02,0xd5,0x68,0x08,0x08,0x97,0xd2
-    };
     char root[MAX_PATH], current[MAX_PATH], image[MAX_PATH], expected_path[MAX_PATH];
     WCHAR path[MAX_PATH];
     DWORD n = GetEnvironmentVariableA("IMPACT_LOCAL_ROOT", root, sizeof(root));
@@ -73,7 +69,7 @@ static int HudPinnedImage(void)
         if (BCryptHashData(hash, buffer, bytes, 0) < 0) goto done;
     }
     if (BCryptFinishHash(hash, digest, sizeof(digest), 0) >= 0)
-        ok = memcmp(digest, expected, sizeof(expected)) == 0;
+        ok = memcmp(digest, expected, sizeof(digest)) == 0;
 done:
     if (hash) BCryptDestroyHash(hash);
     if (algorithm) BCryptCloseAlgorithmProvider(algorithm, 0);
@@ -174,10 +170,14 @@ static VOID CALLBACK HudInitialize(HWND window, UINT message, UINT_PTR timer, DW
 
 static void HudScheduleInitialization(void)
 {
+    static const unsigned char expected[32] = {
+        0x21,0xb3,0x11,0x44,0x8c,0xd9,0xda,0xa3,0x1a,0xc7,0xdc,0xcf,0x3c,0x31,0x44,0x6b,
+        0x05,0x37,0x09,0xea,0x0b,0x17,0x8e,0x52,0x3f,0x02,0xd5,0x68,0x08,0x08,0x97,0xd2
+    };
     HudCancelTimer();
     // Cache the sample gate, not window/actor pointers: those are rediscovered after login.
     static int sample_checked, sample_valid;
-    if (!sample_checked) { sample_valid = HudPinnedImage(); sample_checked = 1; }
+    if (!sample_checked) { sample_valid = LocalPinnedImage(expected); sample_checked = 1; }
     if (!sample_valid) { HudLog("runtime root or sample hash mismatch; skipped"); return; }
     hp_hud_base = (uintptr_t)GetModuleHandleW(NULL);
     hp_hud_attempts = 0; hp_hud_previous = 0;

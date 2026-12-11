@@ -30,7 +30,8 @@ public enum ArchiveBusinessOperation
     GroundExpiryCandidates, QuestInventoryGoalsRead, QuestItemTransfersRead,
     SessionInitialize, StrengtheningInitialGold,
     GmQuestRetestPreview, GmQuestRetestApply,
-    GmOfflineMapMovePreview, GmOfflineMapMoveApply
+    GmOfflineMapMovePreview, GmOfflineMapMoveApply,
+    AccountBankRead, AccountBankTransferPrepared
 }
 
 public enum ArchiveStoreKind { Business, Mall }

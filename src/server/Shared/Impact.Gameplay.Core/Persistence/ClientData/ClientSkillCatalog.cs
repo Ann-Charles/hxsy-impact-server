@@ -9,6 +9,7 @@ public sealed class ClientSkillCatalog
     private readonly ClientResourceCatalog resources;
     private readonly IReadOnlyDictionary<ushort, PlayerSkillDefinition> definitions;
     private readonly IReadOnlyList<PlayerSkillDefinition> levelCommonSpecialSkills;
+    private readonly Lazy<IReadOnlyList<InitialPlayerAbility>> initialAirSkills;
     private readonly ClientDefinitionCache<ushort, PlayerSkillDefinition?> commonDefinitions = new();
     public IReadOnlyList<PlayerSkillDefinition> Definitions { get; }
     public IReadOnlyList<PlayerSkillClass> Classes { get; }
@@ -23,6 +24,7 @@ public sealed class ClientSkillCatalog
     public ClientSkillCatalog(ClientResourceCatalog resources)
     {
         this.resources = resources;
+        initialAirSkills = new(ReadInitialAirSkills);
         EidolonCombos = new(resources);
         gathering = new(() => new(resources));
         adventureRoad = new(() => new(resources));
@@ -231,6 +233,7 @@ public sealed class ClientSkillCatalog
                 throw new InvalidDataException($"persisted-utility-ability-unqualified/{ability.SkillId}");
             result.Add(ability);
         }
+        result.AddRange(initialAirSkills.Value);
         // Own stream2477 confirms these common registrations with byte=1.
         // Their gameplay handlers remain separate from the learned-state initialization.
         foreach (var id in new ushort[] { 62009, 62029 })
@@ -254,6 +257,32 @@ public sealed class ClientSkillCatalog
                     && ((s.Flags & 0x2000000020UL) == 0 || IsWheelRelease(s)))
                 .OrderBy(s => s.SkillId).ToArray();
             result.InsertRange(0, initial.Select(s => new InitialPlayerAbility(s.SkillId, 1)));
+        }
+        return result.DistinctBy(ability => ability.SkillId).ToArray();
+    }
+
+    // Level-one self glide/descent utilities are baseline skills. Resolve their
+    // current effect families so old and new characters share the same registration.
+    private IReadOnlyList<InitialPlayerAbility> ReadInitialAirSkills()
+    {
+        var candidates = resources.GetAll("C_Spell.ini")
+            .Where(row => Number(row.Fields[28]) == 13 && Number(row.Fields[33]) == 0
+                && Number(row.Fields[69]) <= 1)
+            .Select(row => checked((ushort)row.ClientId!.Value)).ToArray();
+        if (candidates.Length == 0) return [];
+        var targeted = new ClientTargetedSkillCatalog(resources);
+        var effects = new CurrentSkillEffectCatalog(resources);
+        var result = new List<InitialPlayerAbility>();
+        foreach (var id in candidates)
+        {
+            if (targeted.Get(id, 1) is not { IsSelfMovementUtility: true } definition) continue;
+            var programs = definition.EffectIds.Select(effect => effects.Programs.Get(effect).Program).ToArray();
+            if (programs.Any(program => program is not { Gaps.Count: 0 })) continue;
+            var commands = programs.SelectMany(program => program!.Once).ToArray();
+            var active = commands.OfType<CandidateEffectActiveFloatCommand>().ToArray();
+            var descent = commands.OfType<CandidateEffectFloatDownCommand>().ToArray();
+            if (active is [{ Glide: true }] && descent.Length == 0 || active.Length == 0 && descent.Length == 1)
+                result.Add(new(id, 1));
         }
         return result.AsReadOnly();
     }

@@ -9,13 +9,14 @@ namespace Impact.Server.Persistence.Archive;
 internal static class ArchiveInventoryCommitValues
 {
     internal static bool Supports(ArchiveBusinessOperation operation) => operation is
-        ArchiveBusinessOperation.MallClaimPrepared or ArchiveBusinessOperation.GmGrantPrepared;
+        ArchiveBusinessOperation.MallClaimPrepared or ArchiveBusinessOperation.GmGrantPrepared or ArchiveBusinessOperation.AccountBankTransferPrepared;
 
     internal static (InventorySnapshot? Before, InventorySnapshot? After) Snapshots(object? value) => value switch
     {
         ItemMallClaimResult claim when claim.Status != 0 || claim.Before is not null && claim.After is not null
             => (claim.Before, claim.After),
         GmItemGrantCommit grant => (grant.Before, grant.After),
+        AccountBankCommit bank => (bank.Before, bank.After),
         _ => throw new InvalidDataException("Committed inventory operation lost its typed before/after result.")
     };
 

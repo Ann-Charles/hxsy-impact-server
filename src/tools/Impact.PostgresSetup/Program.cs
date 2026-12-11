@@ -15,6 +15,13 @@ if (args.Length > 0 && args[0] == "init-empty")
     Console.WriteLine("PG business and mall schemas initialized. No existing data or SQLite source was imported.");
     return;
 }
+if (args.Length == 2 && args[0] == "upgrade-bank")
+{
+    await using var databases = BusinessRuntimeSettings.Load(args[1]);
+    PostgresBankSchema.Install(databases.Business);
+    Console.WriteLine("Character bank container kind enabled; existing items and containers retained.");
+    return;
+}
 if (args.Length == 2 && args[0] == "upgrade-bag-expansion")
 {
     await using var databases = BusinessRuntimeSettings.Load(args[1]);
