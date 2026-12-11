@@ -9,7 +9,7 @@ using System.Text.Json.Serialization;
 namespace Impact.Launcher;
 
 internal sealed record LauncherSettings(string ClientPath, string Account,
-    bool RememberPassword = false, string? ProtectedPassword = null);
+    bool RememberPassword = false, string? ProtectedPassword = null, string Language = "TW");
 internal sealed record LoadedLauncherSettings(LauncherSettings Settings, string? Password = null,
     bool CredentialUnavailable = false);
 
@@ -17,6 +17,14 @@ internal sealed record LoadedLauncherSettings(LauncherSettings Settings, string?
 // reusing a saved credential under another Windows user or another account name.
 internal sealed class LauncherSettingsStore(string path)
 {
+    internal static readonly IReadOnlyDictionary<string, string> Languages =
+        new System.Collections.ObjectModel.ReadOnlyDictionary<string, string>(new Dictionary<string, string>
+        {
+            ["TW"] = "繁體中文（TW）", ["CN"] = "简体中文（CN）", ["US"] = "English（US）",
+            ["FR"] = "Français（FR）", ["DE"] = "Deutsch（DE）", ["ES"] = "Español（ES）",
+            ["PT"] = "Português（PT）", ["TH"] = "ไทย（TH）"
+        });
+
     private const int MaximumSettingsBytes = 16 * 1024;
     private readonly string settingsPath = Path.GetFullPath(path);
     private static readonly UTF8Encoding StrictUtf8 = new(false, true);
@@ -59,8 +67,9 @@ internal sealed class LauncherSettingsStore(string path)
         finally { if (plaintext is not null) CryptographicOperations.ZeroMemory(plaintext); }
     }
 
-    public void Save(string clientPath, string account, string? password, bool rememberPassword)
+    public void Save(string clientPath, string account, string? password, bool rememberPassword, string language = "TW")
     {
+        if (!Languages.ContainsKey(language)) throw new ArgumentException("Unsupported client language.", nameof(language));
         string? protectedPassword = null;
         if (rememberPassword)
         {
@@ -74,7 +83,14 @@ internal sealed class LauncherSettingsStore(string path)
             }
             finally { CryptographicOperations.ZeroMemory(plaintext); }
         }
-        WriteSettings(new(clientPath, account, rememberPassword, protectedPassword));
+        WriteSettings(new(clientPath, account, rememberPassword, protectedPassword, language));
+    }
+
+    public void SaveLanguage(string clientPath, string account, string language)
+    {
+        if (!Languages.ContainsKey(language)) throw new ArgumentException("Unsupported client language.", nameof(language));
+        var settings = ReadSettings() ?? new LauncherSettings(clientPath, account);
+        WriteSettings(settings with { Language = language });
     }
 
     public void ForgetPassword()
@@ -96,7 +112,11 @@ internal sealed class LauncherSettingsStore(string path)
         if (!File.Exists(settingsPath)) return null;
         using var stream = new FileStream(settingsPath, FileMode.Open, FileAccess.Read, FileShare.Read);
         if (stream.Length > MaximumSettingsBytes) throw new InvalidDataException("Launcher configuration is too large.");
-        return JsonSerializer.Deserialize<LauncherSettings>(stream, JsonOptions);
+        var settings = JsonSerializer.Deserialize<LauncherSettings>(stream, JsonOptions);
+        return settings is null ? null : settings with
+        {
+            Language = settings.Language is not null && Languages.ContainsKey(settings.Language) ? settings.Language : "TW"
+        };
     }
 
     private void WriteSettings(LauncherSettings settings)

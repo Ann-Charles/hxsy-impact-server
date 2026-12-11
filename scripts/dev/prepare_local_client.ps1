@@ -1,4 +1,7 @@
-param([string]$ClientPath = 'F:\GAME\hxsy\AuraKingdom_Impact')
+param(
+    [string]$ClientPath = 'F:\GAME\hxsy\AuraKingdom_Impact',
+    [ValidateSet('TW', 'CN', 'US', 'FR', 'DE', 'ES', 'PT', 'TH')][string]$Language = 'TW'
+)
 $ErrorActionPreference = 'Stop'
 $workspacePath = Split-Path (Split-Path $PSScriptRoot -Parent) -Parent
 $sourcePath = (Resolve-Path -LiteralPath $ClientPath).Path
@@ -18,6 +21,15 @@ New-Item -ItemType Directory -Path $runtimePath -Force | Out-Null
 # Copy executables/configuration: client failure cleanup must never delete the official game.bin.
 Get-ChildItem -LiteralPath $sourcePath -File | Where-Object { $_.Extension -ne '.log' -and $_.Name -notmatch '^(?:_?Launcher|Uninstall)\.exe$' } | ForEach-Object {
     Copy-Item -LiteralPath $_.FullName -Destination (Join-Path $runtimePath $_.Name) -Force
+}
+# Apply the selected language to both client settings after refreshing source files.
+$localeEncoding = [Text.Encoding]::GetEncoding(28591)
+foreach ($name in @('locate.ini', 'client.ini')) {
+    $localePath = Join-Path $runtimePath $name
+    $locale = [IO.File]::ReadAllText($localePath, $localeEncoding)
+    if ($locale -notmatch '(?m)^Locate=') { throw "Client language setting is missing: $localePath" }
+    $locale = [regex]::Replace($locale, '(?m)^Locate=[^\r\n]*', ("Locate=" + $Language.ToUpperInvariant()))
+    [IO.File]::WriteAllText($localePath, $locale, $localeEncoding)
 }
 # Share only large resource directories; all writable SDK/settings directories are private copies.
 foreach ($name in @('nfs', 'bgm', 'Movies', 'sound')) {
