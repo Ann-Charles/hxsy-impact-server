@@ -24,10 +24,15 @@ public sealed partial class SharedSceneInstance
         var offset = 0f;
         if (source.Kind == ScenePlayerAirSkillKind.Glide)
         {
-            if (flight.Mode != 4 || owner.AirHeightReportedAt is not { } at || elapsed < at
-                || elapsed - at > LocalJumpState.MaximumReportAge) return false;
-            offset = owner.ReportedAirHeight - flight.HeightAt(elapsed);
-            if (Math.Abs(offset) > LocalJumpState.ReportHeightTolerance) return false;
+            if (flight.Mode != 4) return false;
+            // The accepted jump already owns the trajectory. A glide can start
+            // later in that same flight without another preflight height report.
+            if (owner.AirHeightReportedAt is { } at && elapsed >= at
+                && elapsed - at <= LocalJumpState.MaximumReportAge)
+            {
+                offset = owner.ReportedAirHeight - flight.HeightAt(elapsed);
+                if (Math.Abs(offset) > LocalJumpState.ReportHeightTolerance) return false;
+            }
         }
         admission = new(new(owner.Actor.ActorId, owner.Token ?? owner.Incarnation), source, flight, offset);
         return true;

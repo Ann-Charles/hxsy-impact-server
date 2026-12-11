@@ -10,6 +10,12 @@ using Impact.Server.Protocol;
 using Microsoft.Data.Sqlite;
 
 var workspace = Directory.GetCurrentDirectory();
+if (args.SequenceEqual(new[] { "--active-air-admission-repro" }))
+{
+    try { SharedScenePlayerTargetSkillTests.VerifyActiveAirSkillAdmission(); Console.WriteLine("PASS active air admission, glide, descent and landing"); return 0; }
+    catch (Exception error) when (error is not OutOfMemoryException) { Console.Error.WriteLine(error); return 1; }
+}
+
 if (args.SequenceEqual(new[] { "--remaining-resonance-pure-mechanisms" }))
 {
     try { FiveServiceLiveProtocolTests.RunRemainingResonancePureMechanisms(); return 0; }
