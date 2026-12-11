@@ -54,7 +54,8 @@ internal static class QuestReentryInitializationTests
         Require(!store.PreviewAcceptanceMemory(state, 1, 7201, 49950).Success
             && store.PreviewAcceptanceMemory(state, 1, 7201, 49951).Success,
             "Restored completed prerequisite did not block replay and enable its successor.");
-        var ready = LocalServer.CompleteMapReadyFrames([ActorStatePackets.ControlFlags(7201, 0)], store, state);
+        var ready = LocalServer.CompleteMapReadyFrames([ActorStatePackets.ControlFlags(7201, 0)], store, state,
+            id => new ItemDefinition(id, 99, 0, null, false, "Task item"));
         var migration = Array.FindIndex(ready, frame => Id(frame) == Id(ZonePackets.MigrationDone()));
         Require(Array.FindIndex(ready, frame => Id(frame) == QuestPackets.SnapshotMessage) is var full
             && full > 0 && full < migration

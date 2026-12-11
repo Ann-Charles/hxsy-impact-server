@@ -74,7 +74,7 @@ internal static class QuestNpcReportTraceTests
         Require(live.Any(frame => Id(frame) == QuestPackets.ProgressMessage && frame[2] == 0 && U32(frame, 3) == 3241 && U16(frame, 11) == 4)
             && live.All(frame => Id(frame) != QuestPackets.SnapshotMessage), "Live repair did not enable native report target or replaced tracking slots.");
         var transported = ArchiveDomainJson.Decode<CharacterQuestAssetState>(ArchiveDomainJson.Encode(repaired.Quests));
-        var ready = LocalServer.CompleteMapReadyFrames([], store, repaired with { Quests = transported });
+        var ready = LocalServer.CompleteMapReadyFrames([], store, repaired with { Quests = transported }, items.GetItem);
         var snapshot = ready.Single(frame => Id(frame) == QuestPackets.SnapshotMessage);
         Require(NativeQuestSessionTests.ReadSnapshot(snapshot).States[3241] == 4
             && transported.Objectives[new(3241, talkSlot)] == 1, "Archive transport/reentry lost initialized report progress.");

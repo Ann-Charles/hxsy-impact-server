@@ -367,6 +367,19 @@ internal sealed partial class GameMapBridge
                                 else planned = GameGmLiveBusiness.Plan(context, character, command, source, gmRevivePoint);
                             }
                         }
+                        else if (message == TreasureIndexRequests.ExchangeMessage)
+                        {
+                            var exchanges = server.MapTreasureIndexExchanges
+                                ?? throw new InvalidDataException("treasure-index-service-unavailable");
+                            var exchanged = exchanges.PlanMemory(context, character.Id, TreasureIndexRequests.Read(Body(source)),
+                                GlobalPropertyPackets.InitialCapability(GlobalPropertyPackets.AdventureContentThresholdCapability),
+                                GlobalPropertyPackets.InitialCapability(GlobalPropertyPackets.AdventureSpecialCurrencyCapability) != 0,
+                                source.Facts.CapturedUtcMs);
+                            var receipt = exchanged.Result;
+                            var frames = InventoryStatePublisher.Prepare(receipt.Before, receipt.After, server.MapInventory.GetDefinition)
+                                .Concat(CurrencyStatePublisher.PrepareBalance(receipt.CurrencyKey, receipt.BalanceAfter)).ToArray();
+                            planned = GameEquipmentItemBusiness.MapMutation(context, exchanged, frames);
+                        }
                         else if (GameChatBusiness.Handles(message))
                         { chat = GameChatBusiness.ParseChat(message, Body(source)); planned = NoBusinessChange(context, []); }
                         else throw new InvalidDataException("Native request has no Game business capability.");
@@ -437,6 +450,15 @@ internal sealed partial class GameMapBridge
                                 GmChatPackets.Reply("[服务器] 豪礼领取失败，请确认进度、背包空间及奖励状态。"),
                                 .. NewbieBenefitPackets.Snapshot(server.MapBenefits, context.State)];
                             Console.Error.WriteLine($"Newbie benefit rejected: character={character.Id}; reason={error.Message}");
+                        }
+                        else if (message == TreasureIndexRequests.ExchangeMessage)
+                        {
+                            rejection = [RequestFailurePackets.Failure(message), ChannelTextPackets.Literal(
+                                error.Message == "Insufficient currency balance." ? "神域点数或金色神域点数不足。"
+                                : error is InventoryOperationException ? "背包空间不足，未扣除兑换费用。"
+                                : error.Message == "Not enough eligible inventory items." ? "兑换材料不足。"
+                                : "此百科条目暂时无法兑换，未扣除费用。")];
+                            Console.Error.WriteLine($"Game treasure-index rejected: character={character.Id}; reason={error.Message}");
                         }
                         else if (fashion && server.MapCostumes is { } costumes)
                         {

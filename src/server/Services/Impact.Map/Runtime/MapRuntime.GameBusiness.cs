@@ -83,6 +83,7 @@ public sealed partial class MapRuntime
                     if (kind == MapGameBusinessSourceKind.SceneEventProduction) WarmSceneEventProduction(actor);
                     if (kind == MapGameBusinessSourceKind.NativeInput && SceneGatewayActivationPackets.IsRequest(plaintext))
                         if (WarmNativeGatewayActivation(actor, plaintext, inputPrefix)) return null;
+                    if (!await DismountForQuestItemUseAsync(actor, plaintext).ConfigureAwait(false)) return null;
                     WarmBusinessSelfItemResources(actor, plaintext);
                     IReadOnlyList<CombatEffectEntity> targets = sceneEvent is null
                         ? await GetBusinessReservationTargets(actor, plaintext, root).ConfigureAwait(false)

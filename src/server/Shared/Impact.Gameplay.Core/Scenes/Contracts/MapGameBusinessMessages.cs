@@ -198,5 +198,5 @@ public static class MapGameBusinessMessages
         or NpcInteractionPackets.BuyMessage or GmChatPackets.RequestMessage
         or PlayerChatPackets.TextRequest or PlayerChatPackets.PositionRequest
         or CharacterAppearancePackets.Request or EquipmentPresetPackets.SwitchRequestMessage
-        or HudPanelPackets.RequestMessage;
+        or HudPanelPackets.RequestMessage or TreasureIndexRequests.ExchangeMessage;
 }

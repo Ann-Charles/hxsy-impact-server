@@ -28,6 +28,24 @@ public sealed partial class MapRuntime
     }
     private readonly ConditionalWeakTable<ActorEntry, ItemCastInterruption> itemCastInterruptions = new();
 
+    private async Task<bool> DismountForQuestItemUseAsync(ActorEntry actor, byte[] plaintext)
+    {
+        if (plaintext.Length < 2 || new PacketReader(plaintext).U16() != ItemUseRequests.NormalMessage) return true;
+        var request = ItemUseRequests.ParseNormal(new PacketReader(plaintext.AsSpan(2).ToArray()));
+        if (gameplay!.ItemUse.LookupTargetTool(request.TemplateId).Definition is null
+            && gameplay.ItemUse.LookupSelfEventItem(request.TemplateId).Definition is null) return true;
+        var world = actor.Scene.Definition.World;
+        if (!world.TryReadPlayerState(actor.Lease, out var player, out _) || player.Mount is null) return true;
+        if (!world.TrySetPlayerMount(actor.Lease, null, 0, out var reason))
+        {
+            log($"Map quest item dismount refused: character={actor.Seed.Owner.Key.CharacterId}; item={request.TemplateId}; reason={reason}");
+            await actor.Output!.SendAsync(RequestFailurePackets.Failure(ItemUseRequests.NormalMessage), CancellationToken.None).ConfigureAwait(false);
+            return false;
+        }
+        await actor.View!.RefreshAsync(actor.Output!, CancellationToken.None).ConfigureAwait(false);
+        return true;
+    }
+
     private void WarmBusinessSelfItemResources(ActorEntry actor, byte[] plaintext)
     {
         _ = actor;

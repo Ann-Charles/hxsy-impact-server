@@ -115,6 +115,16 @@ public sealed partial class MapRuntime
             // unsupported startup message into a fatal scene input failure.
             if (!IsMapGameplayMessage(message)) return false;
             if (!actor.Ready) throw new InvalidDataException("Map gameplay arrived before native scene-ready.");
+            if (message == MountPackets.CancelBuffMessage)
+            {
+                var effect = reader.U32(); reader.End();
+                if (actor.Scene.Definition.World.TryReadPlayerState(actor.Lease, out var state, out _)
+                    && state.Mount?.Source.Definition.EffectId == effect)
+                    await HandleMountAsync(actor, false, output, cancellationToken);
+                else
+                    await output.SendAsync(RequestFailurePackets.Failure(message), cancellationToken);
+                return true;
+            }
             if (message == MountPackets.RequestMessage)
             {
                 await HandleMountAsync(actor, MountPackets.Read(reader), output, cancellationToken);
@@ -309,7 +319,7 @@ public sealed partial class MapRuntime
         or MovementRequests.MoveMessage or CombatRequests.OrdinaryAttackMessage or CombatRequests.TargetedSkillMessage
         or CombatRequests.CenteredSkillMessage or CombatRequests.StopKeepingMessage or CombatRequests.ReleasePreparationMessage
         or TargetSelectionRequests.SelectionMessage or SummonFormRequests.Message or GroundTreasurePackets.PickUpMessage
-        or MountPackets.RequestMessage or EidolonRequests.CommandMessage or EidolonRequests.StanceMessage;
+        or MountPackets.RequestMessage or MountPackets.CancelBuffMessage or EidolonRequests.CommandMessage or EidolonRequests.StanceMessage;
 
     public async Task StopObserverAsync(SceneActorIdentity identity, CancellationToken cancellationToken)
     {

@@ -11,6 +11,17 @@ public static class InventoryPackets
     public const ushort SlotUpdateMessage = 17962;
     public const ushort QuantityUpdateMessage = 52719;
     public const ushort RemoveItemMessage = 8831;
+
+    // Task views may be constructed after the initial bag snapshot or after
+    // an item was acquired. Re-publish absolute values after those views exist.
+    public static IReadOnlyList<byte[]> HeldItemQuantities(InventorySnapshot snapshot,
+        Func<uint, ItemDefinition?> resolve, IReadOnlySet<uint> templates)
+    {
+        var bags = snapshot.Containers.Where(c => c.Kind == InventoryContainerKind.Bag).ToDictionary(c => c.Id);
+        return snapshot.Items.Where(i => bags.ContainsKey(i.ContainerId) && templates.Contains(i.TemplateId))
+            .OrderBy(i => i.ContainerId).ThenBy(i => i.Slot)
+            .Select(i => QuantityUpdate(new(0, i.Slot, bags[i.ContainerId].GroupId), i, resolve)).ToArray();
+    }
     public const ushort MoveReplyMessage = 45251;
     public const ushort OrganizeReplyMessage = 59616;
 
