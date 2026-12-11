@@ -1,6 +1,6 @@
 namespace Impact.Server.Domain;
 
-public enum InventoryContainerKind { Bag, Equipment, WeaponGem, Bank = 4, BagExpansion = 5 }
+public enum InventoryContainerKind { Bag, Equipment, WeaponGem, Bank = 4, BagExpansion = 5, AccountBank = 12, AccountBankExpansion = 13 }
 
 public sealed record InventoryContainer(ushort Id, ushort Capacity, InventoryContainerKind Kind = InventoryContainerKind.Bag,
     ushort GroupId = 0);
@@ -73,7 +73,7 @@ public sealed record InitialInventoryItem(ushort ContainerId, ushort Slot, uint 
 public sealed record InventorySnapshot(IReadOnlyList<InventoryContainer> Containers, IReadOnlyList<InventoryItem> Items);
 
 public enum InventoryError { UnknownContainer, InvalidSlot, EmptySource, InvalidQuantity, StackFull, IncompatibleItems, EquipmentUnverified, RequirementNotMet,
-    BagNotEmpty, BagShrinkOccupied, BagSelfReference }
+    BagNotEmpty, BagShrinkOccupied, BagSelfReference, AccountStorageForbidden, StorageCategoryMismatch }
 public enum EquipmentRequirementFailure { Level, Class, WeaponClass, BodyType }
 public sealed class InventoryOperationException(InventoryError error, string? detail = null,
     EquipmentRequirementFailure? requirement = null)

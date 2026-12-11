@@ -10,6 +10,26 @@ using Impact.Server.Protocol;
 using Microsoft.Data.Sqlite;
 
 var workspace = Directory.GetCurrentDirectory();
+if (args.SequenceEqual(new[] { "--personal-bank-feedback-repro" }))
+{
+    try { BankExpansionFeedbackTests.Run(personalOnly: true); return 0; }
+    catch (Exception error) when (error is not OutOfMemoryException) { Console.Error.WriteLine(error); return 1; }
+}
+if (args.SequenceEqual(new[] { "--bank-expansion-repro" }))
+{
+    try { BankExpansionFeedbackTests.Run(); return 0; }
+    catch (Exception error) when (error is not OutOfMemoryException) { Console.Error.WriteLine(error); return 1; }
+}
+if (args.SequenceEqual(new[] { "--bank-feedback-repro" }))
+{
+    try { await FiveServicePublicFoundationTests.BankPurePlanningRefusalBaseline(); AccountBankRepairTests.Run(); return 0; }
+    catch (Exception error) when (error is not OutOfMemoryException) { Console.Error.WriteLine(error); return 1; }
+}
+if (args.SequenceEqual(new[] { "--account-bank-repair-repro" }))
+{
+    try { AccountBankRepairTests.Run(); return 0; }
+    catch (Exception error) when (error is not OutOfMemoryException) { Console.Error.WriteLine(error); return 1; }
+}
 if (args.SequenceEqual(new[] { "--storage-map-repair-repro" }))
 {
     try { await StorageMapRepairTests.Run(); return 0; }

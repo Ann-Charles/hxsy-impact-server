@@ -47,6 +47,8 @@ public static class InventoryPackets
             InventoryError.BagNotEmpty => "请先清空这个扩充背包，再将它卸下。",
             InventoryError.BagShrinkOccupied => "无法换成较小的背包：超出新容量的格子中仍有物品。",
             InventoryError.BagSelfReference => "请先把要更换的背包移到其它背包，再进行换包。",
+            InventoryError.AccountStorageForbidden => "该道具带有禁止存入账户银行的限制，物品未移动。",
+            InventoryError.StorageCategoryMismatch => "该物品不属于这个银行分页可收纳的类别，物品未移动。",
             InventoryError.UnknownContainer or InventoryError.InvalidSlot => "物品操作失败：目标格子不可用。",
             _ => "物品操作失败，请稍后重试。"
         };
@@ -148,7 +150,7 @@ public static class InventoryPackets
     // Update addresses differ from move requests: kind, group, slot, followed by DataItem.
     public static byte[] SlotUpdate(InventoryAddress address, InventoryItem? item, Func<uint, ItemDefinition?> resolve)
     {
-        if (address.Kind == (ushort)InventoryContainerKind.Bank) return BankPackets.Slot(address, item, resolve);
+        if (address.Kind is 4 or 12) return BankPackets.Slot(address, item, resolve);
         var packet = new PacketWriter(SlotUpdateMessage).U16(address.Kind).U16(address.Group).U16(address.Slot);
         WriteItem(packet, item, resolve);
         return packet.Build();

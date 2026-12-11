@@ -303,6 +303,9 @@ public sealed partial class MapRuntime
     {
         var output = string.Join(',', frames.Select(frame => $"{BinaryPrimitives.ReadUInt16LittleEndian(frame)}/{frame.Length}"));
         log($"Map entry frames: actor={actor.Admission.Actor.ActorId}; map={actor.Seed.MapClientId}; request={request}; output={output}");
+        if (request is 49132 or 15433 && actor.Scene.Definition.World.TryReadPlayerState(actor.Lease, out var player, out _))
+            log($"Map entry health: actor={actor.Lease.ActorId}; request={request}; seed={actor.Seed.CurrentHp}/{actor.Seed.Profile.MaxHp}; "
+                + $"live={player.CurrentHp}/{player.MaxHp}");
     }
 
     private async Task ObserveNativeMovementAsync(ActorEntry actor, MovementRequest movement,

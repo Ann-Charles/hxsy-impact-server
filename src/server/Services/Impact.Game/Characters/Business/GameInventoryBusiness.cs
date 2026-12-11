@@ -68,11 +68,21 @@ internal sealed class GameInventoryBusiness(InventoryStore inventory, PlayerWeap
         InventoryMoveRequest request, GameInventorySceneFacts facts)
     {
         var bank = RequireBank(facts, request.Source, request.Target);
+        // Current native77687F uses kind4/FFFF/FFFF for personal attachment
+        // right-click; retain the already supported explicit base-group form.
+        if (request.Source.Kind == 5 && request.Source.Group == 4
+            && request.Target.Kind == 4 && request.Target.Group is 0 or ushort.MaxValue && request.Target.Slot == ushort.MaxValue)
+            request = request with { Target = new(0, ushort.MaxValue, ushort.MaxValue) };
+        var automaticBank = (request.Source.Kind == 4 && request.Target.Kind == 0
+            || request.Source.Kind == 0 && request.Target.Kind == 4) && request.Target.Slot == ushort.MaxValue;
         var automaticUnequip = request.Target.Kind == (ushort)InventoryContainerKind.Bag
             && request.Target.Group == ushort.MaxValue && request.Target.Slot == ushort.MaxValue;
         var before = context.State.Inventory;
-        var moved = inventory.PlanMove(context, character, Address(before, request.Source),
-            automaticUnequip ? default : Address(before, request.Target), automaticUnequip: automaticUnequip);
+        var moved = automaticBank
+            ? inventory.PlanAutomaticStorageMove(context, character, Address(before, request.Source),
+                (InventoryContainerKind)request.Target.Kind, request.Target.Group == ushort.MaxValue ? null : request.Target.Group)
+            : inventory.PlanMove(context, character, Address(before, request.Source),
+                automaticUnequip ? default : Address(before, request.Target), automaticUnequip: automaticUnequip);
         var container = moved.Snapshot.Containers.Single(value => value.Id == moved.Target.ContainerId);
         var acknowledged = request with { Target = new((ushort)container.Kind, container.GroupId, moved.Target.Slot) };
         return WithBankAuthority(MovementResult(context, moved, facts,
@@ -186,7 +196,7 @@ internal sealed class GameInventoryBusiness(InventoryStore inventory, PlayerWeap
 
     internal static InventorySlot Address(InventorySnapshot current, InventoryAddress address)
     {
-        if (address.Kind is not (0 or 1 or 4 or 5) || address.Kind == 5 && address.Group != 0)
+        if (address.Kind is not (0 or 1 or 4 or 5) || address.Kind == 5 && address.Group is not (0 or 4))
             throw new InventoryOperationException(InventoryError.UnknownContainer);
         var container = current.Containers.SingleOrDefault(value => (ushort)value.Kind == address.Kind && value.GroupId == address.Group)
             ?? throw new InventoryOperationException(InventoryError.UnknownContainer);
@@ -195,10 +205,10 @@ internal sealed class GameInventoryBusiness(InventoryStore inventory, PlayerWeap
 
     private static SceneNpcInteractionContext? RequireBank(GameInventorySceneFacts facts, params InventoryAddress[] addresses)
     {
-        if (!addresses.Any(a => a.Kind == (ushort)InventoryContainerKind.Bank)) return null;
+        if (!addresses.Any(a => a.Kind == (ushort)InventoryContainerKind.Bank || a.Kind == 5 && a.Group == 4)) return null;
         // Character bank exchanges only with ordinary bags or its own slots. Account bank,
         // equipment and bag attachments require their own capabilities.
-        if (addresses.Any(a => a.Kind is not (0 or 4)) || facts.CurrentHp == 0
+        if (addresses.Any(a => a.Kind is not (0 or 4) && !(a.Kind == 5 && a.Group == 4)) || facts.CurrentHp == 0
             || facts.BankContext is not { } bank || !facts.NpcAuthorities.Contains(bank))
             throw new InventoryOperationException(InventoryError.UnknownContainer, "Bank requires its current nearby NPC authority.");
         return bank;

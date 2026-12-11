@@ -29,8 +29,10 @@ internal static class CurrentGameplayRepairTests
         var readyMethod = typeof(GameQuestBusiness).Assembly.GetType("Impact.Server.Hosting.LocalServer")!
             .GetMethod("CompleteMapReadyFrames", BindingFlags.Static | BindingFlags.NonPublic)!;
         var frames = (byte[][])readyMethod.Invoke(null, [Array.Empty<byte[]>(), quests, state,
-            (Func<uint, ItemDefinition?>)items.GetItem])!;
+            (Func<uint, ItemDefinition?>)items.GetItem, 1u])!;
         var migration = Array.FindIndex(frames, f => f.AsSpan().SequenceEqual(ZonePackets.MigrationDone()));
+        Require(frames[migration + 1].AsSpan().SequenceEqual(ActorStatePackets.RefreshOwnDisplay(1)),
+            "Initial health display was refreshed before native HUD construction or changed real HP.");
         var quantity = Array.FindLastIndex(frames, f => BitConverter.ToUInt16(f) == InventoryPackets.QuantityUpdateMessage);
         Require(quantity > migration && BitConverter.ToUInt16(frames[quantity], 6) == 2,
             "Existing held items were not notified after task view construction.");

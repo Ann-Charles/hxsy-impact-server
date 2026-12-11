@@ -81,6 +81,8 @@ internal sealed partial class GameMapBridge
         businessChatPresence.TryRemove(owner.Key.CharacterId, out _);
         businessCharacters.TryRemove(owner, out _); businessSessions.TryRemove(owner, out _);
         businessSkills.TryRemove(owner, out _);
+        businessBanks.TryRemove(owner, out _);
+        bankLayoutRequiresLogin.TryRemove(owner, out _);
         temporarySkills.TryRemove(owner, out _);
         lock (ingress)
         {

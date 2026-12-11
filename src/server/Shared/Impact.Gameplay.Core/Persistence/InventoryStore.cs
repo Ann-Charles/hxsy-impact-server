@@ -235,7 +235,11 @@ public sealed partial class InventoryStore(BusinessDatabaseTarget databasePath, 
         if (current.Containers.Any(c => c.Kind == InventoryContainerKind.BagExpansion
             && (c.Id == source.ContainerId || !automaticUnequip && c.Id == target.ContainerId)))
         {
-            var result = BagExpansionInventory.Move(current, characterId, source, target, automaticUnequip, quantity, GetDefinition);
+            var personal = current.Containers.Any(c => c.Kind == InventoryContainerKind.BagExpansion && c.GroupId == 4
+                && (c.Id == source.ContainerId || !automaticUnequip && c.Id == target.ContainerId));
+            var result = BagExpansionInventory.Move(current, characterId, source, target, automaticUnequip, quantity, GetDefinition,
+                personal ? InventoryContainerKind.Bank : InventoryContainerKind.Bag,
+                InventoryContainerKind.BagExpansion, personal ? (ushort)4 : (ushort)0);
             ApplyAssetSnapshot(connection, transaction, characterId, current, result.Snapshot);
             return result;
         }

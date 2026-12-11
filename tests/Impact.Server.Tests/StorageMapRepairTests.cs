@@ -16,6 +16,7 @@ internal static class StorageMapRepairTests
         Require(ReferenceEquals(CharacterBankInventory.Ensure(bank), bank) && bank.Items.SequenceEqual(before.Items),
             "Opening bank created duplicate containers or modified items.");
         var container = bank.Containers.Single(c => c.Kind == InventoryContainerKind.Bank);
+        _ = InventoryStore.PlanAssetRelocations(1, before, bank);
         var profile = CharacterInitialProfile.Create(16384);
         var state = new CharacterAssetSnapshot(bank, profile, 1, 0, 0);
         var context = new CharacterAssetMutationContext(state, () => 2, () => throw new InvalidOperationException(), _ => false, _ => false);
@@ -34,6 +35,7 @@ internal static class StorageMapRepairTests
         catch (InventoryOperationException) { }
         var stored = business.Plan(InventoryRequests.MoveMessage, Move(0, 7, 4, 39), context, 1, facts);
         var saved = stored.Mutation.Inventory;
+        _ = InventoryStore.PlanAssetRelocations(1, before, saved);
         Require(saved.Items.Single() is { InstanceId: 1, Slot: 39, Quantity: 2 } moved && moved.ContainerId == container.Id
             && stored.Mutation.Result.SceneChange?.NpcAuthority == npc
             && stored.Frames.Any(f => BitConverter.ToUInt16(f) == BankPackets.SlotMessage),
@@ -42,6 +44,34 @@ internal static class StorageMapRepairTests
             context with { State = state with { Inventory = saved } }, 1, facts);
         Require(withdrawn.Mutation.Inventory.Items.Single() is { InstanceId: 1, ContainerId: 0, Slot: 8, Quantity: 2 },
             "Bank withdrawal did not preserve the original item instance.");
+        PacketReader Quick(ushort source, ushort slot, ushort target) => new(new PacketWriter(InventoryRequests.MoveMessage)
+            .U16(source).U16(slot).U16(0).U16(target).U16(ushort.MaxValue).U16(ushort.MaxValue).Build().AsSpan(2).ToArray());
+        var quickOut = business.Plan(InventoryRequests.MoveMessage, Quick(4, 39, 0),
+            context with { State = state with { Inventory = saved } }, 1, facts);
+        Require(quickOut.Mutation.Inventory.Items.Single() is { ContainerId: 0, Slot: 0, Quantity: 2 },
+            "Native automatic bank withdrawal was rejected as equipment unequip.");
+        var quickIn = business.Plan(InventoryRequests.MoveMessage, Quick(0, 0, 4),
+            context with { State = state with { Inventory = quickOut.Mutation.Inventory } }, 1, facts);
+        Require(quickIn.Mutation.Inventory.Items.Single().ContainerId == container.Id,
+            "Automatic bank deposit did not resolve a real destination.");
+        _ = InventoryStore.PlanAssetRelocations(1, before, quickIn.Mutation.Inventory);
+        var merging = saved with { Items = saved.Items.Append(before.Items.Single() with { InstanceId = 3, Quantity = 1 }).ToArray() };
+        var merged = business.Plan(InventoryRequests.MoveMessage, Quick(0, 7, 4),
+            context with { State = state with { Inventory = merging } }, 1, facts);
+        Require(merged.Mutation.Inventory.Items.Single() is { InstanceId: 1, Quantity: 3 },
+            "Quick deposit did not reuse compatible stack merging.");
+        var limit = items.GetItem(30298)!.MaxStack;
+        var fullBank = bank with { Items = Enumerable.Range(0, container.Capacity)
+            .Select(slot => new InventoryItem(100 + slot, 1, container.Id, (ushort)slot, 30298, limit))
+            .Append(before.Items.Single()).ToArray() };
+        try
+        {
+            business.Plan(InventoryRequests.MoveMessage, Quick(0, 7, 4),
+                context with { State = state with { Inventory = fullBank } }, 1, facts);
+            throw new InvalidOperationException("Full bank quick move unexpectedly succeeded.");
+        }
+        catch (InventoryOperationException error) when (error.Error == InventoryError.StackFull) { }
+        Require(fullBank.Items.Last() == before.Items.Single(), "Rejected quick move altered its source.");
         try
         {
             business.Plan(InventoryRequests.MoveMessage, Move(4, 39, 0, 8), context with { State = state with { Inventory = saved } },
@@ -50,7 +80,7 @@ internal static class StorageMapRepairTests
         }
         catch (InventoryOperationException) { }
         var native = BankPackets.State(saved, items.GetItem);
-        Require(BitConverter.ToUInt16(native) == 11230 && native[13] == 1 && BitConverter.ToUInt16(native, 14) == 40
+        Require(BitConverter.ToUInt16(native) == 11230 && native[13] == 6 && BitConverter.ToUInt16(native, 14) == 40
             && native[16] == 0 && BitConverter.ToUInt16(native, 17) == 5 && native[23] == 1,
             "Bank capacity/group/MSB occupancy layout differs from the current native reader.");
         Require(new ClientNpcInteractionCatalog(resources).IsBankNpc(10600), "Current bank service family did not resolve.");

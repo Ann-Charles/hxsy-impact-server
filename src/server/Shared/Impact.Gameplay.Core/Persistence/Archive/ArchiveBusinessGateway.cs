@@ -91,6 +91,8 @@ public sealed class ArchiveBusinessGateway : IArchiveBusinessGateway
         {
             confirmRejected?.Invoke();
             journal.Remove(call);
+            if(call.Operation==ArchiveBusinessOperation.AccountBankTransferPrepared)
+                throw new AccountBankRejectedException("Archive rejected account bank transfer: "+result.FailureKind);
             if(result.FailureKind==nameof(EidolonOperationException) && Enum.TryParse<EidolonError>(result.Diagnostic,out var error))
                 throw new EidolonOperationException(error);
             if(result.FailureKind==nameof(InventoryOperationException) && Enum.TryParse<InventoryError>(result.Diagnostic,out var inventoryError))
@@ -207,7 +209,8 @@ public static class ArchiveBusinessPolicy
         or ArchiveBusinessOperation.MallClaimPrepared or ArchiveBusinessOperation.EidolonAcquirePrepared
         or ArchiveBusinessOperation.EidolonWashPrepared or ArchiveBusinessOperation.EidolonFinishWash or ArchiveBusinessOperation.GmGrantPrepared
         or ArchiveBusinessOperation.HotbarSave or ArchiveBusinessOperation.CurrencySet or ArchiveBusinessOperation.GuildCurrencySnapshot
-        or ArchiveBusinessOperation.PersistentItemEffectsSave or ArchiveBusinessOperation.SceneEffectTransitions;
+        or ArchiveBusinessOperation.PersistentItemEffectsSave or ArchiveBusinessOperation.SceneEffectTransitions
+        or ArchiveBusinessOperation.AccountBankTransferPrepared;
     public static bool IsRead(ArchiveBusinessOperation operation)=>operation is
         ArchiveBusinessOperation.AccountAuthenticate or ArchiveBusinessOperation.CharacterList or ArchiveBusinessOperation.CharacterNameExists
         or ArchiveBusinessOperation.CharacterListProgress or ArchiveBusinessOperation.InventoryLoad or ArchiveBusinessOperation.LocationLoad
@@ -221,7 +224,8 @@ public static class ArchiveBusinessPolicy
         or ArchiveBusinessOperation.HotbarRead or ArchiveBusinessOperation.CurrencyRead
         or ArchiveBusinessOperation.MallAccountCatalog or ArchiveBusinessOperation.EidolonRead
         or ArchiveBusinessOperation.GroundExpiryCandidates or ArchiveBusinessOperation.QuestInventoryGoalsRead or ArchiveBusinessOperation.QuestItemTransfersRead
-        or ArchiveBusinessOperation.GmQuestRetestPreview or ArchiveBusinessOperation.GmOfflineMapMovePreview;
+        or ArchiveBusinessOperation.GmQuestRetestPreview or ArchiveBusinessOperation.GmOfflineMapMovePreview
+        or ArchiveBusinessOperation.AccountBankRead;
     public static string Hash(ArchiveBusinessCall call)=>Convert.ToHexString(SHA256.HashData(ArchiveJson.Canonicalize(
         ArchiveJson.ToElement(call with {CanonicalPayloadHash="",Mode=ArchiveBusinessCallMode.Execute})))).ToLowerInvariant();
 }

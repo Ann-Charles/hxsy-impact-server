@@ -16,6 +16,7 @@ public sealed partial class LocalServer
         ?? throw new InvalidOperationException("Map requires the unique online Game asset authority.");
     internal GameCharacterLifecycle MapCharacters => CharacterLifecycle;
     internal InventoryStore MapInventory => inventory;
+    internal AccountBankStore MapAccountBank => new(store.DatabasePath);
     internal ItemMallStore MapMall => mall;
     internal PlayerWeaponResourceStore MapWeapons => weaponResources
         ?? throw new InvalidDataException("Canonical equipment calculation is unavailable.");
@@ -152,6 +153,8 @@ public sealed partial class LocalServer
         // has no delta with which to correct the client.
         var durableProfile = state.Profile;
         var profile = durableProfile with { CurrentHp = Math.Min(durableProfile.CurrentHp, durableProfile.MaxHp) };
+        Log($"Map admission health: character={character.Id}; owner_epoch={state.OwnerEpoch}; "
+            + $"loaded={beforeEntry.Profile.CurrentHp}/{beforeEntry.Profile.MaxHp}; qualified={profile.CurrentHp}/{profile.MaxHp}");
         var pendingTransfer = state.Quests.SceneTransfers.SingleOrDefault(value => !value.Completed);
         if (pendingTransfer is not null)
         {
@@ -255,7 +258,8 @@ public sealed partial class LocalServer
             CapturedUtcMs = seedCapturedUtc,
             CharacterName = character.Name,
             InitializationFrames = frames,
-            ReadyFrames = [.. CompleteMapReadyFrames(ready, questServices?.ReadStore, state, inventory.GetDefinition), .. NewbieBenefitPackets.Snapshot(MapBenefits, state),
+            ReadyFrames = [.. CompleteMapReadyFrames(ready, questServices?.ReadStore, state, inventory.GetDefinition,
+                checked((uint)character.Id)), .. NewbieBenefitPackets.Snapshot(MapBenefits, state),
                 .. GameSceneEventBusiness.PendingClientTriggerReadyFrames(registrations.Quests.PendingClientTrigger)],
             PersistentItemBuffs = recovery?.ActiveBuffs ?? [],
             Recovery = state.Recovery,
@@ -270,7 +274,7 @@ public sealed partial class LocalServer
     }
 
     internal static byte[][] CompleteMapReadyFrames(IReadOnlyList<byte[]> prefix, NativeQuestStore? quests,
-        CharacterAssetSnapshot state, Func<uint, ItemDefinition?> definitions)
+        CharacterAssetSnapshot state, Func<uint, ItemDefinition?> definitions, uint actorId)
     {
         var initialization = quests is null ? [] : GameQuestBusiness.PrepareInitialization(quests, state);
         // Install history before MigrationDone builds native task views. Notify
@@ -278,7 +282,8 @@ public sealed partial class LocalServer
         var held = quests is null ? [] : InventoryPackets.HeldItemQuantities(state.Inventory, definitions,
             quests.ReadMemorySnapshot(state.Profile, state.Inventory, state.Quests).InventoryGoals
                 .Where(g => g.Kind is 2 or 10).Select(g => g.ItemId).ToHashSet());
-        return [.. prefix, .. initialization.Take(1), ZonePackets.MigrationDone(), .. initialization.Skip(1), .. held,
+        return [.. prefix, .. initialization.Take(1), ZonePackets.MigrationDone(),
+            ActorStatePackets.RefreshOwnDisplay(actorId), .. initialization.Skip(1), .. held,
             MailboxPackets.Counts(state.Profile.Mailbox, DateTimeOffset.UtcNow.ToUnixTimeMilliseconds())];
     }
 

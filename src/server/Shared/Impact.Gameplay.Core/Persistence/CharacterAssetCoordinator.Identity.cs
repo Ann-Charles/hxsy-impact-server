@@ -1,7 +1,40 @@
+using Impact.Server.Runtime;
+using Impact.Server.Domain;
+
 namespace Impact.Server.Persistence;
 
 public sealed partial class CharacterAssetCoordinator
 {
+    // A drained strict turn may reserve globally allocated IDs for its fixed
+    // proposal. A rejected/unknown PG attempt never puts those IDs back into
+    // the pool; harmless gaps prevent another request from reusing them.
+    internal T PlanReservedInventory<T>(long account, long character, Func<CharacterAssetMutationContext, T> calculate)
+    {
+        using var memory = EnterMemoryBoundary();
+        var reservation = reservedTransaction.Value ?? throw new InvalidOperationException("Strict reservation required.");
+        reservation.RequireActive(character);
+        var e = Get(account, character);
+        lock (Gate(e))
+        {
+            RequireAuthority(e);
+            if (!e.Paused || e.CommonPending is not null) throw new InvalidOperationException("Strict role is not drained.");
+            using var ids = new IdentityProposal(this, e);
+            T result;
+            try { result = calculate(new(Snapshot(e), ids.AllocateItem, ids.AllocateGround, _ => false, _ => false)); }
+            catch (Exception error) when (error is InventoryOperationException or InvalidDataException or ArgumentException or InvalidOperationException)
+            {
+                // EnterMemoryBoundary prevented database access and the pure
+                // proposal was never installed. Keep this actual owner loaded
+                // so a normal item refusal cannot invalidate the Map session.
+                reservation.PurePlanningRefused();
+                throw;
+            }
+            ids.Commit();
+            if (e.Instances.Count < options.InstanceReserveSize / 2 && e.Refilling is null)
+                e.Refilling = CharacterCommandExecution.StartDetached(() => Refill(e));
+            return result;
+        }
+    }
     // Called under the role gate. Pure proposals see stable reserved IDs, but
     // rejection and Changed=false consume none. The common admission commits
     // ID consumption together with the accepted asset sequence.

@@ -12,7 +12,11 @@ public static class PostgresBankSchema
         command.CommandText = """
             ALTER TABLE inventory_containers DROP CONSTRAINT inventory_containers_kind_check;
             ALTER TABLE inventory_containers ADD CONSTRAINT inventory_containers_kind_check CHECK(kind IN (0,1,2,4,5));
-            COMMENT ON COLUMN inventory_containers.kind IS '0 bag, 1 equipment, 2 weapon gem ownership, 4 character bank, 5 ordinary bag attachments; account bank and bank attachments are not enabled.';
+            COMMENT ON COLUMN inventory_containers.kind IS '0 bag, 1 equipment, 2 weapon gem ownership, 4 character bank, 5 ordinary bag attachments; account kind12/13 are stored separately by account_bank_state.';
+            CREATE TABLE IF NOT EXISTS account_bank_state(
+                account_id BIGINT PRIMARY KEY REFERENCES accounts(id) ON DELETE CASCADE,
+                version BIGINT NOT NULL CHECK(version>=0),
+                snapshot_json JSONB NOT NULL);
             """;
         command.ExecuteNonQuery(); tx.Commit();
     }
