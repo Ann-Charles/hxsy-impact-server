@@ -77,6 +77,21 @@ internal sealed class GameEquipmentItemBusiness(LocalServer server)
         var items = server.MapItemUse;
         if (!source.Facts.ItemsAllowed)
             throw new ItemUseOperationException(ItemUseError.RequirementNotMet, "map-item-control-unavailable");
+        if (normal is not null && items.NativeWindowItem(template) is not null)
+        {
+            if (normal.Field56 != 0 || normal.Field58 != 0 || normal.Field60 != 0 || parameter.Length != 0
+                || normal.TargetActorId != 0 && normal.TargetActorId != source.Binding.Actor.ActorId
+                || source.Facts.InCombat || !source.Facts.CharacterProgressAllowed)
+                throw new ItemUseOperationException(ItemUseError.RequirementNotMet, "native-window-item-context-unavailable");
+            var maps = server.MapNpcInteractions?.Transport.UnlockedMapIds
+                ?? throw new InvalidDataException("transport-window-resources-unavailable");
+            var opened = items.PlanNativeWindowMemory(context, source.Binding.Owner.Key.CharacterId,
+                Resolve(context.State.Inventory, address), template, source.Facts.CapturedUtcMs, Health(source.Facts));
+            if (opened.Result != 6) throw new InvalidDataException("native-window-unmapped");
+            var windowFrames = InventoryStatePublisher.Prepare(context.State.Inventory, opened.Inventory, server.MapInventory.GetDefinition)
+                .Append(TransportPackets.Open(maps, 0)).ToArray();
+            return MapMutation(context, opened, windowFrames, new() { RequireOutOfCombat = true });
+        }
         if (normal is not null && server.MapInventory.GetDefinition(template)?.ItemType == 64)
             return EnchantCostume(context, source, normal, RequireCharacter(character, source));
         if (normal is not null && items.WeaponClassReset(template) is not null)

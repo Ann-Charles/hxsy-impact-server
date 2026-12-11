@@ -10,6 +10,11 @@ using Impact.Server.Protocol;
 using Microsoft.Data.Sqlite;
 
 var workspace = Directory.GetCurrentDirectory();
+if (args.SequenceEqual(new[] { "--transport-recovery-repro" }))
+{
+    try { TransportRecoveryRepairTests.Run(); return 0; }
+    catch (Exception error) when (error is not OutOfMemoryException) { Console.Error.WriteLine(error); return 1; }
+}
 if (args.SequenceEqual(new[] { "--current-gameplay-repairs-repro" }))
 {
     try { CurrentGameplayRepairTests.Run(); return 0; }

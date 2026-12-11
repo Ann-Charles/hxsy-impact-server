@@ -41,10 +41,10 @@ internal sealed class GameSceneEventBusiness(LocalServer server)
             var input = SceneGatewayActivationPackets.ReadFrame(request.Plaintext);
             var gateway = scenes.Gateways.QualifyNative(map, request.Facts.Position, input, scenes);
             if (request.Facts.CurrentHp == 0 || production.Sources.Count != 1
-                || production.Sources[0].GatewayId != gateway.Id || production.Sources[0].EventId != input.RootEvent)
+                || production.Sources[0].GatewayId != gateway.Id || production.Sources[0].EventId != gateway.EventId)
                 throw new InvalidDataException("Native gateway input differs from its retained Map geometry source.");
             var (branch, resolvedNode) = SceneGatewaySelectionPolicy.SelectWithResolvedNode(
-                scenes.GetForMap(map, input.RootEvent).Graph!.Events[input.RootEvent],
+                scenes.GetForMap(map, gateway.EventId).Graph!.Events[gateway.EventId],
                 input.SelectedNode, condition => condition switch
                 {
                     ScenePlayerEventCondition role => EvaluateRole(role, context.State, character),

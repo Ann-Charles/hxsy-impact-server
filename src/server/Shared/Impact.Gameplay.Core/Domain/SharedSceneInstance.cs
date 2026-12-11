@@ -177,6 +177,8 @@ public sealed partial class SharedSceneInstance
         public TimeSpan? AirHeightReportedAt { get; set; }
         public TimeSpan ForcedMoveUntil { get; set; }
         public TimeSpan CombatUntil { get; set; }
+        public TimeSpan? NaturalRecoveryAt { get; set; }
+        public bool NaturalRecoveryWasInCombat { get; set; }
         public ScenePoint FacingDirection { get; set; } = new(0, -1);
         // Explicit movement effects and mode4 patrol retain separate ownership.
         public bool MovingInvulnerable { get; set; }
@@ -968,6 +970,7 @@ public sealed partial class SharedSceneInstance
         AdvanceBiologyCleanup();
         AdvanceGenerators();
         AdvanceMountLifecycles();
+        AdvancePlayerNaturalRecovery();
         AdvanceGeneratorEventProducers();
         foreach (var entry in actors.Values) AdvanceGeneratorPatrolEvents(entry);
     }
