@@ -52,17 +52,28 @@ public sealed class ClientMonsterRewardCatalog(ClientResourceCatalog resources, 
     {
         var biology = resources.GetByClientId("C_Biology.ini", id).SingleOrDefault()
             ?? throw new InvalidDataException($"Missing current biology reward source {id}.");
-        if (biology.Fields.Length != 71 || UInt(biology.Fields[0]) != id || UInt(biology.Fields[10]) != 5)
-            throw new InvalidDataException($"Biology {id} is not a current ordinary monster source.");
-        if (!LocalSceneInteraction.IsOrdinaryMonsterSource(UInt(biology.Fields[10]), ULong(biology.Fields[11])))
+        var gathering = biology.Fields.Length == 71 && UInt(biology.Fields[10]) == 2
+            && (ULong(biology.Fields[11]) & (1UL << 18)) != 0;
+        if (biology.Fields.Length != 71 || UInt(biology.Fields[0]) != id || !gathering && UInt(biology.Fields[10]) != 5)
+            throw new InvalidDataException($"Biology {id} is not a qualified current reward source.");
+        if (!gathering && !LocalSceneInteraction.IsOrdinaryMonsterSource(UInt(biology.Fields[10]), ULong(biology.Fields[11])))
             return new(id, 0, [], [])
             { DropSourceDiagnostic = $"C_Biology.ini client_id={id}: special interaction source; ordinary kill XP/drop disabled by current local template-bit13 policy." };
         // Current reader 14120F780: original41 -> DWORD+364. Business meaning
         // mapped against V15 old40 -> data+108 -> MonsterTemplate+24 -> GiveExp.
-        var xp = UInt(biology.Fields[40]);
+        var xp = gathering ? 0u : UInt(biology.Fields[40]);
         var rewardSource = drops.GetForMonster(id, out var diagnostic);
-        if (rewardSource is null) return new(id, xp, [], []) { DropSourceDiagnostic = diagnostic };
-        return new(id, xp, ReadGroup(rewardSource.Normal), ReadGroup(rewardSource.Extra));
+        if (rewardSource is null) return new(id, xp, [], []) { DropSourceDiagnostic = diagnostic, IsGathering = gathering };
+        return new(id, xp, ReadGroup(rewardSource.Normal), ReadGroup(rewardSource.Extra))
+        {
+            IsGathering = gathering,
+            // Current secondary trader-token family: non-usable material,
+            // price-type16. Qualify all pool entries from their actual shared
+            // item sources, rather than enabling a single item-ID exception.
+            IsLifeGathering = gathering && rewardSource.Extra.Count != 0
+                && rewardSource.Extra.All(reward => IsGatheringToken(reward.ItemId)),
+            GatheringRanks = gathering ? ReadGatheringRanks() : []
+        };
 
         IReadOnlyList<MonsterDropEntry> ReadGroup(IReadOnlyList<ClientDropReward> group)
         {
@@ -91,6 +102,25 @@ public sealed class ClientMonsterRewardCatalog(ClientResourceCatalog resources, 
             }
             return entries.AsReadOnly();
         }
+    }
+
+    private bool IsGatheringToken(uint id)
+    {
+        var item = items(id);
+        var fields = resources.GetByClientId("C_ItemMall.ini", id).SingleOrDefault()?.Fields
+            ?? itemSources.GetItem(id)?.RawFields;
+        return item is { ItemType: 57 } && item.EffectIds.Count == 0
+            && fields is { Length: 69 } && UInt(fields[28]) == 16 && UInt(fields[29]) > 0;
+    }
+
+    private IReadOnlyList<GatheringRank> ReadGatheringRanks()
+    {
+        var ranks = resources.GetAll("C_ProduceRank.ini").Where(row => row.Fields.Length == 12 && row.Fields[1] == "3")
+            .Select(row => new GatheringRank(checked((ushort)UInt(row.Fields[4])), UInt(row.Fields[6])))
+            .OrderBy(row => row.Level).ToArray();
+        if (ranks.Length == 0 || ranks[0].Level != 1 || ranks.Select(r => r.Level).Distinct().Count() != ranks.Length)
+            throw new InvalidDataException("Current gathering rank rows are invalid.");
+        return ranks;
     }
 
     private static uint UInt(string value) => value.Length == 0 ? 0

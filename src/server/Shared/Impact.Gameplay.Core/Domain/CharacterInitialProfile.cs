@@ -61,6 +61,7 @@ public sealed record CharacterInitialProfile(
     // Per-character monthly candidate; durable module fact, not a coin-map
     // balance or Impact property23 (which belongs to weapon expert points).
     public DivinePointProgress DivinePoints { get; init; } = DivinePointProgress.Empty;
+    public GatheringProgress Gathering { get; init; } = GatheringProgress.Empty;
     public CharacterMailbox Mailbox { get; init; } = CharacterMailbox.Empty;
 
     // .58 CoinWnd 1409FD0F0 reads key5 from the current guild member +88,

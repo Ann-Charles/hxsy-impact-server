@@ -447,8 +447,9 @@ public sealed partial class MapRuntime
     private async Task AdvanceGatherAsync(ActorEntry actor, IGameConnection output, CancellationToken cancellationToken)
     {
         var world = actor.Scene.Definition.World;
-        var accepted = world.AdvanceGather(actor.Lease, out var plan, out _);
+        var accepted = world.AdvanceGather(actor.Lease, out var plan, out var reason);
         if (accepted is null || plan is null) return;
+        Console.WriteLine($"Gather terminal: character={actor.Seed.Owner.Key.CharacterId}; target={plan.TargetId}; skill={plan.Skill.SkillId}; accepted={accepted.Value}; reason={reason ?? "complete"}");
         // Reason zero displays native "skill cancelled" text. Successful
         // gathering releases preparation through the terminal action alone.
         if (!accepted.Value)

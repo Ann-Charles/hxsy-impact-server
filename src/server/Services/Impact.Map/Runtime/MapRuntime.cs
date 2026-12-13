@@ -200,11 +200,17 @@ public sealed partial class MapRuntime : IAsyncDisposable
                     if (catalogs.Rewards.TryGet(biology.ClientId, out var reward, out var reason))
                         rewardDefinitions.Add(biology.ClientId, reward);
                     else rewardGaps.Add(biology.ClientId, reason!);
+            var gatherRewards = gatherables.ToDictionary(g => g.ClientId, g =>
+            {
+                gameplay!.Rewards.TryGet(g.ClientId, out var reward, out var reason);
+                return (Reward: reward, Reason: reason);
+            });
             lock (world.Definition) scene = scenes.GetOrAdd(world.Definition, definition =>
             {
                 var entry = new SceneEntry(definition, new(definition.World.Key.MapId, definition.World.Key.InstanceId,
                     Interlocked.Increment(ref nextEpoch), identity), rewardDefinitions, rewardGaps);
-                foreach (var gatherable in gatherables) entry.Events.RegisterGatherableDefinition(gatherable);
+                foreach (var gatherable in gatherables) entry.Events.RegisterGatherableDefinition(gatherable,
+                    gatherRewards[gatherable.ClientId].Reward, gatherRewards[gatherable.ClientId].Reason);
                 definition.World.UseScheduledSnapshots();
                 definition.World.SetDeathRewardAdmission(entry.Events);
                 definition.World.EnableMapSceneEventProduction();

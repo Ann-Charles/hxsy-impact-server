@@ -7,6 +7,9 @@ public sealed record MonsterRewardDefinition(uint BiologyId, ulong BaseExperienc
     // A positively excluded foreign pool is not a broken monster reward. Keep
     // XP and death settlement independent, with the source diagnostic retained.
     public string? DropSourceDiagnostic { get; init; }
+    public bool IsGathering { get; init; }
+    public bool IsLifeGathering { get; init; }
+    public IReadOnlyList<GatheringRank> GatheringRanks { get; init; } = [];
 }
 
 // Map's reserved, committed death and the later native corpse notification are
@@ -25,8 +28,9 @@ public static class CandidateMonsterRewards
         if (!double.IsFinite(dropBonusPercent) || dropBonusPercent < 0) throw new InvalidDataException("reward-drop-bonus-unqualified");
         var result = new List<InventoryItem>();
         Draw(definition.NormalDrops);
-        // V15 extra-drop table has a separate consumer. Keep its candidates in
-        // the definition, but do not invent the extra qualification/count rule.
+        // Collection's material and secondary reward are independent pools in
+        // the current table. Never enable this extra draw for ordinary monsters.
+        if (definition.IsLifeGathering) Draw(definition.ExtraDrops);
         return result;
 
         void Draw(IReadOnlyList<MonsterDropEntry> entries)

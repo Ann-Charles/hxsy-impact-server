@@ -190,7 +190,10 @@ public sealed partial class MapRuntime
                     prepared.Spawn = actor.Scene.Definition.PrepareTemporaryBiology(definition);
                     actor.Scene.Definition.World.ValidateMapGmSpawn(actor.Lease, prepared.Spawn.Placement, gm.Count);
                     if (LocalSceneInteraction.IsGatherable(definition))
-                        actor.Scene.Events.RegisterGatherableDefinition(definition);
+                    {
+                        gameplay!.Rewards.TryGet(definition.ClientId, out var gatheredReward, out var gatheringGap);
+                        actor.Scene.Events.RegisterGatherableDefinition(definition, gatheredReward, gatheringGap);
+                    }
                     else if (gameplay!.Rewards.TryGet(definition.ClientId, out var reward, out var reason))
                         actor.Scene.Events.RegisterDefinition(reward);
                     else actor.Scene.Events.RegisterQualificationGap(definition.ClientId, reason!);

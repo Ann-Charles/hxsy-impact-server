@@ -814,7 +814,8 @@ public sealed partial class SharedSceneInstance
         var before = entry.Actor.CurrentHp;
         if (before > 0 && killer is { } combatSource && combatSource != entry.Actor.ActorId
             && (hp < before || resolvedIncomingDamage.HasValue)
-            && actors.TryGetValue(combatSource, out var combatAttacker))
+            && actors.TryGetValue(combatSource, out var combatAttacker)
+            && entry.Placement?.Gatherable != true && combatAttacker.Placement?.Gatherable != true)
         {
             // After deferred/joint-health qualification, only an actual
             // committed hostile cut extends the shared grace period. This

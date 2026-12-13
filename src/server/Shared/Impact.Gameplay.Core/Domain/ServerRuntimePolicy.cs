@@ -17,6 +17,8 @@ public sealed record ServerRuntimePolicy(
     // Online HP is always memory-only, including with older nonzero settings.
     public int HealthCheckpointMilliseconds { get; init; } = 0;
     public int HealthCheckpointBatchSize { get; init; } = 256;
+    // Explicit local default; not inferred as an official server formula.
+    public uint GatheringExperiencePerHarvest { get; init; } = 30;
     public int DeathSettlementBatchSize { get; init; } = 16;
     public int GroundCleanupMilliseconds { get; init; } = 10000;
     public int GroundCleanupBatchSize { get; init; } = 128;
@@ -26,6 +28,7 @@ public sealed record ServerRuntimePolicy(
     public MailboxPolicy Mailbox { get; init; } = new();
     public void Validate()
     {
+        if (GatheringExperiencePerHarvest > 1000000) throw new InvalidDataException("Gather experience policy exceeds its bound.");
         if (DivinePoints is null) throw new InvalidDataException("Missing divine point runtime policy.");
         DivinePoints.Validate();
         if (Mailbox is null) throw new InvalidDataException("Missing mailbox runtime policy.");

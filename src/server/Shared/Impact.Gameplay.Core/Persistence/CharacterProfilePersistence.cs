@@ -170,6 +170,11 @@ internal static class CharacterProfilePersistence
                     residual.Add(key, JsonSerializer.SerializeToNode(mailbox.Freeze())); break;
                 case "Achievements":
                     residual.Add(key, JsonSerializer.SerializeToNode(Read<CharacterAchievements>(node, key).Freeze())); break;
+                case "Gathering":
+                    var gathering = Read<GatheringProgress>(node, key);
+                    if (gathering.Level == 0 || gathering.Experience > gathering.TotalExperience)
+                        throw new InvalidDataException("Invalid gathering progress.");
+                    residual.Add(key, JsonSerializer.SerializeToNode(gathering)); break;
                 case "QuestDisabledMissions": disabled = Read<uint[]>(node, key); ValidateList(disabled, key); break;
                 case "QuestRevivePoint": revive = node is null ? null : Read<QuestRevivePoint>(node, key); break;
                 case "ExtendedProperties": case "GuildMemberCurrency":
@@ -244,6 +249,8 @@ internal static class CharacterProfilePersistence
             if (profile.Mailbox is null) throw new InvalidDataException("Mailbox is null.");
             profile.Mailbox.RequireOwner(characterId);
             _ = (profile.Achievements ?? throw new InvalidDataException("Achievements is null.")).Freeze();
+            if (profile.Gathering is null || profile.Gathering.Level == 0 || profile.Gathering.Experience > profile.Gathering.TotalExperience)
+                throw new InvalidDataException("Invalid gathering progress.");
             ValidateList(profile.QuestEidolonRewards, nameof(profile.QuestEidolonRewards));
             if (profile.QuestEidolonRewards.Count > 256 || profile.QuestEidolonRewards.Any(p => p == 0)
                 || profile.QuestEidolonMinimumLevel > 100 || profile.UtilityAbilities is null

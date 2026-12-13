@@ -65,8 +65,9 @@ public sealed partial class SharedSceneInstance
             if (!TryReserveRewardDeaths([(target.Actor.ActorId, 0u, source.ActorId)], out var rewardReservation)) return null;
             using var rewardScope = rewardReservation;
             playerGathering.Remove(source);
-            // V15 AA2BF7..AA2C02 / AA38F6: collectible hit = target HP+1.
-            // Reuse the authoritative death, generator and reward journals.
+            // Successful collection consumes this model through the ordinary
+            // death/generator journal, but belongs to the completing gatherer.
+            target.RewardOwnerCharacterId = actors[source.ActorId].CharacterId;
             CommitHealth(target, 0, target.Actor.MaxHp, source.ActorId);
             return true;
         }

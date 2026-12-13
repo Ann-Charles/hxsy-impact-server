@@ -252,6 +252,7 @@ public sealed partial class LocalServer
         ready.Add(HudPanelPackets.ListSnapshot(checked((uint)character.Id), 2, profile.EffectiveUnlockedHudPanels));
         ready.Add(HudPanelPackets.ListSnapshot(checked((uint)character.Id), 0, profile.EffectiveUnlockedHudPanels));
         ready.Add(LifeSkillPackets.ZeroAttributes());
+        ready.Add(LifeSkillPackets.Gathering(profile.Gathering));
         if (costumes is not null) ready.Add(FashionAbilityPackets.State(profile.FashionAbilities, costumes.Catalog.Effect));
         if (profile.AttributeBuildPlan is { } build)
         {
