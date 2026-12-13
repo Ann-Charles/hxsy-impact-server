@@ -21,16 +21,23 @@ public sealed class GameCharacterLifecycle(CharacterStore store, InventoryStore 
     Func<long, ushort, byte[], CancellationToken, Task> archiveUnknown,
     Action<long, long, ZoneSession, IGameConnection> retireProjection, Action<string> log,
     Func<GameWorldConnectionState, uint, CancellationToken, Task<ItemMallClaimResult>>? claimModernMall = null,
-    IPAddress? zoneAddress = null)
+    IPAddress? zoneAddress = null,
+    Func<GameWorldConnectionState, byte[], CancellationToken, Task>? guildInput = null)
 {
     private readonly ConcurrentDictionary<long, GameWorldConnectionState> worlds = new();
     private readonly ConcurrentDictionary<string, ZoneTicket> zoneTickets = new();
     private readonly ConcurrentDictionary<long, ZoneLease> zoneLeases = new();
+    private readonly ConcurrentDictionary<(long, Guid), TakeoverIntent> takeovers = new();
+    private sealed record TakeoverIntent(long CharacterId, ZoneLease Lease, DateTimeOffset Expires, Guid Root);
 
     private sealed record ZoneTicket(long AccountId, long CharacterId, long WorldConnectionId,
         Guid WorldGeneration, long SelectionVersion, DateTimeOffset Expires);
     private sealed record ZoneLease(long ConnectionId, Guid Generation, long WorldConnectionId,
-        Guid WorldGeneration, long SelectionVersion);
+        Guid WorldGeneration, long SelectionVersion, GatewayConnectionIdentity? Route)
+    {
+        internal TaskCompletionSource Released { get; } = new(TaskCreationOptions.RunContinuationsAsynchronously);
+        internal int TakeoverRequested;
+    }
 
     public async Task<GameWorldConnectionState> AuthenticateAsync(long id, long accountId,
         IGameConnection connection, CancellationToken cancellationToken)
@@ -61,6 +68,7 @@ public sealed class GameCharacterLifecycle(CharacterStore store, InventoryStore 
     public async Task CloseAsync(GameWorldConnectionState state)
     {
         state.Closed = true;
+        takeovers.TryRemove((state.Id, state.Generation), out _);
         await state.Gate.WaitAsync();
         try
         {
@@ -73,9 +81,12 @@ public sealed class GameCharacterLifecycle(CharacterStore store, InventoryStore 
     }
 
     public async Task<GameZoneEntryReservation> AuthorizeZoneAsync(byte[] token, long zoneConnectionId,
-        Guid zoneGeneration, CancellationToken cancellationToken)
+        Guid zoneGeneration, CancellationToken cancellationToken, GatewayConnectionIdentity? route = null)
     {
         if (zoneConnectionId <= 0 || zoneGeneration == Guid.Empty)
+            throw new GameZoneAuthorizationRejectedException(GameZoneAuthorizationFailure.InvalidConnection);
+        if (route is not null && (route.Endpoint != ClientEndpoint.Zone || route.ConnectionId != zoneConnectionId
+            || route.ConnectionGeneration != zoneGeneration))
             throw new GameZoneAuthorizationRejectedException(GameZoneAuthorizationFailure.InvalidConnection);
         var key = Convert.ToHexString(token);
         if (!zoneTickets.TryRemove(key, out var ticket) || ticket.Expires < DateTimeOffset.UtcNow
@@ -96,7 +107,7 @@ public sealed class GameCharacterLifecycle(CharacterStore store, InventoryStore 
             var selected = store.List(ticket.AccountId).SingleOrDefault(character => character.Id == ticket.CharacterId)
                 ?? throw new GameZoneAuthorizationRejectedException(GameZoneAuthorizationFailure.CharacterUnavailable);
             if (!zoneLeases.TryAdd(selected.Id, new(zoneConnectionId, zoneGeneration, owner.Id,
-                    owner.Generation, owner.SelectionVersion)))
+                    owner.Generation, owner.SelectionVersion, route)))
                 throw new GameZoneAuthorizationRejectedException(GameZoneAuthorizationFailure.AlreadyConnected);
             return new GameZoneEntryReservation(owner, selected);
         }
@@ -107,7 +118,8 @@ public sealed class GameCharacterLifecycle(CharacterStore store, InventoryStore 
     {
         if (zoneLeases.TryGetValue(characterId, out var lease)
             && lease.ConnectionId == connectionId && lease.Generation == generation)
-            ((ICollection<KeyValuePair<long, ZoneLease>>)zoneLeases).Remove(new(characterId, lease));
+            if (((ICollection<KeyValuePair<long, ZoneLease>>)zoneLeases).Remove(new(characterId, lease)))
+                lease.Released.TrySetResult();
     }
 
     // The original authorization reservation still holds this World's gate.
@@ -171,6 +183,13 @@ public sealed class GameCharacterLifecycle(CharacterStore store, InventoryStore 
                 ? SessionExitPackets.WorldMapTransition(1, checked((uint)characterId), mapClientId)
                 : SessionExitPackets.WorldSelectionTransition(1, mapClientId), cancellationToken);
             await world.Characters.SendListAsync(world.Connection, cancellationToken);
+            if (Volatile.Read(ref lease.TakeoverRequested) != 0)
+            {
+                // Present only after committed final save and both authority
+                // fences, after the old client has returned to character selection.
+                await world.Connection.SendAsync(new PacketWriter(35754).U16(60002).Build(), cancellationToken);
+                log($"connection {world.Id}: character={characterId}; notified old client of confirmed login takeover");
+            }
         }
         finally { world.Gate.Release(); }
         await world.Connection.FlushAsync(cancellationToken);
@@ -216,6 +235,7 @@ public sealed class GameCharacterLifecycle(CharacterStore store, InventoryStore 
                     throw new InvalidDataException("An active Zone generation must retire before character selection changes.");
                 var selected = store.List(state.AccountId).SingleOrDefault(character => character.Id == selectedId)
                     ?? throw new InvalidDataException("Selected character does not belong to the local account.");
+                if (await HandleOnlineSelectionAsync(state, selected.Id, cancellationToken)) return;
                 state.Select(selected.Id);
                 state.GlobalCapabilitiesSent = false;
                 var ticket = IssueZoneTicket(state, selected.Id);
@@ -245,15 +265,18 @@ public sealed class GameCharacterLifecycle(CharacterStore store, InventoryStore 
             }
             else if (message == ItemMallRequests.CatalogMessage && state.SelectedCharacter is not null)
             {
-                ItemMallRequests.ParseCatalog(reader);
+                var query = ItemMallRequests.ParseCatalog(reader);
                 var accountCatalog = mall.GetAccountCatalog(state.AccountId);
                 var currentCatalog = accountCatalog.Catalog;
-                foreach (var packet in ItemMallPackets.CatalogChunks(currentCatalog))
-                    await state.Connection.SendAsync(packet, cancellationToken);
+                // A cached catalog is also queried by category shortcuts. Replacing it
+                // emits the native catalog-complete event, which resets that selection.
+                if (query.CurrentVersion != currentCatalog.Version)
+                    foreach (var packet in ItemMallPackets.CatalogChunks(currentCatalog))
+                        await state.Connection.SendAsync(packet, cancellationToken);
                 // S362 creates/replaces rows and clears their counters; apply account usage afterward.
                 foreach (var packet in ItemMallPackets.QuotaUsageChunks(accountCatalog.QuotaUsage))
                     await state.Connection.SendAsync(packet, cancellationToken);
-                log($"connection {id}: S->C local item-mall catalog=362 version={currentCatalog.Version} entries={currentCatalog.Products.Count}; " +
+                log($"connection {id}: S->C local item-mall catalog=362 version={currentCatalog.Version} cached={query.CurrentVersion} entries={currentCatalog.Products.Count}; " +
                     $"quota_usage=19611 rows={accountCatalog.QuotaUsage.Count}");
             }
             else if (message == ItemMallRequests.PurchaseMessage && state.SelectedCharacter is not null)
@@ -281,6 +304,10 @@ public sealed class GameCharacterLifecycle(CharacterStore store, InventoryStore 
                 await state.Connection.SendAsync(ItemMallPackets.ClaimResult(result), cancellationToken);
                 log($"connection {id}: item-mall claim status={result.Status}; response=46355");
             }
+            else if (message == GuildPackets.UpdateMessage && state.SelectedCharacter is not null && guildInput is not null)
+            {
+                await guildInput(state,payload,cancellationToken);
+            }
             else if (message == GlobalPropertyPackets.PropertiesRequest && state.SelectedCharacter is not null)
             {
                 reader.End();
@@ -307,6 +334,71 @@ public sealed class GameCharacterLifecycle(CharacterStore store, InventoryStore 
             }
         }
         finally { state.Gate.Release(); }
+    }
+
+    // Called with only the NEW World's selection gate held. Retirement uses
+    // Gateway's actual accepted input prefix and existing Map/Archive fences.
+    private async Task<bool> HandleOnlineSelectionAsync(GameWorldConnectionState state, long character,
+        CancellationToken cancellationToken)
+    {
+        var key = (state.Id, state.Generation);
+        if (!zoneLeases.TryGetValue(character, out var lease))
+        { takeovers.TryRemove(key, out _); return false; }
+        if (!takeovers.TryGetValue(key, out var intent) || intent.CharacterId != character
+            || !ReferenceEquals(intent.Lease, lease) || intent.Expires < DateTimeOffset.UtcNow)
+        {
+            takeovers[key] = new(character, lease, DateTimeOffset.UtcNow.AddMinutes(2), Guid.NewGuid());
+            await SelectionNoticeAsync(state, 60000, cancellationToken);
+            log($"connection {state.Id}: online character={character}; warned for exact Zone generation={lease.Generation:N}");
+            return true;
+        }
+        // A same-World request must never wait for retirement under that World's
+        // gate. Never authorize a different account from a numeric character ID.
+        var oldWorld = worlds.GetValueOrDefault(lease.WorldConnectionId);
+        if (lease.WorldConnectionId == state.Id || lease.Route is null
+            || oldWorld is not null && oldWorld.AccountId != state.AccountId)
+        { await SelectionNoticeAsync(state, 60001, cancellationToken); return true; }
+        var route = oldWorld?.Connection as Impact.Game.GameGatewayConnection;
+        if (route?.Identity.Gateway != lease.Route.Gateway)
+            route = state.Connection as Impact.Game.GameGatewayConnection;
+        if (route?.Identity.Gateway != lease.Route.Gateway)
+        { await SelectionNoticeAsync(state, 60001, cancellationToken); return true; }
+        try
+        {
+            using var deadline = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
+            deadline.CancelAfter(TimeSpan.FromSeconds(15));
+            // Bound to the exact old lease, never to a later character session.
+            Interlocked.Exchange(ref lease.TakeoverRequested, 1);
+            await route.RetireZoneAsync(lease.Route, intent.Root, deadline.Token);
+            await lease.Released.Task.WaitAsync(deadline.Token);
+        }
+        catch (Exception error) when (error is IOException or OperationCanceledException or InvalidDataException)
+        {
+            log($"connection {state.Id}: takeover character={character}; original retirement pending; type={error.GetType().Name}");
+            if (!cancellationToken.IsCancellationRequested)
+                await SelectionNoticeAsync(state, 60001, cancellationToken);
+            return true;
+        }
+        // Another contender may have obtained a new lease after this exact
+        // retirement. Re-arm a warning; never evict an unconfirmed generation.
+        if (zoneLeases.ContainsKey(character))
+        {
+            takeovers.TryRemove(key, out _);
+            return await HandleOnlineSelectionAsync(state, character, cancellationToken);
+        }
+        takeovers.TryRemove(key, out _);
+        log($"connection {state.Id}: takeover character={character}; original Zone saved and released");
+        return false;
+    }
+
+    private static async Task SelectionNoticeAsync(GameWorldConnectionState state, ushort code, CancellationToken token)
+    {
+        // .63 35754 is u16,14119AEB0 ->14041B630 clears the native busy
+        // flag before invoking the selection callback. Local SDK handles only
+        // reserved local codes60000/60001/60002; no redirect/ticket is issued here.
+        await state.Characters.SendListAsync(state.Connection, token);
+        await state.Connection.SendAsync(new PacketWriter(35754).U16(code).Build(), token);
+        await state.Connection.FlushAsync(token);
     }
 
     // Called under this World's operation gate. A character ID alone cannot

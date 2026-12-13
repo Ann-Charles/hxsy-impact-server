@@ -184,7 +184,7 @@ internal sealed partial class GameMapBridge : IServiceRpcHandler
         try
         {
             authorized = await server.MapCharacters.AuthorizeZoneAsync(token, request.Connection.ConnectionId,
-                request.Connection.ConnectionGeneration, CancellationToken.None);
+                request.Connection.ConnectionGeneration, CancellationToken.None, request.Connection);
         }
         catch (GameZoneAuthorizationRejectedException error)
         {
@@ -201,6 +201,11 @@ internal sealed partial class GameMapBridge : IServiceRpcHandler
             seed = await server.PrepareMapSeedAsync(selection.Character, request.Connection, host.Identity,
                 CancellationToken.None, preparation);
             businessCharacters[seed.Owner] = selection.Character;
+            moduleWorlds[seed.Owner] = selection.Owner;
+            var cards = server.MapCards.Read(seed.Owner.Key.AccountId, seed.Owner.Key.CharacterId);
+            seed = seed with { ReadyFrames = [.. seed.ReadyFrames,
+                .. PresentCards(selection.Owner, cards),
+                .. GuardianPackets.State(server.MapGuardians.Read(seed.Owner.Key.AccountId, seed.Owner.Key.CharacterId))] };
             businessSkills[seed.Owner] = seed.RegisteredSkills;
             var restoredTemporarySkills = ReadTemporarySkills(new(true, seed.PersistentSceneBuffs
                 .Where(b => b.DurationTenths != 0).GroupBy(b => b.EffectId).ToDictionary(g => g.Key, g => g.Max(b => b.Stack))), seed.RegisteredSkills);
@@ -284,6 +289,7 @@ internal sealed partial class GameMapBridge : IServiceRpcHandler
                 request.Connection.ConnectionGeneration, seed.MapClientId);
             throw;
         }
+        await PresentGuildAsync(selection.Owner, seed.Owner.Key.CharacterId, seed.MapClientId).ConfigureAwait(false);
         return new(new(seed.Owner, admission.Actor, request.Connection, Interlocked.Increment(ref routeGeneration),
             admission.Actor.Scene.Authority, operation), proof, 1);
     }

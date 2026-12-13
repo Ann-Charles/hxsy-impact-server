@@ -2,6 +2,22 @@ namespace Impact.Server.Domain;
 
 public sealed partial class CandidateCombatEffectRuntime
 {
+    public IReadOnlyList<ushort> SceneSkillBar(CombatEffectEntity entity)
+        => owners.TryGetValue(entity, out var state) ? SceneSkillBar(state) : [];
+
+    private IReadOnlyList<ushort> SceneSkillBar(Owner state)
+    {
+        ushort[]? bar = null;
+        foreach (var instance in state.Effects.Snapshot)
+        {
+            if (ProgramOf(instance)?.SceneSkillBar is not { Count: > 0 } current) continue;
+            if (current.Count != 6 || bar is not null && !bar.SequenceEqual(current))
+                throw new Gap("scene-skill-bar-source-conflict");
+            bar ??= current.ToArray();
+        }
+        return bar is null ? [] : Array.AsReadOnly(bar);
+    }
+
     // Instance membership is the grant lifetime. Stacks, duplicate sources,
     // refresh, removal and expiry use the ordinary effect graph, not a timer.
     public IReadOnlyDictionary<ushort, ushort> TemporarySkills(CombatEffectEntity entity)

@@ -16,6 +16,11 @@ public sealed partial class LocalServer
         ?? throw new InvalidOperationException("Map requires the unique online Game asset authority.");
     internal GameCharacterLifecycle MapCharacters => CharacterLifecycle;
     internal InventoryStore MapInventory => inventory;
+    internal AccountBankStore MapAccountBank => new(store.DatabasePath);
+    internal AccountCardStore MapCards => new(store.DatabasePath, BenefitResources, MapInventory.GetDefinition);
+    internal GuardianStore MapGuardians => new(store.DatabasePath, BenefitResources);
+    internal GuildStore MapGuilds => new(store.DatabasePath);
+    internal PlayerMailStore MapPlayerMail => new(store.DatabasePath,inventory.GetDefinition);
     internal ItemMallStore MapMall => mall;
     internal PlayerWeaponResourceStore MapWeapons => weaponResources
         ?? throw new InvalidDataException("Canonical equipment calculation is unavailable.");
@@ -41,6 +46,7 @@ public sealed partial class LocalServer
             : SkillHotbarPlanner.MainBarValues(skillCatalog, CharacterInitialProfile.Create(checked((uint)character.ClassId)));
     internal GmGameplayServices? MapGmGameplay => gmGameplay;
     internal CostumeServices? MapCostumes => costumes;
+    internal TreasureIndexExchangeStore? MapTreasureIndexExchanges => treasureIndexExchanges;
     internal CharacterAppearanceStore? MapCharacterAppearance => characterAppearance;
     internal CharacterProgressStore MapProgress => progress;
     internal CharacterStatPointStore MapStatPoints => statPoints
@@ -50,6 +56,8 @@ public sealed partial class LocalServer
     internal ClientWeaponGemCatalog MapGems => LazyInitializer.EnsureInitialized(ref mapGemCatalog, () => new(BenefitResources));
     private ClientNewbieBenefitCatalog? mapBenefits;
     internal ClientNewbieBenefitCatalog MapBenefits => LazyInitializer.EnsureInitialized(ref mapBenefits, () => new(BenefitResources));
+    private ClientAchievementCatalog? mapAchievements;
+    internal ClientAchievementCatalog MapAchievements => LazyInitializer.EnsureInitialized(ref mapAchievements, () => new(BenefitResources));
     private readonly Lazy<ClientResourceCatalog> benefitResources = new(() => clientResources ?? ClientResourceIdentity.OpenData(options.Workspace));
     internal ClientResourceCatalog BenefitResources => benefitResources.Value;
     internal WeaponExpertServices MapExpert => weaponExpert ?? throw new InvalidDataException("Canonical weapon expert services are unavailable.");
@@ -81,6 +89,15 @@ public sealed partial class LocalServer
         await MapAssets.AttachAsync(character.AccountId, character.Id, connection.ConnectionGeneration, cancellationToken);
         if (preparation is not null) preparation.Owner = MapAssets.CaptureCommonOwner(game, character.AccountId, character.Id)
             ?? throw new InvalidDataException("Attached entry has no exact Game asset owner.");
+        if (MapPlayerMail.Pending(character.AccountId, character.Id) > 0)
+            await MapAssets.RunCommandAsync(character.AccountId, character.Id, "map-entry-player-mail", async () =>
+            {
+                var imported = await MapAssets.ExecuteStrictStorageAsync(character.Id, "player-mail-import", () => MapPlayerMail.Import(
+                    character.AccountId, character.Id, DateTimeOffset.UtcNow.ToUnixTimeMilliseconds()));
+                if (!MapAssets.TryRead(character.AccountId, character.Id, out _))
+                    await MapAssets.ReadAsync(character.AccountId, character.Id, cancellationToken);
+                return imported;
+            }, cancellationToken, storageLane: true);
         var resources = BenefitResources;
         var saved = locations.Get(character.AccountId, character.Id);
         var mapId = saved?.MapClientId ?? (ushort)2;
@@ -125,6 +142,17 @@ public sealed partial class LocalServer
                         Quests = restoredQuests
                     };
                 });
+            MapAssets.Mutate<bool>(character.AccountId, character.Id, context =>
+            {
+                var earned = MapAchievements.RestoreEarned(context.State.Profile.Achievements,
+                    context.State.Quests.Progress.Values.Where(p => p.Status == Impact.Server.Domain.Quests.QuestStatus.Completed)
+                        .Select(p => p.MissionId), DateTimeOffset.UtcNow.ToUnixTimeMilliseconds());
+                if (questServices?.SceneEvents is { } scenes)
+                    earned = MapAchievements.RestoreCompletedScenes(earned, context.State.Quests.CompletedSceneSources,
+                        scenes, DateTimeOffset.UtcNow.ToUnixTimeMilliseconds());
+                return new(context.State.Inventory, context.State.Profile with { Achievements = earned }, true)
+                    { Changed = !ReferenceEquals(earned, context.State.Profile.Achievements) };
+            });
             if (itemUseStore is not null) recovery = itemUseStore.Advance(character.AccountId, character.Id, DateTimeOffset.UtcNow.ToUnixTimeMilliseconds());
             if (adventureRoad is not null) adventureRoad.Store.Reconcile(character);
             if (weaponExpert is not null) weaponExpert.Store.Reconcile(character);
@@ -151,6 +179,8 @@ public sealed partial class LocalServer
         // has no delta with which to correct the client.
         var durableProfile = state.Profile;
         var profile = durableProfile with { CurrentHp = Math.Min(durableProfile.CurrentHp, durableProfile.MaxHp) };
+        Log($"Map admission health: character={character.Id}; owner_epoch={state.OwnerEpoch}; "
+            + $"loaded={beforeEntry.Profile.CurrentHp}/{beforeEntry.Profile.MaxHp}; qualified={profile.CurrentHp}/{profile.MaxHp}");
         var pendingTransfer = state.Quests.SceneTransfers.SingleOrDefault(value => !value.Completed);
         if (pendingTransfer is not null)
         {
@@ -202,7 +232,14 @@ public sealed partial class LocalServer
                 var expert = GameWeaponExpertBusiness.PrepareSkills(skillCatalog, weaponExpert.Effects,
                     profile with { WeaponExpert = WeaponExpertState.Empty, AdventureRoadNodes = [] }, profile, skillRegistrations, admissionQuests.Hotbars);
                 skillRegistrations = expert.Skills;
-                ready.AddRange(expert.Frames);
+                // Restore already-owned skills in the initial snapshot. S41655
+                // is reserved for a new learning event and triggers a toast.
+                var restoredAbilities = abilities.Concat(expert.Skills.Select(pair =>
+                    new InitialPlayerAbility(pair.Key, checked((byte)pair.Value))))
+                    .DistinctBy(ability => ability.SkillId).ToArray();
+                frames[34542] = [InventoryPackets.EquipmentState(state.Inventory, inventory.GetDefinition, restoredAbilities)];
+                ready.AddRange(expert.Frames.Where(frame => new PacketReader(frame).U16()
+                    != PlayerSkillRegistrationPackets.Message));
             }
             ready.Add(WeaponExpertPackets.State(profile.WeaponExpert));
             ready.Add(WeaponExpertPackets.Budget(checked((uint)character.Id),
@@ -247,9 +284,12 @@ public sealed partial class LocalServer
             CapturedUtcMs = seedCapturedUtc,
             CharacterName = character.Name,
             InitializationFrames = frames,
-            ReadyFrames = [.. CompleteMapReadyFrames(ready, questServices?.ReadStore, state), .. NewbieBenefitPackets.Snapshot(MapBenefits, state),
+            ReadyFrames = [.. CompleteMapReadyFrames(ready, questServices?.ReadStore, state, inventory.GetDefinition,
+                checked((uint)character.Id)), .. NewbieBenefitPackets.Snapshot(MapBenefits, state),
+                AchievementPackets.State(state.Profile.Achievements, MapAchievements.Points(state.Profile.Achievements)),
                 .. GameSceneEventBusiness.PendingClientTriggerReadyFrames(registrations.Quests.PendingClientTrigger)],
             PersistentItemBuffs = recovery?.ActiveBuffs ?? [],
+            QuestTransportUnlocked = new ClientQuestTransportPolicy(resources).Unlocked(state.Quests.Progress),
             Recovery = state.Recovery,
             PendingTransfer = pendingTransfer,
             SceneEvents = registrations.Registrations,
@@ -262,13 +302,18 @@ public sealed partial class LocalServer
     }
 
     internal static byte[][] CompleteMapReadyFrames(IReadOnlyList<byte[]> prefix, NativeQuestStore? quests,
-        CharacterAssetSnapshot state)
+        CharacterAssetSnapshot state, Func<uint, ItemDefinition?> definitions, uint actorId)
     {
         var initialization = quests is null ? [] : GameQuestBusiness.PrepareInitialization(quests, state);
         // Install history before MigrationDone builds native task views. Notify
         // those views after construction, without replacing tracking slots again.
-        return [.. prefix, .. initialization.Take(1), ZonePackets.MigrationDone(), .. initialization.Skip(1),
-            MailboxPackets.Counts(state.Profile.Mailbox, DateTimeOffset.UtcNow.ToUnixTimeMilliseconds())];
+        var held = quests is null ? [] : InventoryPackets.HeldItemQuantities(state.Inventory, definitions,
+            quests.ReadMemorySnapshot(state.Profile, state.Inventory, state.Quests).InventoryGoals
+                .Where(g => g.Kind is 2 or 10).Select(g => g.ItemId).ToHashSet());
+        return [.. prefix, .. initialization.Take(1), ZonePackets.MigrationDone(),
+            ActorStatePackets.RefreshOwnDisplay(actorId), .. initialization.Skip(1), .. held,
+            MailboxPackets.Counts(state.Profile.Mailbox, DateTimeOffset.UtcNow.ToUnixTimeMilliseconds()),
+            AchievementPackets.Titles(state.Profile.Achievements)];
     }
 
     // Called before any Map execution, after an actual Map reservation refusal,

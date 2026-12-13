@@ -127,7 +127,8 @@ public sealed partial class CharacterAssetCoordinator
             + profile.WeaponExpert.Weapons.Count + branches + allocations + profile.UnlockedFeatures.Count
             + profile.WeaponInfusion.Weapons.Count + profile.WeaponInfusion.Weapons.Values.Sum(s => (long)s.Count * 4)
             + profile.WeaponInfusion.PartnerStars.Count
-            + profile.UtilityAbilities.Count + profile.QuestEidolonRewards.Count + profile.EidolonGrowthRewards.Count;
+            + profile.UtilityAbilities.Count + profile.QuestEidolonRewards.Count + profile.EidolonGrowthRewards.Count
+            + profile.Achievements.Completed.Count + profile.Achievements.Titles.Count + 1;
         long records = 1 + inventory.Containers.Count + (long)inventory.Items.Count
             + recovery.Effects.Count + recovery.Cooldowns.Count + profileEntries + profile.Mailbox.Messages.Count * 2L;
         long bytes = 1024 + inventory.Containers.Count * 64L + inventory.Items.Count * 256L

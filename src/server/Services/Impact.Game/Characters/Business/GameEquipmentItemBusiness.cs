@@ -75,8 +75,36 @@ internal sealed class GameEquipmentItemBusiness(LocalServer server)
         var template = normal?.TemplateId ?? batch!.TemplateId;
         var parameter = normal?.Parameter ?? batch!.Parameter;
         var items = server.MapItemUse;
+        if (normal is not null && server.MapInventory.GetDefinition(template)?.ItemType == 63)
+            return new GameKeyCombineBusiness(server).Plan(context, source, normal);
         if (!source.Facts.ItemsAllowed)
             throw new ItemUseOperationException(ItemUseError.RequirementNotMet, "map-item-control-unavailable");
+        if (normal is not null && new Impact.Server.Persistence.ClientData.ClientQuestTransportPolicy(server.BenefitResources).Stones.Contains(template))
+        {
+            var stoneSlot = Resolve(context.State.Inventory, address);
+            var stone = context.State.Inventory.Items.SingleOrDefault(i => i.ContainerId == stoneSlot.ContainerId && i.Slot == stoneSlot.Slot);
+            if (stone is null || stone.CharacterId != source.Binding.Owner.Key.CharacterId || stone.TemplateId != template
+                || normal.Field56 != 0 || normal.Field58 != 0 || normal.Field60 != 0 || parameter.Length != 0
+                || normal.TargetActorId != 0 && normal.TargetActorId != source.Binding.Actor.ActorId)
+                throw new InvalidDataException("传送石来源不匹配，请刷新背包。");
+            return MapMutation(context, new CharacterAssetMutation<bool>(context.State.Inventory, context.State.Profile, true) { Changed = false },
+                [ChannelTextPackets.Literal("传送石用于任务目标或地图NPC、怪物的寻路传送，请点击目标并确认传送；右键查看用法不消耗传送石。")]);
+        }
+        if (normal is not null && items.NativeWindowItem(template) is not null)
+        {
+            if (normal.Field56 != 0 || normal.Field58 != 0 || normal.Field60 != 0 || parameter.Length != 0
+                || normal.TargetActorId != 0 && normal.TargetActorId != source.Binding.Actor.ActorId
+                || source.Facts.InCombat || !source.Facts.CharacterProgressAllowed)
+                throw new ItemUseOperationException(ItemUseError.RequirementNotMet, "native-window-item-context-unavailable");
+            var maps = server.MapNpcInteractions?.Transport.UnlockedMapIds
+                ?? throw new InvalidDataException("transport-window-resources-unavailable");
+            var opened = items.PlanNativeWindowMemory(context, source.Binding.Owner.Key.CharacterId,
+                Resolve(context.State.Inventory, address), template, source.Facts.CapturedUtcMs, Health(source.Facts));
+            if (opened.Result != 6) throw new InvalidDataException("native-window-unmapped");
+            var windowFrames = InventoryStatePublisher.Prepare(context.State.Inventory, opened.Inventory, server.MapInventory.GetDefinition)
+                .Append(TransportPackets.Open(maps, 0)).ToArray();
+            return MapMutation(context, opened, windowFrames, new() { RequireOutOfCombat = true });
+        }
         if (normal is not null && server.MapInventory.GetDefinition(template)?.ItemType == 64)
             return EnchantCostume(context, source, normal, RequireCharacter(character, source));
         if (normal is not null && items.WeaponClassReset(template) is not null)

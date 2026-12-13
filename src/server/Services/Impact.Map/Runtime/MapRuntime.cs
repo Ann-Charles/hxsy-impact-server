@@ -77,6 +77,7 @@ public sealed partial class MapRuntime : IAsyncDisposable
         internal CancellationTokenSource? MaintenanceStop;
         internal Task? Maintenance;
         internal uint GatherActionId;
+        internal bool QuestTransportUnlocked = seed.QuestTransportUnlocked;
         internal long CostSequence;
         internal long BusinessSequence;
         internal SemaphoreSlim BusinessTurn { get; } = new(1, 1);

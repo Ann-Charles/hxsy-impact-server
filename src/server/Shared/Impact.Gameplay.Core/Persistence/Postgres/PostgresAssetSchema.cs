@@ -37,7 +37,7 @@ public static class PostgresAssetSchema
                     character_id bigint NOT NULL REFERENCES characters(id),
                     container_id integer NOT NULL CHECK(container_id BETWEEN 0 AND 65535),
                     capacity integer NOT NULL CHECK(capacity BETWEEN 1 AND 65535),
-                    kind integer NOT NULL CHECK(kind IN (0,1,2,5)),
+                    kind integer NOT NULL CHECK(kind IN (0,1,2,4,5)),
                     group_id integer NOT NULL CHECK(group_id BETWEEN 0 AND 65535),
                     PRIMARY KEY(character_id,container_id), UNIQUE(character_id,kind,group_id));
                 CREATE TABLE "{schema}".inventory_items(

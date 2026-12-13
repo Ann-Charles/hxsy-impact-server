@@ -30,7 +30,12 @@ public enum ArchiveBusinessOperation
     GroundExpiryCandidates, QuestInventoryGoalsRead, QuestItemTransfersRead,
     SessionInitialize, StrengtheningInitialGold,
     GmQuestRetestPreview, GmQuestRetestApply,
-    GmOfflineMapMovePreview, GmOfflineMapMoveApply
+    GmOfflineMapMovePreview, GmOfflineMapMoveApply,
+    AccountBankRead, AccountBankTransferPrepared,
+    AccountCardRead, AccountCardLearn, AccountCardEdit,
+    GuardianRead, GuardianChange,
+    GuildRead, GuildCreate,
+    PlayerMailPending, PlayerMailSend, PlayerMailImport, GuildUpdate, PlayerMailClaim
 }
 
 public enum ArchiveStoreKind { Business, Mall }

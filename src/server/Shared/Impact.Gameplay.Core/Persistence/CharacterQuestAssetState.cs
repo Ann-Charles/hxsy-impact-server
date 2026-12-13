@@ -51,6 +51,7 @@ public sealed record CharacterQuestAssetState
     public IReadOnlyList<QuestSceneTransferAsset> SceneTransfers { get; init; } = [];
     public IReadOnlyList<QuestItemSceneAsset> ItemSceneEvents { get; init; } = [];
     public IReadOnlyList<CharacterSceneEventAssetProgress> SceneEventProgress { get; init; } = [];
+    public IReadOnlyList<CompletedSceneEventSource> CompletedSceneSources { get; init; } = [];
     public IReadOnlyList<CharacterSceneEventPending> PendingSceneEvents { get; init; } = [];
     public Impact.Map.Runtime.SceneClientTriggerPending? PendingClientTrigger { get; init; }
     public IReadOnlyList<CharacterSceneEventRetirementReceipt> SceneEventRetirements { get; init; } = [];
@@ -80,7 +81,8 @@ public sealed record CharacterQuestAssetState
         var runtimeSources = SceneEventProgress.Where(p => p.Origin.Kind == Impact.Map.Runtime.MapSceneEventOriginKind.Runtime)
             .Select(p => p.Origin.OriginIdentity).ToHashSet();
         var activeRuntimeSources = SceneEventProgress.Count(p => p.Origin.Kind == Impact.Map.Runtime.MapSceneEventOriginKind.Runtime && !p.Progress.Completed);
-        if (Progress.Any(p => p.Key != p.Value.MissionId || p.Key == 0 || !Enum.IsDefined(p.Value.Status) || p.Value.Revision < 1)
+        if (CompletedSceneSources.Count > MaximumTerminalSceneGraphs || CompletedSceneSources.Any(p => p.MapId == 0 || p.RootEventId == 0 || p.Steps <= 0)
+            || Progress.Any(p => p.Key != p.Value.MissionId || p.Key == 0 || !Enum.IsDefined(p.Value.Status) || p.Value.Revision < 1)
             || Objectives.Any(p => p.Key.MissionId == 0 || p.Key.SourceSlot < 0 || p.Value < 0 || !Progress.ContainsKey(p.Key.MissionId))
             || EventReceipts.Any(p => !Enum.IsDefined(p.Key.Kind) || p.Key.SourceId == Guid.Empty || p.Value == 0)
             || SceneEvents.Any(p => p.Key != p.Value.Key || p.Key.MissionId == 0 || !Enum.IsDefined(p.Key.Phase)
@@ -127,6 +129,7 @@ public sealed record CharacterQuestAssetState
             RetiredQuestSceneSources = Array.AsReadOnly(RetiredQuestSceneSources.ToArray()),
             ItemSceneEvents = Array.AsReadOnly(ItemSceneEvents.ToArray()), SceneBuffs = SceneBuffs.ToFrozenDictionary(),
             SceneEventProgress = Array.AsReadOnly(SceneEventProgress.Select(p => p.Freeze()).ToArray()),
+            CompletedSceneSources = Array.AsReadOnly(CompletedSceneSources.Distinct().ToArray()),
             PendingSceneEvents = Array.AsReadOnly(PendingSceneEvents.ToArray()),
             SceneEventRetirements = Array.AsReadOnly(SceneEventRetirements.ToArray()),
             DeathWatermarks = DeathWatermarks.ToFrozenDictionary(),
@@ -244,13 +247,13 @@ public sealed record CharacterQuestAssetState
     }
     public long RetainedRecords => checked(Progress.Count + Objectives.Count + EventReceipts.Count * 2L
         + SceneEvents.Count + RetiredQuestSceneSources.Count + SceneTransfers.Count + ItemSceneEvents.Count + SceneBuffs.Count + DeathWatermarks.Count
-        + SceneEventProgress.Sum(p => 1L + p.Progress.Pending.Count)
+        + SceneEventProgress.Sum(p => 1L + p.Progress.Pending.Count) + CompletedSceneSources.Count
         + (PendingSceneEvents.Count + 63L) / 64 + SceneEventRetirements.Count + (PendingClientTrigger is null ? 0 : 1)
         + HotbarPackets.BarCount * HotbarPackets.SlotsPerBar + PendingExperienceAudits.Count);
     // Conservative accounting, not a CLR heap measurement.
     public long EstimatedRetainedBytes => checked(Progress.Count * 160L + Objectives.Count * 128L
         + EventReceipts.Count * 224L + (SceneEvents.Count + RetiredQuestSceneSources.Count) * 256L + SceneTransfers.Count * 256L + ItemSceneEvents.Count * 224L + SceneBuffs.Count * 160L + DeathWatermarks.Count * 128L
-        + SceneEventProgress.Sum(p => 512L + p.Progress.Pending.Count * 96L)
+        + SceneEventProgress.Sum(p => 512L + p.Progress.Pending.Count * 96L) + CompletedSceneSources.Count * 32L
         + PendingSceneEvents.Count * 48L + (PendingSceneEvents.Count == 0 ? 0 : 64L) + SceneEventRetirements.Count * 768L
         + (PendingClientTrigger is null ? 0 : 1536L)
         + HotbarPackets.BarCount * HotbarPackets.SlotsPerBar * 32L + PendingExperienceAudits.Count * 192L + 512);

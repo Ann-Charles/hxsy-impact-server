@@ -305,6 +305,8 @@ public sealed record CandidateCombatEffectProgram(CurrentCombatEffectDefinition 
     internal bool FiniteOwnerCleanupEvent { get; init; }
     public IReadOnlyList<CurrentCombatEffectMacro> BasicAttributes { get; init; } = [];
     public IReadOnlyList<ushort> GrantedSkills { get; init; } = [];
+    // Current 2139 source-owned scene bar, preserving all six positions.
+    public IReadOnlyList<ushort> SceneSkillBar { get; init; } = [];
     public IReadOnlyDictionary<ushort, ushort> SwappedSkills { get; init; } = new Dictionary<ushort, ushort>();
     public IReadOnlyList<CandidateLimitedSkillGrant> LimitedSkillGrants { get; init; } = [];
     public Func<ushort, IReadOnlyList<int>>? LevelAttributeBasis { get; init; }

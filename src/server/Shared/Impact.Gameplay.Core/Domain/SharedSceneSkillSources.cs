@@ -5,6 +5,13 @@ public sealed partial class SharedSceneInstance
     private readonly Dictionary<ScenePlayerLease, long> skillSourceChanges = new();
     private long skillSourceRevision;
 
+    public IReadOnlyList<ushort> ReadMapSceneSkillBar(ScenePlayerLease owner)
+    {
+        lock (gate)
+            return TryPlayer(owner, out _) && combatEffectOwners.TryGetValue(new(owner.ActorId, owner.Token), out var runtime)
+                ? runtime.SceneSkillBar(new(owner.ActorId, owner.Token)) : [];
+    }
+
     public IReadOnlyDictionary<ushort, ushort> ReadMapTemporarySkills(ScenePlayerLease owner,
         IReadOnlyDictionary<ushort, ushort>? permanent = null)
     {

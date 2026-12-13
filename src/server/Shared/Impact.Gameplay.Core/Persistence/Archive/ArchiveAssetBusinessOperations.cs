@@ -38,7 +38,13 @@ public static class ArchiveAssetBusinessOperations
             or ArchiveBusinessOperation.GmGrantReplay or ArchiveBusinessOperation.GmGrantHistory
             or ArchiveBusinessOperation.GmGrantPrepared or ArchiveBusinessOperation.GmQuestRetestPreview
             or ArchiveBusinessOperation.GmQuestRetestApply or ArchiveBusinessOperation.GmOfflineMapMovePreview
-            or ArchiveBusinessOperation.GmOfflineMapMoveApply)) return false;
+            or ArchiveBusinessOperation.GmOfflineMapMoveApply or ArchiveBusinessOperation.AccountBankRead
+            or ArchiveBusinessOperation.AccountBankTransferPrepared or ArchiveBusinessOperation.AccountCardRead
+            or ArchiveBusinessOperation.AccountCardLearn or ArchiveBusinessOperation.AccountCardEdit
+            or ArchiveBusinessOperation.GuardianRead or ArchiveBusinessOperation.GuardianChange
+            or ArchiveBusinessOperation.GuildRead or ArchiveBusinessOperation.GuildCreate
+            or ArchiveBusinessOperation.PlayerMailPending or ArchiveBusinessOperation.PlayerMailSend or ArchiveBusinessOperation.PlayerMailImport
+            or ArchiveBusinessOperation.GuildUpdate or ArchiveBusinessOperation.PlayerMailClaim)) return false;
         var configured = Volatile.Read(ref services)
             ?? throw new InvalidOperationException("Archive asset operations require the canonical catalog composition.");
         if (!target.IsPostgres || target.RuntimePublicationEnabled || target.IsArchive)
@@ -49,6 +55,36 @@ public static class ArchiveAssetBusinessOperations
         var grants = new GmItemGrantStore(target, inventory, configured.Grants.Resolve);
         switch (operation)
         {
+            case ArchiveBusinessOperation.GuildUpdate:
+                result = new GuildStore(target).Update(account,character,Decode<GuildUpdate>(arguments)); return true;
+            case ArchiveBusinessOperation.PlayerMailPending:
+                result = new PlayerMailStore(target).Pending(account,character); return true;
+            case ArchiveBusinessOperation.PlayerMailSend:
+                result = new PlayerMailStore(target,configured.Items.GetItem).Send(account,character,Decode<PlayerMailSend>(arguments)); return true;
+            case ArchiveBusinessOperation.PlayerMailClaim:
+                result = new PlayerMailStore(target,configured.Items.GetItem).Claim(account,character,Decode<PlayerMailClaim>(arguments)); return true;
+            case ArchiveBusinessOperation.PlayerMailImport:
+                result = new PlayerMailStore(target).Import(account,character,Decode<Time>(arguments).NowUtcMs); return true;
+            case ArchiveBusinessOperation.GuildRead:
+                result = new GuildStore(target).Read(account,character); return true;
+            case ArchiveBusinessOperation.GuildCreate:
+                result = new GuildStore(target).Create(account,character,Decode<GuildCreate>(arguments)); return true;
+            case ArchiveBusinessOperation.GuardianRead:
+                result = new GuardianStore(target, configured.Resources).Read(account, character); break;
+            case ArchiveBusinessOperation.GuardianChange:
+                result = new GuardianStore(target, configured.Resources).Change(account, character, Decode<GuardianAction>(arguments)); break;
+            case ArchiveBusinessOperation.AccountCardRead:
+                result = new AccountCardStore(target, configured.Resources, configured.Items.GetItem).Read(account, character); break;
+            case ArchiveBusinessOperation.AccountCardLearn:
+                result = new AccountCardStore(target, configured.Resources, configured.Items.GetItem).Learn(account, character, Decode<CardItemUse>(arguments)); break;
+            case ArchiveBusinessOperation.AccountCardEdit:
+                result = new AccountCardStore(target, configured.Resources, configured.Items.GetItem).Edit(account, character, Decode<CardDeckEdit>(arguments)); break;
+            case ArchiveBusinessOperation.AccountBankRead:
+                result = new AccountBankStore(target).Read(account, character); break;
+            case ArchiveBusinessOperation.AccountBankTransferPrepared:
+                var bankPlan = Decode<AccountBankPrepared>(arguments);
+                AccountBankInventory.Validate(bankPlan.AfterAccount, configured.Items.GetItem);
+                result = new AccountBankStore(target).Commit(account, character, bankPlan); break;
             case ArchiveBusinessOperation.GmOfflineMapMovePreview:
                 var moveSelection = Decode<GmOfflineMapMoveSelection>(arguments);
                 GmOfflineMapMoveStore.Validate(moveSelection);

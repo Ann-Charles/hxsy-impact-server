@@ -15,7 +15,8 @@ internal sealed partial class MapCommonRpcHandler
             if (!request.IsCharacterMenuExit) return false;
             lock (route.Gate) if (route.PendingMenuExitAt is not null || route.MenuExitConfirmed) return true;
             var state = await runtime.ReadMenuExitStateAsync(route.Binding.Actor, CancellationToken.None).ConfigureAwait(false);
-            if (state is null || !state.IsAlive || state.InCombat)
+            if (state is null || !state.IsAlive || state.InCombat
+                || !await runtime.SetMenuExitSittingAsync(route.Binding.Actor, true, output, CancellationToken.None).ConfigureAwait(false))
             { await output.SendAsync(SessionExitPackets.Cancellation(), CancellationToken.None).ConfigureAwait(false); return true; }
             lock (route.Gate) route.PendingMenuExitAt = state.Elapsed;
             await output.SendAsync(SessionExitPackets.Countdown(), CancellationToken.None).ConfigureAwait(false);
@@ -29,7 +30,7 @@ internal sealed partial class MapCommonRpcHandler
         if (channelChange) return false;
         TimeSpan? started; lock (route.Gate) started = route.PendingMenuExitAt;
         if (started is null) return true;
-        var current = await runtime.ReadMenuExitStateAsync(route.Binding.Actor, CancellationToken.None).ConfigureAwait(false);
+        var current = await runtime.ReadMenuExitStateAsync(route.Binding.Actor, CancellationToken.None, requireSitting: true).ConfigureAwait(false);
         if (current is null || !current.IsAlive || current.InCombat || current.Elapsed - started.Value < TimeSpan.FromSeconds(10))
         { await CancelMenuExitAsync(route).ConfigureAwait(false); return true; }
         lock (route.Gate)
@@ -48,6 +49,7 @@ internal sealed partial class MapCommonRpcHandler
             if (route.MenuExitConfirmed || route.PendingMenuExitAt is null) return;
             route.PendingMenuExitAt = null;
         }
+        await runtime.SetMenuExitSittingAsync(route.Binding.Actor, false, route.Connection!, CancellationToken.None).ConfigureAwait(false);
         await route.Connection!.SendAsync(SessionExitPackets.Cancellation(), CancellationToken.None).ConfigureAwait(false);
     }
     private void StartMenuWatch(Route route)
@@ -67,7 +69,7 @@ internal sealed partial class MapCommonRpcHandler
             while (await timer.WaitForNextTickAsync(cancellationToken).ConfigureAwait(false))
             {
                 lock (route.Gate) if (route.PendingMenuExitAt is null || route.MenuExitConfirmed) return;
-                var state = await runtime.ReadMenuExitStateAsync(route.Binding.Actor, cancellationToken).ConfigureAwait(false);
+                var state = await runtime.ReadMenuExitStateAsync(route.Binding.Actor, cancellationToken, requireSitting: true).ConfigureAwait(false);
                 if (state is null || !state.IsAlive || state.InCombat)
                 {
                     using var scope = route.Connection!.BeginPublicationScope(0);

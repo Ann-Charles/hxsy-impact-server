@@ -70,6 +70,15 @@ public sealed partial class MapRuntime
                 }
                 return true;
             }
+            // .63 registrations14116152B/141161562. The first card release
+            // owns collection/decks only; refuse battle inputs without ending
+            // the native session or inventing a match/result.
+            if (message is 52674 or 56584)
+            {
+                await output.SendBatchAsync([RequestFailurePackets.Failure(message),
+                    ChannelTextPackets.Literal("卡牌对战将在后续批次开放，当前可学习卡片和编辑牌组。")], cancellationToken);
+                return true;
+            }
             if (message == PlayerActionRequests.ActionMessage)
             {
                 var action = PlayerActionRequests.Parse(reader);
@@ -115,6 +124,16 @@ public sealed partial class MapRuntime
             // unsupported startup message into a fatal scene input failure.
             if (!IsMapGameplayMessage(message)) return false;
             if (!actor.Ready) throw new InvalidDataException("Map gameplay arrived before native scene-ready.");
+            if (message == MountPackets.CancelBuffMessage)
+            {
+                var effect = reader.U32(); reader.End();
+                if (actor.Scene.Definition.World.TryReadPlayerState(actor.Lease, out var state, out _)
+                    && state.Mount?.Source.Definition.EffectId == effect)
+                    await HandleMountAsync(actor, false, output, cancellationToken);
+                else
+                    await output.SendAsync(RequestFailurePackets.Failure(message), cancellationToken);
+                return true;
+            }
             if (message == MountPackets.RequestMessage)
             {
                 await HandleMountAsync(actor, MountPackets.Read(reader), output, cancellationToken);
@@ -293,6 +312,9 @@ public sealed partial class MapRuntime
     {
         var output = string.Join(',', frames.Select(frame => $"{BinaryPrimitives.ReadUInt16LittleEndian(frame)}/{frame.Length}"));
         log($"Map entry frames: actor={actor.Admission.Actor.ActorId}; map={actor.Seed.MapClientId}; request={request}; output={output}");
+        if (request is 49132 or 15433 && actor.Scene.Definition.World.TryReadPlayerState(actor.Lease, out var player, out _))
+            log($"Map entry health: actor={actor.Lease.ActorId}; request={request}; seed={actor.Seed.CurrentHp}/{actor.Seed.Profile.MaxHp}; "
+                + $"live={player.CurrentHp}/{player.MaxHp}");
     }
 
     private async Task ObserveNativeMovementAsync(ActorEntry actor, MovementRequest movement,
@@ -309,7 +331,7 @@ public sealed partial class MapRuntime
         or MovementRequests.MoveMessage or CombatRequests.OrdinaryAttackMessage or CombatRequests.TargetedSkillMessage
         or CombatRequests.CenteredSkillMessage or CombatRequests.StopKeepingMessage or CombatRequests.ReleasePreparationMessage
         or TargetSelectionRequests.SelectionMessage or SummonFormRequests.Message or GroundTreasurePackets.PickUpMessage
-        or MountPackets.RequestMessage or EidolonRequests.CommandMessage or EidolonRequests.StanceMessage;
+        or MountPackets.RequestMessage or MountPackets.CancelBuffMessage or EidolonRequests.CommandMessage or EidolonRequests.StanceMessage;
 
     public async Task StopObserverAsync(SceneActorIdentity identity, CancellationToken cancellationToken)
     {
@@ -320,7 +342,12 @@ public sealed partial class MapRuntime
         // Retained recovery/event results may still need to publish through
         // this view while BeginActorRetirement waits for their actual proofs.
         // RetireActor owns final view disposal after those sources settle.
-        if (actor.View is not null) await actor.View.StopObservingAsync().AsTask().WaitAsync(cancellationToken);
+        if (actor.View is not null)
+        {
+            await actor.View.StopObservingAsync().AsTask().WaitAsync(cancellationToken);
+            if (actor.Output is { IsClosed: false } output)
+                await actor.View.ClearMapMarkersAsync(output, cancellationToken).ConfigureAwait(false);
+        }
     }
 
     private sealed record PendingRecallCast(ushort SkillId, uint CooldownTenths, long CompletesAtUtcMs,

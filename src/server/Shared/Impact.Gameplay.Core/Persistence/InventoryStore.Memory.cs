@@ -45,7 +45,13 @@ public sealed partial class InventoryStore
         var sourceContainer = before.Containers.SingleOrDefault(c => c.Id == source.ContainerId);
         var targetContainer = automaticUnequip ? null : before.Containers.SingleOrDefault(c => c.Id == target.ContainerId);
         if (sourceContainer?.Kind == InventoryContainerKind.BagExpansion || targetContainer?.Kind == InventoryContainerKind.BagExpansion)
-            return BagExpansionInventory.Move(before, character, source, target, automaticUnequip, quantity, GetDefinition);
+        {
+            var personal = (sourceContainer?.Kind == InventoryContainerKind.BagExpansion && sourceContainer.GroupId == 4)
+                || (targetContainer?.Kind == InventoryContainerKind.BagExpansion && targetContainer.GroupId == 4);
+            return BagExpansionInventory.Move(before, character, source, target, automaticUnequip, quantity, GetDefinition,
+                personal ? InventoryContainerKind.Bank : InventoryContainerKind.Bag,
+                InventoryContainerKind.BagExpansion, personal ? (ushort)4 : (ushort)0);
+        }
         var items = before.Items.ToDictionary(i => i.InstanceId);
         void RelocateMemory(InventoryItem item, InventorySlot destination)
             => items[item.InstanceId] = items[item.InstanceId] with { ContainerId = destination.ContainerId, Slot = destination.Slot };

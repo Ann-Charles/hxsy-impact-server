@@ -31,8 +31,10 @@ public sealed partial class ClientEffectCommandFactory
         Register(EffectCommandFamily.ChildEffect, DecodeTriggeredEffectSpell, 1999);
         Register(EffectCommandFamily.SpellGroup, DecodeSpellPresentation, 2302);
         Register(EffectCommandFamily.SpellGroup, DecodeTemporarySkillGrant, 2301, 2304);
+        Register(EffectCommandFamily.SpellGroup, DecodeSceneSkillBar, 2139);
         Register(EffectCommandFamily.SpellGroup, DecodeLimitedSkillGrant, 2006);
         Register(EffectCommandFamily.SceneEvent, DecodeSceneEvent, 1076);
+        Register(EffectCommandFamily.StateMarker, DecodeStateMarker, 2003);
         Register(EffectCommandFamily.SceneEvent, DecodeScriptText, 1077, 1078);
         Register(EffectCommandFamily.Shield, DecodeHealthFloor, 7022);
         Register(EffectCommandFamily.Shield, DecodeDamageTransfer, 2075);
@@ -162,6 +164,7 @@ public sealed partial class ClientEffectCommandFactory
             GeneratedStart = plan.Generated.AsReadOnly(), PreventRepeat = plan.Generated.Count != 0,
             BasicAttributes = plan.BasicAttributes.AsReadOnly(), AttributeDamageRateLimit = plan.DamageRateLimit,
             GrantedSkills = plan.GrantedSkills.Distinct().Order().ToArray(),
+            SceneSkillBar = Array.AsReadOnly(plan.SceneSkillBar.ToArray()),
             SwappedSkills = new ReadOnlyDictionary<ushort, ushort>(plan.SwappedSkills),
             LimitedSkillGrants = plan.LimitedSkillGrants.ToArray(),
             AttributeAgainstTargetRateLimit = plan.AgainstTargetRateLimit,
@@ -200,6 +203,7 @@ public sealed partial class ClientEffectCommandFactory
         public List<CandidateGeneratedSystemEffectCommand> Generated { get; } = [];
         public List<CurrentCombatEffectMacro> BasicAttributes { get; } = [];
         public List<ushort> GrantedSkills { get; } = [];
+        public List<ushort> SceneSkillBar { get; } = [];
         public Dictionary<ushort, ushort> SwappedSkills { get; } = new();
         public List<CandidateLimitedSkillGrant> LimitedSkillGrants { get; } = [];
         public List<CandidateEffectSpellGroupCommand> SpellGroups { get; } = [];
@@ -209,6 +213,12 @@ public sealed partial class ClientEffectCommandFactory
         public int? AgainstTargetRateLimit { get; set; }
         public void Append(Emission other)
         {
+            if (other.SceneSkillBar.Count != 0)
+            {
+                if (SceneSkillBar.Count != 0 && !SceneSkillBar.SequenceEqual(other.SceneSkillBar))
+                    throw new InvalidDataException("scene-skill-bar-source-conflict");
+                if (SceneSkillBar.Count == 0) SceneSkillBar.AddRange(other.SceneSkillBar);
+            }
             Forms.AddRange(other.Forms);
             Rides.AddRange(other.Rides);
             Shields.AddRange(other.Shields);

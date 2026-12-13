@@ -10,6 +10,9 @@ var temporary = Path.Combine(workspace, "work", "tmp", "tests", "launcher-" + Gu
 Directory.CreateDirectory(temporary);
 var tests = new (string Name, Action Run)[]
 {
+    ("Language preferences preserve credentials and legacy defaults", TestLanguageSettings),
+    ("Language selector restores and saves choices", TestLanguageForm),
+    ("Language preparation updates both client INI files", TestLanguagePreparation),
     ("Missing settings and legacy account/path compatibility", TestLegacySettings),
     ("DPAPI remembered password survives a fresh store without plaintext persistence", TestPasswordRoundTrip),
     ("Saved credential independently decrypts with CurrentUser DPAPI and account entropy", TestIndependentDpapi),
@@ -31,7 +34,7 @@ var tests = new (string Name, Action Run)[]
     ("Client preparation still captures the runtime path", TestScriptOutput),
 };
 var failures = 0;
-foreach (var (name, run) in tests)
+foreach (var (name, run) in tests.Where(test => args.Length == 0 || args.Contains(test.Name)))
 {
     try
     {
@@ -46,6 +49,66 @@ foreach (var (name, run) in tests)
     }
 }
 return failures == 0 ? 0 : 1;
+
+void TestLanguageSettings()
+{
+    var path = CasePath("language-settings");
+    var store = new LauncherSettingsStore(path);
+    File.WriteAllText(path, JsonSerializer.Serialize(new { ClientPath = "F:/Synthetic/Impact", Account = "LanguageAccount" }));
+    Require(Required(store.Load()).Settings.Language == "TW", "Legacy settings lost the TW default");
+    store.Save("F:/Synthetic/Impact", "LanguageAccount", "Synthetic password 42!", true, "CN");
+    var ciphertext = ReadStored(path).ProtectedPassword;
+    store.SaveLanguage("F:/Other", "OtherAccount", "US");
+    var loaded = Required(store.Load());
+    Require(loaded.Settings.Language == "US" && loaded.Settings.ProtectedPassword == ciphertext
+        && loaded.Settings.Account == "LanguageAccount" && loaded.Password == "Synthetic password 42!", "Language selection changed credentials");
+    store.ForgetPassword();
+    Require(Required(store.Load()).Settings.Language == "US", "Password removal reset the selected language");
+    Expect<ArgumentException>(() => store.SaveLanguage("", "", "invalid"));
+    Require(Required(store.Load()).Settings.Language == "US", "Invalid language changed settings");
+    File.WriteAllText(path, JsonSerializer.Serialize(ReadStored(path) with { Language = "invalid" }));
+    Require(Required(store.Load()).Settings.Language == "TW", "Unknown saved language did not recover to TW");
+}
+
+void TestLanguageForm() => RunSta(() =>
+{
+    var fakeWorkspace = Path.Combine(temporary, "language-form");
+    var path = Path.Combine(fakeWorkspace, "work", "runtime", "launcher.json");
+    new LauncherSettingsStore(path).Save("F:/Synthetic/Impact", "LanguageAccount", "Synthetic password 42!", true, "CN");
+    using var form = new LauncherForm(fakeWorkspace);
+    var selector = FormField<ComboBox>(form, "language");
+    Require((string?)selector.SelectedValue == "CN" && selector.Items.Count == 8, "Language selector did not restore saved choice");
+    selector.SelectedValue = "TW";
+    Require(ReadStored(path).Language == "TW" && Required(new LauncherSettingsStore(path).Load()).Password == "Synthetic password 42!",
+        "Language selector failed to save choice while preserving credentials");
+    typeof(LauncherForm).GetMethod("SetBusy", BindingFlags.Instance | BindingFlags.NonPublic)!.Invoke(form, [true]);
+    Require(!selector.Enabled, "Language can change during preparation");
+});
+
+void TestLanguagePreparation() => RunSta(() =>
+{
+    var fakeWorkspace = Path.Combine(temporary, "language-preparation");
+    var scripts = Path.Combine(fakeWorkspace, "scripts", "dev");
+    var client = Path.Combine(fakeWorkspace, "source");
+    var bridge = Path.Combine(fakeWorkspace, "work", "build", "Impact.LocalPlatform");
+    Directory.CreateDirectory(scripts);
+    Directory.CreateDirectory(Path.Combine(client, "sysapi"));
+    Directory.CreateDirectory(bridge);
+    foreach (var script in new[] { "launcher_prepare.ps1", "prepare_local_client.ps1" })
+        File.Copy(Path.Combine(workspace, "scripts", "dev", script), Path.Combine(scripts, script));
+    File.WriteAllBytes(Path.Combine(client, "game.bin"), [0, 1, 2, 3]);
+    File.WriteAllBytes(Path.Combine(bridge, "XLSDKWinLibR.dll"), [0, 1, 2, 3]);
+    File.WriteAllText(Path.Combine(client, "client.ini"), "[Other]\r\nLocate=us\r\n");
+    File.WriteAllText(Path.Combine(client, "locate.ini"), "[Setting]\r\nLocate=US\r\n");
+    using var form = new LauncherForm(fakeWorkspace);
+    foreach (var language in LauncherSettingsStore.Languages.Keys)
+    {
+        var runtime = RunFormScript(form, "prepare_local_client.ps1", "-ClientPath", client, "-Language", language).GetAwaiter().GetResult();
+        foreach (var file in new[] { "client.ini", "locate.ini" })
+            Require(File.ReadAllText(Path.Combine(runtime, file)).Contains("Locate=" + language), "Prepared client language differs");
+    }
+    Require(File.ReadAllText(Path.Combine(client, "client.ini")).Contains("Locate=us"), "Client source language changed");
+});
 
 void TestLegacySettings()
 {

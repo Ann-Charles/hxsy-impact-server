@@ -10,6 +10,13 @@ public sealed class ClientNpcInteractionCatalog(ClientResourceCatalog resources)
     private readonly Lazy<ClientTransportCatalog> transport = new(() => new(resources));
     public ClientTransportCatalog Transport => transport.Value;
 
+    public bool IsBankNpc(uint biologyId)
+    {
+        var rows = resources.GetByClientId("C_Biology.ini", biologyId);
+        return biologyId != 0 && rows.Count == 1 && rows[0].Fields.Length == 71
+            && rows[0].Fields[10] == "3" && rows[0].Fields[48].Trim() == "#5##";
+    }
+
     // C_Biology col11 == 3 (friendly NPC) and col49 == "#6##" marks world transport crystals
     // that open TransportWnd (S14600) instead of a standard text dialogue.
     public bool IsTransportNpc(uint biologyId)

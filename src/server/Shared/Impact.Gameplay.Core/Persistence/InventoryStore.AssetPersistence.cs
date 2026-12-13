@@ -55,7 +55,11 @@ public sealed partial class InventoryStore
     internal static IReadOnlyList<(InventoryItem Item, InventorySlot Destination)> PlanAssetRelocations(
         long character, InventorySnapshot before, InventorySnapshot after)
     {
-        if (!before.Containers.SequenceEqual(after.Containers)) BagExpansionInventory.ValidateTransition(before, after);
+        if (!before.Containers.SequenceEqual(after.Containers))
+        {
+            CharacterBankInventory.ValidateTransition(before, after);
+            BagExpansionInventory.ValidateTransition(CharacterBankInventory.WithoutBank(before), CharacterBankInventory.WithoutBank(after));
+        }
         foreach (var snapshot in new[] { before, after })
         {
             var containers = snapshot.Containers.ToDictionary(c => c.Id);

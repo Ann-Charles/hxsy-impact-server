@@ -453,6 +453,8 @@ public sealed partial class CharacterAssetCoordinator : IAsyncDisposable
         QuestDisabledMissions = FreezeIds(profile.QuestDisabledMissions, prior?.QuestDisabledMissions),
         QuestTrackingSlots = profile.QuestTrackingSlots is null ? null : Impact.Server.Domain.Quests.QuestTracking.Freeze(profile.QuestTrackingSlots),
         FashionAbilities = profile.FashionAbilities.Freeze(),
+        Achievements = prior is not null && ReferenceEquals(profile.Achievements, prior.Achievements)
+            ? prior.Achievements : profile.Achievements.Freeze(),
         NewbieBenefits = prior is not null && ReferenceEquals(profile.NewbieBenefits, prior.NewbieBenefits)
             ? prior.NewbieBenefits : profile.NewbieBenefits.Freeze(),
         WeaponExpert = profile.WeaponExpert.Freeze(),

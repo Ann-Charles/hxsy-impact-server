@@ -24,10 +24,14 @@ public sealed partial class SharedSceneInstance
         var offset = 0f;
         if (source.Kind == ScenePlayerAirSkillKind.Glide)
         {
-            if (flight.Mode != 4 || owner.AirHeightReportedAt is not { } at || elapsed < at
-                || elapsed - at > LocalJumpState.MaximumReportAge) return false;
-            offset = owner.ReportedAirHeight - flight.HeightAt(elapsed);
-            if (Math.Abs(offset) > LocalJumpState.ReportHeightTolerance) return false;
+            // The accepted jump or glide already owns the trajectory. The skill
+            // may renew a glide in air; ordinary cooldown and cast admission still apply.
+            if (owner.AirHeightReportedAt is { } at && elapsed >= at
+                && elapsed - at <= LocalJumpState.MaximumReportAge)
+            {
+                offset = owner.ReportedAirHeight - flight.HeightAt(elapsed);
+                if (Math.Abs(offset) > LocalJumpState.ReportHeightTolerance) return false;
+            }
         }
         admission = new(new(owner.Actor.ActorId, owner.Token ?? owner.Incarnation), source, flight, offset);
         return true;

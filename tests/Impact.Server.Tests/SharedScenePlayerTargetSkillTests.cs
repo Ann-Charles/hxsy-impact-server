@@ -8,6 +8,36 @@ using Impact.Server.Protocol;
 
 internal static partial class SharedScenePlayerTargetSkillTests
 {
+    internal static void VerifyTwoHitLifetime()
+    {
+        VerifyFullImpactCutsAndEarlyDeath();
+        foreach (var hp in new uint[] { 1000, 25 })
+        {
+            var f = new Fixture(targetHp: hp);
+            var runtime = new CandidateCombatEffectRuntime(_ => new(null, "No effect"), (_, _, _) => null,
+                _ => 0, (_, _, _) => null);
+            runtime.RegisterOwner(new(f.Player.ActorId, f.Player.Token), SceneKnownEnchantState.KnownEmpty);
+            runtime.RegisterOwner(new(f.Target.Actor.ActorId, f.Target.Incarnation), SceneKnownEnchantState.KnownEmpty);
+            f.Profile = f.Profile with
+            {
+                EffectKeys = [false, true],
+                OrderedEffects = new(runtime, (context, _) => new(context.Profile.Attacker, TargetAttributes, EmptyElements),
+                    (_, _) => [], "Two-hit ordered damage lifetime")
+            };
+            Require(f.Begin(() => new(true), out _) is null, "Ordered two-hit cast was rejected.");
+            f.Clock.Advance(TimeSpan.FromMilliseconds(200));
+            Require(f.World.DispatchPlayerTargetSkills() == 1, "First auxiliary hit did not commit damage.");
+            f.Clock.Advance(TimeSpan.FromMilliseconds(200));
+            Require(f.World.DispatchPlayerTargetSkills() == (hp == 25 ? 0 : 1), "Second cut did not follow target lifetime.");
+            var cuts = f.World.Snapshot().PlayerSkillEvents!.Where(e => e.Kind == SceneOrdinaryCombatEventKind.CutCommitted).ToArray();
+            Require(cuts.Length == (hp == 25 ? 1 : 2) && cuts.Select(e => e.SliceIndex).SequenceEqual(Enumerable.Range(0, cuts.Length)),
+                "Ordered damage slices were omitted or duplicated.");
+            Require(cuts.All(e => TargetedSkillEventPackets.FromEvent(e).Any(p => Id(p) == SkillResultPackets.Message)),
+                "A committed hit lost its native damage result.");
+        }
+        Console.WriteLine("PASS two-hit damage and native results while alive; no extra hit after lethal first cut.");
+    }
+
     public static async Task Run()
     {
         VerifyDelayedCutsAndCooldown();

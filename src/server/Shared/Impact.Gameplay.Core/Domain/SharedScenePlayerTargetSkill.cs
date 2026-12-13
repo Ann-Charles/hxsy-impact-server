@@ -1598,6 +1598,8 @@ public sealed partial class SharedSceneInstance
         int index, int damage, SceneHealthChange? health, PlayerWeaponResourceReceipt? resources = null,
         CandidateEffectBatchResult? effects = null, IReadOnlyList<CurrentEffectBuffNotification>? buffNotifications = null)
     {
+        if (plan.Profile.HitOffsets.Count > 1)
+            Console.WriteLine($"Multi-hit event: actor={plan.Source.ActorId}; skill={plan.Profile.Definition.SkillId}; cast={plan.CastId}; target={plan.TargetActorId}; kind={kind}; slice={index + 1}/{plan.Profile.HitOffsets.Count}; damage={damage}; hp={health?.BeforeHp}->{health?.AfterHp}");
         if (kind == SceneOrdinaryCombatEventKind.Cancelled) CancelEidolonCombo(plan);
         if (kind == SceneOrdinaryCombatEventKind.Started) RecordStartedPlayerActivity(plan.Source);
         if (kind == SceneOrdinaryCombatEventKind.Started) QueueSkillCastEffects(plan);

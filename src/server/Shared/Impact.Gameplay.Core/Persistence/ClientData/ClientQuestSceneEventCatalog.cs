@@ -21,7 +21,7 @@ public sealed partial class ClientQuestSceneEventCatalog(ClientResourceCatalog r
         | SceneEventCapabilities.PlayerBuff | SceneEventCapabilities.Cinematic
         | SceneEventCapabilities.TriggerEvent | SceneEventCapabilities.Transport | SceneEventCapabilities.EventState
         | SceneEventCapabilities.GeneratorCount | SceneEventCapabilities.GeneratorControl | SceneEventCapabilities.Equipment
-        | SceneEventCapabilities.WorldAction;
+        | SceneEventCapabilities.WorldAction | SceneEventCapabilities.Achievement;
     private readonly ClientDefinitionCache<(uint Npc, uint Event), QuestSceneEventLookup> cache = new();
     private readonly ClientDefinitionCache<(uint Map, uint Event), QuestSceneEventLookup> mapCache = new();
     private readonly CurrentSkillEffectCatalog effects = new(resources);
@@ -143,6 +143,11 @@ public sealed partial class ClientQuestSceneEventCatalog(ClientResourceCatalog r
                     ? new ScenePlayCutScene(args[0]) : null;
             var n = new uint[args.Count];
             for (var i = 0; i < n.Length; i++) if (!uint.TryParse(args[i], NumberStyles.None, CultureInfo.InvariantCulture, out n[i])) return null;
+            if (macro == "Event_SetAchievement" && n.Length == 3 && n[0] > 0 && n[1] == 0 && n[2] == 0)
+            {
+                _ = new ClientAchievementCatalog(resources).Get(n[0]);
+                return new ScenePlayerAchievement(n[0]);
+            }
             if (macro == "Event_TriggerEvent" && n.Length == 3 && n[0] > 0 && n[1] <= 3600 && n[2] == 0)
                 return new SceneTriggerEvent(n[0], n[1]);
             // Positive finite milliseconds must fit the current signed DWORD.

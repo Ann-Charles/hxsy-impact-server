@@ -2,6 +2,10 @@ using Impact.Map.Runtime;
 
 namespace Impact.Server.Persistence;
 
+// Cold-read evidence projected from existing completed scene journal rows.
+// The row remains the durable source; this is not another completion ledger.
+public readonly record struct CompletedSceneEventSource(uint MapId, uint RootEventId, long Steps);
+
 // Packed values: a queued source has no compiled graph, cursor or per-root
 // collections until it enters the bounded active window.
 public readonly record struct CharacterSceneEventPending(Guid SourceId, uint MapId, uint EventId,

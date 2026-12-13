@@ -1,5 +1,9 @@
 # 完整文档目录
 
+2026-12-14：[趣事存档、公会状态、文字寄信与地图传送石](findings/social-travel-followup-20261214.md)。
+
+2026-12-13：[任务、邮件、趣事、称号及公会接线](findings/gameplay-followup-20261213.md)；[当前模块入口](modules/achievements-and-guilds.md)。
+
 [阅读导航](README.md) · [模块最新状态](project/status.md) · [历史分类](history/README.md)。这里列在用正文与分类索引；每篇归档原文由相应分类表列全，不把历史研究重复列作当前规范。
 
 ## 现行约定
@@ -42,6 +46,7 @@
 | [装备、品质、穿戴与永久属性](modules/equipment.md) |
 | [GM、运营与服务管理](modules/gm.md) |
 | [背包、道具与公共消耗](modules/inventory.md) |
+| [账号卡库、牌组与守护关系](modules/cards-and-guardians.md) |
 | [本地登录器与SDK桥接](modules/launcher.md) |
 | [角色系统邮箱](modules/mailbox.md) |
 | [生活技能、坐骑及其它未闭合玩法](modules/life-and-mounts.md) |

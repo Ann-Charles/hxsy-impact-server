@@ -30,6 +30,8 @@ public sealed partial class SharedSceneInstance
             entry = player;
         }
         if (!entry.Actor.IsAlive) return;
+        entry.NaturalRecoveryWasInCombat = true;
+        entry.NaturalRecoveryAt = null;
         var until = elapsed + TimeSpan.FromMilliseconds(policy.CombatExitDelayMilliseconds);
         if (until > entry.CombatUntil) entry.CombatUntil = until;
     }

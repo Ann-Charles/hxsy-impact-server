@@ -4,9 +4,9 @@ namespace Impact.Server.Persistence.ClientData;
 // catalogs. Database identity still validates both complete hashes on opening.
 public static class ClientResourceIdentity
 {
-    public const string GameSha256 = "2800d548e6ad9c4a2e71bc1ace97c1c0585b6962c4cf28fd598cb1a1ba843247";
-    public const string PackageIndexSha256 = "3821b30c953e45272ddaf381b32ca935fbd441a4ba89931c50aedec34771b9f3";
-    public const string DatabaseFileName = "impact_client_18_0_1_62_idx_3821b30c9f3.db";
+    public const string GameSha256 = "f4db40f6dd13eb4d3c366f7f0b1a52a4dca9c2e08f6f9ab1df89428e140bc7d2";
+    public const string PackageIndexSha256 = "a7c0f515eeb7846a4e6e001991d597ed31197f0dee15c1e9f2ca3580a37ba1b1";
+    public const string DatabaseFileName = "impact_client_18_0_1_63_idx_a7c0f515eeb7.db";
 
     public static string DataDirectory(string workspace) => Path.GetFullPath(Path.Combine(workspace, "work", "runtime", "Data"));
 

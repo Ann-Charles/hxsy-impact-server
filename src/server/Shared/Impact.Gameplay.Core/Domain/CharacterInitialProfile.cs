@@ -23,6 +23,7 @@ public sealed record CharacterInitialProfile(
 
     // Current player data +144, initialized by S4038 object +240; current-level remainder.
     public ulong Experience { get; init; }
+    public CharacterAchievements Achievements { get; init; } = CharacterAchievements.Empty;
     public PlayerStatPoints StatPoints { get; init; } = new();
     public NewbieBenefitState NewbieBenefits { get; init; } = new();
     public FashionAbilityState FashionAbilities { get; init; } = new();

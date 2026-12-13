@@ -168,6 +168,8 @@ internal static class CharacterProfilePersistence
                 case "Mailbox":
                     var mailbox = Read<CharacterMailbox>(node, key); mailbox.RequireOwner(characterId);
                     residual.Add(key, JsonSerializer.SerializeToNode(mailbox.Freeze())); break;
+                case "Achievements":
+                    residual.Add(key, JsonSerializer.SerializeToNode(Read<CharacterAchievements>(node, key).Freeze())); break;
                 case "QuestDisabledMissions": disabled = Read<uint[]>(node, key); ValidateList(disabled, key); break;
                 case "QuestRevivePoint": revive = node is null ? null : Read<QuestRevivePoint>(node, key); break;
                 case "ExtendedProperties": case "GuildMemberCurrency":
@@ -241,6 +243,7 @@ internal static class CharacterProfilePersistence
             profile.DivinePoints.Validate();
             if (profile.Mailbox is null) throw new InvalidDataException("Mailbox is null.");
             profile.Mailbox.RequireOwner(characterId);
+            _ = (profile.Achievements ?? throw new InvalidDataException("Achievements is null.")).Freeze();
             ValidateList(profile.QuestEidolonRewards, nameof(profile.QuestEidolonRewards));
             if (profile.QuestEidolonRewards.Count > 256 || profile.QuestEidolonRewards.Any(p => p == 0)
                 || profile.QuestEidolonMinimumLevel > 100 || profile.UtilityAbilities is null

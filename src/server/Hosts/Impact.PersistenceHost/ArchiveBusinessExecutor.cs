@@ -134,6 +134,16 @@ internal sealed class ArchiveBusinessExecutor(BusinessDatabaseTarget business,Bu
                 && !ArchiveManagementOperations.TryExecute(call.Operation,target,call.Arguments,call.AccountId,call.CharacterId,out value))
                 throw new ArchiveProtocolException(ArchiveFailureCode.Unsupported,"Closed business operation is not installed.");
         }}
+        catch(PlayerMailOperationException error)
+        {
+            return Reject(Result(call,ArchiveBusinessStatus.Rejected,null)
+                with {FailureKind=nameof(PlayerMailOperationException),Diagnostic=error.Error.ToString()});
+        }
+        catch(GuildOperationException error)
+        {
+            return Reject(Result(call,ArchiveBusinessStatus.Rejected,null)
+                with {FailureKind=nameof(GuildOperationException),Diagnostic=error.Error.ToString()});
+        }
         catch(EidolonOperationException error)
         {
             return Reject(Result(call,ArchiveBusinessStatus.Rejected,null)

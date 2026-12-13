@@ -87,6 +87,8 @@ public sealed partial class MapRuntime
             if (targetSkills is not null && skillCatalog is not null && mainWeaponCatalog is not null)
             {
                 var percent = sharedScene.PlayerFuryAttackPercent(sceneLease);
+                var equipment = ReadCombatEquipment(percent);
+                var weapon = equipment.Capability;
                 // This is the same server registration snapshot sent in S4480,
                 // never a client-provided rank or a re-grant during every cast.
                 var learning = skillCatalog.AssessLearning(request.SkillId,
@@ -145,8 +147,7 @@ public sealed partial class MapRuntime
                 else if (!TryApplyPassiveSkillEffects(definition, out definition, out reason)) { }
                 else if (centered != (definition.TargetMode <= 3)) reason = "skill-request-target-mode-mismatch";
                 else if (!TrySelectHolySwordVariant(request.SkillId, request.Field24, definition, out definition, out holyBurst, out reason)) { }
-                else if (ReadCombatEquipment(percent).Capability is not { } weapon
-                    || !weapon.MeetsSkillWeapon(definition.WeaponMask, profile.Level))
+                else if (!ClientMainWeaponCatalog.TryComposeSkillSource(equipment, definition, out _, out _))
                     reason ??= "skill-weapon-requirements";
                 else if (!centered && !friendlyRequest && (!sharedScene.TryGetBiologyEnchantState(sceneLease, target!, out targetEffects)
                     || !targetSkills.Effects.TryQualifyOrdinarySpellTarget(targetEffects!, out reason,
@@ -155,7 +156,7 @@ public sealed partial class MapRuntime
                 else if (!TryQualifySkillResource(targetSkills.Variables.GetForDefinition(definition), definition,
                     out furyDelta, out reason)) { }
                 else if (!ClientPlayerSkillTimingCatalog.TryReadCastGateTenths(definition, out var castGateTenths, out reason)) { }
-                else if (targetSkills.Timing.TryCreateQualified(weapon, characterAppearance,
+                else if (targetSkills.Timing.TryCreateQualified(equipment, characterAppearance,
                     definition with { CooldownTenths = PlayerSkillMacroTiming.InitialCooldown(definition.CooldownTenths,
                         definition.SpellGroup, sharedScene.ReadPlayerAttributes(sceneLease)!, definition.DefinitionFlags) },
                     playerCombatRadius, targetBodyRadius,
@@ -279,7 +280,7 @@ public sealed partial class MapRuntime
                     }
                     else
                     {
-                        if (!PlayerSkillExecutionAdapter.TryAttach(sharedScene, sceneLease, targetSkills, weapon,
+                        if (weapon is null || !PlayerSkillExecutionAdapter.TryAttach(sharedScene, sceneLease, targetSkills, weapon,
                             sourceQualification!, ReadBiologyProfiles().ToDictionary(pair => pair.Key, pair => pair.Value.Attributes),
                             skillProfile, out var executable, out reason))
                         { goto RefusedSkill; }

@@ -32,6 +32,31 @@ public sealed partial class MapRuntime
             return actor.Scene.Definition.World.WeaponClassChangeEffectParticipants(actor.Lease);
         var reader = new PacketReader(plaintext);
         var message = reader.U16();
+        if (message == QuestTransportPackets.RequestMessage)
+        {
+            gmMapTransfers.Remove(actor);
+            try
+            {
+            var request = QuestTransportPackets.Read(reader);
+            if (!actor.Scene.Definition.World.TryReadPlayerState(actor.Lease, out var player, out _)) return [];
+            var taskTarget = request.Context1 == 2 ? gameplay!.Quests.NpcTransport.ResolveMapTarget(request)
+                : gameplay!.Quests.NpcTransport.ResolveTarget(gameplay.Quests.Get(request.MissionId)
+                    ?? throw new InvalidDataException("Task transport definition unavailable."), request, actor.Seed.MapClientId, player.Position);
+            if (taskTarget.Map != actor.Seed.MapClientId)
+            {
+                var scene = worlds.Get(taskTarget.Map, 0);
+                var destination = new SceneTransportDestination(taskTarget.Map, scene.Definition.World.Key.MapId, 0, taskTarget.Position, 0);
+                gmMapTransfers.Add(actor, new(root, destination));
+            }
+            }
+            catch (InvalidDataException error)
+            {
+                // Role qualification publishes the ordinary request refusal;
+                // an unsupported destination must not terminate its connection.
+                log($"Map task transport preload refused: character={actor.Seed.Owner.Key.CharacterId}; reason={error.Message}");
+            }
+            return [];
+        }
         if (message == TransportPackets.RequestMessage)
         {
             var request = TransportPackets.Read(reader);
@@ -78,6 +103,17 @@ public sealed partial class MapRuntime
         if (plaintext.Length < 2) return facts;
         var reader = new PacketReader(plaintext);
         var message = reader.U16();
+        if (message == QuestTransportPackets.RequestMessage)
+        {
+            if (gmMapTransfers.TryGetValue(actor, out var prepared) && prepared.Root == root)
+            {
+                var destination = prepared.Destination;
+                return facts with { TransferDestination = destination,
+                    Transfer = new(root, destination.MapId, 0, 0, 0, true)
+                    { Destination = new(destination.MapId, destination.SceneKey, 0, destination.Position, facts.CapturedUtcMs) } };
+            }
+            return facts;
+        }
         if (message == TransportPackets.RequestMessage)
         {
             var request = TransportPackets.Read(reader);
@@ -211,6 +247,11 @@ public sealed partial class MapRuntime
             throw new InvalidDataException("Map has no original compiled business capabilities.");
         if (prepared.Installed) throw new InvalidDataException("Map business capability cannot install twice.");
         prepared.Installed = true;
+        if (capabilities.QuestStatuses.Count > 0)
+        {
+            actor.QuestTransportUnlocked = capabilities.QuestStatuses.GetValueOrDefault(gameplay!.QuestTransport.UnlockMission) == QuestStatus.Completed;
+            ReconcileQuestTransportBenefit(actor, view.Profile);
+        }
         if (prepared.Spawn is { } spawn)
             prepared.SpawnedActors = actor.Scene.Definition.InstallTemporaryBiology(actor.Lease, spawn,
                 capabilities.Gm!.Count, action.Reservation).Select(birth => birth.ActorId).ToArray();

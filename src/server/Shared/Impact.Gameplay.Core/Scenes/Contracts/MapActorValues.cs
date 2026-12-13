@@ -14,6 +14,7 @@ public sealed record MapActorSeed(CharacterOwnerIdentity Owner, GatewayConnectio
 {
     public int SceneEventProductionAllowance { get; init; } = 4096;
     public int DurabilityDecrementPercent { get; init; } = 3;
+    public bool QuestTransportUnlocked { get; init; }
     public SceneKnownEnchantState Enchants { get; init; } = SceneKnownEnchantState.KnownEmpty;
     public IReadOnlyDictionary<ushort, byte[][]> InitializationFrames { get; init; } = new Dictionary<ushort, byte[][]>();
     public byte[][] ReadyFrames { get; init; } = [];
@@ -103,7 +104,8 @@ public sealed record MapNaturalDeath(Guid SourceId, SceneInstanceIdentity Scene,
 {
     public long OwnerSequence { get; init; }
     public SceneKnownEnchantState SourceEnchants { get; init; } = new(false, new Dictionary<uint, ushort>());
-    // Collection completion and separate final-killer credit have no ordinary
-    // monster settlement; both retain the exact killer's task/drop event.
+    // Separate final-killer task credit (and legacy collection registrations
+    // without a reward definition) retain no material roll. Qualified collection
+    // now freezes its own drops and uses the common recipient settlement.
     public bool TaskOnly { get; init; }
 }

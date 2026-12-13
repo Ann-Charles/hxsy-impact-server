@@ -83,6 +83,7 @@ public sealed partial class MapRuntime
                     if (kind == MapGameBusinessSourceKind.SceneEventProduction) WarmSceneEventProduction(actor);
                     if (kind == MapGameBusinessSourceKind.NativeInput && SceneGatewayActivationPackets.IsRequest(plaintext))
                         if (WarmNativeGatewayActivation(actor, plaintext, inputPrefix)) return null;
+                    if (!await DismountForQuestItemUseAsync(actor, plaintext).ConfigureAwait(false)) return null;
                     WarmBusinessSelfItemResources(actor, plaintext);
                     IReadOnlyList<CombatEffectEntity> targets = sceneEvent is null
                         ? await GetBusinessReservationTargets(actor, plaintext, root).ConfigureAwait(false)
@@ -94,9 +95,8 @@ public sealed partial class MapRuntime
                             && world.CaptureMapTargetTool(actor.Lease, item.TargetActorId, tool) is { } toolTarget)
                             targets = targets.Append(new CombatEffectEntity(toolTarget.Target.ActorId, toolTarget.Incarnation)).Distinct().ToArray();
                     }
-                    var needsNpc = plaintext.Length >= 2 && new PacketReader(plaintext).U16() is
-                        NpcInteractionPackets.InteractMessage or NpcInteractionPackets.SelectMessage
-                        or NpcInteractionPackets.BuyMessage or QuestPackets.OperationMessage;
+                    var needsNpc = plaintext.Length >= 2
+                        && MapGameBusinessMessages.RequiresNpcFacts(new PacketReader(plaintext).U16());
                     var npcStarted = ServicePerformanceDiagnostics.Timestamp();
                     var visibleNpcs = needsNpc ? await CaptureVisibleBusinessNpcsAsync(actor).ConfigureAwait(false)
                         : (IReadOnlySet<uint>)new HashSet<uint>();

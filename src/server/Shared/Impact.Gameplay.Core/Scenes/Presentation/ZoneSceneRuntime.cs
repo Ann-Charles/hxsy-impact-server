@@ -48,6 +48,7 @@ public sealed partial class ZoneSceneRuntime : IAsyncDisposable
     private bool stoppingForMenuExit;
     private static readonly TimeSpan MenuExitDrainTimeout = TimeSpan.FromSeconds(3);
     private uint? sentPlayerHp;
+    private IReadOnlyList<ushort> sentSceneSkillBar = [];
     private ushort? observedEidolonSlot;
     private long sentPlayerMovementStopSequence;
     private long combatCursor;
@@ -384,6 +385,12 @@ public sealed partial class ZoneSceneRuntime : IAsyncDisposable
             ObjectDisposedException.ThrowIf(disposed, this);
             if (publicationAllowed is not null && !publicationAllowed()) return true;
             if (!scene.World.TrySnapshot(observerLease, out var observation)) return false;
+            var sceneBar = scene.World.ReadMapSceneSkillBar(observerLease);
+            if (!sentSceneSkillBar.SequenceEqual(sceneBar))
+            {
+                await connection.SendAsync(SceneSkillBarPackets.State(sceneBar), cancellationToken);
+                sentSceneSkillBar = sceneBar.ToArray();
+            }
             RefreshBusinessPlayerInterest();
             // This lookup belongs only to this fresh publication observation.
             // Never reuse it for authority, later HP or a common before-image.
@@ -968,6 +975,7 @@ public sealed partial class ZoneSceneRuntime : IAsyncDisposable
             await PublishActiveAirMotionsAsync(connection, observation.Scene, cancellationToken);
             await PublishGroundFieldsAsync(connection, observation, cancellationToken);
             await PublishScriptWorldVisualsAsync(connection, observation.Scene, cancellationToken);
+            await PublishMapMarkersAsync(connection, observation.Scene, cancellationToken);
             await PublishPlayerDeathAsync(connection, observation.Player, observation.InCombat, cancellationToken);
             await buffPublisher.FlushAsync(connection, owner => BuffOwnerVisible(observation.Scene, actorsById, owner), cancellationToken);
             retiredPeriodicSourceInterest.RemoveWhere(source => !scene.World.HasRetiredOwnedPeriodicSource(source, observerLease));

@@ -1,5 +1,7 @@
 # 源码交接与首次启动
 
+账号卡库与守护首批使用三张新增业务表；新库schema已包含。旧库需在停写窗口显式执行 `Impact.PostgresSetup upgrade-social-cards <workspace>`，再完整部署五服务；登录过程不会自动建表。功能范围见[卡库与守护](../modules/cards-and-guardians.md)。公会与玩家文字邮件的新库表也已包含；旧库另执行 `upgrade-guilds <workspace>`、`upgrade-player-mail <workspace>`，见[本批记录](../findings/social-travel-followup-20261214.md)。不因登录自动迁移玩家数据。
+
 Git 提供源码、开发脚本、表结构、字段与协议说明，以及配置模板。协作者用自己的 Impact 客户端和 PostgreSQL 环境。账号、角色、库存、进度、商城业务数据、连接凭据、静态 SQLite 文件和本机运行产物都留在各自的机器。
 
 ## 仅编译或改代码
@@ -90,3 +92,7 @@ uv run --frozen task launcher:run
 ```
 
 如果只编译阶段已生成最新完整构建，直接从 `services:config:applications` 开始。首次配置生成各服务本机配置、内部密钥、默认场景活动配置和五服务选择标记，并将运行配置与构建绑定。正常开发更新按[五服务部署约定](multi-service-deployment-plan-20261014.md)执行。
+
+本地SDK的任务传送开关修复需完全退出旧客户端后由启动器重新准备副本；公会初始化走World连接并携带职级/权限向量，不能只复制Map服务或继续用旧SDK。见[新角色实机跟进](../findings/newbie-guild-travel-20261214.md)。
+
+现有旧库安装本轮更新须在停写窗口再次执行 upgrade-guilds（metadata_json）与 upgrade-player-mail（附件/金币/付款字段），再完整部署五服务；两个命令幂等，保留既有公会、邮箱及待收数据。新库schema已同步。见[邮件资产](../findings/mail-assets-20261214.md)。

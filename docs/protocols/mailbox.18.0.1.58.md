@@ -62,3 +62,9 @@
 LAN `192.168.1.9:13336`预检及实际模块SHA断言通过。原件在`work/exports/18.0.1.58_21b311448cd9/mail-20261016/`：`consumers.json`、`factories.json`、`readers.json`、`read-bodies.json`、`header-ui.json`、`sender-discovery.json`、`request-identities.json`、`request-streams.json`、`request-writers.json`、`mail-fields.json`、`actual-delete.json`、`delete-senders.json`、`delete-identity.json`、`header-render.json`、`ui-capabilities.json`。早期查询包含错位函数地址/Hex-Rays失败，原件保留；以最终reader body和实际UI控件链为准，不从错位decompile猜操作。
 
 当前源码支持角色系统邮件，不等于原生17条邮件通知全支持。账号/付费邮件、寄件、金币/退信另需权威和当前规则；没有使用它们的空成功回复。源码/编译、集中测试、运行发布和实机边界见[实现记录](../history/implementation/items/mailbox-system-rewards-20261016.md)。
+
+## .63玩家附件与金币确认跟进（2026-12-14）
+
+当前样本f4db40f6dd13eb4d3c366f7f0b1a52a4dca9c2e08f6f9ab1df89428e140bc7d2/base140000000重新核寄件：C38384为三string、u16背包group、u16槽slot、u64金币、byte付款，0/FFFF表示无附件；两个u16不是模板/数量。发送整堆实际实例。普通/付款category0/1及count付款页入口已启用，账号category2仍拒绝。批量account/gold按两个独立bool读取。
+
+金币确认S32492（0x7EEC）正文u16 count、count×MailInfo、byte刷新方式，无DataItem。注册141165379→factory1410B1A00/1410F2C00→reader141148050；dispatch141181AA0→consumer140431EE0。当前金币与付款字段按真实邮件状态编码，付款成交后类别仍保持付款、余额及附件清空。寄件、领取和退回业务/限制/原失败及实机边界见[邮件资产记录](../findings/mail-assets-20261214.md)。旧参考中的S0x1BEA在当前样本属于BattlePointInfo，不用于金币邮件。

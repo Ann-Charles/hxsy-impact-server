@@ -5,7 +5,9 @@
 | 模块 | 正文 |
 | --- | --- |
 | accounts | [账号、角色与会话](accounts.md) |
+| achievements-and-guilds | [剧情成就、称号集合与公会创建](achievements-and-guilds.md) |
 | chat | [聊天范围与投递](chat.md) |
+| cards-and-guardians | [账号卡库、牌组与守护关系](cards-and-guardians.md) |
 | combat | [技能、战斗与Buff公共执行](combat.md)；[逐职业木桩技能验收](combat-skill-release-acceptance.md) |
 | commerce | [NPC商店、商城与共享货币](commerce.md) |
 | eidolon | [源神召唤与收起](eidolon.md) |

@@ -105,6 +105,7 @@ internal sealed partial class GameApplication : IServiceApplication, IServiceRpc
         Console.WriteLine("Game startup phase: kernel started.");
         mapBridge = new(context, kernel, map);
         kernel.ModernMallClaim = mapBridge.ClaimMallAsync;
+        kernel.ModernGuildInput = mapBridge.UpdateGuildAsync;
         handler = new(kernel, login, options.MaximumConnections, mapBridge);
         kernel.RemoteWorldTicketConsumer = handler.ConsumeWorldAsync;
         if (Volatile.Read(ref closed) != 0) handler.CloseAdmission();
