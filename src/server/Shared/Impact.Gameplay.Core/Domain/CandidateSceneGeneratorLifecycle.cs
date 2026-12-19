@@ -106,7 +106,7 @@ public static class CandidateSceneGeneratorLifecycle
                         .Any(b => b.Conditions.Any(c => c.Capability == SceneEventCapabilities.PlayerCondition)
                             || b.Actions.Any(a => a is SceneClientTriggerRegistration or SceneGeneratorDialogue { Audience: 13 } or SceneScriptThreat { TargetSelector: 13 })
                             || b.Actions.Any(a => (a.Capability & (SceneEventCapabilities.PlayerBuff | SceneEventCapabilities.Cinematic
-                                | SceneEventCapabilities.Transport | SceneEventCapabilities.ScreenMessage)) != 0)))
+                                | SceneEventCapabilities.Transport | SceneEventCapabilities.ScreenMessage | SceneEventCapabilities.Achievement)) != 0)))
                     {
                         deferred.Add(column, new(map.MapClientId, id, column, hook,
                             graph is null ? map.GeneratorEventDiagnostic?.Invoke(hook) ?? "event-closure-unqualified"

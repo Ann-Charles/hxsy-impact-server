@@ -16,13 +16,13 @@ internal sealed class GameMailboxBusiness(InventoryStore inventory)
         var mailbox = context.State.Profile.Mailbox;
         mailbox.RequireOwner(character);
         if (message is MailboxPackets.GoldClaimRequest or MailboxPackets.ReturnRequest
-            || message != MailboxPackets.OpenRequest && request.Category != 0)
+            || request.AccountMailbox || message == MailboxPackets.ListRequest && request.Category>1)
             throw new InvalidDataException("mailbox-account-payment-return-or-gold-producer-unavailable");
         if (message == MailboxPackets.OpenRequest)
             return Unchanged(context, [MailboxPackets.Counts(mailbox, nowUtcMs), MailboxPackets.Opened(mailbox, nowUtcMs)]);
         if (message == MailboxPackets.ListRequest)
             return Unchanged(context, [MailboxPackets.Counts(mailbox, nowUtcMs),
-                .. MailboxPackets.List(mailbox, request.Offset, nowUtcMs, inventory.GetDefinition)]);
+                .. MailboxPackets.List(mailbox, request.Offset, nowUtcMs, inventory.GetDefinition,request.Category)]);
 
         var mutation = message switch
         {

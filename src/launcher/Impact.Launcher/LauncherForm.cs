@@ -8,6 +8,7 @@ public sealed partial class LauncherForm : Form
 {
     private readonly string workspace;
     private readonly TextBox clientPath = new() { Dock = DockStyle.Fill };
+    private readonly ComboBox language = new() { Dock = DockStyle.Fill, DropDownStyle = ComboBoxStyle.DropDownList };
     private readonly TextBox account = new() { Dock = DockStyle.Fill, MaxLength = 32 };
     private readonly TextBox password = new() { Dock = DockStyle.Fill, MaxLength = 128, UseSystemPasswordChar = true };
     private readonly CheckBox rememberPassword = new() { Text = "记住密码", AutoSize = true, Anchor = AnchorStyles.Left };
@@ -40,6 +41,15 @@ public sealed partial class LauncherForm : Form
             Append("官服连接配置已恢复。");
         });
         LoadSettings();
+        language.SelectedValueChanged += (_, _) =>
+        {
+            if (loadingSettings || language.SelectedValue is not string selected) return;
+            try { settings.SaveLanguage(clientPath.Text.Trim(), account.Text.Trim(), selected); }
+            catch (Exception error) when (error is IOException or UnauthorizedAccessException or JsonException)
+            {
+                Append("语言选择未能保存，请检查登录器配置文件权限后重试。");
+            }
+        };
         rememberPassword.CheckedChanged += (_, _) =>
         {
             if (!loadingSettings && !rememberPassword.Checked) ForgetSavedPassword();
@@ -89,6 +99,7 @@ public sealed partial class LauncherForm : Form
         }
         loadingSettings = true;
         clientPath.Text = saved?.Settings.ClientPath ?? @"F:\GAME\hxsy\AuraKingdom_Impact";
+        language.SelectedValue = saved?.Settings.Language ?? "TW";
         account.Text = saved?.Settings.Account ?? "localplayer";
         rememberPassword.Checked = saved?.Settings.RememberPassword == true;
         password.Text = saved?.Password ?? string.Empty;
@@ -113,7 +124,7 @@ public sealed partial class LauncherForm : Form
     {
         launch.Enabled = register.Enabled = restore.Enabled = browse.Enabled = !busy;
         account.Enabled = password.Enabled = clientPath.Enabled = !busy;
-        rememberPassword.Enabled = showPassword.Enabled = !busy;
+        rememberPassword.Enabled = showPassword.Enabled = language.Enabled = !busy;
         launch.Text = busy ? "正在处理…" : "登录并启动游戏";
         activityProgress.Visible = busy;
     }
@@ -151,7 +162,7 @@ public sealed partial class LauncherForm : Form
         var token = await authentication.LoginAsync(name, secret, lifetime.Token);
         SaveSettings(source, name, secret, rememberPassword.Checked);
         Append("准备独立运行目录…");
-        var runtime = (await ScriptAsync("prepare_local_client.ps1", "-ClientPath", source)).Trim();
+        var runtime = (await ScriptAsync("prepare_local_client.ps1", "-ClientPath", source, "-Language", (string)language.SelectedValue!)).Trim();
         File.WriteAllText(Path.Combine(runtime, "impact-local.ini"), $"[Local]\r\nAccount={name}\r\nRuntime={runtime}\r\n", System.Text.Encoding.ASCII);
         var gamePath = Path.Combine(runtime, "game.bin");
         var start = new ProcessStartInfo(gamePath) { WorkingDirectory = runtime, UseShellExecute = false };
@@ -171,7 +182,7 @@ public sealed partial class LauncherForm : Form
     private void SaveSettings(string source, string name, string secret, bool remember)
     {
         // Call only after registration/authentication succeeds; tickets are never persisted.
-        settings.Save(source, name, secret, remember);
+        settings.Save(source, name, secret, remember, (string)language.SelectedValue!);
     }
 
     private void ForgetSavedPassword()

@@ -71,6 +71,7 @@ public static class MapAssetProjection
         NativePanelFlatAdjustments = null,
         DivinePoints = DivinePointProgress.Empty,
         Mailbox = CharacterMailbox.Empty,
+        Achievements = CharacterAchievements.Empty,
         QuestEidolonRewards = Array.Empty<uint>(),
         QuestEidolonMinimumLevel = 0,
         EidolonGrowthRewards = NoEidolonGrowth,

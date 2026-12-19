@@ -65,3 +65,7 @@ Game不监听第二个外部World/Zone或构造实时场景。旧连接晚到不
 ## 证据与历史
 
 字段、地址、原始导出及未确认语义保留在本页与[整理前完整记录](../history/snapshots/20261016/protocols/world-zone.md)。原失败、旧验证、旧部署、历史实现与当前支持分开保存；本次整理没有重新执行IDA、业务测试或实机验收。
+
+## .63公会通道补充（2026-12-14）
+
+Family初始S51555属于World注册表141F74CA0，不能发到Zone注册表141F74CB8。命令页设置C23444同走World，14038C1C0→14035A840/word141763180：byte kind、u32 index、u32 value、string、string；本轮接kind10公告、27介绍、14权限。S51555成员后为职级名称string向量及u32权限向量，一级当前本地两职级/14权限，不能用两个空向量代替。详见[原生与实机跟进](../findings/newbie-guild-travel-20261214.md)。

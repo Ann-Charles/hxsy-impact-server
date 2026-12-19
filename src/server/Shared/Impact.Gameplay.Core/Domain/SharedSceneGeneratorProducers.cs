@@ -118,7 +118,7 @@ public sealed partial class SharedSceneInstance
                     else if (action is SceneEventStateChange state)
                     { eventStates[state.EventId] = state.Enabled; version++; accepted = true; }
                     else if ((action.Capability & (SceneEventCapabilities.PlayerBuff | SceneEventCapabilities.ScreenMessage
-                        | SceneEventCapabilities.Cinematic | SceneEventCapabilities.Transport)) != 0)
+                        | SceneEventCapabilities.Cinematic | SceneEventCapabilities.Transport | SceneEventCapabilities.Achievement)) != 0)
                         throw new InvalidDataException("Node scene action requires an exact player context.");
                     else accepted = ApplyGeneratorEventAction(action);
                     if (!accepted) throw new IOException("Node scene action awaits its original effect/source capacity.");

@@ -57,7 +57,8 @@ public sealed partial class ClientItemUseCatalog
                     if (Unsigned(definition.RawFields[9 + slot * 7]) == 0
                         && Enumerable.Range(10 + slot * 7, 6).Any(i => Number(definition.RawFields[i]) != 0))
                         return $"effect={effectId}:parameters-in-empty-slot={slot + 1}";
-                foreach (var command in program.Once.OfType<CandidateEffectSceneEventCommand>())
+                var closure = CandidateSceneEffectEventClosure.Inspect(program, programs.Get);
+                foreach (var command in closure.Events)
                 {
                     var map = command.MapId; var root = command.EventId;
                     if (map == 0) return "relative-item-event-map-unqualified";
@@ -69,15 +70,21 @@ public sealed partial class ClientItemUseCatalog
                     // through the common event and retirement authorities.
                     events.Add(new(map, root));
                 }
-                foreach (var child in program.Once.OfType<CandidateEffectChildCommand>())
+                foreach (var child in program.Once.Concat(program.End).Concat(program.PeriodicCommands).OfType<CandidateEffectChildCommand>())
                     foreach (var childId in child.ChildIds)
                         if (QualifyEffect(childId, child.DurationTenths) is { } reason) return reason;
+                foreach (var child in program.Once.Concat(program.End).Concat(program.PeriodicCommands).OfType<CandidateEffectTargetChildCommand>())
+                {
+                    if (child.TargetMode is not (1 or 6 or 13)) return $"effect={effectId}:self-item-child-target-unqualified";
+                    if (QualifyEffect(child.ChildId, child.DurationTenths) is { } reason) return reason;
+                }
                 qualifiedPrograms.Add((program, lifetime));
                 visiting.Remove(effectId);
                 return null;
             }
             foreach (var effect in item.Effects)
                 if (QualifyEffect(effect.EffectId, duration) is { } error) return Reject(error);
+            events = events.Distinct().ToList();
             if (events.Count > 16 || events.Select(e => e.MapId).Distinct().Count() > 1)
                 return Reject("multi-map-or-excessive-roots");
             if (events.Count == 0)

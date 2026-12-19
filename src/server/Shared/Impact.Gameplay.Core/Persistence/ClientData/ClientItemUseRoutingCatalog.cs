@@ -128,6 +128,8 @@ public sealed partial class ClientItemUseCatalog
                 : new(ItemUseRoute.PersonalCurrency, null, award, null);
         if (request == ItemUseRequestKind.Normal)
         {
+            if (ReadNativeWindow(itemId) is { } window)
+                return new(ItemUseRoute.NativeWindow, null, null, null) { NativeWindow = window };
             var self = LookupSelfEventItem(itemId);
             if (self.Definition is { } selfEvent)
                 return new(selfEvent.RequiresSceneEvents ? ItemUseRoute.SelfEvent : ItemUseRoute.SelfBuff,

@@ -59,11 +59,25 @@ public static partial class CharacterQuestAssetStore
             Progress = progress, Objectives = objectives, EventReceipts = receipts, ReceiptOrder = receipts.Keys.ToArray(),
             SceneEvents = sceneEvents, SceneTransfers = transfers, ItemSceneEvents = items, SceneBuffs = buffs, HasHotbars = bars.Count != 0,
             SceneEventProgress = LoadSceneEventProgress(db, tx, character),
+            CompletedSceneSources = LoadCompletedSceneSources(db, tx, character),
             PendingSceneEvents = LoadSceneEventSources(db, tx, character),
             PendingClientTrigger = LoadPendingClientTrigger(db, tx, character),
             SceneEventRetirements = LoadSceneEventRetirement(db, tx, character),
             Hotbars = bars.Count == 0 ? CharacterQuestAssetState.Empty.Hotbars : bars
         }).Freeze();
+    }
+
+    private static IReadOnlyList<CompletedSceneEventSource> LoadCompletedSceneSources(BusinessConnection db, BusinessTransaction tx, long character)
+    {
+        using var query = Command(db, tx, character, "SELECT DISTINCT map_id,root_event_id,step_sequence FROM character_scene_event_progress WHERE character_id=@character AND origin_kind=@kind AND completed=1 AND termination=0 AND map_id>0 AND root_event_id>0 AND step_sequence>0 ORDER BY map_id,root_event_id,step_sequence;");
+        query.Parameters.AddWithValue("@kind", (int)Impact.Map.Runtime.MapSceneEventOriginKind.Runtime);
+        using var rows = query.ExecuteReader(); var values = new List<CompletedSceneEventSource>();
+        while (rows.Read())
+        {
+            if (values.Count >= CharacterQuestAssetState.MaximumTerminalSceneGraphs) throw new InvalidDataException("Completed scene evidence exceeds the role source budget.");
+            values.Add(new(checked((uint)rows.GetInt64(0)), checked((uint)rows.GetInt64(1)), rows.GetInt64(2)));
+        }
+        return values.AsReadOnly();
     }
 
     public static void Save(BusinessConnection db, BusinessTransaction tx, long character,

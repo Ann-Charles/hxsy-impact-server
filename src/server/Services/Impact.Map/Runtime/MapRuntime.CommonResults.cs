@@ -246,6 +246,7 @@ public sealed partial class MapRuntime
         actor.Scene.Definition.World.InstallMapAssetProfile(actor.Lease, projected.Profile,
             projected.Capability is { } main ? Impact.Server.Persistence.ClientData.ClientMainWeaponCatalog.ComposeSkillAttacker(main) : null);
         actor.Scene.Definition.World.SynchronizePlayerProfession(actor.Lease, projected.Profile.ClassMask | projected.Profile.SecondaryClassMask);
+        ReconcileQuestTransportBenefit(actor, projected.Profile);
     }
     private MapAssetView FreezeView(MapAssetView view)
         => gameplay is { } catalogs ? catalogs.FreezeTransferredAssetView(view)

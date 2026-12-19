@@ -11,6 +11,8 @@ public sealed record SceneGateway(uint Id, ScenePoint Center, float Radius, uint
     public bool FiresOnLeave { get; init; }
     public uint InteractionKeyRaw { get; init; }
     public uint SourceKindRaw { get; init; }
+    public uint NativeReportId { get; init; }
+    public bool MatchesNativeReport(uint id) => id == (NativeReportId == 0 ? EventId : NativeReportId);
     public bool Contains(ScenePoint point) => (point.X - Center.X) * (point.X - Center.X)
         + (point.Y - Center.Y) * (point.Y - Center.Y) <= Radius * Radius;
 }
@@ -25,11 +27,11 @@ public sealed class ClientSceneGatewayCatalog(ClientResourceCatalog resources)
     public SceneGateway QualifyNative(uint map, ScenePoint position, SceneGatewayActivation input,
         ClientQuestSceneEventCatalog events)
     {
-        var candidates = Get(map).Gateways.Where(g => g.RequiresNativeActivation && g.EventId == input.RootEvent
+        var candidates = Get(map).Gateways.Where(g => g.RequiresNativeActivation && g.MatchesNativeReport(input.RootEvent)
             && g.Contains(position)).ToArray();
         if (candidates.Length != 1 || input.ActivationKind != 0)
             throw new InvalidDataException("Native gateway activation lacks one canonical nearby interaction source.");
-        var graph = events.GetForMap(map, input.RootEvent);
+        var graph = events.GetForMap(map, candidates[0].EventId);
         if (graph.Graph is null) throw new InvalidDataException(graph.Diagnostic);
         var destinations = graph.Graph.Events.Values.SelectMany(e => e.Branches).SelectMany(b => b.Actions)
             .OfType<ScenePlayerTransport>().Select(t => t.MapId).Distinct().ToArray();
@@ -64,7 +66,7 @@ public sealed class ClientSceneGatewayCatalog(ClientResourceCatalog resources)
                 // absent second slot; a second positive event stays unsupported.
                 || eventSlots.Any(slot => slot.SourceSlot == 1) || f[5] != "0"
                 || !(f[6] == "-1" || native)
-                || !uint.TryParse(f[7], NumberStyles.None, CultureInfo.InvariantCulture, out var automaticEvent) || automaticEvent != script
+                || !uint.TryParse(f[7], NumberStyles.None, CultureInfo.InvariantCulture, out var nativeReport) || nativeReport == 0
                 || f[9] != "1" || f[10] != "0" || f[11] != "0" || f[12] != "0")
             { Gap("unmapped-trigger-or-flags"); continue; }
             if (!uint.TryParse(f[ClientSceneCoreFieldEvidence.GatewayGeometryIndex], NumberStyles.None,
@@ -79,6 +81,7 @@ public sealed class ClientSceneGatewayCatalog(ClientResourceCatalog resources)
             // confirmation request is mandatory; never turn it into auto entry.
             result.Add(new(id, new(x, y), radius, script)
             { RequiresNativeActivation = native, FiresOnLeave = f[3] == "1",
+                NativeReportId = nativeReport,
                 SourceKindRaw = scriptEvent.Kind,
                 InteractionKeyRaw = native ? uint.Parse(f[6], CultureInfo.InvariantCulture) : 0 });
         }

@@ -110,7 +110,21 @@ public sealed partial class LauncherForm
         restore.Width = 150;
         restore.TextAlign = ContentAlignment.MiddleLeft;
         restore.Font = new Font("Microsoft YaHei UI", 8.5f);
-        content.Controls.Add(restore, 0, 11);
+        var localeRow = new TableLayoutPanel { Dock = DockStyle.Fill, ColumnCount = 3, RowCount = 1, Margin = Padding.Empty };
+        localeRow.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 72));
+        localeRow.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100));
+        localeRow.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 166));
+        localeRow.RowStyles.Add(new RowStyle(SizeType.Percent, 100));
+        localeRow.Controls.Add(LauncherAppearance.Label("游戏语言"), 0, 0);
+        language.AccessibleName = "游戏语言";
+        language.DisplayMember = "Value";
+        language.ValueMember = "Key";
+        language.BindingContext = new BindingContext();
+        language.DataSource = LauncherSettingsStore.Languages.ToArray();
+        language.Margin = new Padding(0, 0, 12, 0);
+        localeRow.Controls.Add(language, 1, 0);
+        localeRow.Controls.Add(restore, 2, 0);
+        content.Controls.Add(localeRow, 0, 11);
 
         content.Controls.Add(LauncherAppearance.Label("运行记录", 9, true), 0, 12);
         status.BorderStyle = BorderStyle.None;

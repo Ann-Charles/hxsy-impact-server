@@ -42,11 +42,15 @@ internal sealed class MapNaturalEventSource(SceneInstanceIdentity identity,
         if (original != definition)
             throw new InvalidDataException("One actual Map scene cannot register conflicting canonical reward definitions.");
     }
-    internal void RegisterGatherableDefinition(SceneBiologyDefinition definition)
+    internal void RegisterGatherableDefinition(SceneBiologyDefinition definition, MonsterRewardDefinition? reward = null,
+        string? reason = null)
     {
         if (!LocalSceneInteraction.IsGatherable(definition)
-            || qualifiedDefinitions.ContainsKey(definition.ClientId) || unqualifiedDefinitions.ContainsKey(definition.ClientId))
-            throw new InvalidDataException("Gathering requires its canonical collection category without an ordinary reward registration.");
+            || reward is not null && (!reward.IsGathering || reward.BiologyId != definition.ClientId)
+            || qualifiedDefinitions.TryGetValue(definition.ClientId, out var prior) && prior != reward)
+            throw new InvalidDataException("Collection reward differs from its actual model source.");
+        if (reward is not null) qualifiedDefinitions[definition.ClientId] = reward;
+        if (reason is not null) unqualifiedDefinitions.TryAdd(definition.ClientId, reason);
         gatherableDefinitions.TryAdd(definition.ClientId, 0);
     }
     private readonly object gate = new();
@@ -95,7 +99,8 @@ internal sealed class MapNaturalEventSource(SceneInstanceIdentity identity,
                 || events.Count + reservedEventSlots + slots > MaximumEvents) return null;
             foreach (var death in deaths)
             {
-                if (death.IsToolRemoval || gatherableDefinitions.ContainsKey(death.FinalActor.BiologyId)) continue;
+                if (death.IsToolRemoval || gatherableDefinitions.ContainsKey(death.FinalActor.BiologyId)
+                    && !unqualifiedDefinitions.ContainsKey(death.FinalActor.BiologyId)) continue;
                 if (!qualifiedDefinitions.ContainsKey(death.FinalActor.BiologyId))
                 {
                     var biologyId = death.FinalActor.BiologyId;
@@ -111,7 +116,8 @@ internal sealed class MapNaturalEventSource(SceneInstanceIdentity identity,
             var drops = new Dictionary<Guid, IReadOnlyList<InventoryItem>>();
             foreach (var death in deaths)
             {
-                if (death.IsToolRemoval || gatherableDefinitions.ContainsKey(death.FinalActor.BiologyId))
+                if (death.IsToolRemoval || gatherableDefinitions.ContainsKey(death.FinalActor.BiologyId)
+                    && !qualifiedDefinitions.ContainsKey(death.FinalActor.BiologyId))
                 { drops[death.Incarnation] = []; continue; }
                 var definition = qualifiedDefinitions[death.FinalActor.BiologyId];
                 drops[death.Incarnation] = CandidateMonsterRewards.Roll(definition,
@@ -155,7 +161,8 @@ internal sealed class MapNaturalEventSource(SceneInstanceIdentity identity,
                 { OwnerSequence = ownerSequence,
                     SourceEnchants = source.gatherableDefinitions.ContainsKey(death.FinalActor.BiologyId)
                         ? killerFacts[death.Incarnation] : enchantFacts[death.Incarnation],
-                    TaskOnly = source.gatherableDefinitions.ContainsKey(death.FinalActor.BiologyId) });
+                    TaskOnly = source.gatherableDefinitions.ContainsKey(death.FinalActor.BiologyId)
+                        && !source.qualifiedDefinitions.ContainsKey(death.FinalActor.BiologyId) });
                 if (death.PendingMapOperation is { } operation) source.pendingActions.Add(death.Incarnation, operation);
                 var killer = death.KillerLease is { } lease ? source.owners.GetValueOrDefault(lease) : null;
                 if (owner is not null && killer is not null && owner != killer && death.KillerLease is { } originalKiller)

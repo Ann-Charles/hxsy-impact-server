@@ -5,6 +5,9 @@ namespace Impact.Server.Protocol;
 public static class MountPackets
 {
     public const ushort RequestMessage = 29313;
+    // Current 18.0.1.63 native capture: right-click sends one u32 effect ID.
+    // Only the requesting actor's active equipped ride is supported here.
+    public const ushort CancelBuffMessage = 16460;
     public static bool Read(PacketReader reader)
     {
         var mounted = reader.Byte(); reader.End();

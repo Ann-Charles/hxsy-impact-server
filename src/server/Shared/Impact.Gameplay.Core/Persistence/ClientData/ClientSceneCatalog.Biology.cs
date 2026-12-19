@@ -114,7 +114,11 @@ public sealed partial class ClientSceneCatalog
                 templateAiClientId, aiMovement.Definition, templateAttackRange, source.Fields[14].Length == 0,
                 templateCategory, source.Fields[6].Length == 0, templateFlags, source.Fields[11].Length == 0,
                 CandidateCombat: combat)
-            { TemplateAttribute = sources.Attributes?.Get(biologyId).Definition };
+            {
+                TemplateAttribute = sources.Attributes?.Get(biologyId).Definition,
+                MapIconKeys = source.Fields[ClientBiologyFieldEvidence.MapIconKeysIndex]
+                    .Split(';', StringSplitOptions.RemoveEmptyEntries).Where(key => !string.IsNullOrWhiteSpace(key)).ToArray()
+            };
             if (LocalSceneAppearance.PictureId(definition) is { } pictureId)
             {
                 var bounds = sources.BoundsCache.Get(pictureId, sources.Bounds.Get);

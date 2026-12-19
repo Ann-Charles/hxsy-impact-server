@@ -1,36 +1,70 @@
 using Impact.Map.Runtime;
 using Impact.Server.Domain;
+using Impact.Server.Hosting;
 using Impact.Server.Persistence;
+using Impact.Server.Persistence.ClientData;
 using Impact.Server.Protocol;
 
 namespace Impact.Game;
 
 internal sealed partial class GameMapBridge
 {
-    private static bool CanQuestTransport(CharacterAssetMutationContext context, MapGameBusinessRequest source)
-        => source.Facts.CharacterProgressAllowed && source.Facts.CurrentHp != 0 && !source.Facts.InCombat
-            && source.Facts.CapturedUtcMs > 0 && !context.State.Quests.SceneTransfers.Any(value => !value.Completed);
+    private static void RequireQuestTransport(CharacterAssetMutationContext context, MapGameBusinessRequest source)
+    {
+        if(source.Facts.CurrentHp==0)throw new InvalidDataException("角色死亡时无法传送，请先复活。");
+        if(source.Facts.InCombat)throw new InvalidDataException("战斗中无法任务传送，请脱离战斗后重试。");
+        if(!source.Facts.CharacterProgressAllowed)throw new InvalidDataException("当前正在施放技能或进行动作，请结束后再传送。");
+        if(context.State.Quests.SceneTransfers.Any(value=>!value.Completed))throw new InvalidDataException("正在处理上一次传送，请到达后再试。");
+        if(source.Facts.CapturedUtcMs<=0)throw new InvalidDataException("当前传送状态未完成同步，请稍后再试。");
+    }
 
     private CharacterAssetMutation<MapAssetView> PlanQuestNpcTransport(CharacterAssetMutationContext context, MapGameBusinessRequest source)
     {
         var request = QuestTransportPackets.Read(Body(source));
         var services = server.MapQuestServices ?? throw new InvalidDataException("Canonical task transport resources are unavailable.");
-        var definition = services.Catalog.Get(request.MissionId)
-            ?? throw new InvalidDataException("The requested task is not present in current resources.");
-        if (!CanQuestTransport(context, source))
-            throw new InvalidDataException("Task transport requires an alive, available actor outside combat and without a pending arrival.");
+        RequireQuestTransport(context, source);
         var map = server.ResolveMapClientId(source.Binding.Actor.Scene.MapKey);
-        var point = services.Catalog.NpcTransport.Qualify(definition,
-            context.State.Quests.Progress.GetValueOrDefault(request.MissionId), request, context.State.Profile.Level, map, source.Facts.Position);
-        return PlanQuestPosition(context, source, map, point);
+        QuestTransportPoint target;
+        if (request.Context1 == 2)
+        {
+            target = services.Catalog.NpcTransport.ResolveMapTarget(request);
+            var node = server.MapNpcInteractions?.Transport.Get(target.Map)
+                ?? throw new InvalidDataException("地图传送目的地未开放。");
+            if (context.State.Profile.Level < node.MinLevel) throw new InvalidDataException($"地图传送需要达到 {node.MinLevel} 级。");
+        }
+        else
+        {
+            var definition = services.Catalog.Get(request.MissionId)
+                ?? throw new InvalidDataException("The requested task is not present in current resources.");
+            Console.WriteLine($"Game task transport request: character={source.Binding.Owner.Key.CharacterId}; mission={request.MissionId}; kind={request.TargetKind}; target={request.TargetId}; status={context.State.Quests.Progress.GetValueOrDefault(request.MissionId)?.Status}; finishNpc={definition.FinishNpcId}.");
+            target = services.Catalog.NpcTransport.QualifyTarget(definition,
+                context.State.Quests.Progress.GetValueOrDefault(request.MissionId), request, map, source.Facts.Position);
+        }
+        var inventory = QuestTransportCostPlanner.Plan(context.State.Inventory, source.Binding.Owner.Key.CharacterId,
+            context.State.Profile.Level, source.Facts.Enchants, new ClientQuestTransportPolicy(server.BenefitResources),
+            server.MapInventory.GetDefinition, source.Facts.CapturedUtcMs);
+        CharacterAssetMutation<MapAssetView> planned;
+        if (target.Map == map) planned = PlanQuestPosition(context, source, map, target.Position);
+        else
+        {
+            if (source.Facts.Transfer is not { } intent || source.Facts.TransferDestination is not { } destination
+                || intent.Identity != source.OperationId || destination.MapId != target.Map || destination.Position != target.Position)
+                throw new InvalidDataException("Task transport has no original Map-qualified destination.");
+            var transfer = SceneTransferStore.PlanFixedMemory(context.State.Quests, source.OperationId,
+                destination, intent.InstanceId, source.Facts.CapturedUtcMs);
+            planned = NoBusinessChange(context, []) with { Changed = true, Quests = transfer.Quests, Location = transfer.Location,
+                Result = View(context.State) with { SceneChange = new() { Transfer = intent, RequireOutOfCombat = true } } };
+        }
+        var frames = InventoryStatePublisher.Prepare(context.State.Inventory, inventory, server.MapInventory.GetDefinition)
+            .Concat(planned.Result.BusinessFrames).ToArray();
+        return GameEquipmentItemBusiness.MapMutation(context, planned with { Inventory = inventory }, frames, planned.Result.SceneChange);
     }
 
     private CharacterAssetMutation<MapAssetView> PlanWorldTransport(CharacterAssetMutationContext context, MapGameBusinessRequest source)
     {
         var request = TransportPackets.Read(Body(source));
         if (request.TargetMapId == 0) return NoBusinessChange(context, []);
-        if (!CanQuestTransport(context, source))
-            throw new InvalidDataException("World transport requires an alive, available actor outside combat and without a pending arrival.");
+        RequireQuestTransport(context, source);
         var node = server.MapNpcInteractions?.Transport.Get(request.TargetMapId)
             ?? throw new InvalidDataException($"World transport target map={request.TargetMapId} is not present in current resources.");
         if (context.State.Profile.Level < node.MinLevel)

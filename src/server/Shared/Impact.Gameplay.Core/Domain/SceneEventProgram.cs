@@ -8,11 +8,12 @@ public enum SceneEventCapabilities
     None = 0, GeneratorCount = 1, PlayerCondition = 2,
     GeneratorControl = 4, MonsterAction = 8, ScreenMessage = 16,
     PlayerBuff = 32, Cinematic = 64, TriggerEvent = 128, Transport = 256, EventState = 512, Equipment = 1024,
-    WorldAction = 2048
+    WorldAction = 2048, Achievement = 4096
 }
 
 public abstract record SceneEventCondition(SceneEventCapabilities Capability);
 public abstract record SceneEventAction(SceneEventCapabilities Capability);
+public sealed record ScenePlayerAchievement(uint Id) : SceneEventAction(SceneEventCapabilities.Achievement);
 public sealed record SceneEventStateCondition(uint EventId, bool Enabled) : SceneEventCondition(SceneEventCapabilities.EventState);
 public sealed record SceneEventStateChange(uint EventId, bool Enabled) : SceneEventAction(SceneEventCapabilities.EventState);
 public sealed record SceneGeneratorStateCondition(uint PlacementId, bool Enabled) : SceneEventCondition(SceneEventCapabilities.GeneratorCount);

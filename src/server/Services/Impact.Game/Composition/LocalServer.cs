@@ -72,6 +72,7 @@ public sealed partial class LocalServer(ServerOptions options, CharacterStore st
     public bool ConnectionFinalized(long id) => !unresolvedConnections.ContainsKey(id);
     public Func<byte[], IGameConnection, CancellationToken, Task<long>>? RemoteWorldTicketConsumer { get; set; }
     internal Func<GameWorldConnectionState, uint, CancellationToken, Task<ItemMallClaimResult>>? ModernMallClaim { get; set; }
+    internal Func<GameWorldConnectionState, byte[], CancellationToken, Task>? ModernGuildInput { get; set; }
 
     private GameCharacterLifecycle? characterLifecycle;
     private GameCharacterLifecycle CharacterLifecycle => LazyInitializer.EnsureInitialized(ref characterLifecycle,
@@ -81,7 +82,8 @@ public sealed partial class LocalServer(ServerOptions options, CharacterStore st
             (characterId, id, zone, connection) => ReleaseZone(characterId, id, zone, connection), Log,
             (world, delivery, token) => ModernMallClaim?.Invoke(world, delivery, token)
                 ?? Task.FromResult(new ItemMallClaimResult(99, delivery)),
-            IPAddress.Parse(options.PublicAddress)));
+            IPAddress.Parse(options.PublicAddress),
+            (world, payload, token) => ModernGuildInput?.Invoke(world,payload,token) ?? Task.CompletedTask));
 
     private enum Endpoint { Login, World, Zone }
     private sealed record Ticket(long AccountId, long? CharacterId, Endpoint Target, DateTimeOffset Expires,

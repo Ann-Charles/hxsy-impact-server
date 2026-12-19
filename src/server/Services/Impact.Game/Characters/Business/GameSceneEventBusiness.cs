@@ -41,10 +41,10 @@ internal sealed class GameSceneEventBusiness(LocalServer server)
             var input = SceneGatewayActivationPackets.ReadFrame(request.Plaintext);
             var gateway = scenes.Gateways.QualifyNative(map, request.Facts.Position, input, scenes);
             if (request.Facts.CurrentHp == 0 || production.Sources.Count != 1
-                || production.Sources[0].GatewayId != gateway.Id || production.Sources[0].EventId != input.RootEvent)
+                || production.Sources[0].GatewayId != gateway.Id || production.Sources[0].EventId != gateway.EventId)
                 throw new InvalidDataException("Native gateway input differs from its retained Map geometry source.");
             var (branch, resolvedNode) = SceneGatewaySelectionPolicy.SelectWithResolvedNode(
-                scenes.GetForMap(map, input.RootEvent).Graph!.Events[input.RootEvent],
+                scenes.GetForMap(map, gateway.EventId).Graph!.Events[gateway.EventId],
                 input.SelectedNode, condition => condition switch
                 {
                     ScenePlayerEventCondition role => EvaluateRole(role, context.State, character),
@@ -197,6 +197,17 @@ internal sealed class GameSceneEventBusiness(LocalServer server)
         {
             switch (branch.Actions[cursor.ActionIndex])
             {
+                case ScenePlayerAchievement achievement:
+                    var achievements = server.MapAchievements
+                        .Award(profile.Achievements, achievement.Id, facts.CapturedUtcMs);
+                    if (!ReferenceEquals(achievements, profile.Achievements))
+                    {
+                        profile = profile with { Achievements = achievements };
+                        frames.Add(AchievementPackets.State(new([achievements.Completed.Single(a => a.Id == achievement.Id)], []),
+                            server.MapAchievements.Points(achievements), acquired: true));
+                        frames.Add(AchievementPackets.Titles(achievements));
+                    }
+                    break;
                 case SceneClientTriggerRegistration registration:
                     var registered = step.ClientTrigger ?? throw new InvalidDataException("Native registration lost its retained Map slot source.");
                     if (registered.RegistrationId != request.OperationId || registered.Binding != request.Binding
@@ -305,8 +316,12 @@ internal sealed class GameSceneEventBusiness(LocalServer server)
         var beforeRegistrations = PrepareRegistrations(context.State.Quests,
             server.ResolveMapClientId(source.Binding.Actor.Scene.MapKey), source.Facts.CapturedUtcMs).Registrations;
         var registrationChanged = !SameRegistrations(beforeRegistrations, prepared.Registrations);
+        var transportPolicy = new ClientQuestTransportPolicy(server.BenefitResources);
+        var transportUnlockChanged = transportPolicy.Unlocked(context.State.Quests.Progress) != transportPolicy.Unlocked(prepared.Quests.Progress);
+        if (transportUnlockChanged) capabilities = capabilities with
+        { QuestStatuses = prepared.Quests.Progress.ToDictionary(pair => pair.Key, pair => pair.Value.Status) };
         var hasCapability = capabilities.Gm is not null || capabilities.GmRevive is not null
-            || capabilities.QuestEvents.Count != 0 || capabilities.SceneEvents.Count != 0;
+            || capabilities.QuestEvents.Count != 0 || capabilities.SceneEvents.Count != 0 || transportUnlockChanged;
         // A repeated empty or unchanged registration snapshot is not a scene
         // mutation. Preserve a real empty replacement when roots were removed.
         change = change with { Capabilities = registrationChanged || hasCapability

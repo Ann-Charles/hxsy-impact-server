@@ -28,6 +28,24 @@ public sealed partial class MapRuntime
     }
     private readonly ConditionalWeakTable<ActorEntry, ItemCastInterruption> itemCastInterruptions = new();
 
+    private async Task<bool> DismountForQuestItemUseAsync(ActorEntry actor, byte[] plaintext)
+    {
+        if (plaintext.Length < 2 || new PacketReader(plaintext).U16() != ItemUseRequests.NormalMessage) return true;
+        var request = ItemUseRequests.ParseNormal(new PacketReader(plaintext.AsSpan(2).ToArray()));
+        if (gameplay!.ItemUse.LookupTargetTool(request.TemplateId).Definition is null
+            && gameplay.ItemUse.LookupSelfEventItem(request.TemplateId).Definition is null) return true;
+        var world = actor.Scene.Definition.World;
+        if (!world.TryReadPlayerState(actor.Lease, out var player, out _) || player.Mount is null) return true;
+        if (!world.TrySetPlayerMount(actor.Lease, null, 0, out var reason))
+        {
+            log($"Map quest item dismount refused: character={actor.Seed.Owner.Key.CharacterId}; item={request.TemplateId}; reason={reason}");
+            await actor.Output!.SendAsync(RequestFailurePackets.Failure(ItemUseRequests.NormalMessage), CancellationToken.None).ConfigureAwait(false);
+            return false;
+        }
+        await actor.View!.RefreshAsync(actor.Output!, CancellationToken.None).ConfigureAwait(false);
+        return true;
+    }
+
     private void WarmBusinessSelfItemResources(ActorEntry actor, byte[] plaintext)
     {
         _ = actor;
@@ -175,17 +193,12 @@ public sealed partial class MapRuntime
                 throw new InvalidDataException("self-item-shared-effect-runtime-unavailable");
             // Populate the canonical program cache before the scene's short
             // calculation turn. The effect graph keeps its real shared RNG.
-            var visited = new HashSet<uint>();
-            void Warm(uint id)
+            foreach (var effect in definition.EffectIds)
             {
-                if (!visited.Add(id)) return;
-                if (visited.Count > 256) throw new InvalidDataException("self-item-effect-closure-budget-exceeded");
-                var program = gameplay.TargetSkills.Effects.Programs.Get(id).Program
-                    ?? throw new InvalidDataException($"self-item-effect-program-unavailable:{id}");
-                foreach (var child in program.Once.OfType<CandidateEffectChildCommand>())
-                    foreach (var childId in child.ChildIds) Warm(childId);
+                var program = gameplay.TargetSkills.Effects.Programs.Get(effect).Program
+                    ?? throw new InvalidDataException($"self-item-effect-program-unavailable:{effect}");
+                _ = CandidateSceneEffectEventClosure.Inspect(program, gameplay.TargetSkills.Effects.Programs.Get);
             }
-            foreach (var effect in definition.EffectIds) Warm(effect);
             var cut = world.PrepareMapSelfItemEffectBatch(reservation, runtime!, definition.EffectIds.Select(id =>
                 new CandidateCombatEffectApplication(id, self, self, 1, 1, definition.EffectDurationTenths)
                     { PersistSelfEffect = true }).ToArray(), result => CurrentOrdinaryEffectBuffBindings.Resolve(result,

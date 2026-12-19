@@ -87,6 +87,7 @@ public sealed partial class CharacterAssetCoordinator
         private readonly Action validate;
         private readonly Action preserveBaseline;
         private readonly Dictionary<Guid, bool> archiveOutcomes = new();
+        private bool purePlanningRefused;
         private int disposed;
         internal long DeadlineTick { get; } = Environment.TickCount64 + 5000;
 
@@ -109,6 +110,14 @@ public sealed partial class CharacterAssetCoordinator
             if (!archiveOutcomes.ContainsKey(operation))
                 throw new InvalidDataException("Inventory installation has no original strict transaction attempt.");
             archiveOutcomes[operation] = true;
+        }
+
+        internal void PurePlanningRefused()
+        {
+            RequireActive(character);
+            // This is a no-I/O planning proof, never an Archive receipt. Any
+            // earlier or later storage attempt keeps its existing outcome rule.
+            if (archiveOutcomes.Count == 0) purePlanningRefused = true;
         }
 
         internal void RequireActive(long requestedCharacter)
@@ -137,7 +146,8 @@ public sealed partial class CharacterAssetCoordinator
         public void Dispose()
         {
             if (Interlocked.Exchange(ref disposed, 1) != 0) return;
-            if (archiveOutcomes.Count > 0 && archiveOutcomes.Values.All(rejected => rejected)) preserveBaseline();
+            if (purePlanningRefused && archiveOutcomes.Count == 0
+                || archiveOutcomes.Count > 0 && archiveOutcomes.Values.All(rejected => rejected)) preserveBaseline();
             scope.Dispose();
         }
 

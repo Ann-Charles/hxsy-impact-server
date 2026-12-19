@@ -55,6 +55,10 @@ public static class GlobalPropertyPackets
     public const ushort EquipmentCharacterExtensionCapability = 168;
     public const ushort GemStorageCapability = 173;
     public const ushort DressPresetTabsCapability = 187;
+    // .63 1404BD680 checks48 for production groups30..35 and46 for
+    // special groups40..45, independently from account bank cache presence.
+    public const ushort ProductionBankCapability = 48;
+    public const ushort SpecialBankCapability = 46;
 
     // Current .58 compatibility policy: both observed official S63789 maps carry
     // 1=[120],66=[1]. TreasureIndex applies these to whole definition families.
@@ -65,6 +69,8 @@ public static class GlobalPropertyPackets
             [AdventureContentThresholdCapability] = new uint[] { 120 },
             [MainItemMallCapability] = new uint[] { 1 },
             [EquipmentSubTabsCapability] = new uint[] { 1 },
+            [ProductionBankCapability] = new uint[] { 1 },
+            [SpecialBankCapability] = new uint[] { 1 },
             [CharacterSelectionTabsCapability] = new uint[] { 1 },
             [EquipmentSpecialSlotBaseCapability] = new uint[] { 1 },
             [EquipmentSlot12Capability] = new uint[] { 1 },

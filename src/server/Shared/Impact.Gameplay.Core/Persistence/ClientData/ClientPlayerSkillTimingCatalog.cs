@@ -93,6 +93,21 @@ public sealed class ClientPlayerSkillTimingCatalog
             playerRadius, targetRadius, inputs, out result, out reason);
     }
 
+    // A self movement utility has no weapon requirement or damage target.
+    // Use the qualified empty-hand equipment projection; never fabricate a
+    // weapon or allow ordinary offensive skills through this path.
+    public bool TryCreateQualified(PlayerWeaponResourceReceipt equipment, ReadOnlySpan<byte> appearance,
+        CurrentTargetedSkillDefinition definition, float playerRadius, float targetRadius,
+        PlayerSkillTimingInputs inputs,
+        [NotNullWhen(true)] out ScenePlayerTargetSkillProfile? result, out string? reason)
+    {
+        result = null; reason = "skill-empty-hand-source-unqualified";
+        if (!ClientMainWeaponCatalog.TryComposeSkillSource(equipment, definition, out var attacker, out var cache))
+            return false;
+        return TryCreateQualified(equipment.Profile, appearance, definition, attacker, cache,
+            playerRadius, targetRadius, inputs, out result, out reason);
+    }
+
     public bool TryCreateQualified(CharacterInitialProfile profile, ReadOnlySpan<byte> appearance,
         CurrentTargetedSkillDefinition definition, CandidatePlayerSkillAttacker attacker,
         PlayerOffensiveCacheSnapshot cache, float playerRadius, float targetRadius,

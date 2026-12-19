@@ -19,6 +19,7 @@ public sealed record SceneBiologyDefinition(uint ClientId, string NameBase, stri
         && uint.TryParse(RawFields[InteractionTypeSourceIndex], System.Globalization.NumberStyles.None,
             System.Globalization.CultureInfo.InvariantCulture, out var type) ? type : null;
     public CurrentBiologyTemplateAttribute? TemplateAttribute { get; init; }
+    public IReadOnlyList<string> MapIconKeys { get; init; } = [];
     public string DisplayName => string.IsNullOrEmpty(NameCn) ? NameBase : NameCn;
 
     // .58 column 9 -> template byte+0xD4 at 0x14120FD64, zero-extended to actorData+12

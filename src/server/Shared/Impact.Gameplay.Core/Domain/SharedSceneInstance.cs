@@ -177,6 +177,8 @@ public sealed partial class SharedSceneInstance
         public TimeSpan? AirHeightReportedAt { get; set; }
         public TimeSpan ForcedMoveUntil { get; set; }
         public TimeSpan CombatUntil { get; set; }
+        public TimeSpan? NaturalRecoveryAt { get; set; }
+        public bool NaturalRecoveryWasInCombat { get; set; }
         public ScenePoint FacingDirection { get; set; } = new(0, -1);
         // Explicit movement effects and mode4 patrol retain separate ownership.
         public bool MovingInvulnerable { get; set; }
@@ -812,7 +814,8 @@ public sealed partial class SharedSceneInstance
         var before = entry.Actor.CurrentHp;
         if (before > 0 && killer is { } combatSource && combatSource != entry.Actor.ActorId
             && (hp < before || resolvedIncomingDamage.HasValue)
-            && actors.TryGetValue(combatSource, out var combatAttacker))
+            && actors.TryGetValue(combatSource, out var combatAttacker)
+            && entry.Placement?.Gatherable != true && combatAttacker.Placement?.Gatherable != true)
         {
             // After deferred/joint-health qualification, only an actual
             // committed hostile cut extends the shared grace period. This
@@ -968,6 +971,7 @@ public sealed partial class SharedSceneInstance
         AdvanceBiologyCleanup();
         AdvanceGenerators();
         AdvanceMountLifecycles();
+        AdvancePlayerNaturalRecovery();
         AdvanceGeneratorEventProducers();
         foreach (var entry in actors.Values) AdvanceGeneratorPatrolEvents(entry);
     }

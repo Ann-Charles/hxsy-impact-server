@@ -86,7 +86,8 @@ public sealed partial class MapRuntime
             reservation.AbortBeforeCommit(); return false;
         }
         var equipment = reservation.Inspect(() => ProjectEquipment(actor));
-        if (equipment.Capability is not { } weapon)
+        var weapon = equipment.Capability;
+        if (!ClientMainWeaponCatalog.TryComposeSkillSource(equipment, profile.Definition, out _, out _))
         { reservation.AbortBeforeCommit(); return false; }
         var item = uint.TryParse(profile.Definition.RawFields[ClientSpellFieldEvidence.RequiredCastItemIndex], out var required) ? required : 0;
         ScenePlayerTargetSkillPlan? installed = null;
@@ -97,10 +98,11 @@ public sealed partial class MapRuntime
             InstallProfile(actor, view);
             if (actor.Retiring) return;
             var projection = ProjectEquipment(actor, view);
-            if (projection.Capability is not { } current) throw new InvalidDataException("Finalized Map skill weapon is unavailable.");
-            var executable = profile with { SourceCache = current.SourceCache, Attacker = ClientMainWeaponCatalog.ComposeSkillAttacker(current) };
+            if (!ClientMainWeaponCatalog.TryComposeSkillSource(projection, profile.Definition, out var attacker, out var cache))
+                throw new InvalidDataException("Finalized Map skill equipment source is unavailable.");
+            var executable = profile with { SourceCache = cache, Attacker = attacker };
             ScenePlayerSkillResourceCommit Accept() => new(true, projection.Profile,
-                ClientMainWeaponCatalog.ComposeSkillAttacker(current), current.SourceCache);
+                attacker, cache);
             var error = target is null
                 ? world.TryBeginPlayerCenteredSkill(actor.Lease, executable, Accept, out installed, furyDelta,
                     impactObservationCommit: profile.Definition.IsSelfEffectCast ? null : wear.Resolve)
@@ -119,7 +121,7 @@ public sealed partial class MapRuntime
         else
         {
             var cost = FixedCost(new(operation, actor.Seed.Owner, actor.Admission.Actor, actor.AssetView.AssetRevision,
-                MapAssetCostKind.CastItem, item, 1, weapon.Weapon.InstanceId, weapon.Weapon.Durability,
+                MapAssetCostKind.CastItem, item, 1, weapon!.Weapon.InstanceId, weapon.Weapon.Durability,
                 0, profile.Definition.WeaponMask, reservation.BeforeSource.CurrentHp, string.Empty)
             { SkillId = request.SkillId, TargetActorId = request.TargetActorId, OwnerCostSequence = Interlocked.Increment(ref actor.CostSequence) });
             var action = new ActionEntry(actor, reservation, cost, Install);

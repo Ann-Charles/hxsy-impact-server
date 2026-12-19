@@ -20,7 +20,14 @@ public sealed record MailboxPolicy(int MaximumMessages = 1000, int SystemRetenti
 // deadlines are assigned by the public delivery planner at successful claim.
 public sealed record CharacterMail(uint Id, long Recipient, string SourceKey, string Sender,
     string Subject, string Body, uint CreatedUtcSeconds, uint ExpiresUtcSeconds,
-    bool Read, InventoryItem? Attachment);
+    bool Read, InventoryItem? Attachment)
+{
+    public uint SenderCharacterId { get; init; }
+    public ulong Gold { get; init; }
+    public bool Payment { get; init; }
+    public bool Returnable { get; init; }
+    [JsonIgnore] public bool HasUnclaimedAssets => Attachment is not null || Gold != 0;
+}
 
 public sealed record CharacterMailbox(uint NextId, IReadOnlyList<CharacterMail> Messages)
 {
@@ -39,6 +46,8 @@ public sealed record CharacterMailbox(uint NextId, IReadOnlyList<CharacterMail> 
                 || mail.Recipient <= 0 || !Text(mail.SourceKey, 128) || !sources.Add(mail.SourceKey)
                 || !Text(mail.Sender, 96) || !Text(mail.Subject, 256) || !Text(mail.Body, 4096)
                 || mail.CreatedUtcSeconds == 0 || mail.CreatedUtcSeconds > int.MaxValue
+                || mail.Gold > int.MaxValue || mail.Payment && mail.Gold != 0 && mail.Attachment is null
+                || mail.Returnable && mail.SenderCharacterId == 0
                 || mail.ExpiresUtcSeconds != 0 && (mail.ExpiresUtcSeconds < mail.CreatedUtcSeconds || mail.ExpiresUtcSeconds > int.MaxValue)
                 || mail.Attachment is { } item && (item.CharacterId != mail.Recipient || item.InstanceId != 0
                     || item.ContainerId != 0 || item.Slot != 0 || item.TemplateId == 0 || item.Quantity is < 1 or > ushort.MaxValue

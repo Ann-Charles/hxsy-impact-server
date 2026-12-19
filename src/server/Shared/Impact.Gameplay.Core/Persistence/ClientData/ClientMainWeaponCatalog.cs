@@ -116,6 +116,25 @@ public sealed class ClientMainWeaponCatalog(ClientResourceCatalog resources,
         => TryRecalculateCore(profile, inventory, activeAttributePercentages,
             out calculated, out weapon, out definition, out _, out reason);
 
+    public static bool TryComposeSkillSource(PlayerWeaponResourceReceipt equipment, CurrentTargetedSkillDefinition definition,
+        [NotNullWhen(true)] out CandidatePlayerSkillAttacker? attacker,
+        [NotNullWhen(true)] out PlayerOffensiveCacheSnapshot? cache)
+    {
+        attacker = null; cache = null;
+        if (equipment.Capability is {} weapon)
+        {
+            if (!weapon.MeetsSkillWeapon(definition.WeaponMask, equipment.Profile.Level)) return false;
+            attacker = ComposeSkillAttacker(weapon); cache = weapon.SourceCache; return true;
+        }
+        if (!definition.IsSelfMovementUtility || definition.RawFields.Count != 87
+            || definition.RawFields[ClientSpellFieldEvidence.RequiredCastItemIndex] is not ("" or "0")
+            || equipment.UnarmedCapability is not { CanResolveIncomingCombat: true } unarmed) return false;
+        var current = unarmed.Attacker;
+        attacker = new(current.Level, current.Level, current.FinalMeleeDamage, current.FinalCritical,
+            current.FinalCriticalDamagePercent, current.FinalHitRatePercent, current.HitRateExtension);
+        cache = unarmed.SourceCache; return true;
+    }
+
     public static CandidatePlayerSkillAttacker ComposeSkillAttacker(MainWeaponCombatCapability capability,
         float extraAttackPercent = 0)
     {

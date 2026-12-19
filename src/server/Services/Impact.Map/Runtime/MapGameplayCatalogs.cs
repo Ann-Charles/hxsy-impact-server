@@ -27,6 +27,8 @@ public sealed class MapGameplayCatalogs
     public ClientItemUseCatalog ItemUse { get; }
     public ClientMountCatalog Mounts { get; }
     public ClientTransportCatalog Transport { get; }
+    public ClientQuestCatalog Quests { get; }
+    public ClientQuestTransportPolicy QuestTransport { get; }
     public Func<uint, ItemDefinition?> Items { get; }
     private readonly Lazy<ClientQuestSceneEventCatalog> missionScripts;
     private readonly ConcurrentDictionary<uint, Lazy<(EquipmentEffectEvent Event, string WireHash)>> transferredEvents = new();
@@ -89,5 +91,7 @@ public sealed class MapGameplayCatalogs
         ItemUse = new(resources);
         Mounts = new(resources, TargetSkills.Effects.Programs);
         Transport = new(resources);
+        Quests = new(resources);
+        QuestTransport = new(resources);
     }
 }

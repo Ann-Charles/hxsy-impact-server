@@ -42,6 +42,7 @@ public sealed partial class MapRuntime
                 throw new InvalidDataException("Map dual-pistol magazine owner is unavailable.");
         }
         else throw new InvalidDataException("Map spell/effect participant initialization is unavailable.");
+        ReconcileQuestTransportBenefit(actor, profile);
         if (((profile.ClassMask | profile.SecondaryClassMask) & 4096) != 0)
             world.RegisterPlayerHolySword(actor.Lease, skill.Variables.HolySwordChargeStep);
         if (((profile.ClassMask | profile.SecondaryClassMask) & 8192) != 0)

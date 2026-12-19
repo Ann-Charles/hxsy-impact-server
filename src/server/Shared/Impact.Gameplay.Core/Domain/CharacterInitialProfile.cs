@@ -23,6 +23,7 @@ public sealed record CharacterInitialProfile(
 
     // Current player data +144, initialized by S4038 object +240; current-level remainder.
     public ulong Experience { get; init; }
+    public CharacterAchievements Achievements { get; init; } = CharacterAchievements.Empty;
     public PlayerStatPoints StatPoints { get; init; } = new();
     public NewbieBenefitState NewbieBenefits { get; init; } = new();
     public FashionAbilityState FashionAbilities { get; init; } = new();
@@ -60,6 +61,7 @@ public sealed record CharacterInitialProfile(
     // Per-character monthly candidate; durable module fact, not a coin-map
     // balance or Impact property23 (which belongs to weapon expert points).
     public DivinePointProgress DivinePoints { get; init; } = DivinePointProgress.Empty;
+    public GatheringProgress Gathering { get; init; } = GatheringProgress.Empty;
     public CharacterMailbox Mailbox { get; init; } = CharacterMailbox.Empty;
 
     // .58 CoinWnd 1409FD0F0 reads key5 from the current guild member +88,

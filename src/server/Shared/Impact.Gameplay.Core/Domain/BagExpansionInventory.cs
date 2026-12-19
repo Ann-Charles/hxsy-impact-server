@@ -36,7 +36,9 @@ public static class BagExpansionInventory
             || snapshot.Containers.Select(c => (c.Kind, c.GroupId)).Distinct().Count() != snapshot.Containers.Count
             || snapshot.Containers.Any(c => !Enum.IsDefined(c.Kind) || c.Capacity == 0))
             throw new InvalidDataException("Inventory container identity, group or capacity differs.");
-        var attachments = snapshot.Containers.Where(c => c.Kind == InventoryContainerKind.BagExpansion).ToArray();
+        var attachments = snapshot.Containers.Where(c => c.Kind == InventoryContainerKind.BagExpansion && c.GroupId == 0).ToArray();
+        if (snapshot.Containers.Any(c => c.Kind == InventoryContainerKind.BagExpansion && c.GroupId is not (0 or 4)))
+            throw new InvalidDataException("Unsupported bag attachment group.");
         if (attachments.Length > 1) throw new InvalidDataException("Only ordinary character expansion slots are enabled.");
         var attachment = attachments.SingleOrDefault();
         if (attachment is not null && (attachment.Id != ContainerId || attachment.GroupId != 0
@@ -55,6 +57,7 @@ public static class BagExpansionInventory
                 || resolve is not null && child.Capacity != Capacity(item, resolve))
                 throw new InvalidDataException($"Expansion instance={item.InstanceId}: invalid binding/capacity.");
         }
+        CharacterBankInventory.Validate(snapshot, resolve);
     }
 
     public static void ValidateTransition(InventorySnapshot before, InventorySnapshot after)
@@ -69,26 +72,30 @@ public static class BagExpansionInventory
     }
 
     public static InventoryMoveResult Move(InventorySnapshot before, long character, InventorySlot source,
-        InventorySlot target, bool automaticUnequip, int quantity, Func<uint, ItemDefinition?> resolve)
+        InventorySlot target, bool automaticUnequip, int quantity, Func<uint, ItemDefinition?> resolve,
+        InventoryContainerKind childKind = InventoryContainerKind.Bag,
+        InventoryContainerKind attachmentKind = InventoryContainerKind.BagExpansion, ushort attachmentGroup = 0)
     {
         Validate(before, resolve);
         var containers = before.Containers.ToList();
         var items = before.Items.ToList();
-        var attachment = containers.Single(c => c.Kind == InventoryContainerKind.BagExpansion);
+        var attachment = containers.Single(c => c.Kind == attachmentKind && c.GroupId == attachmentGroup);
         var from = containers.SingleOrDefault(c => c.Id == source.ContainerId)
             ?? throw new InventoryOperationException(InventoryError.UnknownContainer);
+        if (from.Kind == attachmentKind && from.Id != attachment.Id)
+            throw new InventoryOperationException(InventoryError.InvalidSlot);
         var item = items.SingleOrDefault(i => i.ContainerId == from.Id && i.Slot == source.Slot)
             ?? throw new InventoryOperationException(InventoryError.EmptySource);
         if (quantity != 0 || item.Quantity != 1 || item.CharacterId != character)
             throw new InventoryOperationException(InventoryError.InvalidQuantity);
-        if (from.Kind == InventoryContainerKind.BagExpansion)
+        if (from.Kind == attachmentKind)
         {
             _ = Capacity(item, resolve);
             if (source.Slot == 0 || source.Slot >= attachment.Capacity)
                 throw new InventoryOperationException(InventoryError.InvalidSlot);
         }
-        var oldChild = from.Kind == InventoryContainerKind.BagExpansion
-            ? containers.Single(c => c.Kind == InventoryContainerKind.Bag && c.GroupId == source.Slot) : null;
+        var oldChild = from.Kind == attachmentKind
+            ? containers.Single(c => c.Kind == childKind && c.GroupId == source.Slot) : null;
         if (automaticUnequip)
         {
             if (oldChild is null || items.Any(i => i.ContainerId == oldChild.Id))
@@ -102,18 +109,20 @@ public static class BagExpansionInventory
         var to = containers.SingleOrDefault(c => c.Id == target.ContainerId)
             ?? throw new InventoryOperationException(InventoryError.UnknownContainer);
         if (source.Slot >= from.Capacity || target.Slot >= to.Capacity
-            || from.Kind is not (InventoryContainerKind.Bag or InventoryContainerKind.BagExpansion)
-            || to.Kind is not (InventoryContainerKind.Bag or InventoryContainerKind.BagExpansion)
-            || from.Kind != InventoryContainerKind.BagExpansion && to.Kind != InventoryContainerKind.BagExpansion
-            || to.Kind == InventoryContainerKind.BagExpansion && target.Slot == 0)
+            || from.Kind == attachmentKind && from.Id != attachment.Id
+            || to.Kind == attachmentKind && to.Id != attachment.Id
+            || from.Kind != InventoryContainerKind.Bag && from.Kind != childKind && from.Kind != attachmentKind
+            || to.Kind != InventoryContainerKind.Bag && to.Kind != childKind && to.Kind != attachmentKind
+            || from.Kind != attachmentKind && to.Kind != attachmentKind
+            || to.Kind == attachmentKind && target.Slot == 0)
             throw new InventoryOperationException(InventoryError.InvalidSlot);
         if (source == target) return new(before, source, target);
         var other = items.SingleOrDefault(i => i.ContainerId == to.Id && i.Slot == target.Slot);
         if (other is not null && (other.CharacterId != character || other.Quantity != 1))
             throw new InventoryOperationException(InventoryError.InvalidQuantity);
-        var targetChild = to.Kind == InventoryContainerKind.BagExpansion
-            ? containers.SingleOrDefault(c => c.Kind == InventoryContainerKind.Bag && c.GroupId == target.Slot) : null;
-        if (from.Kind == InventoryContainerKind.BagExpansion && to.Kind == InventoryContainerKind.BagExpansion)
+        var targetChild = to.Kind == attachmentKind
+            ? containers.SingleOrDefault(c => c.Kind == childKind && c.GroupId == target.Slot) : null;
+        if (from.Kind == attachmentKind && to.Kind == attachmentKind)
         {
             // Contents travel with their bag instance; internal IDs remain stable.
             var movingChild = oldChild ?? throw new InvalidDataException("Installed bag lost its child.");
@@ -123,11 +132,11 @@ public static class BagExpansionInventory
         }
         else
         {
-            var installing = to.Kind == InventoryContainerKind.BagExpansion;
+            var installing = to.Kind == attachmentKind;
             var slot = installing ? target.Slot : source.Slot;
             var child = installing ? targetChild : oldChild;
             var loose = installing ? from : to;
-            if (loose.GroupId == slot)
+            if (loose.Kind == childKind && loose.GroupId == slot)
                 throw new InventoryOperationException(InventoryError.BagSelfReference);
             var replacement = installing ? item : other;
             if (replacement is null)
@@ -149,7 +158,7 @@ public static class BagExpansionInventory
                 {
                     var used = containers.Select(c => c.Id).ToHashSet();
                     var id = Enumerable.Range(0, ushort.MaxValue).Select(i => (ushort)i).First(i => !used.Contains(i));
-                    containers.Add(new(id, capacity, InventoryContainerKind.Bag, slot));
+                    containers.Add(new(id, capacity, childKind, slot));
                 }
             }
         }
@@ -166,7 +175,9 @@ public static class BagExpansionInventory
         var after = new InventorySnapshot(containers.OrderBy(c => c.Id).ToArray(),
             items.OrderBy(i => i.ContainerId).ThenBy(i => i.Slot).ToArray());
         Validate(after, resolve);
-        ValidateTransition(before, after);
+        if (attachmentKind == InventoryContainerKind.BagExpansion && attachmentGroup == 0) ValidateTransition(before, after);
+        if (attachmentKind == InventoryContainerKind.BagExpansion && attachmentGroup == 4)
+            CharacterBankInventory.ValidateTransition(before, after);
         return new(after, source, target);
     }
 }

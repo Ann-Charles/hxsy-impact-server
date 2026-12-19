@@ -1383,6 +1383,7 @@ public sealed partial class CandidateCombatEffectRuntime(
             foreach (var activity in program.Once.OfType<CandidateEffectActivityChildCommand>())
                 RegisterActivityCheck(work, target, instance, activity, now);
         if (program.GrantedSkills.Count != 0) owner.TemporarySkillGrants[instance.InstanceId] = program.GrantedSkills;
+        if (program.SceneSkillBar.Count != 0) _ = SceneSkillBar(owner);
         if (program.SwappedSkills.Count != 0)
         {
             owner.TemporarySkillSwaps[instance.InstanceId] = program.SwappedSkills;

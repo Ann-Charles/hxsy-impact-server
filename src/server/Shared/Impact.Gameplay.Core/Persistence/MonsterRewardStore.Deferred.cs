@@ -61,6 +61,9 @@ public sealed partial class MonsterRewardStore
                     weaponExpertExperience: expert.ExpectedExperience);
                 profile = planned.Durable; xp = planned.Receipt.WithRewards(reward, expert);
             }
+            if (entry.Definition.IsLifeGathering)
+                profile = profile with { Gathering = profile.Gathering.Gain(policy.Runtime.GatheringExperiencePerHarvest,
+                    entry.Definition.GatheringRanks) };
             var overflow = new List<GroundTreasure>();
             foreach (var item in entry.PreparedDrops ?? throw new InvalidDataException("Deferred death needs frozen reward rolls."))
             {

@@ -15,6 +15,34 @@ if (args.Length > 0 && args[0] == "init-empty")
     Console.WriteLine("PG business and mall schemas initialized. No existing data or SQLite source was imported.");
     return;
 }
+if (args.Length == 2 && args[0] == "upgrade-bank")
+{
+    await using var databases = BusinessRuntimeSettings.Load(args[1]);
+    PostgresBankSchema.Install(databases.Business);
+    Console.WriteLine("Character bank container kind enabled; existing items and containers retained.");
+    return;
+}
+if (args.Length == 2 && args[0] == "upgrade-social-cards")
+{
+    await using var databases = BusinessRuntimeSettings.Load(args[1]);
+    PostgresSocialCardSchema.Install(databases.Business);
+    Console.WriteLine("Account card ownership and guardian relation storage installed; existing assets retained.");
+    return;
+}
+if (args.Length == 2 && args[0] == "upgrade-player-mail")
+{
+    await using var databases = BusinessRuntimeSettings.Load(args[1]);
+    PostgresPlayerMailSchema.Install(databases.Business);
+    Console.WriteLine("Player text mail queue installed; existing inboxes and assets retained.");
+    return;
+}
+if (args.Length == 2 && args[0] == "upgrade-guilds")
+{
+    await using var databases = BusinessRuntimeSettings.Load(args[1]);
+    PostgresGuildSchema.Install(databases.Business);
+    Console.WriteLine("Guild creation and membership storage installed; existing assets retained.");
+    return;
+}
 if (args.Length == 2 && args[0] == "upgrade-bag-expansion")
 {
     await using var databases = BusinessRuntimeSettings.Load(args[1]);

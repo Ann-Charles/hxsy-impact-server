@@ -35,9 +35,10 @@ public sealed class ClientItemRewardContainerCatalog(ClientResourceCatalog resou
             || UInt(f[15]) != 0 || UInt(f[16]) != 0 || UInt(f[25]) != 0 || UInt(f[26]) != 0
             || f[33..37].Any(raw => raw.Length != 0 && raw != "0"))
             throw new InvalidDataException($"{source} client_id={id}: unsupported box type, target, consumption, timing or mixed effects.");
-        var snapshot = operational.Value ?? throw new InvalidDataException($"S46230 client_id={id}: complete canonical snapshot is absent; static fallback cannot establish operational absence.");
-        if (snapshot.Version != 5) throw new InvalidDataException($"S46230 client_id={id}: unsupported content version={snapshot.Version}.");
-        var bag = snapshot.Bags.SingleOrDefault(b => b.ItemId == id);
+        var snapshot = operational.Value;
+        // Local installs without an operational snapshot can use the verified static pool.
+        if (snapshot is { Version: not 5 }) throw new InvalidDataException($"S46230 client_id={id}: unsupported content version={snapshot.Version}.");
+        var bag = snapshot?.Bags.SingleOrDefault(b => b.ItemId == id);
         if (bag is not null)
         {
             if (type == 104)

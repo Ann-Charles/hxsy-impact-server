@@ -62,7 +62,7 @@ public sealed partial class MapRuntime
     {
         if (MapBusinessSourcePolicy.IsAssetObservation(plaintext)) return CharacterCommandAccess.AssetOnly;
         var reader = new PacketReader(plaintext); var message = reader.U16();
-        if (message == MountPackets.RequestMessage)
+        if (message is MountPackets.RequestMessage or MountPackets.CancelBuffMessage)
             return new(CommandDomain.Assets | CommandDomain.PermanentAttributes | CommandDomain.Lifecycle,
                 CommandDomain.SceneState | CommandDomain.RuntimeHealth | CommandDomain.Movement,
                 CommandDomain.PermanentAttributes, SceneOwned: true);

@@ -23,10 +23,14 @@ public sealed class ZoneSceneDefinition
     private readonly Func<SceneBiologyDefinition, SceneMonsterSkillProfile?>? monsterSkills;
     private readonly ConcurrentDictionary<uint, SceneBiologyPlayerCombatProfile> combatProfiles = new();
     private readonly ConcurrentDictionary<uint, CandidatePlayerMeleeTarget> furyTargets = new();
+    private readonly ConcurrentDictionary<uint, bool> nativeMapMarkers = new();
+    internal bool HasNativeMapMarker(uint biologyId) => nativeMapMarkers.ContainsKey(biologyId);
     public IReadOnlyDictionary<uint, SceneBiologyPlayerCombatProfile> CombatProfiles => combatProfiles;
     public IReadOnlyDictionary<uint, CandidatePlayerMeleeTarget> FuryTargets => furyTargets;
     internal void RegisterDefinition(SceneBiologyDefinition definition)
     {
+        if (definition.ClientId <= ushort.MaxValue && definition.MapIconKeys.Count > 0)
+            nativeMapMarkers.TryAdd(definition.ClientId, true);
         if (SceneBiologyPlayerCombatProfile.TryCreate(definition, out var combat, out _))
         {
             combatProfiles.TryAdd(definition.ClientId, combat);

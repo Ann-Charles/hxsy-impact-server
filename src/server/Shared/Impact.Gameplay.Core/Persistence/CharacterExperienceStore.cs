@@ -382,6 +382,8 @@ public sealed class CharacterExperienceStore(ClientCharacterGrowthCatalog growth
         Changed(nameof(CharacterInitialProfile.WeaponInfusion), before.WeaponInfusion, after.WeaponInfusion);
         Changed(nameof(CharacterInitialProfile.DivinePoints), before.DivinePoints, after.DivinePoints);
         Changed(nameof(CharacterInitialProfile.Mailbox), before.Mailbox, after.Mailbox);
+        Changed(nameof(CharacterInitialProfile.Achievements), before.Achievements, after.Achievements);
+        Changed(nameof(CharacterInitialProfile.Gathering), before.Gathering, after.Gathering);
         if (!before.UtilityAbilities.SequenceEqual(after.UtilityAbilities))
             fields.Add(nameof(CharacterInitialProfile.UtilityAbilities), after.UtilityAbilities);
         if (!before.QuestEidolonRewards.SequenceEqual(after.QuestEidolonRewards))

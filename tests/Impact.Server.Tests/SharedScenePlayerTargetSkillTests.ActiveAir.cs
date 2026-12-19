@@ -5,7 +5,7 @@ internal static partial class SharedScenePlayerTargetSkillTests
 {
     // Pending concentrated execution: real shared admission, delayed effects,
     // one-use report, dive without a report and snapshot/retirement boundaries.
-    private static void VerifyActiveAirSkillAdmission()
+    internal static void VerifyActiveAirSkillAdmission()
     {
         var f = new Fixture();
         var glide = AirProgram(1, 0x20000, new CandidateEffectActiveFloatCommand(1, TimeSpan.FromSeconds(1.5), true));
@@ -23,7 +23,8 @@ internal static partial class SharedScenePlayerTargetSkillTests
             HitOffsets = [TimeSpan.FromMilliseconds(400)], CooldownTenths = 0, CastGateTenths = 0,
             ActiveAirSkill = new(runtime!, kind),
             SelfEffects = now => runtime!.PrepareBatch([new(id, owner, owner, 1, 1, 300)], now),
-            BuffNotifications = new((_, _) => [], "synthetic active-air no native buff metadata")
+            BuffNotifications = new((batch, _) => CurrentOrdinaryEffectBuffBindings.Resolve(batch,
+                _ => 1, "Owned active-air graph publication"), "Owned active-air graph publication")
         };
         var glideProfile = Profile(1, ScenePlayerAirSkillKind.Glide);
         var calls = 0;
@@ -59,6 +60,28 @@ internal static partial class SharedScenePlayerTargetSkillTests
         f.Clock.Advance(TimeSpan.FromSeconds(1));
         Require(f.World.Snapshot().ActiveAirMotions.Count == 0 && f.World.CanBeginPlayerJump(f.Player),
             "Estimated landing failed to retire the active motion.");
+        Require(f.World.RecordPlayerJumpMotion(f.Player, new(0, .88f, .88f, 4), true),
+            "The next owned jump was not admitted after landing.");
+        f.Clock.Advance(TimeSpan.FromMilliseconds(200));
+        Require(f.World.RecordPlayerJumpMotion(f.Player, new(2.38f, 1.36f, 1.36f, 4), false),
+            "The owned second jump was not retained.");
+        f.Clock.Advance(TimeSpan.FromMilliseconds(300));
+        Require(f.World.TryBeginPlayerCenteredSkill(f.Player, glideProfile, Commit, out _) is null,
+            "Glide required an extra height report after an already accepted second jump.");
+        f.Clock.Advance(TimeSpan.FromMilliseconds(400));
+        Require(f.World.DispatchPlayerTargetSkills() == 1
+            && f.World.Snapshot().ActiveAirMotions.Single().Motion.Mode == 8,
+            "The retained second-jump trajectory did not transition to glide.");
+        Require(f.World.TryBeginPlayerCenteredSkill(f.Player, Profile(2, ScenePlayerAirSkillKind.Dive), Commit, out _) is null,
+            "Report-free glide could not begin descent.");
+        f.Clock.Advance(TimeSpan.FromMilliseconds(400));
+        Require(f.World.DispatchPlayerTargetSkills() == 1
+            && f.World.Snapshot().ActiveAirMotions.Single().Motion.Mode == 6,
+            "Report-free glide did not transition to descent.");
+        f.Clock.Advance(TimeSpan.FromSeconds(2));
+        Require(f.World.Snapshot().ActiveAirMotions.Count == 0 && f.World.CanBeginPlayerJump(f.Player),
+            "Report-free glide/descent failed to restore grounded jump admission.");
+
     }
 
     private static CandidateCombatEffectProgram AirProgram(uint id, uint flags, params CandidateEffectOnceCommand[] commands)

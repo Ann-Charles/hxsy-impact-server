@@ -6,8 +6,8 @@
     .\deploy-local.ps1 -Configure
     .\deploy-local.ps1 -LanAddress 192.168.1.10
     .\deploy-local.ps1 -Down
-  PG binaries C:\hxsy-tool\pgsql, data C:\hxsy-tool\pgdata, db hxsy_dev
-  .NET SDK 8 C:\hxsy-tool\dotnet-sdk-8 (repo global.json pins 8.0.405)
+  PostgreSQL binaries and data are under work/postgres.
+  The local .NET SDK is under work/sdk.
 #>
 [CmdletBinding()]
 param(
@@ -24,10 +24,10 @@ $env:PYTHONUTF8 = '1'
 $env:PYTHONIOENCODING = 'utf-8'
 Set-Location $ws
 
-$pgBin = 'C:\hxsy-tool\pgsql\bin'
-$pgData = 'C:\hxsy-tool\pgdata'
-$pgLog = 'C:\hxsy-tool\pg.log'
-$sdk8 = 'C:\hxsy-tool\dotnet-sdk-8'
+$pgBin = Join-Path $ws 'work/postgres/pgsql/bin'
+$pgData = Join-Path $ws 'work/postgres/data'
+$pgLog = Join-Path $ws 'work/postgres/pg.log'
+$sdk8 = Join-Path $ws 'work/sdk'
 if (Test-Path "$sdk8\dotnet.exe") {
     $env:DOTNET_ROOT = $sdk8
     $env:PATH = "$sdk8;" + $env:PATH
@@ -46,9 +46,11 @@ function Test-Port([int]$Port) {
 }
 
 function Start-Postgres {
-    if (Test-Port 5432) { Write-Host '[pg] already listening on 5432'; return }
     if (-not (Test-Path "$pgBin\pg_ctl.exe")) { throw "missing $pgBin\pg_ctl.exe" }
-    Start-Process -FilePath "$pgBin\pg_ctl.exe" -ArgumentList @('start', '-D', $pgData, '-l', $pgLog, '-o', '"-p 5432"') -WindowStyle Hidden | Out-Null
+    & "$pgBin\pg_ctl.exe" status -D $pgData *> $null
+    if ($LASTEXITCODE -eq 0) { Write-Host '[pg] local instance already running'; return }
+    if (Test-Port 5432) { throw 'Port 5432 is occupied by another process.' }
+    Start-Process -FilePath "$pgBin\pg_ctl.exe" -ArgumentList @('start', '-D', $pgData, '-l', $pgLog, '-o', '"-h 127.0.0.1 -p 5432"') -WindowStyle Hidden | Out-Null
     for ($i = 0; $i -lt 40; $i++) {
         Start-Sleep -Milliseconds 500
         if (Test-Port 5432) { Write-Host '[pg] listening on 5432'; return }
@@ -57,7 +59,9 @@ function Start-Postgres {
 }
 
 function Stop-Postgres {
-    if (-not (Test-Port 5432)) { return }
+    if (-not (Test-Path "$pgBin\pg_ctl.exe")) { return }
+    & "$pgBin\pg_ctl.exe" status -D $pgData *> $null
+    if ($LASTEXITCODE -ne 0) { return }
     & "$pgBin\pg_ctl.exe" stop -D $pgData -m fast | Out-Null
 }
 
@@ -85,7 +89,7 @@ if (-not $SkipBuild) {
 # 3. File-backed static resources for Game, Map and Archive
 if (-not (Test-Path -LiteralPath $dataManifest -PathType Leaf)) {
     if (-not $ClientPath) { throw "Missing $dataManifest. Supply -ClientPath with the matching Impact installation." }
-    & uv run --frozen python scripts/dev/prepare_server_data.py --install $ClientPath
+    & python scripts/dev/prepare_server_data.py --install $ClientPath
     if ($LASTEXITCODE -ne 0) { throw 'Server Data preparation failed.' }
 }
 

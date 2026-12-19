@@ -315,7 +315,21 @@ public sealed partial class GatewayApplication : IServiceApplication, IServiceRp
                 var flush = ArchiveJson.DeserializeValue<GatewayFlushRequest>(arguments);
                 return ArchiveJson.ToElement(await Resolve(flush.Connection).FlushAsync(flush, acceptedLifetime).ConfigureAwait(false));
             case ServiceRpcOperation.GatewayAbort:
-                var abort = ArchiveJson.DeserializeValue<GatewayAbortRequest>(arguments); Resolve(abort.Connection).Connection.Abort(new IOException("Authenticated backend retired this exact client route."));
+                var abort = ArchiveJson.DeserializeValue<GatewayAbortRequest>(arguments);
+                abort.Connection.Validate();
+                if (abort.Connection.Endpoint == ClientEndpoint.Zone)
+                {
+                    // Game may retire its exact admitted Zone for confirmed
+                    // selection takeover. Output/flush remain World-only. Socket
+                    // closure still executes CloseMapZoneAsync with the actual
+                    // accepted FIFO prefix and normal Map/Archive retirement.
+                    if (abort.Connection.Gateway != host.Identity
+                        || !routes.TryGetValue(abort.Connection.ConnectionId, out var original)
+                        || original.Identity != abort.Connection || original.MapAdmission?.Binding.Connection != abort.Connection)
+                        throw new InvalidDataException("Takeover targeted an unadmitted or stale original Zone route.");
+                    original.Connection.Abort(new IOException("Confirmed selection retired this exact admitted Zone."));
+                }
+                else Resolve(abort.Connection).Connection.Abort(new IOException("Authenticated backend retired this exact client route."));
                 return ArchiveJson.ToElement(true);
             default: throw new InvalidDataException("Gateway rejects business operations outside its closed transport output contract.");
         }

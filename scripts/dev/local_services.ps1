@@ -22,7 +22,13 @@ function Stop-ServiceForUpdate {
     else { Invoke-ServiceManager 'stop' }
 }
 function Assert-WorkspaceStorage {
-    & (Join-Path $serviceWorkspace '.venv/Scripts/python.exe') -X utf8 (Join-Path $PSScriptRoot 'workspace_storage.py') --check
+    $storagePython = @('.venv/Scripts/python.exe', 'work/tools/ida-mcp-venv/Scripts/python.exe') |
+        ForEach-Object { Join-Path $serviceWorkspace $_ } |
+        Where-Object { Test-Path -LiteralPath $_ -PathType Leaf } | Select-Object -First 1
+    if (-not $storagePython) {
+        $storagePython = (Get-Command python.exe -ErrorAction Stop).Source
+    }
+    & $storagePython -X utf8 (Join-Path $PSScriptRoot 'workspace_storage.py') --check
     if ($LASTEXITCODE -ne 0) { throw 'Workspace storage exceeds its 70 GB budget or could not be completely scanned.' }
 }
 if ($Mode -eq 'status') {

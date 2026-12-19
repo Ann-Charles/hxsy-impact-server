@@ -29,6 +29,8 @@ public static class CharacterMailboxStore
         foreach (var id in ids)
         {
             var mail = Find(before, id, nowUtcMs);
+            if(mail.Gold!=0 || mail.Payment || mail.SenderCharacterId!=0)
+                throw new InvalidDataException("mailbox-player-assets-require-strict-claim");
             if (mail.Attachment is { } attachment)
             {
                 var definition = resolve(attachment.TemplateId)
@@ -54,7 +56,7 @@ public static class CharacterMailboxStore
             // Repeated deletion of an already allocated own ID is idempotent.
             if (id >= before.NextId) throw new InvalidDataException("mailbox-letter-not-found");
             var mail = before.Messages.SingleOrDefault(mail => mail.Id == id);
-            if (mail?.Attachment is not null)
+            if (mail?.HasUnclaimedAssets == true)
                 throw new InvalidDataException("mailbox-unclaimed-attachment-delete-refused");
         }
         return Result(context, before, Replace(before, [], ids), context.State.Inventory, [], ids);
